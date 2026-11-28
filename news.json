@@ -307,6 +307,25 @@
         "timestamp": 1795876620.0
     },
     {
+        "id": "90eba3c52c",
+        "title_fa": "ایلان ماسک آژانس توسعه بین‌المللی آمریکا را به کشتار متهم کرد",
+        "title_en": "Elon Musk accuses USAID of causing 'a lot of death'",
+        "summary": [
+            "ایلان ماسک در شبکه اجتماعی ایکس تأیید کرد که عملکرد آژانس توسعه بین‌المللی آمریکا با دخالت در امور داخلی سایر کشورها باعث مرگ‌ومیرهای زیادی شده است.",
+            "مقام‌های روس نیز این نهاد را به سرکوب آزادی بیان و تلاش برای سانسور روایت‌های مخالف متهم کرده‌اند.",
+            "دولت دونالد ترامپ فعالیت‌های این سازمان را که ابزاری برای اعمال نفوذ سیاست خارجی آمریکا بود، به حالت تعلیق درآورد."
+        ],
+        "impact": "توقف فعالیت‌های این نهاد نفوذ منطقه‌ای واشنگتن را محدود می‌کند.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2226471",
+        "clean_url": "https://tass.com/world/2226471",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1795874700.0
+    },
+    {
         "id": "ce3318d030",
         "title_fa": "خیز نخست‌وزیر عراق برای مهار گروه‌های وابسته به ت-ه-ر-ا-ن",
         "title_en": "Iraqi Prime Minister Takes on Powerful Iran-Backed Groups and Kurds",
@@ -5451,23 +5470,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwWVN5dkRQSk1VRFo3YlZyN1czMTFXdkx1V0IwbklxUHNEUHR4cVZuR2lqTnREWndBd3pKOWxhdU9LUndNaFFVQXBvc2ViNGV3SUFKcXl3eHlqc2FTNVc2UDNkZl80RlN0cF9ua3JOaWEteUFNVFRB",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795635395.0
-    },
-    {
-        "id": "e8b01a9a66",
-        "title_fa": "پیش‌بینی‌های متناقض منجمان اسرائیلی درباره جنگ با ج.ه.",
-        "title_en": "Israeli astrologers, psychics offer conflicting predictions on Iran war",
-        "summary": [
-            "منجمان و افراد ماورایی در اسرائیل نظرات کاملاً متفاوتی درباره احتمال درگیری نظامی با ت.ه.ر.ا.ن مطرح کرده‌اند.",
-            "این دست پیش‌بینی‌ها صرفاً بازتابی از التهاب و اضطراب حاکم بر فضای رسانه‌ای و روانی جامعه است."
-        ],
-        "impact": "این خبر تأثیر ملموسی بر روند تحولات میدانی یا بازارهای مالی ندارد.",
-        "tag": "جنگ روانی",
-        "urgency": 2,
-        "sentiment": -0.1,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0RUlhd3owVnRzdzBDQjVlbDJxX0x2X3NKV3pnWkZxeUNVLXB5NzNIVjJuOUVoVHhDZnhBWVFMcnRyclBmY3B2UXlEYzhDX2NRVG9nMUN5dW45VXdG?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0RUlhd3owVnRzdzBDQjVlbDJxX0x2X3NKV3pnWkZxeUNVLXB5NzNIVjJuOUVoVHhDZnhBWVFMcnRyclBmY3B2UXlEYzhDX2NRVG9nMUN5dW45VXdG",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795634380.0
     }
 ]
