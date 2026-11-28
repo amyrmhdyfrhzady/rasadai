@@ -1,5 +1,23 @@
 [
     {
+        "id": "d26dbfd04c",
+        "title_fa": "اصلاحیه ارتش اسرائیل درباره حمله شهرک‌نشینان به کارگران برق",
+        "title_en": "IDF says electric workers attacked by settlers included Palestinians and Israelis",
+        "summary": [
+            "ارتش اسرائیل اعتراف کرد که در حمله شهرک‌نشینان افراطی در کرانه باختری، علاوه بر فلسطینی‌ها، شهروندان اسرائیلی نیز هدف قرار گرفته‌اند.",
+            "این رویداد بار دیگر آشکار کرد که خشونت شهرک‌نشینان در مناطق اشغالی کنترلی ندارد و حتی شهروندان خودی را هم در بر می‌گیرد."
+        ],
+        "impact": "افزایش تنش‌های داخلی در اراضی اشغالی و تشدید ناامنی در کرانه باختری.",
+        "tag": "نیابتی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-electric-workers-attacked-by-settlers-included-palestinians-and-israelis/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/idf-says-electric-workers-attacked-by-settlers-included-palestinians-and-israelis",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/photo_2026-11-28_12-15-39-e1795861372874.jpg",
+        "timestamp": 1795876620.0
+    },
+    {
         "id": "dd7fade4ef",
         "title_fa": "عقب‌نشینی شرکت ترکیه‌ای از ترس تحریم‌های آمریکایی",
         "title_en": "Turkish aviation firm to shut down over US sanctions for Iran ties",
@@ -5464,23 +5482,5 @@
         "clean_url": "https://nypost.com/2026/11/25/world-news/iran-to-execute-2-protesters-at-dawn-after-torture-forced-confessions",
         "image": "http://www.bing.com/th?id=ONUT.rFft7hoSF6hhSbWcM-JmAg&pid=News",
         "timestamp": 1795607700.0
-    },
-    {
-        "id": "6f323f0413",
-        "title_fa": "دست سته ترامپ در قبال ج.م. ایران از نگاه نماینده جمهوری‌خواه",
-        "title_en": "GOP Rep. Turner: 'Not a lot of options' for Trump in Iran - ABC News",
-        "summary": [
-            "یک مقام ارشد کنگره آمریکا اعتراف کرد که واشنگتن برای مهار تهران با محدودیت جدی گزینه‌ها روبروست.",
-            "تیم دونالد ترامپ مسیر دشواری برای اعمال فشار مؤثر بدون درگیر شدن در بحران‌های پرهزینه دارد."
-        ],
-        "impact": "محدودیت ابزارهای سیاسی و نظامی واشنگتن، استراتژی فشار را با چالش جدی مواجه می‌کند.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGkxNDhsdlNIY1p5YURsdlUyR1B6Tk90MGhVYmtTQTRuc19Qbzh0VXZ4Q2tINGtUTXBwS19xYXRNLTBIa1dzcHAyemNXQWVOSWJDQkx3R1B2X0Vpa0VvM1FSeXhmSWRYWW9uenEwT0ljQUVBN29vZVNld3p2ZFg3UHRoTHZoQXItT210Y2VB0gGTAUFVX3lxTFB2TUlZaHAtdTV2MEVrTnlSNUZBNGZPeEZMT2xyV1RwekFyM0hDdkx2dzFNMG03ckh6NXN0dUUzNnNLZEhiLXJLR3hjTE5LZzRELWx0RVZ0RERTUjFYREZkZ3QyYUhvQnBwdHUyR0ktWWdjUUxDYmJDMW9UTW1YYk9mRno2N2ZLTE1LR1VvcHQ1alhoOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGkxNDhsdlNIY1p5YURsdlUyR1B6Tk90MGhVYmtTQTRuc19Qbzh0VXZ4Q2tINGtUTXBwS19xYXRNLTBIa1dzcHAyemNXQWVOSWJDQkx3R1B2X0Vpa0VvM1FSeXhmSWRYWW9uenEwT0ljQUVBN29vZVNld3p2ZFg3UHRoTHZoQXItT210Y2VB0gGTAUFVX3lxTFB2TUlZaHAtdTV2MEVrTnlSNUZBNGZPeEZMT2xyV1RwekFyM0hDdkx2dzFNMG03ckh6NXN0dUUzNnNLZEhiLXJLR3hjTE5LZzRELWx0RVZ0RERTUjFYREZkZ3QyYUhvQnBwdHUyR0ktWWdjUUxDYmJDMW9UTW1YYk9mRno2N2ZLTE1LR1VvcHQ1alhoOA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795607153.0
     }
 ]
