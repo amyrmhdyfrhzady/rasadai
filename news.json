@@ -1,5 +1,23 @@
 [
     {
+        "id": "3aea1324bb",
+        "title_fa": "سقوط آزاد ارزش ریال و نزدیک شدن به کانال ۳ میلیون تومانی",
+        "title_en": "Iran’s rial nears 3 million to the US dollar as families struggle to get by",
+        "summary": [
+            "نرخ دلار در بازار آزاد ایران به مرز ۳ میلیون ریال نزدیک شد.",
+            "فشار معیشتی بر خانواده‌ها به دلیل بی‌ارزش شدن پول ملی به شدت افزایش یافته است."
+        ],
+        "impact": "نابودی کامل قدرت خرید مردم و فلج شدن اقتصاد خانوارها",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tMWJ2LWJibDd2MzdGU2o0QnQ3YVZyUXp2Z1M1WXg4b2FyYWpnd1ZfMXN3VG91ZmxvY2pQZW0zRUpTSkZSYy1TaDA4X21ncVd3anc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tMWJ2LWJibDd2MzdGU2o0QnQ3YVZyUXp2Z1M1WXg4b2FyYWpnd1ZfMXN3VG91ZmxvY2pQZW0zRUpTSkZSYy1TaDA4X21ncVd3anc",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1795912360.0
+    },
+    {
         "id": "49df98f628",
         "title_fa": "هشدار تهران به بغداد درباره همکاری با سیاست‌های ترامپ",
         "title_en": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
@@ -5450,24 +5468,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVW9kOUVYOU9ZUkVFaEM1OTV2WGVfeVhYNTFFOVg4QkJycEZrV0w3VmVHSUNPSW14alU0V3dKVTBUSGdCUEthdmo2MnR4b3ItdW1adUYteTRQQXl5bmZSdFJlUUlrNkxuNHhsdGtaT1hJSHNZTU1VRU9EclZjV2h2bE9GS1NlQXM",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795643768.0
-    },
-    {
-        "id": "67a225aa81",
-        "title_fa": "اعتراف رسانه اصلاح‌طلب به فشار داخلی حکومت بر مردم",
-        "title_en": "Reformist editor says Iran's own leaders are making life harder during war",
-        "summary": [
-            "سردبیر وب‌سایت جماران از عملکرد سه قوه در بحران جنگ و فشار اقتصادی انتقاد کرد.",
-            "اقدامات سرکوبگرانه مانند شلاق زدن هنرمندان و تنش‌های مجلس، زندگی را برای مردم سخت‌تر کرده است.",
-            "مسئولان حکومتی به جای کاهش آلام عمومی، بارهای جدیدی بر دوش شهروندان می‌گذارند."
-        ],
-        "impact": "افزایش نارضایتی عمومی و شکاف بیشتر میان ملت و حاکمیت در بحران‌های جاری.",
-        "tag": "اجتماعی",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611253220",
-        "clean_url": "https://www.iranintl.com/en/202611253220",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/5b1aab0ad31b4683d1679999ff6cea4691b90fba-629x422.png?rect=0,46,629,330&w=1200&h=630&q=66&fit=max&auto=format",
-        "timestamp": 1795643160.0
     }
 ]
