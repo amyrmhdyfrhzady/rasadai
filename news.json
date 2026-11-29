@@ -436,6 +436,24 @@
         "timestamp": 1795946400.0
     },
     {
+        "id": "a8e76f4c6c",
+        "title_fa": "عصبانیت ایلان ماسک از استفاده ج.م.ا از استارلینک",
+        "title_en": "Iran Allegedly Utilized Starlink During Conflict with the U.S.",
+        "summary": [
+            "گزارش‌ها حاکی از آن است که نیروهای وابسته به ج.م.ا در درگیری با مواضع ایالات متحده از اینترنت ماهواره‌ای استارلینک بهره برده‌اند.",
+            "ایلان ماسک به شدت نسبت به این سوءاستفاده واکنش نشان داده و ابراز خشم کرده است."
+        ],
+        "impact": "این ماجرا می‌تواند شرکت اسپیس‌ایکس را مجبور به اعمال محدودیت‌های امنیتی شدیدتر روی تجهیزات خود در منطقه کند.",
+        "tag": "فناوری",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Skoar! on MSN",
+        "url": "https://www.msn.com/en-in/news/other/iran-allegedly-utilized-starlink-during-conflict-with-the-us/ar-AA2iuvD5?ocid=BingNewsVerp",
+        "clean_url": "https://www.msn.com/en-in/news/other/iran-allegedly-utilized-starlink-during-conflict-with-the-us/ar-AA2iuvD5",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1795946220.0
+    },
+    {
         "id": "929fad5473",
         "title_fa": "گسترش عملیات کانون‌های شورشی علیه اعدام در شهرهای مختل",
         "title_en": "Weekly Report: Resistance Units Escalate Fiery Strikes and Anti-Execution Campaigns Across Iran - National Council of Resistance of Iran",
@@ -5446,23 +5464,5 @@
         "clean_url": "https://www.iranintl.com/en/202611263467",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/b9dd88c6fe2de8bc0ffbc517d44aad8f0ff9b52c-1535x1024.png?rect=0,1,1535,1023&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1795708320.0
-    },
-    {
-        "id": "3ded8665d5",
-        "title_fa": "میانجی‌گری قطر و پاکستان برای ارسال پیام میان تهران و واشنگتن",
-        "title_en": "Iran’s FM: Qatari and Pakistani mediators still transmitting messages between Iran and US",
-        "summary": [
-            "دیپلماسی پشت پرده میان ایران و ایالات متحده همچنان از طریق کانال‌های منطقه‌ای قطر و پاکستان جریان دارد.",
-            "تلاش میانجی‌گران برای کاهش تنش‌ها و تبادل پیام بین طرفین ادامه دارد."
-        ],
-        "impact": "حفظ مسیرهای ارتباطی غیرمستقیم برای مدیریت بحران و جلوگیری از درگیری نظامی.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTjFQUEt2M1dpQ3hHcU02ank3dF9YUEh5emJseTR3ZzlfNnpDOFdIUWx5Y1dVUFBHQUVkMk9tNGdCa2F1cDRjSkFKS1NIb3NZcUU5RHRhVWhkekV3V0o3V3VhUzd2Q0ZVam5SaVpucExreERFVk50ZC01UzAxUmM0LXUwZThfQnJpQnQ0S3pqc2o1eXVmM1dwT1UybGFvNXFpU29HM3RnRmRkNzRmNS1UZFdvZG9UQm5yY196Z0VxUlJ0LTNxdGFKWjBVNWg5QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTjFQUEt2M1dpQ3hHcU02ank3dF9YUEh5emJseTR3ZzlfNnpDOFdIUWx5Y1dVUFBHQUVkMk9tNGdCa2F1cDRjSkFKS1NIb3NZcUU5RHRhVWhkekV3V0o3V3VhUzd2Q0ZVam5SaVpucExreERFVk50ZC01UzAxUmM0LXUwZThfQnJpQnQ0S3pqc2o1eXVmM1dwT1UybGFvNXFpU29HM3RnRmRkNzRmNS1UZFdvZG9UQm5yY196Z0VxUlJ0LTNxdGFKWjBVNWg5QQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795707353.0
     }
 ]
