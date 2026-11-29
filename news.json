@@ -1,5 +1,23 @@
 [
     {
+        "id": "7b624a691d",
+        "title_fa": "سقوط آزاد ریال؛ عبور دلار از مرز ۳ میلیون تومان",
+        "title_en": "Iran's currency hits grim new milestone of 3 million rials to the dollar",
+        "summary": [
+            "ارزش پول ملی ایران در بازار آزاد به دلیل بحران‌های ساختاری و درگیری‌های اخیر به کف تاریخی جدیدی سقوط کرد.",
+            "فشار تحریم‌ها و تنش‌های نظامی با ایالات متحده و اسرائیل اقتصاد کشور را در آستانه فروپاشی کامل قرار داده است."
+        ],
+        "impact": "نابودی کامل قدرت خرید مردم و فلج شدن بازار آزاد ارز",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "MSN",
+        "url": "https://www.msn.com/en-us/money/economy/iran-s-currency-hits-grim-new-milestone-of-3-million-rials-to-the-dollar/ar-AA2ityQA",
+        "clean_url": "https://www.msn.com/en-us/money/economy/iran-s-currency-hits-grim-new-milestone-of-3-million-rials-to-the-dollar/ar-AA2ityQA",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ityQx.img?w=768&h=512&m=6&x=292&y=126&s=130&d=130",
+        "timestamp": 1795959900.0
+    },
+    {
         "id": "4b39925ad4",
         "title_fa": "ادعای اسرائیل درباره تلاش ج.م برای ساخت تسلیحات شیمیایی",
         "title_en": "Israel Says Iran Is Developing Chemical Weapons. How Real Is the Threat?",
@@ -5446,25 +5464,5 @@
         "clean_url": "https://www.iranintl.com/en/202611265579",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/28eabd0c15ffada5682dd2bdd806bf95236f8495-768x576.jpg?w=576&h=432&q=90&fit=max&auto=format",
         "timestamp": 1795690440.0
-    },
-    {
-        "id": "3a081658eb",
-        "title_fa": "فلج شدن صادرات نفت و گسترش اعتصاب کامیون‌داران در ایران",
-        "title_en": "Iranian truckers' strike spreads to more cities on fifth day, union says",
-        "summary": [
-            "خزانه داری آمریکا تایید کرد که ذخایر نفت شناور ج.ا تمام شده و هیچ نفت‌کشی از ماه اوت بارگیری نشده است.",
-            "ترامپ به دلیل اثربخشی حداکثری محاصره دریایی، فعلاً نیازی به عملیات نظامی گسترده نمی‌بیند.",
-            "اعتصاب کامیون‌داران در شهرهای مختلف، مسیرهای زمینی صادرات سوخت به همسایگان را نیز مسدود کرده است.",
-            "صادرات نفت که پیش‌تر ۱.۵ میلیون بشکه در روز بود، اکنون به مقادیر ناچیز زمینی محدود شده است."
-        ],
-        "impact": "فروپاشی درآمدهای ارزی و تشدید بحران معیشتی ناشی از قطع کامل شریان‌های نفتی.",
-        "tag": "اقتصاد",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611260197",
-        "clean_url": "https://www.iranintl.com/en/202611260197",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/4cd35cc8eef649282f8926a2135b8c34fbc28019-5500x3773.jpg?rect=864,0,3773,3773&w=200&h=200&q=90&fit=crop&auto=format",
-        "timestamp": 1795689600.0
     }
 ]
