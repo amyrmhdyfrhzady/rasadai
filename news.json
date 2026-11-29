@@ -1,5 +1,25 @@
 [
     {
+        "id": "57c92740c3",
+        "title_fa": "نگرانی تهران از محاصره منطقه‌ای و انتقاد مجلس از گرانی",
+        "title_en": "Iran Fears American Encirclement as Parliament Blames Government for Rising Cost of Living",
+        "summary": [
+            "به گزارش یورپ‌سیز، ایران با فشار راهبردی آمریکا در تنگه هرمز و قفقاز جنوبی روبه‌روست و نگران است کریدور حمل‌ونقل TRIPP با حمایت واشنگتن، اهمیت اقتصادی تهران را کاهش دهد.",
+            "بر اساس این گزارش، نمایندگان مجلس ایران تلاش دولت برای نسبت دادن بحران اقتصادی به عوامل خارجی را به چالش کشیده و سوءمدیریت داخلی و سیاست‌های پولی ناکارآمد را عامل تورم معرفی می‌کنند.",
+            "این منبع می‌افزاید کاهش قدرت خرید، ناکافی بودن حقوق بازنشستگان و ناامنی شغلی فشارهای معیشتی بر شهروندان را افزایش داده است.",
+            "طبق تحلیل یورپ‌سیز، با نبود پیشرفت در مذاکرات هسته‌ای، توجیه و فرافکنی مسئولیت ناکامی‌های داخلی برای رهبری ایران دشوارتر شده است."
+        ],
+        "impact": "افزایش شکاف میان دولت و مجلس بر سر ریشه تورم، هم‌زمان با خطر کاهش نقش ترانزیتی ایران در قفقاز.",
+        "tag": "ژئوپلیتیک و اقتصاد",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "europesays",
+        "url": "https://www.europesays.com/3408585/",
+        "clean_url": "https://www.europesays.com/3408585",
+        "image": "https://www.europesays.com/wp-content/uploads/2026/11/1795939149.png",
+        "timestamp": 1795939080.0
+    },
+    {
         "id": "6d1b7b5690",
         "title_fa": "مرگ ۶۰۰ بیمار تالاسمی زیر سایه تحریم‌های دارویی",
         "title_en": "Iran’s Thalassemia Association: 600 Patients Have Died Due to Medicine Sanctions",
@@ -160,6 +180,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tMWJ2LWJibDd2MzdGU2o0QnQ3YVZyUXp2Z1M1WXg4b2FyYWpnd1ZfMXN3VG91ZmxvY2pQZW0zRUpTSkZSYy1TaDA4X21ncVd3anc",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795912360.0
+    },
+    {
+        "id": "bf88f8fc4d",
+        "title_fa": "درخواست ۱۵۲ نماینده حزب دموکرات کره جنوبی برای توقف اختلافات",
+        "title_en": "152 Democratic Party lawmakers demand end to factional conflict; Kim, Jung absent",
+        "summary": [
+            "به گزارش روزنامه چوسان ایلبو، ۹۴ درصد از نمایندگان حزب دموکرات کره جنوبی با امضای بیانیه‌ای مشترک خواستار پایان درگیری‌های جناحی درون‌حزبی شدند.",
+            "بر اساس این گزارش، نمایندگان بر تمرکز حزب بر مسائل معیشتی مردم تأکید کرده‌اند و غیبت کیم و جونگ در این بیانیه مشهود بوده است."
+        ],
+        "impact": "تشدید فشار از سوی بدنه پارلمانی حزب دموکرات کره جنوبی برای بازگشت به انسجام سیاسی و اولویت‌بخشی به اقتصاد.",
+        "tag": "سیاست",
+        "urgency": 3,
+        "sentiment": -0.2,
+        "source": "The Chosun Ilbo on MSN",
+        "url": "https://www.msn.com/en-xl/news/other/152-democratic-party-lawmakers-demand-end-to-factional-conflict-kim-jung-absent/ar-AA2isvsa",
+        "clean_url": "https://www.msn.com/en-xl/news/other/152-democratic-party-lawmakers-demand-end-to-factional-conflict-kim-jung-absent/ar-AA2isvsa",
+        "image": "http://www.bing.com/th?id=ONUT.LYBOHigFvJDAxprwj7KlOA&pid=News",
+        "timestamp": 1795910514.0
     },
     {
         "id": "49df98f628",
@@ -5427,41 +5465,5 @@
         "clean_url": "https://www.iranintl.com/202611260109",
         "image": "http://www.bing.com/th?id=ONUT.xUwwEo5IZ8k-8R5Zfmtujw&pid=News",
         "timestamp": 1795666200.0
-    },
-    {
-        "id": "82e50bd2d6",
-        "title_fa": "اختلاف در تل‌آویو درباره زمان‌بندی اقدام نظامی علیه تهران",
-        "title_en": "Eisenkot sees no urgency to strike Iran, Netanyahu pushes for renewed war",
-        "summary": [
-            "آیزنکوت معتقد است هیچ فوریتی برای حمله نظامی به ایران وجود ندارد.",
-            "نخست‌وزیر اسرائیل به‌دنبال راه‌اندازی دوباره درگیری‌ها است."
-        ],
-        "impact": "شکاف در بدنه سیاسی و نظامی اسرائیل بر سر جنگ‌افروزی جدید.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4OXNLSWNicklpT0wtaGp1bzh6ZFJiU2RaNW9hQk5ORWxRNmpfOElYTFBXdFVJY2lKUHNOYTVDaGxPbkFXZ3FxMnNNZTI2RGZGQ3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4OXNLSWNicklpT0wtaGp1bzh6ZFJiU2RaNW9hQk5ORWxRNmpfOElYTFBXdFVJY2lKUHNOYTVDaGxPbkFXZ3FxMnNNZTI2RGZGQ3c",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795663945.0
-    },
-    {
-        "id": "42e68081df",
-        "title_fa": "بحران سوخت در ایـران؛ هم‌افزایی جنگ و تحریم‌ها",
-        "title_en": "Iran fuel crisis deepens amid war and sanctions",
-        "summary": [
-            "کمبود سوخت و ناتوانی در تامین انرژی، فشارهای اقتصادی بر جامعه را به نقطه بحرانی رسانده است.",
-            "سیاست‌های مخرب حاکمیت و تحریم‌های بین‌المللی، زیرساخت‌های حیاتی کشور را در آستانه فروپاشی قرار داده است."
-        ],
-        "impact": "فلج شدن بیشتر بخش‌های اقتصادی و تشدید نارضایتی‌های عمومی به دلیل بحران انرژی",
-        "tag": "انرژی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "DW.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795663895.0
     }
 ]
