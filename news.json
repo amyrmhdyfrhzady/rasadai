@@ -308,6 +308,25 @@
         "timestamp": 1795903390.0
     },
     {
+        "id": "a8be135ec2",
+        "title_fa": "احضار سفیر لبنان در بحرین در پی نشست بیروت",
+        "title_en": "Israeli attack kills two MSF staff in Gaza, Saudi, Houthis trade strikes targeting capitals",
+        "summary": [
+            "به گزارش العربی الجدید، وزارت خارجه بحرین سفیر لبنان در منامه، هادی هاشم، را احضار کرد و یادداشت اعتراض رسمی دولت خود را به او تحویل داد.",
+            "دولت بحرین اعلام کرده است که در نشست برگزارشده از سوی حوزه‌های علمیه شیعه در بیروت، «اتهامات نادرست و اظهارات توهین‌آمیز» علیه بحرین و دستگاه قضایی آن مطرح شده است.",
+            "به گفته دادستانی کل بحرین، این تنش پس از صدور احکام تا ۱۵ سال زندان برای شش متهم به اتهام پیوستن به یک گروه تروریستی و حمایت از آنچه منامه «حملات تروریستی ایران» می‌خواند رخ داده، در حالی که برخی شرکت‌کنندگان در نشست بیروت احکام حبس ابد علیه روحانیون بحرینی را «ناعادلانه» خوانده و خواستار لغو آن‌ها شدند."
+        ],
+        "impact": "موضع‌گیری‌های متقابل درباره احکام قضایی منامه، تنش دیپلماتیک جدیدی میان بحرین و لبنان ایجاد کرده است.",
+        "tag": "دیپلماتیک",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "The New Arab",
+        "url": "https://www.newarab.com/news/israeli-attack-kills-two-msf-staff-gaza",
+        "clean_url": "https://www.newarab.com/news/israeli-attack-kills-two-msf-staff-gaza",
+        "image": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2307211744.jpeg?itok=V68o65eD",
+        "timestamp": 1795902420.0
+    },
+    {
         "id": "2482bd80d9",
         "title_fa": "اعتراف به شکست اقتصادی؛ جنگ دلار سخت‌تر از موشک است",
         "title_en": "Iran’s president admits US economic warfare is more difficult than destruction caused by missiles",
@@ -849,6 +868,24 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/idf-says-electric-workers-attacked-by-settlers-included-palestinians-and-israelis",
         "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/photo_2026-11-28_12-15-39-e1795861372874.jpg",
         "timestamp": 1795876620.0
+    },
+    {
+        "id": "f7f4509d04",
+        "title_fa": "رهگیری موشک بالستیک حوثی‌ها بر فراز شهر ساحلی الشقیق",
+        "title_en": "Saudi-led coalition says it intercepted Houthi ballistic missile fired at coastal town home to key sites",
+        "summary": [
+            "به گزارش تایمز آو اسرائیل، ائتلاف نظامی به رهبری عربستان سعودی اعلام کرد یک موشک بالستیک شلیک‌شده از سوی حوثی‌های همسو با ایران را به سمت شهر الشقیق رهگیری و منهدم کرده است.",
+            "بر اساس اعلام این ائتلاف، بقایای موشک بدون برجای‌گذاشتن تلفات غیرنظامی سقوط کرده است."
+        ],
+        "impact": "ادامه شلیک موشک‌های بالستیک به سمت مناطق ساحلی عربستان، تنش‌های نظامی در جبهه یمن را فعال نگه می‌دارد.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-it-intercepted-houthi-ballistic-missile-fired-at-coastal-town-home-to-key-sites/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-it-intercepted-houthi-ballistic-missile-fired-at-coastal-town-home-to-key-sites",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1795875960.0
     },
     {
         "id": "90eba3c52c",
@@ -5428,42 +5465,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTEp2cWRaTVFfUzVUMHRubF9FeW5OT0F1a1RLN1lvUVdESDV5SVVMRGF1dmhKNzREd2h0QkZSWXZaM2pITm41Q3VaQnhXb1VaMXBTS3ZMZ09CS2FkaGUxeEw4QUFFZ1p2SWlJek0xN2FWR0E4LUhFdG10czhjZUhMQzVKRkFqcUw5NVJGQTBzTC01MU1lSHFTZHRHckpHcG8",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795667431.0
-    },
-    {
-        "id": "360dfa9b5c",
-        "title_fa": "فلج شدن صادرات نفت جـ.ا. با فشار حداکثری واشنگتن",
-        "title_en": "Oil prices rise as Houthis claim refinery attack, Iran reports mine strikes in Hormuz",
-        "summary": [
-            "خزانه‌داری آمریکا اعلام کرد مخازن نفت شناور جـ.ا. کاملاً تخلیه شده و هیچ نفت‌کشی بارگیری نشده است.",
-            "مارکو روبیو تاکید کرد خسارت اقتصادی بلوکه کردن فروش نفت آن‌قدر سنگین بوده که ترامپ فعلاً نیازی به اقدام نظامی بزرگ نمی‌بیند.",
-            "صادرات نفت به چین کاملاً متوقف شده و جـ.ا. ناچار به فروش قطره‌چکانی فرآورده‌ها از طریق مرز زمینی به پاکستان و افغانستان شده است."
-        ],
-        "impact": "قطع کامل شریان‌های اصلی درآمد ارزی و زمین‌گیر شدن اقتصاد نفتی حکومت.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611261840",
-        "clean_url": "https://www.iranintl.com/en/202611261840",
-        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
-        "timestamp": 1795666500.0
-    },
-    {
-        "id": "f36ed685fa",
-        "title_fa": "خیز بغداد برای کنترل مرزها و چالش با اقلیم کردستان",
-        "title_en": "فرمانده کل سپاه: هر تعرضی با شگفتانه‌های غیرقابل تصور نیروهای نظامی مواجه خواهد شد",
-        "summary": [
-            "دولت عراق برای قطع منابع مالی قاچاق و مدیریت نفت شمال، کنترل مرزها را تشدید کرده است.",
-            "بستن گذرگاه‌های غیررسمی در اقلیم کردستان نشان‌دهنده تلاش بغداد برای اعمال حاکمیت یکپارچه است."
-        ],
-        "impact": "تشدید فشار اقتصادی و کنترلی بر جریان‌های قاچاق نفت و کالا در مرزهای عراق.",
-        "tag": "منطقه‌ای",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "ایران اینترنشنال",
-        "url": "https://www.iranintl.com/202611260109",
-        "clean_url": "https://www.iranintl.com/202611260109",
-        "image": "http://www.bing.com/th?id=ONUT.xUwwEo5IZ8k-8R5Zfmtujw&pid=News",
-        "timestamp": 1795666200.0
     }
 ]
