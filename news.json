@@ -198,6 +198,24 @@
         "timestamp": 1795902180.0
     },
     {
+        "id": "8bfe2087c4",
+        "title_fa": "شورش قضایی در کره جنوبی؛ هان دونگ-هون مقابل حزب حاکم ایستاد",
+        "title_en": "Breaking: Han Dong-hoon sues to block People Power Party expulsion",
+        "summary": [
+            "هان دونگ-هون با کشاندن دعوا به دادگاه، عملاً علیه ساختار حزب حاکم کره جنوبی اعلام جنگ کرد تا مانع اخراج خود شود.",
+            "این بحران حقوقی، شکاف عمیق در لایه‌های بالای قدرت در سئول را فاش کرده و انسجام حزب حاکم را هدف قرار داده است."
+        ],
+        "impact": "تزلزل در حزب حاکم، تمرکز دولت سئول بر چالش‌های امنیتی منطقه و تقابل با همسایه شمالی را کاهش می‌دهد.",
+        "tag": "سیاست خارجی",
+        "urgency": 3,
+        "sentiment": -0.4,
+        "source": "The Chosun Ilbo on MSN",
+        "url": "https://www.msn.com/en-xl/news/news/breaking-han-dong-hoon-sues-to-block-people-power-party-expulsion/ar-AA2isbet",
+        "clean_url": "https://www.msn.com/en-xl/news/news/breaking-han-dong-hoon-sues-to-block-people-power-party-expulsion/ar-AA2isbet",
+        "image": "http://www.bing.com/th?id=ONUT.UzpHuQN_kMqSBhs9dk40sA&pid=News",
+        "timestamp": 1795901449.0
+    },
+    {
         "id": "1e7e0819ff",
         "title_fa": "استفاده گروه‌های وابسته به ای-ران از استارلینک علیه آمریکا",
         "title_en": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
@@ -5447,23 +5465,5 @@
         "clean_url": "https://news.sbs.co.kr/english/article.do",
         "image": "https://img.sbs.co.kr/newimg/news/20260830/202217234_1280.jpg",
         "timestamp": 1795658460.0
-    },
-    {
-        "id": "1de4b01c7a",
-        "title_fa": "شکست هوش مصنوعی در جنگ با جـ.ـمهوری اسـ.ـلامی",
-        "title_en": "How Trump’s Iran War Was Betrayed by AI",
-        "summary": [
-            "استفاده از سیستم‌های خودکار و هوش مصنوعی پیشرفته در حملات اولیه علیه جـ.ـمهوری اسـ.ـلامی نتوانست به نتیجه نهایی و قطعی منجر شود.",
-            "با وجود ضربات سنگین روزهای اول و از بین رفتن مقامات ارشد، ساختار قدرت باقی‌مانده همچنان به مقابله و ضربه زدن به منافع آمریکا ادامه می‌دهد."
-        ],
-        "impact": "تکنولوژی بالا و سیستم‌های هوشمند نیز نتوانستند پرونده جـ.ـمهوری اسـ.ـلامی را به سرعت ببندند.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Newsweek",
-        "url": "https://www.newsweek.com/how-trumps-iran-war-was-betrayed-by-ai-12765338",
-        "clean_url": "https://www.newsweek.com/how-trumps-iran-war-was-betrayed-by-ai-12765338",
-        "image": "http://www.bing.com/th?id=ONUT.JDNy7c-F_6OgOoBLSiScWg&pid=News",
-        "timestamp": 1795658400.0
     }
 ]
