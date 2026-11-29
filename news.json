@@ -1026,6 +1026,25 @@
         "timestamp": 1795856730.0
     },
     {
+        "id": "3389229946",
+        "title_fa": "بحران آزادی بیان در دانشگاه‌های اروپا و یورش افراطیون",
+        "title_en": "Europe’s free-speech crisis is reaching absurd new heights",
+        "summary": [
+            "حمله معترضان ماسک‌پوش به دانشگاه آکسفورد برای لغو سخنرانی یک محقق جنجالی آمریکایی",
+            "ناتوانی پلیس در مهار شورشیان و دفاع فیزیکی رئیس کالج از درهای ورودی برای نجات حاضران",
+            "تبدیل شدن محوطه‌های دانشگاهی به میدان ارعاب توسط جریان‌های موسوم به مترقی"
+        ],
+        "impact": "تشدید روند سرکوب آزادی بیان و تسلط فضای امنیتی بر نهادهای آکادمیک غربی.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/11/28/opinion/europes-free-speech-crisis-is-reaching-absurd-new-heights/",
+        "clean_url": "https://nypost.com/2026/11/28/opinion/europes-free-speech-crisis-is-reaching-absurd-new-heights",
+        "image": "http://www.bing.com/th?id=ONUT.8Y5bwwsJ2FojzCHljCmmXg&pid=News",
+        "timestamp": 1795856400.0
+    },
+    {
         "id": "9434e8b801",
         "title_fa": "انتقال مقامات تیم ترامپ به پایگاه‌های نظامی به دلیل تهدیدات ایران",
         "title_en": "Trump officials move to military bases, Iran threats among concerns",
@@ -5450,23 +5469,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/desperate-appeals-from-women-on-death-row-in-iran-after-protests/ar-AA2igaiK",
         "image": "http://www.bing.com/th?id=ONUT.gWkQwzr1BfJm8RLjYnafEw&pid=News",
         "timestamp": 1795644118.0
-    },
-    {
-        "id": "fab6311d97",
-        "title_fa": "ساخت‌وساز شتابان تأسیسات زیرزمینی در ایران",
-        "title_en": "Satellite imagery reveals fast construction of new underground facility in Iran, purpose unclear",
-        "summary": [
-            "تصاویر ماهواره‌ای نشان می‌دهد روند ساخت یک مجموعه زیرزمینی جدید در نقاط نامعلومی از ایران با سرعت بالایی در جریان است.",
-            "هدف دقیق این پروژه هنوز شفاف نیست، اما حساسیت محافل امنیتی و رسانه‌های بین‌المللی را به دنبال داشته است."
-        ],
-        "impact": "این تحکات حفاظتی می‌تواند واکنش تند اسرائیل و آمریکا را در پی داشته باشد.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTbHdsMHUwMk94aFdMX2ozZ0hsMk1yTFhoZk1nd0t1Ym9TVjJBT1hSeUN2YzNFb3dEbTVkRnd1MHJmOFJCZ1lMYUVXNFpDdC1XM29rbHpLWXZrZFc4TGotenZYY0dXMktqbUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTbHdsMHUwMk94aFdMX2ozZ0hsMk1yTFhoZk1nd0t1Ym9TVjJBT1hSeUN2YzNFb3dEbTVkRnd1MHJmOFJCZ1lMYUVXNFpDdC1XM29rbHpLWXZrZFc4TGotenZYY0dXMktqbUE",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795644067.0
     }
 ]
