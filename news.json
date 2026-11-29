@@ -766,6 +766,25 @@
         "timestamp": 1795910514.0
     },
     {
+        "id": "3b0c1a0a69",
+        "title_fa": "تشدید درگیری‌ها؛ از مین‌گذاری در هرمز تا بمباران صنعا",
+        "title_en": "Iran war live: Tankers hit mines in Hormuz; Yemen's capital targeted",
+        "summary": [
+            "حملات هوایی ائتلاف به پایتخت یمن نشان‌دهنده تداوم درگیری‌های نیابتی در منطقه است.",
+            "ارتش ای-ران از حمله پهپادی آمریکا به یک قایق صیادی خبر داد که فضای تنش دریایی را متراکم‌تر کرده است.",
+            "انفجار نفت‌کش در تنگه هرمز بر اثر برخورد با مین دریایی، ریسک امنیت انرژی و ترانزیت نفت را به شدت بالا برده است."
+        ],
+        "impact": "افزایش ریسک بحران در آب‌های جنوبی و بالاتر رفتن احتمال درگیری مستقیم نظامی در منطقه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261128__D8VY7CQ__v1__HighRes__YemenSaudiIranUsIsraelWar-1795949408.jpg?resize=1920%2C1440",
+        "timestamp": 1795910400.0
+    },
+    {
         "id": "49df98f628",
         "title_fa": "هشدار تهران به بغداد درباره همکاری با سیاست‌های ترامپ",
         "title_en": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
@@ -5445,23 +5464,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/the-real-reason-donald-trump-isn-t-restarting-the-iran-war-it-was-reportedly-rejected-over-risks-to-gulf-states-and-an-uncertain-outcome/ar-AA2ihkar",
         "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iibje.img?w=1344&h=756&m=4&q=97",
         "timestamp": 1795700696.0
-    },
-    {
-        "id": "1450e8feb7",
-        "title_fa": "جنگ رسانه‌ای بر سر کمک‌های نظامی آمریکا به اسرائیل",
-        "title_en": "Jewish leaders blast NBC for airing anti-Israel ad during ‘SNL’ Thanksgiving special",
-        "summary": [
-            "پخش یک آگهی جنجالی علیه کمک‌های تسلیحاتی واشنگتن به تل‌آویو در شبکه ان‌بی‌سی جنجال‌ساز شد.",
-            "این کمپین تبلیغاتی با هدف قطع حمایت مالی آمریکا از اسرائیل در رسانه ملی به نمایش درآمد."
-        ],
-        "impact": "تشدید شکاف‌های سیاسی در اذهان عمومی آمریکا درباره سیاست خارجی خاورمیانه‌ای.",
-        "tag": "نیابتی",
-        "urgency": 5,
-        "sentiment": -0.5,
-        "source": "Jewish Insider",
-        "url": "https://jewishinsider.com/2026/11/jewish-leaders-blast-nbc-anti-israel-ad-snl-thanksgiving/",
-        "clean_url": "https://jewishinsider.com/2026/11/jewish-leaders-blast-nbc-anti-israel-ad-snl-thanksgiving",
-        "image": "http://www.bing.com/th?id=ONUT.VLE7GRHwXkUpRQcW3ggR9Q&pid=News",
-        "timestamp": 1795700040.0
     }
 ]
