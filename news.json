@@ -435,6 +435,24 @@
         "timestamp": 1795940976.0
     },
     {
+        "id": "2032bd6b0d",
+        "title_fa": "تنش در واشنگتن بر سر فناوری هوش مصنوعی",
+        "title_en": "Benjamin Netanyahu",
+        "summary": [
+            "بحث و جدل در ایالات متحده درباره دسترسی بازیگران متخاصم به تراشه‌های پیشرفته بالا گرفته است.",
+            "مقامات اقتصادی و سیاسی آمریکا روی رقابت تنگاتنگ فناوری و امنیت ملی تمرکز کرده‌اند."
+        ],
+        "impact": "این رقابت فناوری مستقیماً بر کنترل صادرات تراشه‌های پیشرفته تاثیر می‌گذارد.",
+        "tag": "تکنولوژی",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "The Hill",
+        "url": "https://thehill.com/people/benjamin-netanyahu/",
+        "clean_url": "https://thehill.com/people/benjamin-netanyahu",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1795940220.0
+    },
+    {
         "id": "57c92740c3",
         "title_fa": "نگرانی تهران از محاصره منطقه‌ای و انتقاد مجلس از گرانی",
         "title_en": "Iran Fears American Encirclement as Parliament Blames Government for Rising Cost of Living",
@@ -5445,23 +5463,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQnltOGlBZG16OU1LUGlBS25WVUFhN2VnM0NhWHpzTlVscC1iOE5kdFZnaGhBbmNOdm80b05IQWttZm9MV0liVmZzVE56bXVxSHJXYXBmMktWSVQwZ2hfNmVGdWVJQmp5RkRtS1dXR0wwT0pXX1dFdUM5dDJrUWNTNHVsYjRNWXBWcmx3RTlqQ0ZQNEJWWFVxalA1Z0tkRExSbGJVOWpWX1pMY25aZHB3VnlvTWF0QUNvaElpM0FORVM5a1ZPa05mWDBXQQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795704634.0
-    },
-    {
-        "id": "4546b3ab61",
-        "title_fa": "موانع مالی و احتمال تداوم رویکرد خصمانه ترامپ علیه ایران",
-        "title_en": "Can Trump continue with Iran war despite funding restrictions?",
-        "summary": [
-            "محدودیت‌های بودجه‌ای و مالی کنگره چالش بزرگی برای هرگونه اقدام نظامی احتمالی دولت ترامپ ایجاد کرده است.",
-            "کارشناسان درباره امکان‌سنجی تداوم سیاست فشار و درگیری بدون پشتوانه مالی مصوب بحث می‌کنند."
-        ],
-        "impact": "محدود شدن دست باز دولت آمریکا در سناریوهای پرهزینه نظامی علیه جمهوری اسلامی",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3RqQ0dlWHRjbm5jSTd1SjV0YU9vUlhIX1JCUTh6ZFh6RWVHSFY4V2ZWWWNjMG9DVEd6QnUxckNYdFZ1TGtjTjZqTDc5U3E4eUJwYUw5S0dUN0JLR19QazVucDdlai1IN1FTZlhZbGc3dmY3R1o5UEZVRFFiRmNGd2RUQ3piVmZ2VlBaczVkYXN0Yy01N1Fjd1B5cTVOYTl5NnpFZElB0gGrAUFVX3lxTFBzYkdXQXFreExwcXdDQ2Q3Ung3MlFVU21HMnA2RnN5dFdUeklpWHNtX3lBTUxPaThVSDBZMmZzOE5aYldab3l4cHJwQW1tTzNfODZGYTZOUlk2eEQwRFV1VWotclhidVlwVVc0SVRUODRGVGhKRUZqa3ptZ1M3MExfMUdVLUsyaTVvallfbTg3aldjNHNCS1ZlVHJNYWFPN1pMSk9QNTlaNXdQOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3RqQ0dlWHRjbm5jSTd1SjV0YU9vUlhIX1JCUTh6ZFh6RWVHSFY4V2ZWWWNjMG9DVEd6QnUxckNYdFZ1TGtjTjZqTDc5U3E4eUJwYUw5S0dUN0JLR19QazVucDdlai1IN1FTZlhZbGc3dmY3R1o5UEZVRFFiRmNGd2RUQ3piVmZ2VlBaczVkYXN0Yy01N1Fjd1B5cTVOYTl5NnpFZElB0gGrAUFVX3lxTFBzYkdXQXFreExwcXdDQ2Q3Ung3MlFVU21HMnA2RnN5dFdUeklpWHNtX3lBTUxPaThVSDBZMmZzOE5aYldab3l4cHJwQW1tTzNfODZGYTZOUlk2eEQwRFV1VWotclhidVlwVVc0SVRUODRGVGhKRUZqa3ptZ1M3MExfMUdVLUsyaTVvallfbTg3aldjNHNCS1ZlVHJNYWFPN1pMSk9QNTlaNXdQOA",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795702859.0
     }
 ]
