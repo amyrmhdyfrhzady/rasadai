@@ -832,6 +832,25 @@
         "timestamp": 1795872932.0
     },
     {
+        "id": "8a2132a418",
+        "title_fa": "هشدار درباره نابودی میلیون‌ها شغل با هوش مصنوعی",
+        "title_en": "Former Democratic Presidential Candidate Makes Bombshell Claims About Dangers Of AI In Interview",
+        "summary": [
+            "اندرو یانگ هشدار داد که هوش مصنوعی میلیون‌ها شغل اداری و تخصصی را نابود می‌کند.",
+            "بخش‌های رسانه، هنر و خلاقیت به شدت تحت تأثیر این فناوری قرار گرفته‌اند.",
+            "اینفلوئنسرها و بازیگران دیجیتال جایگزین انسان‌ها در عرصه هنر خواهند شد."
+        ],
+        "impact": "بیکاری گسترده نیروی کار متخصص و دگرگونی بازار جهانی کار به دلیل پیشرفت هوش مصنوعی",
+        "tag": "تکنولوژی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/andrew-yang-ai-white-collar-job-losses-3810273",
+        "clean_url": "https://www.ibtimes.com/andrew-yang-ai-white-collar-job-losses-3810273",
+        "image": "https://d.ibtimes.com/en/full/4654873/andrew-yang-warns-that-ai-could-cause-mass-layoffs.jpg",
+        "timestamp": 1795872120.0
+    },
+    {
         "id": "f4cfdb2188",
         "title_fa": "تعطیلی شرکت‌های هواپیمایی به دلیل سایه جنگ",
         "title_en": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
@@ -5445,23 +5464,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEVHLWJPOXZKbFBxejc5OTZUazZYSW8xT1VfRkg5YnVTSHd2UElMWnQwYndlSlhCcEZFcWlOMlhuSTFLblhjTFlybzNVNlZrWk1hb2JVak9OOWVuVjdUWVJ2SnFkZkVZeklSRGR5d0xlMGlOb0ZPeFRKQlpJMmRweTBycDVpRkNpMTg4MHg2M2I",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795659589.0
-    },
-    {
-        "id": "6d9d65408f",
-        "title_fa": "لزوم حفظ بی‌طرفی رسانه‌ای در پوشش مناقشات بین‌المللی",
-        "title_en": "Report Allegations as Allegations, Whether the Accused Is Iran, Israel, or the US",
-        "summary": [
-            "رسانه‌ها باید ادعاهای مطرح شده علیه دولت‌ها را با احتیاط و به عنوان ادعا بازنشر کنند.",
-            "پرهیز از جهت‌گیری‌های رسانه‌ای در بحران‌های مرتبط با ایران، اسرائیل و ایالات متحده ضروری است."
-        ],
-        "impact": "کاهش اثرات منفی جنگ روانی و انتشار اخبار جعلی در فضای رسانه‌ای.",
-        "tag": "رسانه",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "Jurist.org",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1N4WVNFSXRiQ3NNNHJjWVlQUGRlaU9DajZpc1JJVGYwVThfNGtzVUtMOWpuYkdIa3FzZk50a3dNTFAzVTdjMksxc1Fkb1J3dVJONmlKUTIwUk5vTUVJOHhZNlh2RFE4TEZPbkVFUFVuTm9iZ1RxTWJKR3JRRDdEdmtHT25pYjJyVXB5Q28yNEk0aVI5LTJEMzZZamJCejBxQVp5WGZmaEFRU1NXZFk3aXd3MlVGVlh2aWlJeERn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1N4WVNFSXRiQ3NNNHJjWVlQUGRlaU9DajZpc1JJVGYwVThfNGtzVUtMOWpuYkdIa3FzZk50a3dNTFAzVTdjMksxc1Fkb1J3dVJONmlKUTIwUk5vTUVJOHhZNlh2RFE4TEZPbkVFUFVuTm9iZ1RxTWJKR3JRRDdEdmtHT25pYjJyVXB5Q28yNEk0aVI5LTJEMzZZamJCejBxQVp5WGZmaEFRU1NXZFk3aXd3MlVGVlh2aWlJeERn",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795659399.0
     }
 ]
