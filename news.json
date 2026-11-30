@@ -108,6 +108,25 @@
         "timestamp": 1796008739.0
     },
     {
+        "id": "71192753ef",
+        "title_fa": "ادعای سپاه درباره برخورد نفت‌کش سوم با مین دریایی",
+        "title_en": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+        "summary": [
+            "سپاه پاسداران مدعی برخورد سومین نفت‌کش با مین دریایی در تنگه هرمز شد.",
+            "این ادعا می‌تواند نشانه‌ای از افزایش تنش‌های نظامی و ناامن‌سازی آبراه حیاتی خلیج فارس باشد.",
+            "هدف از این فضاسازی‌های نظامی، ایجاد بازدارندگی در برابر فشارهای بین‌المللی است."
+        ],
+        "impact": "افزایش ریسک امنیتی تردد در خلیج فارس و جهش قیمت نفت در بازارهای جهانی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDJfbC1GLXJiWGxuWS15c0hGcTZiNGpkdDFERDgyRUctT2k2T0xQVjg3NWhsREl0Tjl2OGhCaERFYVdmNE9WVlFFUi1pYlhNQXhYeFZjMWVoaEkyS1U0Y2NiX2hKTnVOaXJPUkpaYjNPSC1zSlowd0tIcXRDX2YyUG1ZSk3SAYoBQVVfeXFMTjBTcUtiMng3STQtT2tHQ2VvenRseDJ4VC1XcmttSXh3Ny1JaEtycDNtSmhRMzRHQk9UUk13UXltT0ZFLWJFWE1YenJPaXMya2RMMGdMWk56dTl0dGJhWDdEWFpUa0JzYmMwSkpBVi1YUndFd19EMUJHOU1CWEVyVHRHS2JaVjhFRXlB?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDJfbC1GLXJiWGxuWS15c0hGcTZiNGpkdDFERDgyRUctT2k2T0xQVjg3NWhsREl0Tjl2OGhCaERFYVdmNE9WVlFFUi1pYlhNQXhYeFZjMWVoaEkyS1U0Y2NiX2hKTnVOaXJPUkpaYjNPSC1zSlowd0tIcXRDX2YyUG1ZSk3SAYoBQVVfeXFMTjBTcUtiMng3STQtT2tHQ2VvenRseDJ4VC1XcmttSXh3Ny1JaEtycDNtSmhRMzRHQk9UUk13UXltT0ZFLWJFWE1YenJPaXMya2RMMGdMWk56dTl0dGJhWDdEWFpUa0JzYmMwSkpBVi1YUndFd19EMUJHOU1CWEVyVHRHS2JaVjhFRXlB",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796005080.0
+    },
+    {
         "id": "0cffc03aa5",
         "title_fa": "اعتصاب سراسری کامیون‌داران در ۲۰ شهر کشور",
         "title_en": "Incoming US lawmakers call for Iran war diplomacy, back Hegseth's impeachment",
@@ -5439,24 +5458,5 @@
         "clean_url": "https://www.thevibes.com/articles/world/130029/iran-backed-iraqi-militias-prepare-to-target-us-military-assets-if-washington-strikes-tehran",
         "image": "https://www.bing.com/th?id=ONUT.UwyKV_cDBE6D5WB9Pg_gQA",
         "timestamp": 1795747264.93537
-    },
-    {
-        "id": "a4d82431df",
-        "title_fa": "خط و نشان ترامپ برای ب-ا-د-ک-و-ب-ه و تهدید تاسیسات هسته‌ای",
-        "title_en": "Iran warns US will face new air defense systems if attacks resume",
-        "summary": [
-            "ترامپ از استقرار یک ناو هواپیمابر دیگر در منطقه خبر داد و گفت واشنگتن آمادگی کامل نظامی دارد.",
-            "رئیس‌جمهور آمریکا هشدار داد در صورت شروع دوباره درگیری‌ها، تاسیسات زیرزمینی نزدیک نطنز هدف قرار می‌گیرد.",
-            "او تاکید کرد که جمهوری اسلامی فرصت توافق را دارد اما مشخص نیست از آن استفاده کند."
-        ],
-        "impact": "افزایش شدید ریسک نظامی در منطقه و فشار روانی بر بازارهای مالی ایران",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611273479",
-        "clean_url": "https://www.iranintl.com/en/202611273479",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/302743c9fd53ee6db129bf981e46840ea8eb358d-6500x4335.jpg?rect=0,5,6500,4327&w=320&h=213&q=90&fit=max&auto=format",
-        "timestamp": 1795746180.0
     }
 ]
