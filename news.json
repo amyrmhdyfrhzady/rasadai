@@ -292,6 +292,25 @@
         "timestamp": 1796050772.0
     },
     {
+        "id": "682a49d0ef",
+        "title_fa": "فشار حداکثری آمریکا؛ بسته شدن مراکز وابسته به سپه در بریتانیا",
+        "title_en": "Bessent warns of more closures and seizures targeting Iran over next two weeks",
+        "summary": [
+            "وزیر خزانه‌داری آمریکا از تداوم فشار حداکثری و مسدودسازی نهادهای مالی وابسته به حاکمیت ایران خبر داد.",
+            "فروپاشی شعبه بانک سپه در بریتانیا نشان‌دهنده تاثیر سنگین تحریم‌های بین‌المللی بر شریان‌های مالی حکومت است.",
+            "مقام‌های آمریکایی از اقدامات بیشتر برای توقیف و تعطیلی دارایی‌های حکومت طی دو هفته آینده خبر داده‌اند."
+        ],
+        "impact": "تنگ‌تر شدن حلقه محاصره مالی و بانکی جمهوری اسلامی در سطح بین‌المللی",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202611309802",
+        "clean_url": "https://www.iranintl.com/en/202611309802",
+        "image": "http://www.bing.com/th?id=ONUT.vOU-CsRibbQ9b9A3dPmNaA&pid=News",
+        "timestamp": 1796049000.0
+    },
+    {
         "id": "2ccdc8070b",
         "title_fa": "سقوط آزاد قیمت نفت علی‌رغم ریسک‌های جنگ با ایران",
         "title_en": "Oil prices post first monthly loss since June despite Iran war supply risks",
@@ -5445,23 +5464,5 @@
         "clean_url": "https://www.yahoo.com/news/politics/articles/nbc-won-t-air-ad-201200756.html",
         "image": "http://www.bing.com/th?id=ONUT.lLnxwvbdc-2xeZahEckCMA&pid=News",
         "timestamp": 1795781520.0
-    },
-    {
-        "id": "f289c66bfa",
-        "title_fa": "نه گفتن ایلینوی به طرح ویمچری مدارس فدرال",
-        "title_en": "Illinois will not opt in to federal school voucher program",
-        "summary": [
-            "فرماندار دموکرات ایالت ایلینوی اعلام کرد این ایالت به طرح مالیاتی جدید واشنگتن نمی‌پیوندد.",
-            "این تصمیم اختلاف نظرهای عمیق میان دولت‌های ایالتی و برنامه‌های آموزشی دولت مرکزی را عیان می‌کند."
-        ],
-        "impact": "تغییر در نحوه تخصیص بودجه‌های آموزشی فدرال و ایجاد چالش‌های اداری جدید.",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": -0.1,
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/politics/2026/11/25/illinois-will-not-opt-federal-school-voucher-program/",
-        "clean_url": "https://www.washingtonpost.com/politics/2026/11/25/illinois-will-not-opt-federal-school-voucher-program",
-        "image": "http://www.bing.com/th?id=ONUT.lHs7AhDjMyuiUcugm_e7Zg&pid=News",
-        "timestamp": 1795781400.0
     }
 ]
