@@ -619,6 +619,25 @@
         "timestamp": 1795998051.0
     },
     {
+        "id": "d821e4ec26",
+        "title_fa": "فروپاشی اقتصادی و بحران ارز در جـمـهـوری اسـلامـی",
+        "title_en": "Iran's deepening economic crisis raises fears of renewed protests",
+        "summary": [
+            "سقوط آزاد ارزش ریال و عبور نرخ دلار از مرز سه میلیون ریال، قدرت خرید مردم را به شدت نابود کرده است.",
+            "قطعی‌های برنامه‌ریزی‌شده برق و کمبود احتمالی گاز و نان، فشار زندگی روزمره بر شهروندان را به اوج رسانده است.",
+            "محدودیت‌های صادرات نفت ناشی از فشار خارجی، مسیر ورود ارز به کشور را به شدت مسدود کرده است."
+        ],
+        "impact": "تشدید بحران معیشتی و گسترش نارضایتی عمومی احتمال شکل‌گیری اعتراضات خیابانی را به شدت بالا برده است.",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Syrian Arab News Agency",
+        "url": "https://sana.sy/en/middle-east/2363096/",
+        "clean_url": "https://sana.sy/en/middle-east/2363096",
+        "image": "https://cdn.sananews.sy/2026/11/Irans-deepening-economic-crisis-raises-fears-of-renewed-protests.jpg",
+        "timestamp": 1795995360.0
+    },
+    {
         "id": "373685aa86",
         "title_fa": "ادعای قالیباف در گزارش جروزالم پست درباره آمادگی جنگی ایران",
         "title_en": "Ghalibaf claims Iran ready for another war, was victorious over Israel, US",
@@ -5445,23 +5464,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CRkd3RlJoeHhBUlZUMFhwSk9feVFfVGdGaGdlemFqQ29CTGh5MGtPMmtEUlJ1bWlsNlhydl85VTVMMW5EcWFTcnhpLU0wTXRndUxPbnFITnd1MnNSUE9YcUJYa01oMTJVVURoRWkyYUpVdw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795762393.0
-    },
-    {
-        "id": "1e7137dca5",
-        "title_fa": "بسته شدن گذرگاه‌های مرزی عراق با دستور مستقیم واشنگتن",
-        "title_en": "Iran's Basij militia says public resilience is key mission if war resumes",
-        "summary": [
-            "دولت عراق چند گذرگاه مرزی کلیدی با ایران و سوریه را به درخواست رسمی خزانه‌داری آمریکا مسدود کرد.",
-            "صدها کامیون حامل کالا و مصالح ساختمانی در مرز کرمانشاه سرگردان شدند."
-        ],
-        "impact": "فشار اقتصادی بر جمهوری اسلامی با قطع شریان‌های تجاری در مرز عراق.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611270436",
-        "clean_url": "https://www.iranintl.com/en/202611270436",
-        "image": "http://www.bing.com/th?id=ONUT.FWs541BqCyVOMBfNwiY-PA&pid=News",
-        "timestamp": 1795761720.0
     }
 ]
