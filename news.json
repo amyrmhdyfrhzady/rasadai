@@ -164,6 +164,24 @@
         "timestamp": 1795972140.0
     },
     {
+        "id": "dadbcd1aea",
+        "title_fa": "فشار کنگره آمریکا بر اسپیس‌اکس درباره استفاده ای-ران از استارلینک",
+        "title_en": "US lawmaker presses SpaceX over reports Iran used Starlink during war",
+        "summary": [
+            "یک قانون‌گذار ارشد آمریکایی از شرکت اسپیس‌اکس خواست درباره استفاده احتمالی نیروهـای مـتـوسل به تـران از اینترنت ماهواره‌ای در درگیری‌ها توضیح دهد.",
+            "این پرسش پس از آن مطرح شد که شرکت مدعی عدم ارائه خدمات شد اما گزارش‌های امنیتی ابهاماتی را ایجاد کرده‌اند."
+        ],
+        "impact": "این فشار سیاسی می‌تواند منجر به کنترل‌های سخت‌گیرانه‌تر روی فناوری‌های ارتباطی در مناطق بحرانی شود.",
+        "tag": "فناوری",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202611296376",
+        "clean_url": "https://www.iranintl.com/en/202611296376",
+        "image": "http://www.bing.com/th?id=ONUT.p8gAeLbL8A5dKX2LbJTQqA&pid=News",
+        "timestamp": 1795967940.0
+    },
+    {
         "id": "fe85dbc05a",
         "title_fa": "سقوط ارزش ریال در میان موج گرانی‌ها",
         "title_en": "Iranian currency falls as country faces inflation surge",
@@ -5447,23 +5465,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaHAyM2xibHdOeFhKVWlDYTdiLV9zWEZEanJwXy1LN1YyaFZYS0RucVE3bm83WHFCUm4wenVlUThQN2s1VENhLUk1WWJYcFVwbUlyWjQ5SmpDX010QUdwWF9PdDM5MUU2VmE5Z0tKQmF3anhTeDQtYkdZVnZsaWI0dTlfM0FONXA0M2RsdnpwbnJPUS0zYk9UNmRmeUp5Zw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795715718.0
-    },
-    {
-        "id": "c8338a4647",
-        "title_fa": "لوازم جنگ با ایـران دست من است؛ پایانش هر زمان بخواهم",
-        "title_en": "Trump: Iran war will be over 'sort of whenever I want it to be'",
-        "summary": [
-            "دونالد ترامپ مدعی شد پایان درگیری با جـمهوری اسـلامی کاملاً در اختیار اوست و هر زمان بخواهد می‌تواند آن را تمام کند.",
-            "این اظهارات در حالی مطرح می‌شود که انتقادها و فشارها علیه سیاست‌های جنگ‌طلبانه در ماه نهم این درگیری‌ها رو به افزایش است."
-        ],
-        "impact": "افزایش فشارهای روانی بر تهران و سیگنال صریح واشنگتن درباره کنترل کامل میدان نبرد",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "The Hill on MSN",
-        "url": "https://www.msn.com/en-us/news/other/trump-iran-war-will-be-over-sort-of-whenever-i-want-it-to-be/ar-AA2ik72M",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-iran-war-will-be-over-sort-of-whenever-i-want-it-to-be/ar-AA2ik72M",
-        "image": "http://www.bing.com/th?id=ONUT.pmrCGiRY-NHv9rPTSLrF6g&pid=News",
-        "timestamp": 1795714900.0
     }
 ]
