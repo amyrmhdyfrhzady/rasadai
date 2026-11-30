@@ -1,5 +1,25 @@
 [
     {
+        "id": "7db7c5482d",
+        "title_fa": "چراغ سبز تل‌آویو به استقرار نیروی بین‌المللی در غزه",
+        "title_en": "Israel OKs pilot deployment of Gaza stabilization force",
+        "summary": [
+            "کابینه اسرائیل طرح اولیه ورود نیروهای چندملیتی به غزه برای حفظ نظم و خلع‌سلاح ح.....ب را تصویب کرد.",
+            "مراکش و اوگاندا از کشورهایی هستند که اعزام نیرو به این منطقه را پذیرفته‌اند.",
+            "تل‌آویو هرگونه بازسازی در غزه را مشروط به خلع‌سلاح کامل و خروج نظامیان ح.....ب کرده است.",
+            "موضع سرسختانه ح.....ب بر سر عدم خلع‌سلاح تا زمان عقب‌نشینی کامل اسرائیل، آینده این توافق را در هاله‌ای از ابهام قرار داده است."
+        ],
+        "impact": "آغاز روند جدیدی برای مدیریت امنیتی غزه با مشارکت کشورهای خارجی، مشروط به تغییر موازنه‌های میدانی.",
+        "tag": "دیپلماسی",
+        "urgency": 7,
+        "sentiment": 0.1,
+        "source": "NHK",
+        "url": "https://www3.nhk.or.jp/nhkworld/news/20261201de84040/",
+        "clean_url": "https://www3.nhk.or.jp/nhkworld/news/20261201de84040",
+        "image": "https://www.bing.com/th?id=ONUT.PfJQJ27CbCfsOgz2hlKEYQ",
+        "timestamp": 1796066165.0342994
+    },
+    {
         "id": "c0134426b7",
         "title_fa": "احتمال تغییر رژیم در ایران از نگاه تحلیلگر اسرائیلی",
         "title_en": "Efraim Inbar on Israel and Regime Change in Iran",
@@ -5441,23 +5461,5 @@
         "clean_url": "https://www.iranintl.com/en/202611277563",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/3482ec0f648078be44340dc68630f57981dc61fd-3143x4715.jpg?rect=0,2408,3143,1650&w=1200&h=630&q=66&fit=max&auto=format",
         "timestamp": 1795776300.0
-    },
-    {
-        "id": "0eb8419697",
-        "title_fa": "فشار لبنان برای توقف درگیری‌ها و اجرای توافق مرزی",
-        "title_en": "Lebanon wants hostilities with Israel to end — president",
-        "summary": [
-            "رئیس‌جمهور لبنان خواستار پایان فوری درگیری‌ها با اسرائیل و اجرای توافق‌نامه خروج نظامیان صهیونیست از مناطق اشغالی شد.",
-            "بیروت چشم‌انتظار روی کار آمدن کابینه جدید در تل‌آویو برای پایبندی به تعهدات توافق‌شده با میانجی‌گری ایالات متحده است."
-        ],
-        "impact": "تلاش‌های دیپلماتیک برای تثبیت مرزهای جنوبی لبنان وارد فاز تازه‌ای شده است.",
-        "tag": "نیابتی",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2226247",
-        "clean_url": "https://tass.com/world/2226247",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1795776240.0
     }
 ]
