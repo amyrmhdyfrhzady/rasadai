@@ -1,5 +1,23 @@
 [
     {
+        "id": "9857f345fb",
+        "title_fa": "تهدید محسن رضایی به ایجاد بحران اقتصادی جهانی",
+        "title_en": "Iran security chief says new attack would trigger global economic crisis",
+        "summary": [
+            "محسن رضایی در واکنش به احتمال حمله نظامی، مدعی شد منافع اقتصادی آمریکا در منطقه نابود می‌شود.",
+            "این ادعاها در حالی مطرح می‌شود که ساختار داخلی کشور با بحران شدید دارو و شیوع گسترده آنفولانزا دست‌وپنجه نرم می‌کند."
+        ],
+        "impact": "تلاش مقامات امنیتی برای بازدارندگی با اهرم تهدید اقتصاد جهانی در سایه ناکارآمدی داخلی",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202611304288",
+        "clean_url": "https://www.iranintl.com/en/202611304288",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/e71c890c5717d2cb35824e47a3b2e367f1599541-1500x1000.jpg?rect=0,7,1500,938&w=576&h=360&q=90&fit=max&auto=format",
+        "timestamp": 1796045700.0
+    },
+    {
         "id": "8142f0c476",
         "title_fa": "هشدار ترامپ به تل‌آویو درباره توقف حملات تازه",
         "title_en": "Trump Warns Israel to Hold Off on Fresh Iran Strikes, Axios Says",
@@ -5443,23 +5461,5 @@
         "clean_url": "https://www.iranintl.com/en/202611270564",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/fffb6c7ada396a2cc7b63583d4943e9746d7a975-1200x800.jpg?rect=0,85,1200,630&w=1200&h=630&q=66&fit=max&auto=format",
         "timestamp": 1795767600.0
-    },
-    {
-        "id": "f68356a32d",
-        "title_fa": "اشتباه کلامی ترامپ درباره توان نظامی ایران و اسرائیل",
-        "title_en": "Trump Appears to Mix Up Israel and Iran, Claims ‘Their Military Is Decimated’ in November Remarks",
-        "summary": [
-            "دونالد ترامپ در سخنرانی اخیر خود نام ایران و اسرائیل را جابه‌جا گفت و ادعا کرد توان نظامی آن‌ها نابود شده است.",
-            "این‌گونه خطاهای کلامی بیشتر کارکرد تبلیغاتی در فضای داخلی آمریکا دارد، اما خط کلی فشار بر توان روانی و نظامی تهران را نشان می‌دهد."
-        ],
-        "impact": "ایجاد موج خبری و حواشی رسانه‌ای بدون تأثیر مستقیم بر خط‌مشی عملیاتی میدان.",
-        "tag": "سیاست خارجی",
-        "urgency": 3,
-        "sentiment": -0.2,
-        "source": "Kyiv Post",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GN0ZzM2o2QXBkMy1XR1VvSERGUVRFaldaWkNpVFpIN0dveVkwd2pwaHpQdmFXcGtnWllSSGpHRVR2XzNSY0QxRTZTNA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GN0ZzM2o2QXBkMy1XR1VvSERGUVRFaldaWkNpVFpIN0dveVkwd2pwaHpQdmFXcGtnWllSSGpHRVR2XzNSY0QxRTZTNA",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795767331.0
     }
 ]
