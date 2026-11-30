@@ -274,6 +274,25 @@
         "timestamp": 1796050772.0
     },
     {
+        "id": "2ccdc8070b",
+        "title_fa": "سقوط آزاد قیمت نفت علی‌رغم ریسک‌های جنگ با ایران",
+        "title_en": "Oil prices post first monthly loss since June despite Iran war supply risks",
+        "summary": [
+            "بهای نفت در ماه نوامبر حدود ۲۰ درصد کاهش یافت که این نخستین افت ماهانه از ماه ژوئن تاکنون محسوب می‌شود.",
+            "نفت برنت و نفت خام آمریکا با وجود ادامه حملات به زیرساخت‌های انرژی منطقه، از اوج قیمت‌ها در ماه اکتبر فاصله گرفتند.",
+            "افزایش نسبی صادرات نفت خلیج فارس از سوی امارات نتوانست مانع از عقب‌نشینی قیمت‌ها به زیر سطح ۹۱ دلار شود."
+        ],
+        "impact": "کاهش درآمدهای ارزی دولت و فشار مضاعف بر بودجه در سایه افت قیمت جهانی نفت.",
+        "tag": "نفت",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202611304042",
+        "clean_url": "https://www.iranintl.com/en/202611304042",
+        "image": "http://www.bing.com/th?id=ONUT.nPTtxVFu1PVwrAik7FK8zQ&pid=News",
+        "timestamp": 1796047560.0
+    },
+    {
         "id": "9857f345fb",
         "title_fa": "تهدید محسن رضایی به ایجاد بحران اقتصادی جهانی",
         "title_en": "Iran security chief says new attack would trigger global economic crisis",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://www.iranintl.com/en/202611270967",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/16418531e9835eaf56bea66d66a5b24dd0f90502-1448x1086.png?rect=0,163,1448,760&w=1200&h=630&q=66&fit=max&auto=format",
         "timestamp": 1795780920.0
-    },
-    {
-        "id": "b35f1016b0",
-        "title_fa": "چالش‌های راهبردی ارتش آمریکا در جنگ‌های فرسایشی",
-        "title_en": "Winning in Iran: A demarcation line",
-        "summary": [
-            "ایالات متحده در دهه‌های اخیر کارنامه مشخصی در پیروزی قاطع در جنگ‌های طولانی نداشته است.",
-            "تکنولوژی پیشرفته نظامی و نیروهای ویژه بدون داشتن دکترین پیروزی بلندمدت کارایی کامل ندارند."
-        ],
-        "impact": "تغییر محاسبات پنتاگون در درگیری‌های فرسایشی خاورمیانه.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Washington Examiner",
-        "url": "https://www.msn.com/en-us/news/other/winning-in-iran-a-demarcation-line/ar-AA2im0Gj",
-        "clean_url": "https://www.msn.com/en-us/news/other/winning-in-iran-a-demarcation-line/ar-AA2im0Gj",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ilQME.img?w=1024&h=658&m=4&q=100",
-        "timestamp": 1795780800.0
     }
 ]
