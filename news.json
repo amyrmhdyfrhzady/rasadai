@@ -1,5 +1,23 @@
 [
     {
+        "id": "51a565f397",
+        "title_fa": "ادامه درگیری‌ها و حملات توپخانه‌ای در دونتسک",
+        "title_en": "Kiev troops bombard Donetsk People's Republic 26 times over past day",
+        "summary": [
+            "نیروهای اوکراینی مناطق مسکونی در دونتسک را طی ۲۴ ساعت گذشته هدف حملات توپخانه‌ای قرار دادند.",
+            "این حملات خسارت زیادی به زیرساخت‌های شهری، خطوط ریلی و خانه‌های مسکونی وارد کرده است."
+        ],
+        "impact": "تخریب بیشتر زیرساخت‌های شهری و تداوم تلفات غیرنظامیان در خط مقدم جنگ اوکراین.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/defense/2227197",
+        "clean_url": "https://tass.com/defense/2227197",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1796076120.0
+    },
+    {
         "id": "c88ad42183",
         "title_fa": "اعتراض بازنشستگان به انحصارات اقتصادی س - پ - ا - ه",
         "title_en": "Iran’s Pensioners Target IRGC Economic Privileges as Financial Pressures Deepen - National Council of Resistance of Iran",
@@ -5446,23 +5464,5 @@
         "clean_url": "https://www.iranintl.com/en/202611273356",
         "image": "http://www.bing.com/th?id=ONUT.u5_JMUBepehXPNAp-EHd0A&pid=News",
         "timestamp": 1795781820.0
-    },
-    {
-        "id": "4ae58e7bb4",
-        "title_fa": "عقب‌نشینی ان‌بی‌سی از پخش آگهی ضدکمک‌های نظامی به اسرائیل",
-        "title_en": "NBC Won’t Air Ad Opposing US Military Aid to Israel Again After Backlash",
-        "summary": [
-            "شبکه ان‌بی‌سی پس از موجی از انتقادات گروه‌های حامی اسرائیل، از پخش مجدد این آگهی خودداری کرد.",
-            "مدیریت ارشد این شبکه اعلام کرد از پخش اولیه این تبلیغ بی‌خبر بوده است."
-        ],
-        "impact": "تغییر سیاست‌های نظارتی رسانه‌های بزرگ در قبال تبلیغات سیاسی حساس.",
-        "tag": "رسانه",
-        "urgency": 4,
-        "sentiment": -0.1,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/nbc-won-t-air-ad-201200756.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/nbc-won-t-air-ad-201200756.html",
-        "image": "http://www.bing.com/th?id=ONUT.lLnxwvbdc-2xeZahEckCMA&pid=News",
-        "timestamp": 1795781520.0
     }
 ]
