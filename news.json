@@ -236,6 +236,24 @@
         "timestamp": 1796038544.0
     },
     {
+        "id": "863ba583a9",
+        "title_fa": "ادعای وزارت خارجه ج.ا درباره امنیت منطقه و دخالت خارجی",
+        "title_en": "Baghaei: Iran Firmly Defends Its Security and Territorial Integrity",
+        "summary": [
+            "سخنگوی وزارت خارجه ج.ا بر حفظ روابط با عراق و دفع تلاش‌های بازیگران خارج از منطقه تاکید کرد.",
+            "تهران مدعی شد که از امنیت و تمامیت ارضی خود با تمام قوا دفاع می‌کند."
+        ],
+        "impact": "تلاش دستگاه دیپلماسی برای کاهش فشارهای منطقه‌ای از طریق فرافکنی و متهم کردن بازیگران خارجی.",
+        "tag": "دیپلماسی",
+        "urgency": 4,
+        "sentiment": 0.1,
+        "source": "wanaen",
+        "url": "https://wanaen.com/baghaei-iran-firmly-defends-its-security-and-territorial-integrity/",
+        "clean_url": "https://wanaen.com/baghaei-iran-firmly-defends-its-security-and-territorial-integrity",
+        "image": "https://wanaen.com/wp-content/uploads/2026/08/WANA-6-3.jpg?v=1786977019",
+        "timestamp": 1796038260.0
+    },
+    {
         "id": "c0c2276882",
         "title_fa": "ریزش ارزش پول ملی و تمسخر تهدیدهای اقتصادی محسن رضایی",
         "title_en": "Iranians mock security chief's threat to cripple US economy",
@@ -5441,23 +5459,5 @@
         "clean_url": "https://tass.com/world/2226247",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1795776240.0
-    },
-    {
-        "id": "dfc3c49568",
-        "title_fa": "جهش بازارهای سهام پس از یک هفته پرنوسان در وال‌استریت",
-        "title_en": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year",
-        "summary": [
-            "شاخص‌های بورسی آمریکا پس از روزهای متلاطم، بهترین هفته خود در بیش از یک سال گذشته را ثبت کردند.",
-            "سهام بخش فناوری بار دیگر پیشران اصلی رشد بازار شد."
-        ],
-        "impact": "بازگشت اعتماد موقت به بازارهای مالی پس از موج نزولی.",
-        "tag": "اقتصاد",
-        "urgency": 6,
-        "sentiment": 0.6,
-        "source": "Associated Press News on MSN",
-        "url": "https://www.msn.com/en-us/money/top-stocks/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-street-s-best-in-more-than-a-year/ar-AA2ik9Zi",
-        "clean_url": "https://www.msn.com/en-us/money/top-stocks/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-street-s-best-in-more-than-a-year/ar-AA2ik9Zi",
-        "image": "http://www.bing.com/th?id=ONUT.H-PGvRWR3_PCHrcTJ0_Xhg&pid=News",
-        "timestamp": 1795776195.0
     }
 ]
