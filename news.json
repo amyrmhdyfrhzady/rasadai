@@ -111,6 +111,25 @@
         "timestamp": 1796059380.0
     },
     {
+        "id": "36d8e93a5f",
+        "title_fa": "سقوط آزاد ریال به مرز ۳ میلیون تومان؛ فشار حداکثری آمریکا کارساز شد",
+        "title_en": "Iran's rial hits record low as inflation tops 85%: What to know",
+        "summary": [
+            "نرخ دلار در بازار آزاد ایران برای نخستین بار از مرز ۳ میلیون ریال عبور کرد.",
+            "وزیر خزانه‌داری آمریکا اذعان کرد که فشارها و تحریم‌های واشنگتن عامل اصلی این سقوط اقتصادی است.",
+            "تورم در اقتصاد ایران از مرز ۸۵ درصد عبور کرده و معیشت خانوارهای ایرانی به شدت تحت فشار است."
+        ],
+        "impact": "فلج شدن قدرت خرید مردم و تعمیق بحران معیشتی با نابودی کامل ارزش پول ملی.",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Al-Monitor",
+        "url": "https://www.al-monitor.com/originals/2026/11/irans-rial-hits-record-low-inflation-tops-85-what-know",
+        "clean_url": "https://www.al-monitor.com/originals/2026/11/irans-rial-hits-record-low-inflation-tops-85-what-know",
+        "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-11/GettyImages-2304870865.jpg?h=1d34674f&itok=eeEaX7ev",
+        "timestamp": 1796059200.0
+    },
+    {
         "id": "8db93bc684",
         "title_fa": "مخالفت ترامپ با حمله اِس‌راییل به ایران فعلاً",
         "title_en": "Trump says he doesn’t support an Israeli strike on Iran until new government in place",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://www.iranintl.com/en/202611278837",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/4cd35cc8eef649282f8926a2135b8c34fbc28019-5500x3773.jpg?rect=864,0,3773,3773&w=200&h=200&q=90&fit=crop&auto=format",
         "timestamp": 1795778640.0
-    },
-    {
-        "id": "0160eb7c81",
-        "title_fa": "مسدودسازی مرزهای تجاری ایران و عراق به دستور آمریکا",
-        "title_en": "Iran central bank chief vows to shield livelihoods as rial plunges",
-        "summary": [
-            "حکومت عراق تحت فشار مستقیم خزانه‌داری آمریکا، گذرگاه‌های مرزی غیررسمی با ایران در استان کرمانشاه را تعطیل کرد.",
-            "این اقدام شریان خروج دلار و قاچاق کالا به داخل ایران را هدف گرفته و خناق ارزی را بر گردن تهران تنگ‌تر می‌کند."
-        ],
-        "impact": "قطع کانال‌های دور زدن تحریم در مرز عراق و جهش دوباره نرخ ارز در بازار داخلی.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611270114",
-        "clean_url": "https://www.iranintl.com/en/202611270114",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/31c8152ee908af40e8f122b7eee1fe9037d7ede6-1200x800.jpg?rect=0,85,1200,630&w=1200&h=630&q=66&fit=max&auto=format",
-        "timestamp": 1795777560.0
     }
 ]
