@@ -692,6 +692,25 @@
         "timestamp": 1795968420.0
     },
     {
+        "id": "a43516dd24",
+        "title_fa": "توقف پروازهای کاسپین به ترکیه زیر ضربه تحریم‌های آمریکا",
+        "title_en": "وزیران خارجه پاکستان و جمهوری اسلامی در حاشیه نشست اکو در تهران دیدار می‌کنند",
+        "summary": [
+            "شرکت خدمات فرودگاهی فوگو در ترکیه تحت فشار تحریم‌های واشنگتن، ارائه خدمات به هواپیمایی کاسپین را قطع کرد و تمام پروازها تعلیق شد.",
+            "هم‌زمان با تلاش تهران برای مانور دیپلماتیک در نشست اکو و دیدار با وزیر خارجه پاکستان، شریان‌های پروازی کشور در سطح منطقه‌ای قفل می‌شوند.",
+            "عقب‌نشینی شرکت‌های ترکیه‌ای از همکاری با ایرلاین‌های ایرانی، اثربخشی فشار ثانویه آمریکا بر حمل‌ونقل هوایی را به رخ می‌کشد."
+        ],
+        "impact": "همراهی شرکت‌های فرودگاهی ترکیه با تحریم‌های واشنگتن، انزوای پروازی ایران و اختلال جدی در رفت‌وآمدهای منطقه‌ای را کلید زد.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "ایران اینترنشنال",
+        "url": "https://www.iranintl.com/202611305163",
+        "clean_url": "https://www.iranintl.com/202611305163",
+        "image": "http://www.bing.com/th?id=ONUT.7hPhlSi_0IhkYAlnzlxkJw&pid=News",
+        "timestamp": 1795968000.0
+    },
+    {
         "id": "dadbcd1aea",
         "title_fa": "فشار کنگره آمریکا بر اسپیس‌اکس درباره استفاده ای-ران از استارلینک",
         "title_en": "US lawmaker presses SpaceX over reports Iran used Starlink during war",
@@ -5443,24 +5462,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/donald-trump-s-despicable-iran-war-remark-to-us-service-member-sparks-backlash/ar-AA2ilEfT",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795750800.0
-    },
-    {
-        "id": "736591983a",
-        "title_fa": "ترامپ: پیروزی بر جمهوری اسلامی هر زمان که بخواهم ممکن است",
-        "title_en": "Trump says he's giving Iran \"a chance to be smart\"",
-        "summary": [
-            "دونالد ترامپ اعلام کرد که به حکومت ت-ران فرصت داده تا تصمیمی عاقلانه بگیرد، هرچند به پذیرش آن امیدی ندارد.",
-            "رئیس‌جمهور آمریکا اشتراک‌گذاری اطلاعاتی روسیه و چین با ت-ران را کم‌اهمیت توصیف کرد.",
-            "فرمانده نیروی دریایی ارتش ج-هوری اس-لامی مدعی شد تکاوران این نیرو دو تانکر نفت‌کش توقیف‌شده توسط آمریکا را پس گرفته‌اند."
-        ],
-        "impact": "افزایش سایه جنگ و سنگین‌تر شدن فشارهای نظامی و سیاسی بر حکام تهران.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-says-hes-giving-iran-113730762.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-says-hes-giving-iran-113730762.html",
-        "image": "http://www.bing.com/th?id=ONUT.LZTuMqfaNcnSo6j96rFkDQ&pid=News",
-        "timestamp": 1795750620.0
     }
 ]
