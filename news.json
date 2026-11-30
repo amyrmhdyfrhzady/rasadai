@@ -220,6 +220,24 @@
         "timestamp": 1796045384.0
     },
     {
+        "id": "bf840cd10d",
+        "title_fa": "تمدید ماموریت صلح‌بانان سازمان ملل در مرز لبنان",
+        "title_en": "Lebanon expects that UN peacekeeping mission will be extended for 6 months — PM",
+        "summary": [
+            "نخست‌وزیر لبنان از احتمال تمدید شش ماهه ماموریت نیروهای حافظ صلح سازمان ملل خبر داد.",
+            "هدف از این اقدام، جلوگیری از خلاء امنیتی در مرزهای مشترک با اسرائیل تا زمان دستیابی به یک توافق جدید است."
+        ],
+        "impact": "ثبات موقت در مرزهای شمالی و حفظ نظارت بین‌المللی بر آتش‌بس تا تعیین تکلیف نهایی ترتیبات امنیتی.",
+        "tag": "نیابتی",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2227185",
+        "clean_url": "https://tass.com/world/2227185",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1796041140.0
+    },
+    {
         "id": "8142f0c476",
         "title_fa": "هشدار ترامپ به تل‌آویو درباره توقف حملات تازه",
         "title_en": "Trump Warns Israel to Hold Off on Fresh Iran Strikes, Axios Says",
@@ -5443,23 +5461,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHhXSW9TRDFoRXZNTjh5TWROOUhFd3htVEwxV0VmSUZqd0lwSElkdEFsTVR4OW05LUNnRmpZRXNmY2JTR1ZWWnpadWR5VkxUVnpwQ3NTd0NzanExQnhwNjVwTkpQMmJZblJZRzd5RUt5WmtNZzhHcmFxUkRNM3RNXy1XaGw",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795776404.0
-    },
-    {
-        "id": "32070dd8a1",
-        "title_fa": "بسته شدن مرزهای عراق با ایران به دستور واشنگتن",
-        "title_en": "Trump backs Iraqi PM's efforts to bring all weapons under government control",
-        "summary": [
-            "دولت عراق مرزهای غیررسمی با ایران از جمله شیخ صالح و باشماق را با فشار مستقیم آمریکا بست.",
-            "صدها کامیون حامل کالا در مرز سرگردان شدند تا زنجیره تامین مالی شبه‌نظامیان تحت فشار قرار گیرد."
-        ],
-        "impact": "قطع شریان‌های تجاری غیررسمی و افزایش فشار اقتصادی بر نهادهای نظامی و نیابتی.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "iranintl",
-        "url": "https://www.iranintl.com/en/202611277563",
-        "clean_url": "https://www.iranintl.com/en/202611277563",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/3482ec0f648078be44340dc68630f57981dc61fd-3143x4715.jpg?rect=0,2408,3143,1650&w=1200&h=630&q=66&fit=max&auto=format",
-        "timestamp": 1795776300.0
     }
 ]
