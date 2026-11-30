@@ -291,6 +291,24 @@
         "timestamp": 1795978267.0
     },
     {
+        "id": "6cef0c42bb",
+        "title_fa": "بازگشت کنگره با سایه تهدید تعطیلی دولت",
+        "title_en": "Congress returns Monday: Shutdown deadline, leadership race and Nvidia hearings",
+        "summary": [
+            "قانون‌گذاران آمریکایی با مهلت فشرده ۱۱ دسامبر برای تصویب بودجه و جلوگیری از تعطیلی دولت مواجهند.",
+            "پیروزی دموکرات‌ها در انتخابات میادترم اهرم فشار آن‌ها را در چانه‌زنی‌های بودجه‌ای افزایش داده است."
+        ],
+        "impact": "چالش جدی دولت در تامین بودجه پیش از واگذاری کنترل کنگره به دموکرات‌ها.",
+        "tag": "اقتصادی",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "FOX 32 Chicago",
+        "url": "https://www.fox32chicago.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings",
+        "clean_url": "https://www.fox32chicago.com/news/congress-returns-monday-shutdown-deadline-leadership-race-nvidia-hearings",
+        "image": "http://www.bing.com/th?id=ONUT.ZYbjBq67m-1j_TqwhDcISw&pid=News",
+        "timestamp": 1795977600.0
+    },
+    {
         "id": "03b8cda887",
         "title_fa": "استقرار نیروهای ج·م·ه·و·ر·ی ا·س·ل·ا·م·ی در جزایر استراتژیک خلیج فارس",
         "title_en": "Iran says troops positioned on strategic islands, along coast: 'We are awaiting the order'",
@@ -325,6 +343,24 @@
         "clean_url": "https://www.iranintl.com/en/202611302813",
         "image": "http://www.bing.com/th?id=ONUT.uj5JbU-gVStWuAgGrZMyFg&pid=News",
         "timestamp": 1795974660.0
+    },
+    {
+        "id": "3bf4428937",
+        "title_fa": "فشار بر واشنگتن؛ نیکی هیلی خواهان توقف مذاکره با ایران شد",
+        "title_en": "Burglars crash SUV into restaurant in dramatic ATM heist",
+        "summary": [
+            "نیکی هیلی تاکید کرد ایالات متحده باید رویکرد دیپلماتیک و تلاش برای توافق با ایران را کنار بگذارد.",
+            "این موضع‌گیری در راستای تشدید فشارهای طیف تندرو بر سیاست خارجی دولت آمریکا مطرح شده است."
+        ],
+        "impact": "تنگ‌تر شدن فضای دیپلماسی و تقویت رویکردهای تقابلی در قبال تهران.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/video/shorts/burglars-crash-suv-into-restaurant-in-dramatic-atm-heist-274327621960",
+        "clean_url": "https://www.nbcnews.com/video/shorts/burglars-crash-suv-into-restaurant-in-dramatic-atm-heist-274327621960",
+        "image": "http://www.bing.com/th?id=ONUT.ESNR_1j2b6-a4pqnpzUqkA&pid=News",
+        "timestamp": 1795974480.0
     },
     {
         "id": "37a8882637",
@@ -597,6 +633,24 @@
         "clean_url": "https://www.ynetnews.com/article/h1b1h9fjmx",
         "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/Bk6OgqFy7g/Bk6OgqFy7g_0_0_850_479_0_large.jpg",
         "timestamp": 1795956900.0
+    },
+    {
+        "id": "cfbfd8be62",
+        "title_fa": "شکاف در اردوگاه جمهوری‌خواهان؛ هشدار درباره آینده سیاسی حزب",
+        "title_en": "Scott Jennings Delivers Blunt 2028 Advice To JD Vance And Marco Rubio: 'I Will Say This...'",
+        "summary": [
+            "چهره‌های رسانه‌ای حامی محافظه‌کاران به نامزدهای احتمالی ۲۰۲۸ توصیه کردند از دولت ترامپ فاصله بگیرند.",
+            "شکست در انتخابات میادترم به سیاست‌های خارجی و جنگ‌های انتخابی هزینه سنگینی به حزب تحمیل کرده است."
+        ],
+        "impact": "افزایش تنش‌های درون‌حزبی میان جمهوری‌خواهان همزمان با تلاش برای بازسازی پایگاه رای.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/scott-jennings-jd-vance-marco-rubio_n_6b0c6d26e4b01f494a0456e4",
+        "clean_url": "https://www.huffpost.com/entry/scott-jennings-jd-vance-marco-rubio_n_6b0c6d26e4b01f494a0456e4",
+        "image": "http://www.bing.com/th?id=ONUT.tx2BK8qD6MMhomz2FgE3ZA&pid=News",
+        "timestamp": 1795956360.0
     },
     {
         "id": "8418d5b5df",
@@ -5406,59 +5460,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR0hmbExuQW5ZSVlvczNYeGRHbnNibXlFMWh4LU82RktaQXk1VHMwYzZyRE4xdGVPMDhqaXlSSnRoVHdpcjQ0WGRrVmZpQWhzV1psUm5RcnZTM3k3dlBoazI4eTdQZktMWU5yUGhRNzdBMm82ek5WekZKWHFfeHZZdW9oRkFMaWlmajZjOGw2Sm1uVDhfTXJF",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795740126.0
-    },
-    {
-        "id": "43f2f7054e",
-        "title_fa": "حمله جدید پهپادی یا موشکی به بحرین توسط عوامل وابسته به تهران",
-        "title_en": "Iran Launches New Strike on Bahrain, Raising Tensions in the Gulf",
-        "summary": [
-            "منابع خبری از وقوع حمله جدیدی منتسب به ج-م-ه-و-ر-ی ا-س-لا-م-ی به خاک بحرین خبر دادند.",
-            "این تحول سطح تنش‌ها در خلیج فارس را به طور خطرناکی افزایش داده است."
-        ],
-        "impact": "تشدید بحران امنیتی در حوزه خلیج فارس و افزایش احتمال واکنش نظامی متحدان منطقه‌ای.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "https://globalpost.com/",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOW52UlZrZFRjRHRSUVVMNFotR2tYNFJjY1dmU3JNUl9VbTBqdkwtd0FJaGQ2ZnRUV0M3bVNYcmVZanctZlRvSGhFb0FXcTRKLUEzV2UySjRPMHdFRDl6QmRqWjRPSW1URld1VFRPN001RlRNZ3k4LVVZOE44NGkyRkdPbVdnT0ZQUnBERW94SWVOSWtxcEtXX2tZc1I?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOW52UlZrZFRjRHRSUVVMNFotR2tYNFJjY1dmU3JNUl9VbTBqdkwtd0FJaGQ2ZnRUV0M3bVNYcmVZanctZlRvSGhFb0FXcTRKLUEzV2UySjRPMHdFRDl6QmRqWjRPSW1URld1VFRPN001RlRNZ3k4LVVZOE44NGkyRkdPbVdnT0ZQUnBERW94SWVOSWtxcEtXX2tZc1I",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795739542.0
-    },
-    {
-        "id": "0fe1d2dedc",
-        "title_fa": "درخواست غرامت ایران از آمریکا و اسرائیل در نشست اقلیمی",
-        "title_en": "Iran Tells COP31 it Wants Compensation for Environmental Damage From US-Israeli Strikes",
-        "summary": [
-            "تهران در نشست COP31 مدعی خسارات زیست‌محیطی ناشی از اقدامات نظامی آمریکا و اسرائیل شد.",
-            "این اقدام با هدف فشار سیاسی در مجامع بین‌المللی انجام گرفته است."
-        ],
-        "impact": "تلاش دیپلماتیک جمهوری اسلامی برای حاشیه‌سازی سیاسی در مجامع بین‌المللی محیط زیست.",
-        "tag": "دیپلماسی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1I2djJYbi1uN3FITDNsTmljNWNSTlhzOEFqUG9NdU5GaDk0SUhyYjR0U3pjaDdrREZuekxucGlFODhybTFLOENyYm5VaXBoTGFzUXdoT2RFLWd4OWJ0QTltX2gtWERVWnRLSC1sSzhxNFRiNXptaTAzLURmRzJKV1gtbjZkU3dMaDFMeEJ6eTVJTkRlRkNtT1J0M20yNWI0V3huR2owdFBLTGNXMHFhOVhnSHRWeVBtUVE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ1I2djJYbi1uN3FITDNsTmljNWNSTlhzOEFqUG9NdU5GaDk0SUhyYjR0U3pjaDdrREZuekxucGlFODhybTFLOENyYm5VaXBoTGFzUXdoT2RFLWd4OWJ0QTltX2gtWERVWnRLSC1sSzhxNFRiNXptaTAzLURmRzJKV1gtbjZkU3dMaDFMeEJ6eTVJTkRlRkNtT1J0M20yNWI0V3huR2owdFBLTGNXMHFhOVhnSHRWeVBtUVE",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795737951.0
-    },
-    {
-        "id": "9ec3f5167e",
-        "title_fa": "ادعای سپاه درباره انفجار نفتکش و رویارویی با آمریکا",
-        "title_en": "Iran war live: Iran's navy says it recovered 2 tankers stolen by US forces",
-        "summary": [
-            "نیروی دریایی ارتش ادعا کرده دو فروند نفتکش ایرانی را از چنگال ارتش آمریکا پس گرفته است.",
-            "همزمان خبرهایی از انفجار مین در تنگه هرمز و سرنگونی یک پهپاد متجاوز در منطقه سرجنگل منتشر شده است."
-        ],
-        "impact": "افزایش تنش‌های نظامی و ریسک تردد نفتکش‌ها در آب‌های خلیج فارس و تنگه هرمز.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious",
-        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2026-04-25T071909Z_1282860776_RC2TTKAPWFG4_RTRMADP_3_IRAN-CRISIS-IRGC-SEIZURE-1792667243.jpg?resize=1920%2C1440",
-        "timestamp": 1795737600.0
     }
 ]
