@@ -18,6 +18,25 @@
         "timestamp": 1796021155.0
     },
     {
+        "id": "aa4715dfae",
+        "title_fa": "اعتصاب سراسری کامیون‌داران در شهرهای مختلف ایـران",
+        "title_en": "Iran security chief vows to target US data centers in region if war resumes",
+        "summary": [
+            "اعتصاب کامیون‌داران که از بیست‌ودوم آبان آغاز شده بود، حالا به بیست شهر از جمله تهران، شیراز و اهواز رسیده است.",
+            "رانندگان به گرانی سرسام‌آور لاستیک، روغن موتور، قطعات یدکی و بیمه معترضند و خواستار تحقق مطالباتشان هستند.",
+            "کامیون‌داران در استان‌های غربی و مرکزی خودروهای خود را متوقف کرده و بارگیری را متوقف کرده‌اند."
+        ],
+        "impact": "فلج شدن سیستم حمل‌ونقل بار و افزایش فشار اقتصادی بر پیکر نیمه‌جان سیستم",
+        "tag": "اعتراضات",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202611302939",
+        "clean_url": "https://www.iranintl.com/en/202611302939",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
+        "timestamp": 1796018160.0
+    },
+    {
         "id": "86bfd35d28",
         "title_fa": "انهدام پهپاد مین‌گذار سپاه در تنگه هرمز",
         "title_en": "Iran War Live Updates: US destroys IRGC mine-laying drone in Hormuz, says key shipping routes remain clear",
@@ -5442,23 +5461,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHBtblZnbWZBQUo5LVNGb2sxQkpHOFdJTGI0YlozM0YxUGh0bnZkLWZOeWJrMFBoX0h3aGNkTEtCVVA3Zjg0WEpuYi1MdjBEa2dKVDg3Rk5yWFJCNEs1NDFnYTRrVmpJeVQ1Y1lMR0daaDItcWczSEhzT3VfVTRxVno4Zm9HVGdTN2RDT2NtYmk5NlZqTGJnekNMSTI5dERMY1dZaFpFUy1IM01aVUFjbzI3MDEteXFNS2FvaEhFLTJhZnBvRTVRbzln",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795749420.0
-    },
-    {
-        "id": "9b8d6ac629",
-        "title_fa": "انفجار مین دریایی زیر پای نفتکش در تنگه هرمز",
-        "title_en": "نیروی دریایی سپاه از برخورد یک نفتکش با مین دریایی در شمال جزیره غنم خبر داد",
-        "summary": [
-            "نیروی دریایی سپاه مدعی شد یک نفتکش در مسیر غیرمجاز با مین دریایی برخورد کرده است.",
-            "رئیس انجمن روانپزشکان از موج مرگبار مسمومیت‌های الکلی و دست‌های پشت پرده سودجویی در این زمینه خبر داد."
-        ],
-        "impact": "بالارفتن ریسک امنیت کشتیرانی در خلیج فارس و تشدید بحران‌های اجتماعی داخلی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "ایران اینترنشنال",
-        "url": "https://www.iranintl.com/202611274675",
-        "clean_url": "https://www.iranintl.com/202611274675",
-        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
-        "timestamp": 1795749180.0
     }
 ]
