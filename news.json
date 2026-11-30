@@ -293,6 +293,25 @@
         "timestamp": 1796045384.0
     },
     {
+        "id": "4b77506f2c",
+        "title_fa": "سقوط آزاد ریال و تمسخر فرماندهان سپاه توسط آمریکا",
+        "title_en": "US Treasury chief mocks IRGC as Iran’s rial hits historic low",
+        "summary": [
+            "وزیر خزانه‌داری آمریکا با انتشار نموداری سقوط ارزش پول ملی را به تصمیمات سپاه و سیاستمداران حاکم گره زد.",
+            "نرخ برابری دلار در بازار آزاد به مرز سه میلیون ریال رسید که بالاترین رکورد سقوط تاریخ کشور است.",
+            "عملیات خزانه‌داری آمریکا با نام طرد اقتصادی، سرعت فروپاشی سیستم مالی را به شدت افزایش داده است."
+        ],
+        "impact": "فشار بی‌سابقه اقتصادی، ارزش دارایی‌های مردم را نابود کرده و اقتصاد کشور را به آستانه فلج کامل رسانده است.",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202611304232",
+        "clean_url": "https://www.iranintl.com/en/202611304232",
+        "image": "http://www.bing.com/th?id=ONUT.l4RlISzj_P-1xfUssvL8Bg&pid=News",
+        "timestamp": 1796043960.0
+    },
+    {
         "id": "5810a25a55",
         "title_fa": "فشار واشنگتن بر بغداد برای قطع شریان‌های مالی جـ.ـهـ.ـو‌ر‌ی ا‌سـ.ـلا‌مـ.ـی",
         "title_en": "Iran-Iraq tensions rise as Tehran hardliners invoke Saddam",
@@ -5443,23 +5462,5 @@
         "clean_url": "https://atlantablackstar.com/2026/11/27/trump-leaves-viewers-stunned-after-tempting-pilot-at-war-with-melania-and-his-penthouse",
         "image": "http://www.bing.com/th?id=ONUT.VHFjecOq-VeuYsNNej5VCQ&pid=News",
         "timestamp": 1795779780.0
-    },
-    {
-        "id": "ad9fe2de96",
-        "title_fa": "واکنش‌ها به دخالت ترامپ در پرونده مدیرعامل انویدیا",
-        "title_en": "Trump's moves on Nvidia and Jensen Huang",
-        "summary": [
-            "تحولات مربوط به بازگشت جنسن هوانگ به عنوان مدیرعامل انویدیا با واکنش‌های سیاسی مواجه شده است.",
-            "استراتژیست‌های سیاسی ابعاد مختلف این مداخله را زیر ذره‌بین برده‌اند."
-        ],
-        "impact": "گره‌خوردن سیاست کلان با مدیریت غول‌های فناوری.",
-        "tag": "تکنولوژی",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "CBS News",
-        "url": "https://www.cbsnews.com/video/can-trumps-moves-on-nvidia-and-jensen-huang-come-back-to-bite-him/",
-        "clean_url": "https://www.cbsnews.com/video/can-trumps-moves-on-nvidia-and-jensen-huang-come-back-to-bite-him",
-        "image": "http://www.bing.com/th?id=ONUT.LQjjLkswp8vilobUmdkMWw&pid=News",
-        "timestamp": 1795779360.0
     }
 ]
