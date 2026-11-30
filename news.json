@@ -1,5 +1,23 @@
 [
     {
+        "id": "e25c845ced",
+        "title_fa": "مقایسه سقوط ریال ایران با تورم فاجعه‌بار آلمان وایمار",
+        "title_en": "US Treasury Secretary likens Iran's record-low rial to Weimar Germany's hyperinflation",
+        "summary": [
+            "وزیر خزانه‌داری آمریکا وضعیت بحرانی اقتصاد ایران و سقوط آزاد ریال به کانال‌های بالاتر را به بحران تاریخی تورم در آلمان تشبیه کرد.",
+            "فشار تحریم‌ها و محاصره دریایی هم‌زمان با جنگ، ماشین چاپ پول و اقتصاد حکومت را به لبه پرتگاه کشانده است."
+        ],
+        "impact": "نابودی کامل ارزش پول ملی و فلج شدن توان خرید مردم زیر بار فشارهای اقتصادی.",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Euronews",
+        "url": "https://www.msn.com/en-au/news/other/us-treasury-secretary-likens-irans-record-low-rial-to-weimar-germanys-hyperinflation/ar-AA2iwXtE",
+        "clean_url": "https://www.msn.com/en-au/news/other/us-treasury-secretary-likens-irans-record-low-rial-to-weimar-germanys-hyperinflation/ar-AA2iwXtE",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ix2Th.img?w=1200&h=675&m=4&q=75",
+        "timestamp": 1796035814.0
+    },
+    {
         "id": "bb5b9c9b25",
         "title_fa": "هشدار ترامپ به اسرائیل درباره زمان حمله به ج.ا",
         "title_en": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
@@ -342,6 +360,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzZTFIOVVjOHVnM3ZCN0xaMTFVY1kzU2YzRnZrTnp5WmRSSWRyb3F5NjRFbTh2T1R6dm04WmhQLWd3RzZZQ2F0WHMtbGxiVlBKRk52SDlR",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796008739.0
+    },
+    {
+        "id": "3f57726e4b",
+        "title_fa": "گسترش اعتصابات سراسری کامیون‌داران به شهرهای مختلف",
+        "title_en": "Iran finalizes bill on Strait of Hormuz, awaits parliamentary vote, MP says",
+        "summary": [
+            "اعتصاب رانندگان کامیون و خودروهای باربری در شهرهای مختلف غرب و مرکز کشور وارد فاز تازه‌ای شد.",
+            "اعتراض به گرانی سرسام‌آور لاستیک، روغن و لوازم یدکی معیشت رانندگان را به شدت هدف قرار داده است."
+        ],
+        "impact": "فلج شدن سیستم حمل‌ونقل کالا و مختل شدن شریان‌های اقتصادی کشور.",
+        "tag": "اعتراضات",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202611306241",
+        "clean_url": "https://www.iranintl.com/en/202611306241",
+        "image": "http://www.bing.com/th?id=ONUT.QT2huscZQhN0sIjkZmfqBQ&pid=News",
+        "timestamp": 1796005260.0
     },
     {
         "id": "71192753ef",
@@ -5427,41 +5463,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-just-got-handed-a-grim-winter-warning-by-its-own-president-iranians-should-expect-difficulties-after-the-attack-on-its-gas-network/ar-AA2imoH4",
         "image": "http://www.bing.com/th?id=ONUT.4JMqqFAqKBISAiVzMB4tQA&pid=News",
         "timestamp": 1795757879.0
-    },
-    {
-        "id": "566734b69e",
-        "title_fa": "طومار اخراج سفیر آمریکا به پارلمان کانادا رسید",
-        "title_en": "Petition to expel U.S. ambassador to Canada reaches Parliament",
-        "summary": [
-            "نزدیک به ۲۸۶ هزار شهروند کانادایی خواستار اخراج سفیر آمریکا از این کشور شدند.",
-            "این مطالبه عمومی اکنون وارد روند بررسی در پارلمان کانادا شده است."
-        ],
-        "impact": "افزایش تنش‌های دیپلماتیک پنهان میان دو همسایه شمالی.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "UPI",
-        "url": "https://www.upi.com/Top_News/World-News/2026/11/27/canada-parliament-hoekstra/7271795803871/",
-        "clean_url": "https://www.upi.com/Top_News/World-News/2026/11/27/canada-parliament-hoekstra/7271795803871",
-        "image": "http://www.bing.com/th?id=ONUT.BBJ9TaVn5Zlp_0Hwps1dyQ&pid=News",
-        "timestamp": 1795757520.0
-    },
-    {
-        "id": "40a6cae03b",
-        "title_fa": "درگذشت استراب تالبوت، دیپلمات و مفسر ارشد آمریکایی",
-        "title_en": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
-        "summary": [
-            "معاون اسبق وزیر خارجه آمریکا و رئیس پیشین موسسه بروکینگز در سن ۸۰ سالگی درگذشت.",
-            "او نقش مهمی در روابط مسکو و واشنگتن در دوران کلینتون داشت."
-        ],
-        "impact": "از دست رفتن یکی از چهره‌های کلیدی دیپلماسی دوران جنگ سرد.",
-        "tag": "بین‌الملل",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "The Mercury News",
-        "url": "https://www.mercurynews.com/2026/11/27/strobe-talbott-obituary/",
-        "clean_url": "https://www.mercurynews.com/2026/11/27/strobe-talbott-obituary",
-        "image": "http://www.bing.com/th?id=ONUT.HA-zscgT0B2rnGtARtKvqA&pid=News",
-        "timestamp": 1795756380.0
     }
 ]
