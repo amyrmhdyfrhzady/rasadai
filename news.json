@@ -400,6 +400,25 @@
         "timestamp": 1796003550.0
     },
     {
+        "id": "d9f92ee5f5",
+        "title_fa": "سقوط آزاد ریال؛ عبور دلار از مرز ۳ میلیون تومان",
+        "title_en": "Iran's rial breaks through IRR3mn per dollar as goods inflation hits 118%",
+        "summary": [
+            "نرخ دلار در بازار آزاد به بیش از سه میلیون ریال رسید تا بحران ارزی ابعاد تازه‌ای به خود بگیرد.",
+            "بانک مرکزی برای مهار فرار سرمایه، دسترسی صرافی‌های رمزارز به برداشت الکترونیکی را محدود کرد.",
+            "تورم نقطه به نقطه کالاها در اقتصاد ایران به رقم بی‌سابقه ۱۱۸ درصد رسید."
+        ],
+        "impact": "فروپاشی بیشتر قدرت خرید مردم و هجوم نقدینگی به سمت بازارهای امن برای حفظ سرمایه",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/economy/policy/articles/irans-rial-breaks-irr3mn-per-095123679.html",
+        "clean_url": "https://finance.yahoo.com/economy/policy/articles/irans-rial-breaks-irr3mn-per-095123679.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/ab37a419939f5c8401fa8760210ed126e3fe91cfbc666085ed49f0bcb74e643a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fintellinews_516%2Fcaecfb94aae481a0d3d16d806ff5ace2.png_up.jpg",
+        "timestamp": 1796003460.0
+    },
+    {
         "id": "eff4cbc6f0",
         "title_fa": "انهدام پهپاد مین‌گذار ج.ا.ا توسط سنتکام",
         "title_en": "Iran live updates: CENTCOM claims strike on Iranian minelaying drone",
@@ -5444,24 +5463,5 @@
         "clean_url": "https://www.mercurynews.com/2026/11/27/strobe-talbott-obituary",
         "image": "http://www.bing.com/th?id=ONUT.HA-zscgT0B2rnGtARtKvqA&pid=News",
         "timestamp": 1795756380.0
-    },
-    {
-        "id": "20c6ecf2d0",
-        "title_fa": "تهدید مستقیم اتمی؛ ترامپ از حمله به تاسیسات کلیدی خبر داد",
-        "title_en": "Iran using fabricated 'espionage' laws to silence critics abroad, US State Department says",
-        "summary": [
-            "دونالد ترامپ اعلام کرد واشنگتن زمان‌بندی اقدام نظامی بعدی را تعیین می‌کند و پیروزی در دسترس است.",
-            "آمریکا یک ناو هواپیمابر دیگر به منطقه اعزام کرده و تجهیزات نظامی خود را افزایش داده است.",
-            "ترامپ هشدار داد در صورت از سرگیری درگیری‌ها، تاسیسات زیرزمینی پیک‌اکس در نزدیکی نطنز هدف قرار خواهد گرفت."
-        ],
-        "impact": "افزایش شدید ریسک نظامی در منطقه و فشار همه‌جانبه بر تهران",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611277696",
-        "clean_url": "https://www.iranintl.com/en/202611277696",
-        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
-        "timestamp": 1795756200.0
     }
 ]
