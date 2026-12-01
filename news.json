@@ -54,6 +54,24 @@
         "timestamp": 1796092591.0
     },
     {
+        "id": "4b2420b3be",
+        "title_fa": "انتقاد از اظهارات نژادی باراک ابا...ما درباره نمایندگان کنگره",
+        "title_en": "Larry Elder",
+        "summary": [
+            "باراک ابا...ما در جمع دموکرات‌ها ترکیب نمایندگان جمهوری‌خواه را به کلوپ گلف سفیدپوستان تشبیه کرد.",
+            "منتقدان این سخنان را تلاشی برای دوقطبى‌سازی نژادی و زیر سوال بردن مشروعیت نمایندگان حزب مقابل می‌دانند."
+        ],
+        "impact": "این تنش‌های لفظی بار دیگر شکاف‌های نژادی و سیاسی را در سپهر سیاست آمریکا برجسته می‌کند.",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": -0.2,
+        "source": "Crescent-News",
+        "url": "https://www.crescent-news.com/opinion/opinion_columnists/larry-elder---will-obama-ever-run-out-of-race-cards/article_81325a01-fb3d-4447-aed5-8bd542709799.html",
+        "clean_url": "https://www.crescent-news.com/opinion/opinion_columnists/larry-elder---will-obama-ever-run-out-of-race-cards/article_81325a01-fb3d-4447-aed5-8bd542709799.html",
+        "image": "https://bloximages.newyork1.vip.townnews.com/crescent-news.com/content/tncms/assets/v3/editorial/b/ab/babf1996-3921-11ed-9a87-dbb3771b4700/632a20d2695aa.image.jpg",
+        "timestamp": 1796090400.0
+    },
+    {
         "id": "e057e404f6",
         "title_fa": "حملات نظامی به مراکز حکومت باید با برنامه باشد",
         "title_en": "Backing Trump, Eisenkot's party says Iran strike shouldn't happen before government in place",
@@ -5445,23 +5463,5 @@
         "clean_url": "https://www.outlookindia.com/international/iran-navy-chief-shahram-irani-breaking-us-blockade-strait-of-hormuz-donald-trump-ship-army-ground-force-iran-war",
         "image": "http://www.bing.com/th?id=ONUT.xF6d4pkodPfAVPIBBNbxQA&pid=News",
         "timestamp": 1795800240.0
-    },
-    {
-        "id": "8ea28c90de",
-        "title_fa": "ترامپ: پایان جنگ با ایـران در دستان من است",
-        "title_en": "Donald Trump Just Answered the Question the World Wants Solved: When He Thinks the Iran War Will End",
-        "summary": [
-            "دونالد تـرامپ در پیـام روز شکرگزاری تاکید کرد که پایان جنگ با جـمـهـوری اسـلامـی کاملاً به اراده او بستگی دارد.",
-            "شکست جمهوری‌خواهان در انتخابات میان‌دوره‌ای، محاسبات کاخ سفید برای ورود به دور جدیدی از درگیری‌های نظامی را تغییر داده است."
-        ],
-        "impact": "سایه سنگین ابهام نظامی بر روابط واشنگتن و تهران همچنان ادامه دارد.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "nationalsecurityjournal",
-        "url": "https://nationalsecurityjournal.org/donald-trump-just-answered-the-question-the-world-wants-solved-when-he-thinks-the-iran-war-will-end/",
-        "clean_url": "https://nationalsecurityjournal.org/donald-trump-just-answered-the-question-the-world-wants-solved-when-he-thinks-the-iran-war-will-end",
-        "image": "https://nationalsecurityjournal.org/wp-content/uploads/2026/11/Donald-Trump-Looking-at-Vance.jpg",
-        "timestamp": 1795799640.0
     }
 ]
