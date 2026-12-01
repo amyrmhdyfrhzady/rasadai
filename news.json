@@ -1,5 +1,23 @@
 [
     {
+        "id": "ad3a9f3342",
+        "title_fa": "سقوط آزاد ارزش ریال؛ اعتراف مقام مجلس به بی‌ارزشی پول ملی",
+        "title_en": "Iran's Currency Keeps Reaching New Lows. A Senior Lawmaker Said it Could Depreciate Further.",
+        "summary": [
+            "هادی قوامی، نماینده مجلس، صراحتاً اعتراف کرده که با رشد تقاضا و نابودی پول ملی، دیگر هیچ‌کس ریال نگه نمی‌دارد.",
+            "فروپاشی ساختاری اقتصاد ایران سرعت گرفته و ارزش پول ملی مدام در حال شکستن رکوردهای منفی جدید است."
+        ],
+        "impact": "بی‌اعتمادی کامل به پول ملی و هجوم نقدینگی به سمت بازارهای موازی برای حفظ ارزش سرمایه.",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "International Business Times",
+        "url": "https://www.msn.com/en-us/news/other/irans-currency-keeps-reaching-new-lows-a-senior-lawmaker-said-it-could-depreciate-further/ar-AA2iCvJE",
+        "clean_url": "https://www.msn.com/en-us/news/other/irans-currency-keeps-reaching-new-lows-a-senior-lawmaker-said-it-could-depreciate-further/ar-AA2iCvJE",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796131111.0
+    },
+    {
         "id": "529a865a69",
         "title_fa": "گفتگوی ترامپ با آیزنکوت همزمان با هشدار درباره حمله جدید به ایران",
         "title_en": "Trump holds 1st call with Israel’s Eisenkot as he warns against new Iran attack",
@@ -5443,23 +5461,5 @@
         "clean_url": "https://www.timesofisrael.com/liveblog-november-28-2026",
         "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/F261124ALH06-e1795825139741.jpg",
         "timestamp": 1795825320.0
-    },
-    {
-        "id": "eec0a4c5e6",
-        "title_fa": "رهگیری موشک کروز یمنی در آسمان ریاض",
-        "title_en": "Saudis shoot down cruise missile targeting Riyadh",
-        "summary": [
-            "پدافند عربستان یک فروند موشک کروز شلیک شده به سمت ریاض را منهدم کرد.",
-            "این حمله پس از گزارش حملات هوایی عربستان به یمن انجام شد و تنش‌ها را دوباره بالا برد."
-        ],
-        "impact": "بال رفتن ریسک امنیتی در منطقه و جدی‌تر شدن تهدیدات موشک‌های نیابتی علیه زیرساخت‌های عربستان.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/saudis-shoot-down-cruise-missile-targeting-riyadh/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/saudis-shoot-down-cruise-missile-targeting-riyadh",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795824000.0
     }
 ]
