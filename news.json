@@ -253,6 +253,24 @@
         "timestamp": 1796137176.0
     },
     {
+        "id": "fb7d843745",
+        "title_fa": "بسته شدن پرونده هسته‌ای سوریه در آژانس انرژی اتمی",
+        "title_en": "The UN buried Syria's nuclear noncompliance. Questions remain about the role of North Korea",
+        "summary": [
+            "شورای حکام آژانس انرژی اتمی پرونده فعالیت‌های اتمی مخفیانه سوریه را با همکاری حاکمان جدید دمشق بست.",
+            "نقش کره شمالی و تاسیسات پلوتونیم در برنامه اتمی دوران بشار اسد همچنان در هاله‌ای از ابهام است."
+        ],
+        "impact": "پایان یک پرونده دو دهه‌ای درباره تاسیسات تخریب‌شده الکبار بدون پاسخگویی کامل درباره ابعاد نظامی آن.",
+        "tag": "هسته‌ای",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Bulletin of the Atomic Scientists",
+        "url": "https://thebulletin.org/2026/12/the-un-buried-syrias-nuclear-noncompliance-questions-remain-about-the-role-of-north-korea/",
+        "clean_url": "https://thebulletin.org/2026/12/the-un-buried-syrias-nuclear-noncompliance-questions-remain-about-the-role-of-north-korea",
+        "image": "https://thebulletin.org/wp-content/uploads/2026/12/Al-Kibar-reactor-site-1024x676.jpg.optimal.jpg",
+        "timestamp": 1796137020.0
+    },
+    {
         "id": "5ad1f1fdc3",
         "title_fa": "گزارش سازمان ملل: اسرائیل در لبنان مرتکب جنایت جنگی شده",
         "title_en": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
@@ -5445,23 +5463,5 @@
         "clean_url": "https://www.msn.com/en-us/money/economy/iran-braces-for-worst-case-scenario-as-its-war-economy-nears-breaking-point/ar-AA2iqqY4",
         "image": "http://www.bing.com/th?id=ONUT.trMfKYiTwztzHSKI8Ga8-A&pid=News",
         "timestamp": 1795863123.0
-    },
-    {
-        "id": "14a469e634",
-        "title_fa": "یورش مهاجمان نقاب‌دار به کارگران برق در کرانه باختری",
-        "title_en": "Masked settlers wound 3 Arab electric workers in central West Bank attack",
-        "summary": [
-            "مهاجمان نقاب‌دار به کارگران شرکت برق اورشلیم شرقی در روستایی نزدیک رامالله حمله کردند.",
-            "این کارگران مشغول انجام کارهای تعمیراتی و نگهداری شبکه برق بودند که هدف خشونت قرار گرفتند."
-        ],
-        "impact": "تشدید درگیری‌ها و ناامنی در مناطق مرکزی کرانه باختری",
-        "tag": "نیابتی",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/masked-settlers-wound-3-arab-electric-workers-in-central-west-bank-attack/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/masked-settlers-wound-3-arab-electric-workers-in-central-west-bank-attack",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/montage-2up-20261128-0941fe.jpg",
-        "timestamp": 1795863060.0
     }
 ]
