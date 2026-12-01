@@ -1,5 +1,24 @@
 [
     {
+        "id": "12a95af03f",
+        "title_fa": "تهدید تهران به شکستن محاصره دریایی آمریکا",
+        "title_en": "US Iran War Live Updates: Tehran says it's prepared to 'break US blockade' and 'go through it'",
+        "summary": [
+            "مقام‌های نظامی جـمـهـورى اسـلامـى مدعی شدند برای عبور از تحریم و محاصره آمریکا آماده‌اند.",
+            "درگیری‌ها در منطقه پس از یک وقفه کوتاه با حملات پهپادی به تاسیسات گازی در عربستان و انفجارها در جنوب شرقی ایران دوباره شدت گرفته است.",
+            "سپاه پاسداران ادعا کرد ضربات قاطع این نیرو پایگاه‌های آمریکا را غیرقابل استفاده کرده است."
+        ],
+        "impact": "افزایش شدید تنش‌های نظامی و خطر درگیری مستقیم در آب‌های خلیج فارس",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/world/us-iran-war-live-updates-bessent-warns-of-fresh-action-on-tehran-trump-israel-india-hormuz-shipping-oil-prices-latest-10985685/",
+        "clean_url": "https://indianexpress.com/article/world/us-iran-war-live-updates-bessent-warns-of-fresh-action-on-tehran-trump-israel-india-hormuz-shipping-oil-prices-latest-10985685",
+        "image": "https://images.indianexpress.com/2026/12/US-10.jpg?w=1024",
+        "timestamp": 1796084100.0
+    },
+    {
         "id": "a080c1d2cc",
         "title_fa": "مرور پربازدیدترین تحلیل‌های استیمسون در سال ۲۰۲۶",
         "title_en": "Stimson’s Top 10: Our Most-Read Pieces in 2026",
@@ -5445,23 +5464,5 @@
         "clean_url": "https://spectator.org/ending-filibuster-was-always-based-on-expedience-and-not-principle",
         "image": "http://www.bing.com/th?id=ONUT.COIoSqEIlx2-zr5O61P4ww&pid=News",
         "timestamp": 1795788240.0
-    },
-    {
-        "id": "098dd8fc30",
-        "title_fa": "جهش بی‌سابقه هزینه حمل نفتکش‌ها همزمان با درگیری‌های دریایی",
-        "title_en": "Oil Tanker Rates Hit Record Highs Following Iran, US Shipping Attacks",
-        "summary": [
-            "کرایه حمل نفتکش‌ها به بالاترین حد تاریخی خود رسید.",
-            "تنش‌های نظامی در آب‌های منطقه و حملات به کشتی‌ها بازار انرژی را شوکه کرده است."
-        ],
-        "impact": "افزایش هزینه صادرات نفت و فشار مضاعف بر شریان‌های اقتصادی کشور.",
-        "tag": "انرژی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT201NUtENmNmeVh1X1lYa01nWDR5TjZzd2t1ZGQwRVRlZ0RPamdVdDBydlp6U2pVX0FBOVRfQUd2aXdtUFB3eVVFUVFyMjhXTy02blNRVDdkRERoTk96RVNEZWNhZTBnNHFSTkhLWjZoZlhKOTlZWERLXzVyNFpoVG5tZ3pTT3BwY2V2c2tKNnlSeVpGdy1SRE9VQkI2Nmlm?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT201NUtENmNmeVh1X1lYa01nWDR5TjZzd2t1ZGQwRVRlZ0RPamdVdDBydlp6U2pVX0FBOVRfQUd2aXdtUFB3eVVFUVFyMjhXTy02blNRVDdkRERoTk96RVNEZWNhZTBnNHFSTkhLWjZoZlhKOTlZWERLXzVyNFpoVG5tZ3pTT3BwY2V2c2tKNnlSeVpGdy1SRE9VQkI2Nmlm",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795787085.0
     }
 ]
