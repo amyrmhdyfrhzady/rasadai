@@ -1,5 +1,24 @@
 [
     {
+        "id": "9557ce870b",
+        "title_fa": "افزایش تنش‌ها؛ از اتهام جنایت جنگی به حزب‌الله تا ادعای مین‌گذاری در هرمز",
+        "title_en": "United Nations accuses Israel of committing war crimes in Lebanon",
+        "summary": [
+            "سازمان ملل اسرائیل و حزب‌الله را به ارتکاب جنایت جنگی در لبنان متهم کرد.",
+            "شلیک مرگبار موشکی حوثی‌ها به نظامیان یمنی، فاز جدیدی از خشونت‌های نیابتی را رقم زد.",
+            "ادعای برخورد سه نفتکش با مین در تنگه هرمز، مسیرهای تجاری تحت حفاظت آمریکا را ناامن‌تر کرده است."
+        ],
+        "impact": "تشدید بحران منطقه‌ای و آماده‌سازی زمینه‌های رویارویی بزرگ‌تر در آبراه حیاتی تنگه هرمز.",
+        "tag": "نیابتی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "CBS News",
+        "url": "https://www.yahoo.com/news/world/articles/iran-threatens-inflict-greatest-economic-110816552.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/iran-threatens-inflict-greatest-economic-110816552.html",
+        "image": "https://media.zenfs.com/en/cbs_news_897/4bb48b07f68f31a79893d9af23dab560.jpg",
+        "timestamp": 1796146674.0
+    },
+    {
         "id": "1f833c5d84",
         "title_fa": "بن‌بست استراتژیک آمریکا در تقابل با جـ.ـهـ.ـوری اسـ.ـلامی",
         "title_en": "No deal, no exit: America's incoherent endgame in Iran",
@@ -52,6 +71,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZzdKMnBXN2ppc2w4aGpPc01uZjBVY0cwRFl4MkoxOER3OGFjMTJEbFFWdUlzRGlVUTB0MUNEZWdYcUlEbG1zTW1BWEtjMFlXOE9vNjhVdlBETUdncUR2NWtYdGhuUENEa056QWtsLXJXSGg3WWhCVzQ2YnVnTXF3eHJqYXFLb2hfd1BhSVFkR1FiZUJEaGsyLUppQ0xNcF9iV1JpMDhpbHBoYjBvZjBBOG9sNWlCOWhf",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796140637.0
+    },
+    {
+        "id": "64cdfdcce0",
+        "title_fa": "تهدید نیروی دریایی سپاه به اجرای طرح‌های ضدتحریمی",
+        "title_en": "Iran will soon carry out plans to counter US blockade, Guards' navy official says",
+        "summary": [
+            "فرماندهی دریایی سـپاه از آماده‌سازی برنامه‌های ویژه برای خنثی‌سازی محاصره دریایی خبر داد.",
+            "این ادعاها در حالی مطرح می‌شود که فشارها برای قطع شریان‌های صادرات نفت و تجهیزات نیابتی به شدت افزایش یافته است."
+        ],
+        "impact": "تلاش مذبوحانه برای بالانس کردن توازن قوا در خلیج فارس در سایه تحریم‌های فلج‌کننده.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODMtbVRRUjladG5fU0Eyc1J0VG9QX2haOTRZSkhDRzZUaFVqUV9BQ1pCXy1ESW9YOVVJck5Na0xaRWxOcDFzZUdrOTBEby1fT3poVVZPcjhwbTY0bHQ4b1UzVHUwT3Y3N21ZV3dCSUEzbjVTSmFoM3RScnVWUS02UDFUUkFiX2RmdlpXM1RaNGN4TXNKNGpMQnF4aGZJSU4yZmlYVjU5UXZWU3RFYnJBMFdJc0Y0SzhQdl9vY3oyQ2hQcmhrbHNyQmd3?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPODMtbVRRUjladG5fU0Eyc1J0VG9QX2haOTRZSkhDRzZUaFVqUV9BQ1pCXy1ESW9YOVVJck5Na0xaRWxOcDFzZUdrOTBEby1fT3poVVZPcjhwbTY0bHQ4b1UzVHUwT3Y3N21ZV3dCSUEzbjVTSmFoM3RScnVWUS02UDFUUkFiX2RmdlpXM1RaNGN4TXNKNGpMQnF4aGZJSU4yZmlYVjU5UXZWU3RFYnJBMFdJc0Y0SzhQdl9vY3oyQ2hQcmhrbHNyQmd3",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796140547.0
     },
     {
         "id": "5b69864c20",
@@ -5424,42 +5461,5 @@
         "clean_url": "https://nypost.com/2026/11/28/opinion/europes-free-speech-crisis-is-reaching-absurd-new-heights",
         "image": "http://www.bing.com/th?id=ONUT.8Y5bwwsJ2FojzCHljCmmXg&pid=News",
         "timestamp": 1795856400.0
-    },
-    {
-        "id": "9434e8b801",
-        "title_fa": "انتقال مقامات تیم ترامپ به پایگاه‌های نظامی به دلیل تهدیدات ایران",
-        "title_en": "Trump officials move to military bases, Iran threats among concerns",
-        "summary": [
-            "مقام‌های تیم دونالد ترامپ برای تامین امنیت جانی به پایگاه‌های نظامی منتقل شده‌اند.",
-            "تهدیدات امنیتی منتسب به ج.هـ.ـوری اسـ.ـلامی دلیل اصلی این جابجایی اضطراری است."
-        ],
-        "impact": "بال رفتن سطح آماده‌باش نظامی آمریکا و افزایش تنش‌ها در سطح امنیتی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBS0ViNGlZdUUtZzBWX2FxbThqTEl3TG1ubm14aFdROVJPUTdvRzVpSW9SYjJERk10ekFEUUE4eDFxWVFwdnNWM24xcDJ2OWVHQ3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBS0ViNGlZdUUtZzBWX2FxbThqTEl3TG1ubm14aFdROVJPUTdvRzVpSW9SYjJERk10ekFEUUE4eDFxWVFwdnNWM24xcDJ2OWVHQ3c",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795855909.0
-    },
-    {
-        "id": "4b50d76e07",
-        "title_fa": "فشار واشنگتن بر بغداد؛ واکنش مخبر به بسته شدن مرزها",
-        "title_en": "Iran judiciary chief claims US driven out of Persian Gulf",
-        "summary": [
-            "مخبر، مشاور مقام ارشد رژیم، از بغداد خواست تسلیم سیاست‌های ترامپ نشود و مراقب مرزها باشد.",
-            "آمریکا از عراق خواسته مرزهای خود با ایران را محدود کند که این موضوع اقتصاد جـمهوری اسـلامی را به شدت تحت فشار گذاشته است.",
-            "بسته شدن گذرگاه‌های مرزی، تجارت ۱۵ میلیارد دلاری دو کشور و صادرات گاز ایران را تهدید می‌کند."
-        ],
-        "impact": "محدود شدن مرزهای عراق ضربه سنگینی به درآمدهای ارزی و دور زدن تحریم‌ها وارد می‌کند.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611282445",
-        "clean_url": "https://www.iranintl.com/en/202611282445",
-        "image": "http://www.bing.com/th?id=ONUT.k0twhMuOnKscPHccddr8FQ&pid=News",
-        "timestamp": 1795855320.0
     }
 ]
