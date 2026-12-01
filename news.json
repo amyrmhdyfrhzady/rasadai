@@ -507,6 +507,25 @@
         "timestamp": 1796105264.0
     },
     {
+        "id": "99ca15c62c",
+        "title_fa": "ممانعت ترامپ از حمله نظامی اسرائیل به ایـران",
+        "title_en": "Trump blocked Netanyahu's request to launch Israeli strike on Iran this week, AP reports",
+        "summary": [
+            "بنیامین نتانیاهو در تلاش برای کسب مجوز حمله به ایـران بود اما دولت دونالد ترامپ مانع این اقدام شد.",
+            "دفتر نخست‌وزیری اسرائیل این گزارش را رد کرده، اما منابع امنیتی از آمادگی کامل برای این ضربه خبر می‌دهند.",
+            "اسرائیل درخواست کرده بود در صورت واکنش متقابل، آمریکا از دفاع هوایی پشتیبانی کند که با مقاومت واشنگتن روبرو شد."
+        ],
+        "impact": "سایه جنگ از سر منطقه موقتاً دور شد اما تنش‌ها همچنان در بالاترین سطح باقی می‌ماند.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.7,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-blocked-netanyahus-request-launch-134705533.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-blocked-netanyahus-request-launch-134705533.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/b325007bdc0d28b5ae6edb3423a525bea905cdf3e22d78984085aa782ed5fbff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjerusalem_post_articles_818%2F59e7877f6d471c3283570d18e553edc3.jpg",
+        "timestamp": 1796104020.0
+    },
+    {
         "id": "45af22c6f7",
         "title_fa": "استقرار سنگین ارتش لبنان در بیروت برای مهار فشار حزب‌الله",
         "title_en": "Lebanese Army steps up security in Beirut in response to threats from Hezbollah",
@@ -5442,23 +5461,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUxaX1hvcmNsNEFpTlZJSmJkS1JrN2s2Sy1NSDBkb01wcUllUHljOXFwSlpTcHBObmtZdGlfeGpPS3d2Z2NleVpURTlBc1ZEelZWMktPeVVGVXFnN0huTU1tQWlMcWhnLTdGLVJuYUdHYnBZZXYtTkFXQ002SkI3RXplUlB3bHA3Ukw2a0V5dERhWURxS1l0aTJFMTg3ZnI2TXdURjBLb2dTTkdtYlVNeEJGRQ",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795852703.0
-    },
-    {
-        "id": "52c7399175",
-        "title_fa": "افشای انحراف عفو بین‌الملل از حقوق بشر ایران",
-        "title_en": "Former Iran coordinator at UK Amnesty says rights organization fixated on Palestinian issues",
-        "summary": [
-            "مسئول سابق بخش ایران در عفو بین‌الملل بریتانیا فاش کرد که این نهاد تمام تمرکز خود را روی مسائل فلسطین گذاشته بود.",
-            "پرونده‌های نقض حقوق بشر در ایـرآن به دلیل این تمرکز یک‌طرفه کاملاً به حاشیه رفته بود."
-        ],
-        "impact": "تخریب بیشتر اعتبار نهادهای حقوق بشری بین‌المللی در پی سیاسی‌کاری و تناقض در عملکرد.",
-        "tag": "حقوق_بشر",
-        "urgency": 4,
-        "sentiment": -0.5,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/former-iran-coordinator-at-uk-amnesty-says-rights-organization-fixated-on-palestinian-issues/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/former-iran-coordinator-at-uk-amnesty-says-rights-organization-fixated-on-palestinian-issues",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2022/10/AP22293374141592-1.jpg",
-        "timestamp": 1795852440.0
     }
 ]
