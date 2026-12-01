@@ -217,6 +217,25 @@
         "timestamp": 1796068929.0
     },
     {
+        "id": "58a667290e",
+        "title_fa": "هدف‌گیری یدک‌کش‌ها؛ تلاش ج.ا برای فلج‌کردن صادرات نفت",
+        "title_en": "Iran expands attacks in Strait of Hormuz to target tugboats – WSJ",
+        "summary": [
+            "نیروهای وابسته به ت–ه–ر–ا–ن با توسعه حملات دریایی خود در تنگه هرمز، شناورهای خدماتی و یدک‌کش‌های حیاتی را هدف قرار داده‌اند.",
+            "ممنوعیت تردد ۲۶ کشتی خدماتی توسط نهادهای حکومتی، هزینه‌ها و ریسک امنیت انرژی در خلیج فارس را به شدت بالا برده است.",
+            "کمبود خدمه و جهش قیمت کرایه یدک‌کش‌ها نشان می‌دهد که بحران در این آبراه حیاتی وارد فاز خطرناکی شده است."
+        ],
+        "impact": "افزایش شدید هزینه‌های بیمه و حمل‌ونقل دریایی نفت از خلیج فارس",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612018040",
+        "clean_url": "https://www.iranintl.com/en/202612018040",
+        "image": "http://www.bing.com/th?id=ONUT.vOU-CsRibbQ9b9A3dPmNaA&pid=News",
+        "timestamp": 1796066580.0
+    },
+    {
         "id": "7db7c5482d",
         "title_fa": "چراغ سبز تل‌آویو به استقرار نیروی بین‌المللی در غزه",
         "title_en": "Israel OKs pilot deployment of Gaza stabilization force",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkJ6OS02d0JvcHp6YkxpMUYtcU9EUW5ucWkxcnBNelRQb2FaZUZ2ZGVwUzBTb2FnYjhJMWNBTHRGdFBidlVwcS14SlU1NWVSMkM5LVphVXoxdXM4bG55eEtXb0hGZE1HY2NUZDFlWm5raUxaX240QjNWdjlpZzlNRFdjRDVfNGhzaWxqdGFGS25HbE9IUGR4M1haRXpBTDNC",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795799069.0
-    },
-    {
-        "id": "eb9653e664",
-        "title_fa": "الحاق زیردریایی اتمی پرم به ناوگان دریایی روسیه با حضور پوتین",
-        "title_en": "Putin partakes in flag-raising ceremony on submarine Perm",
-        "summary": [
-            "مسکو با الحاق این زیردریایی هسته‌ای جدید، توان ضربتی خود را در دریا ارتقا داد.",
-            "صنایع دفاعی روسیه زیر فشار جنگ توانسته‌اند تجهیزات پیشرفته تری را عملیاتی کنند."
-        ],
-        "impact": "تقویت راهبردی نیروی دریایی روسیه در شمالگان و آب‌های آزاد",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.1,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/politics/2226157",
-        "clean_url": "https://tass.com/politics/2226157",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1795798440.0
     }
 ]
