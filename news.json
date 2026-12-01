@@ -90,6 +90,24 @@
         "timestamp": 1796149972.0
     },
     {
+        "id": "09f5675535",
+        "title_fa": "رایزنی محرمانه ترامپ با ژنرال ارشد اسرائیلی",
+        "title_en": "Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot",
+        "summary": [
+            "تماس تلفنی دونالد ترامپ با گادی آیزنکوت، از فرماندهان ارشد سابق اسرائیل، نشان‌دهنده هماهنگی‌های پشت پرده برای مقابله با رژیم است.",
+            "این ارتباطات مستقیم حاکی از ترسیم نقشه‌های تازه برای مهار نفوذ منطقه‌ای ج.ا. است."
+        ],
+        "impact": "افزایش هماهنگی‌های امنیتی میان واشنگتن و تل‌آویو علیه مواضع منطقه‌ای ج.ا.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": 0.4,
+        "source": "Axios",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IbTVPU2FtaHJrSzhmQXFaeXhudzJiNlJTMl9pOGZuTlJBNzZUc2JSMWluYjBXN3RZa0l4eUQwUUs5Qlhta2h5MlpmY3RWNWl1RHFTMjJ4eWxhaVpXY1gyUHUyRjZidDNqSEx2YTZObFVwM1h1aEJwTg?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IbTVPU2FtaHJrSzhmQXFaeXhudzJiNlJTMl9pOGZuTlJBNzZUc2JSMWluYjBXN3RZa0l4eUQwUUs5Qlhta2h5MlpmY3RWNWl1RHFTMjJ4eWxhaVpXY1gyUHUyRjZidDNqSEx2YTZObFVwM1h1aEJwTg",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796149877.0
+    },
+    {
         "id": "f7394e0391",
         "title_fa": "تلاش برای دور زدن تحریم‌ها در نشست منطقه‌ای",
         "title_en": "Iran prepares for regional economic summit as it defies US siege",
@@ -5447,23 +5465,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGVRS1ZGM1RlZVVZeC1SN283Nm9HTVRVVmJGME04TVNvWWdmd1dsWG5LY3EtcDZiSTVvZDFUYWVOVUgzZFc4Z1BSTG9nMC1MLWhRcmRzam11U0RURGx4UUNvYWtQaTFuRnBVdFhPaWRSVFhhaWJHcmFLXzhZcW11Zm53",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795866440.0
-    },
-    {
-        "id": "42c5490180",
-        "title_fa": "بحران ایران و تغییر اجباری مدل انبارداری شرکت‌های بزرگ",
-        "title_en": "The Iran war has companies stockpiling like the Pentagon, and just-in-time is losing its grip",
-        "summary": [
-            "سایه جنگ با ا-ی-ر-ا-ن باعث شده شرکت‌های تجاری رو به انبار کالاهای استراتژیک بیاورند.",
-            "مدل سنتی و شکننده عرضه به موقع دیگر جوابگوی تنش‌های خاورمیانه نیست."
-        ],
-        "impact": "افزایش هزینه‌های سربار و تغییر ساختار لجستیک شرکت‌های بین‌المللی به دلیل ریسک جنگ.",
-        "tag": "اقتصادی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Fortune",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOHd3TDhoNERrSnpSeWFRZHdObTk1RU1iOUF6MHFMbFc0YnZUajNNdmdXT2V5dHpDWDFsSEUtYnpWUEZaSnk0V2pPemEyb2p6RjV6bHUtUzgxQ1lMaHp6blZLWlRKd2VOZ3g0dWRfREVfSkRrN1NVZ1NtbEZZdGZhdl9TUkk0dTRmcGN3?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOHd3TDhoNERrSnpSeWFRZHdObTk1RU1iOUF6MHFMbFc0YnZUajNNdmdXT2V5dHpDWDFsSEUtYnpWUEZaSnk0V2pPemEyb2p6RjV6bHUtUzgxQ1lMaHp6blZLWlRKd2VOZ3g0dWRfREVfSkRrN1NVZ1NtbEZZdGZhdl9TUkk0dTRmcGN3",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795866420.0
     }
 ]
