@@ -706,6 +706,24 @@
         "timestamp": 1796121381.0
     },
     {
+        "id": "a61e3c11a8",
+        "title_fa": "بزرگترین عملیات نظامی دو دهه اخیر در خاورمیانه",
+        "title_en": "Iran War",
+        "summary": [
+            "حمله نظامی ایالات متحده و اسرائیل به ای ر ا ن، معادلات امنیتی منطقه را به شکل بی‌سابقه‌ای تغییر داده است.",
+            "این اقدام یکی از سنگین‌ترین ضربات استراتژیک به ساختار نظامی و امنیتی ج م ه و ر ی ا س ل ا م ی محسوب می‌شود."
+        ],
+        "impact": "تغییر موازنه‌ قوا به زیان شبکه نیابتی و ایجاد شوک سنگین در ساختار فرماندهی نظامی.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/iran/",
+        "clean_url": "https://www.reuters.com/world/iran",
+        "image": "http://www.bing.com/th?id=ONUT.LGmHkE5zoxb7a476RVD6wA&pid=News",
+        "timestamp": 1796119980.0
+    },
+    {
         "id": "bea1869d8c",
         "title_fa": "پازل جدید واشنگتن برای تهران؛ هماهنگی ترامپ با آیزنکوت",
         "title_en": "Trump says Eisenkot shares Iran views, may be ‘tougher than Bibi’",
@@ -5447,23 +5465,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kMm9xY2xlR1F4aTRmNVE2V0FBX2hvbVVHVWxUazkzcVN3NXF4dEtiWXJsajhMYTF1X2d2OXFqSjM0VFAwYV9xQjlfYUpES3ktVmRpZGg0cml4WThDZWVJYWlyMkxuS1l2V3JiS1N3NHFEWWRUREYzaWpB",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795868847.0
-    },
-    {
-        "id": "786c131a45",
-        "title_fa": "ردپای پهپادی تهـران در پایگاه نظامی بریتانیا",
-        "title_en": "Report: Iran Suspected Of Role In November Drone Swarm At US-used Airbase In Britain",
-        "summary": [
-            "گزارش‌ها نشان می‌دهد حاکمیت ایـران پشت حمله پهپادی ماه نوامبر به پایگاه هوایی استفاده‌شده توسط آمریکا در بریتانیا بوده است.",
-            "گسترش عملیات‌های پهپادی به خارج از خاورمیانه زنگ خطری جدی برای متحدان غربی است."
-        ],
-        "impact": "بالارفتن سطح هشدارهای امنیتی برای پایگاه‌های غربی و افزایش تنش دیپلماتیک با اروپا.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "i24NEWS",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS3JXc2c0UGJFT3JxNE9wb2twWlQ1NjJCNE54N2o1VG9jdjRrc2xuR2lnSWtFNFlLLUZReWFCNl9LQWxpSEhybEtFRnpYLUdXS19wak9XU2tIMVlVbF9ra0N3eGs0VTRmZExNZjFXZ0swWkQtWHpZMW0yaW1TTmxxb0hfVFpQZXlXbGtZQUF4QWtUWEN0SzRwSWpkeWV6dG51V2NuTjNEaXdUTHNTSDE2TDNHWXF5T0FvZzJfWDhCcHhtY1ZWVjAxVkR5eGs2Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS3JXc2c0UGJFT3JxNE9wb2twWlQ1NjJCNE54N2o1VG9jdjRrc2xuR2lnSWtFNFlLLUZReWFCNl9LQWxpSEhybEtFRnpYLUdXS19wak9XU2tIMVlVbF9ra0N3eGs0VTRmZExNZjFXZ0swWkQtWHpZMW0yaW1TTmxxb0hfVFpQZXlXbGtZQUF4QWtUWEN0SzRwSWpkeWV6dG51V2NuTjNEaXdUTHNTSDE2TDNHWXF5T0FvZzJfWDhCcHhtY1ZWVjAxVkR5eGs2Zw",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795868027.0
     }
 ]
