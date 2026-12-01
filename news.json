@@ -201,6 +201,25 @@
         "timestamp": 1796066165.0342994
     },
     {
+        "id": "e17d993b64",
+        "title_fa": "ثبت ۵۵ حمله به کشتی‌ها در بحران دریایی",
+        "title_en": "Kpler records 55 attacks on ships since start of October amid Iran war",
+        "summary": [
+            "شرکت تحلیل کشتیرانی کپلر از ثبت ۵۵ حمله به شناورها از ابتدای اکتبر خبر داده است.",
+            "آمار واقعی به دلیل پنهان‌کاری کاپیتان‌ها برای فرار از درگیری با شرکت‌های بیمه احتمالاً بالاتر است.",
+            "قیمت نفت با وجود این تهدیدات و حملات به زیرساخت‌های انرژی، در ماه نوامبر نزدیک به ۲۰ درصد ریزش کرد."
+        ],
+        "impact": "تداوم ناامنی در آب‌های منطقه با وجود افت قیمت نفت در بازارهای جهانی.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612016603",
+        "clean_url": "https://www.iranintl.com/en/202612016603",
+        "image": "http://www.bing.com/th?id=ONUT.vOU-CsRibbQ9b9A3dPmNaA&pid=News",
+        "timestamp": 1796064360.0
+    },
+    {
         "id": "c0134426b7",
         "title_fa": "احتمال تغییر رژیم در ایران از نگاه تحلیلگر اسرائیلی",
         "title_en": "Efraim Inbar on Israel and Regime Change in Iran",
@@ -5445,23 +5464,5 @@
         "clean_url": "https://www.iranintl.com/en/202611273556",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/707e5e358ec472be9f9e5839b5c866e8cb592ca5-1156x745.png?rect=19,0,1118,745&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1795792500.0
-    },
-    {
-        "id": "0ad1c670d7",
-        "title_fa": "حذف ۵۳ هزار ایرانی از سفر حج به دلیل جنگ و تحریم",
-        "title_en": "War, Sanctions Leave 53,000 Iranian Applicants Out of This Year's Hajj",
-        "summary": [
-            "بحران‌های اقتصادی ناشی از تحریم‌ها و تنش‌های منطقه‌ای، دسترسی شهروندان به آیین‌های مذهبی را به شدت محدود کرده است.",
-            "ناتوانی مالی و موانع ساختاری سیستم، هزاران متقاضی را از لیست اعزام حذف کرد."
-        ],
-        "impact": "افزایش نارضایتی عمومی از ناکارشناختی سیستم در مدیریت هزینه‌ها و بحران‌های مالی",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "IranWire",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVZISVo1TTBVUnRkMm4zczU5VVJPSVNYME9rdWRlTTQxdkRCTGdCNHUweVUzT29VbndURk9rNmhkbGVrR0o5a1BPbzVJYnFDWnhSdGZBU1RTWkFVamFvWTM3c1lLVF9jbUxIWDZTM1NMUGcwZzVwdzNDeC1JNmdMaXl1bVROYjA0ZnhYOWpfOW9BNzZjbHhXaW9BREx1cHUya2NfREtvSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVZISVo1TTBVUnRkMm4zczU5VVJPSVNYME9rdWRlTTQxdkRCTGdCNHUweVUzT29VbndURk9rNmhkbGVrR0o5a1BPbzVJYnFDWnhSdGZBU1RTWkFVamFvWTM3c1lLVF9jbUxIWDZTM1NMUGcwZzVwdzNDeC1JNmdMaXl1bVROYjA0ZnhYOWpfOW9BNzZjbHhXaW9BREx1cHUya2NfREtvSQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795792439.0
     }
 ]
