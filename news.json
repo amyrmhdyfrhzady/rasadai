@@ -1,5 +1,23 @@
 [
     {
+        "id": "706d651927",
+        "title_fa": "بال گرفتن تنش‌های تهران و واشنگتن در دریای خزر",
+        "title_en": "US-Iranian Conflict Heats the Caspian",
+        "summary": [
+            "تحلیلگران مرکز سیاستگذاری اروپایی نسبت به افزایش اصطکاک و تقابل ایالات متحده و حکومت ا.ران در حوزه ژئوپلیتیک خزر هشدار دادند.",
+            "دریای خزر به عنوان یک کریدور حیاتی، به صحنه جدیدی از رقابت و تقابل امنیتی دو کشور تبدیل شده است."
+        ],
+        "impact": "گسترش شعاع تنش‌های امنیتی از خلیج فارس به سمت حیاط خلوت استراتژیک شمال کشور.",
+        "tag": "نیابتی",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "Center for European Policy Analysis (CEPA)",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiNzlpT2NxSC01R3V5TzFBMlFzbTNWNFFXR2swYWVRaWxJY2l6dGRYUUF0TktGQmtjMFM3V2loaWwwZ2owbmFnenN0MXdWLW9pTmhmVFI5OHMyYngtM1YyUTZCQTV1YlozVVJxSDc0UUk?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiNzlpT2NxSC01R3V5TzFBMlFzbTNWNFFXR2swYWVRaWxJY2l6dGRYUUF0TktGQmtjMFM3V2loaWwwZ2owbmFnenN0MXdWLW9pTmhmVFI5OHMyYngtM1YyUTZCQTV1YlozVVJxSDc0UUk",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796230016.0
+    },
+    {
         "id": "303231bbae",
         "title_fa": "اسرائیل در نقطه عطف؛ چالش‌های دولت جدید",
         "title_en": "Israel at a Turning Point: Can Its New Government Navigate a Changing World?",
@@ -16,6 +34,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByck5qVUR4dzF2d200M1BET2NiUzlFTWdRcEloZTRwV3liRGw5ZkVyTjV0T0VIR0JaVVBqQ2tZaEVUQzhtN0Q5NzlzVlJTUE1CWHp1ZnliaTRxZUxJUzN6NVZmSm53clB1Y29tMkxDeEpNcmdCQnVTTzJn",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796227425.0
+    },
+    {
+        "id": "1a5f4941b1",
+        "title_fa": "خط و نشان هوایی ج.مهوری ا.سلامی در تنگه هرمز",
+        "title_en": "Iran says capabilities displayed in Hormuz only part of its strength",
+        "summary": [
+            "فرمانده پدافند هوایی ارتش مدعی شد توانمندی‌های به نمایش گذاشته شده در تنگه هرمز تنها بخش کوچکی از قدرت نظامی کشور است.",
+            "مقام‌های ارشد نظامی تهدید کرده‌اند که در صورت حمله به تاسیسات انرژی داخل خاک کشور، زیرساخت‌های انرژی منطقه نابود خواهد شد."
+        ],
+        "impact": "افزایش تنش‌های نظامی و روانی در خلیج فارس و تهدید مستقیم شریان‌های انرژی منطقه.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612026421",
+        "clean_url": "https://www.iranintl.com/en/202612026421",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/13092bc5df04696bc6e79a828eef35afcb607f0e-3229x2172.jpg?rect=0,10,3229,2153&w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1796225340.0
     },
     {
         "id": "e35adcd282",
@@ -5421,42 +5457,5 @@
         "clean_url": "https://timesofindia.indiatimes.com/world/middle-east/israeli-assassinations-intelligence-failures-push-iran-to-restructure-security-apparatus/articleshow/136278055.cms",
         "image": "http://www.bing.com/th?id=ONUT.ZK6fxKqSUpAPgxInFrFkcw&pid=News",
         "timestamp": 1795968420.0
-    },
-    {
-        "id": "a43516dd24",
-        "title_fa": "توقف پروازهای کاسپین به ترکیه زیر ضربه تحریم‌های آمریکا",
-        "title_en": "وزیران خارجه پاکستان و جمهوری اسلامی در حاشیه نشست اکو در تهران دیدار می‌کنند",
-        "summary": [
-            "شرکت خدمات فرودگاهی فوگو در ترکیه تحت فشار تحریم‌های واشنگتن، ارائه خدمات به هواپیمایی کاسپین را قطع کرد و تمام پروازها تعلیق شد.",
-            "هم‌زمان با تلاش تهران برای مانور دیپلماتیک در نشست اکو و دیدار با وزیر خارجه پاکستان، شریان‌های پروازی کشور در سطح منطقه‌ای قفل می‌شوند.",
-            "عقب‌نشینی شرکت‌های ترکیه‌ای از همکاری با ایرلاین‌های ایرانی، اثربخشی فشار ثانویه آمریکا بر حمل‌ونقل هوایی را به رخ می‌کشد."
-        ],
-        "impact": "همراهی شرکت‌های فرودگاهی ترکیه با تحریم‌های واشنگتن، انزوای پروازی ایران و اختلال جدی در رفت‌وآمدهای منطقه‌ای را کلید زد.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "ایران اینترنشنال",
-        "url": "https://www.iranintl.com/202611305163",
-        "clean_url": "https://www.iranintl.com/202611305163",
-        "image": "http://www.bing.com/th?id=ONUT.7hPhlSi_0IhkYAlnzlxkJw&pid=News",
-        "timestamp": 1795968000.0
-    },
-    {
-        "id": "dadbcd1aea",
-        "title_fa": "فشار کنگره آمریکا بر اسپیس‌اکس درباره استفاده ای-ران از استارلینک",
-        "title_en": "US lawmaker presses SpaceX over reports Iran used Starlink during war",
-        "summary": [
-            "یک قانون‌گذار ارشد آمریکایی از شرکت اسپیس‌اکس خواست درباره استفاده احتمالی نیروهـای مـتـوسل به تـران از اینترنت ماهواره‌ای در درگیری‌ها توضیح دهد.",
-            "این پرسش پس از آن مطرح شد که شرکت مدعی عدم ارائه خدمات شد اما گزارش‌های امنیتی ابهاماتی را ایجاد کرده‌اند."
-        ],
-        "impact": "این فشار سیاسی می‌تواند منجر به کنترل‌های سخت‌گیرانه‌تر روی فناوری‌های ارتباطی در مناطق بحرانی شود.",
-        "tag": "فناوری",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611296376",
-        "clean_url": "https://www.iranintl.com/en/202611296376",
-        "image": "http://www.bing.com/th?id=ONUT.p8gAeLbL8A5dKX2LbJTQqA&pid=News",
-        "timestamp": 1795967940.0
     }
 ]
