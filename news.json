@@ -1,5 +1,23 @@
 [
     {
+        "id": "2145f361a1",
+        "title_fa": "هشدار سازمان ملل درباره پیامدهای خطرناک بحران ایران",
+        "title_en": "UN chief warns Iran impasse carries ‘extremely high’ global price",
+        "summary": [
+            "دبیرکل سازمان ملل نسبت به بن‌بست سیاسی و تنش‌های پیرامون ایران هشدار داد.",
+            "این مقام ارشد جهانی تاکید کرد که تداوم وضعیت کنونی هزینه سنگینی برای امنیت و اقتصاد جهانی خواهد داشت."
+        ],
+        "impact": "افزایش نگرانی‌های بین‌المللی از تشقشق ثبات در منطقه و جهان.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "Muslim Network TV",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHozU3NuQ0xodEthOE9MaEZwOGI3NTBrVzMwNm1PeXQxWlRXTnFqU1dCNGFYRi02bjhOYS1rbXlGZTZ3dTNVekphaUxmQXZwMEZSMDZoMmIyY2FiV1BzYlpxbkJGQ1dDUjRsdEZjcjBmVTRLSWJQVTcwTXp2NXphcDJoWXFVY3JFTWRnTXcwVWRrNkNrTm1LSUlmQUVpVmNRUHU0YzJ6dUhfVTBmcS0zUDZuSVJsZ2FtUXNIZFZfWGQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHozU3NuQ0xodEthOE9MaEZwOGI3NTBrVzMwNm1PeXQxWlRXTnFqU1dCNGFYRi02bjhOYS1rbXlGZTZ3dTNVekphaUxmQXZwMEZSMDZoMmIyY2FiV1BzYlpxbkJGQ1dDUjRsdEZjcjBmVTRLSWJQVTcwTXp2NXphcDJoWXFVY3JFTWRnTXcwVWRrNkNrTm1LSUlmQUVpVmNRUHU0YzJ6dUhfVTBmcS0zUDZuSVJsZ2FtUXNIZFZfWGQ",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796191687.0
+    },
+    {
         "id": "426ca89c6e",
         "title_fa": "پیش‌بینی سال سیاه ایران توسط وزیر خارجه سابق",
         "title_en": "Zarif's 'Audacity' may have anticipated Iran's worst year",
@@ -632,6 +650,25 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/if-we-cant-export-oil-no-one-else-can-irans-chief-negotiator-qalibaf-threatens",
         "image": "https://static-cdn.toi-media.com/www/uploads/2026/08/AP26231246526785.jpg",
         "timestamp": 1796140920.0
+    },
+    {
+        "id": "ac39b5e8dc",
+        "title_fa": "فشار حداکثری ترامپ و سقوط آزاد ارزش ریال",
+        "title_en": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
+        "summary": [
+            "صد روز از اجرای کارزار فشار اقتصادی آمریکا علیه جـمـهـورۍ اسـلامـۍ گذشت و ضربات سنگینی به تجارت خارجی و ارزش پول ملی وارد شد.",
+            "وزیر خزانه‌داری آمریکا با کنایه به فرماندهان سـپـاه و مقام‌های حکومتی، از سقوط تاریخی ریال استقبال کرد.",
+            "دستگاه دیپلماسی حکومت این تحریم‌ها را به محاصره‌های دوران جنگ جهانی دوم تشبیه کرد."
+        ],
+        "impact": "فلج شدن بیشتر شریان‌های مالی و افزایش بی‌سابقه قیمت‌ها در بازار داخلی.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered",
+        "clean_url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0ed13d-1796133181.jpg?resize=1920%2C1440",
+        "timestamp": 1796140800.0
     },
     {
         "id": "0dad0d98cb",
@@ -5428,41 +5465,5 @@
         "clean_url": "https://www.iranintl.com/en/202611296065",
         "image": "http://www.bing.com/th?id=ONUT.YevnSirR1Tn89hLtTis36g&pid=News",
         "timestamp": 1795890360.0
-    },
-    {
-        "id": "c74a1ad3a7",
-        "title_fa": "فشار حکومت بر مردم، کشور را به لبه پرتگاه کشانده است",
-        "title_en": "Iran’s pressure campaign is taking a growing toll at home",
-        "summary": [
-            "سیاست‌های تنش‌آفرین جـمـهوری اسـلامی در خارج از مرزها، هزینه‌های سنگینی را به معیشت شهروندان تحمیل کرده است.",
-            "نارضایتی‌های عمومی در داخل به دلیل بحران‌های انباشته اقتصادی به نقطه بحرانی رسیده است."
-        ],
-        "impact": "افزایش فشارهای داخلی، بستر را برای خیزش‌های دوباره فراهم می‌کند.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "JNS",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYi12MF9tY3BteXZaODFuS0FYcmRpQ0RBUU5tenR4dG5VTzJuYkhGejJSeHNDREFoZjB1ZlJ2eHBXRDhUZmVCSTFoSHF6QUh0ZVNWWU02bEFSeGZ6MGxYOGszbXU4eXRkOUdMQmNsZnJTS0VwMExoLS1Hdl8xaTVub2cwOFR5M3BpRVpnTGlR?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYi12MF9tY3BteXZaODFuS0FYcmRpQ0RBUU5tenR4dG5VTzJuYkhGejJSeHNDREFoZjB1ZlJ2eHBXRDhUZmVCSTFoSHF6QUh0ZVNWWU02bEFSeGZ6MGxYOGszbXU4eXRkOUdMQmNsZnJTS0VwMExoLS1Hdl8xaTVub2cwOFR5M3BpRVpnTGlR",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795889487.0
-    },
-    {
-        "id": "1bea5bff8e",
-        "title_fa": "مهره‌چینی محسن رضایی در شورای امنیت ملی",
-        "title_en": "Inside Mohsen Rezaei’s appointments to Iran’s security council",
-        "summary": [
-            "محسن رضایی با انتصاب مهره‌های دولت سابق در دبیرخانه شورای امنیت ملی، عملاً دست‌اندازی نهادهای امنیتی به وزارتخانه‌های اقتصادی را بیشتر کرده است.",
-            "این تغییرات نشان می‌دهد با وجود بحران فروش نفت و فشارهای سنگین اقتصادی، تصمیم‌گیری‌های کلان کشور هرچه بیشتر از دولت پزشکیان سلب و به نهادهای امنیتی سپرده می‌شود."
-        ],
-        "impact": "تضعیف بیشتر اختیارات دولت و امنیتی‌سازی ساختار تصمیم‌گیری اقتصادی در بحران فروش نفت.",
-        "tag": "امنیت ملی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611298425",
-        "clean_url": "https://www.iranintl.com/en/202611298425",
-        "image": "http://www.bing.com/th?id=ONUT.vOU-CsRibbQ9b9A3dPmNaA&pid=News",
-        "timestamp": 1795889460.0
     }
 ]
