@@ -580,6 +580,24 @@
         "timestamp": 1796214394.0
     },
     {
+        "id": "1595cd1061",
+        "title_fa": "استفاده ابزاری از هوش مصنوعی زنانه در عملیات روانی",
+        "title_en": "Humanizing AI might dehumanize women, say experts. Why it pays to be a female chatbot.",
+        "summary": [
+            "کارشناسان امنیتی فاش کردند که حساب‌های جعلی با هویت زنانه در شبکه‌های اجتماعی بیش از مردان اعتماد جلب می‌کنند.",
+            "کشورهایی مانند چین و روسیه از این الگو برای تاثیرگذاری بر انتخابات و انجام عملیات روانی بهره می‌برند."
+        ],
+        "impact": "افزایش آسیب‌پذیری شبکه‌های اجتماعی در برابر ربات‌های تبلیغاتی و جنگ نرم.",
+        "tag": "امنیتی",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "The Christian Science Monitor",
+        "url": "https://www.csmonitor.com/World/2026/1202/female-ai-chatbots-garner-engagement-on-social-media",
+        "clean_url": "https://www.csmonitor.com/World/2026/1202/female-ai-chatbots-garner-engagement-on-social-media",
+        "image": "https://images.csmonitor.com/csm/2024/06/1176209_1_0612-female-ai-disinformation_standard.jpg?alias=standard_900x600",
+        "timestamp": 1796214180.0
+    },
+    {
         "id": "637b973fe8",
         "title_fa": "فشار ترامپ به اسرا**ئیل برای تعویق حملات متقابل",
         "title_en": "Trump urges Israel to delay strikes as Iran threatens economic crisis | Elizabeth Vargas Reports",
@@ -633,6 +651,23 @@
         "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONlB2U04tVC14V2JzSnNYZFRVVDZZWEFnd3ZhY1BrSml2SlFidU1mZjNhQmpmU0w5TmtqMzlGNUc2amQ3QlZMcVc1dUFpWldRUDZWakhBRFA5V09BTXpFUzFiajZ1UGplS3BPcWlBUE5GMDJMR1ZJSTM0eU0yckd4VnUxSlFDUzZfLUlSeGtWN1Q",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796212598.0
+    },
+    {
+        "id": "8a84c09dbd",
+        "title_fa": "چالش‌های سیاسی چاک شومر در سنای آمریکا",
+        "title_en": "Chuck Schumer is taking credit for work he didn't do | Opinion",
+        "summary": [
+            "رهبر دموکرات‌ها در سنای آمریکا زیر ذره‌بین منتقدان و حزب متبوعش برای اثبات رهبری خود قرار گرفت."
+        ],
+        "impact": "افزایش فشار درون‌حزبی بر دموکرات‌ها پس از نتایج انتخابات میان‌دوره‌ای.",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "USA TODAY on MSN",
+        "url": "https://www.msn.com/en-us/news/other/chuck-schumer-is-taking-credit-for-work-he-didnt-do-opinion/ar-AA2iH6gS",
+        "clean_url": "https://www.msn.com/en-us/news/other/chuck-schumer-is-taking-credit-for-work-he-didnt-do-opinion/ar-AA2iH6gS",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796211115.0
     },
     {
         "id": "65d2f9a6bb",
@@ -962,6 +997,23 @@
         "timestamp": 1796200605.0
     },
     {
+        "id": "212988aa12",
+        "title_fa": "اتهام پولشویی به همسر رئیس‌جمهور سابق پاراگوئه",
+        "title_en": "Paraguay charges ex-first lady with laundering $350,000 in cash used to furnish summer home",
+        "summary": [
+            "دادستان‌های پاراگوئه لتیسیا اوکامپوس را به اتهام پولشویی و ثروت‌اندوزی غیرقانونی بازداشت و تفهیم اتهام کردند."
+        ],
+        "impact": "برخورد قضایی با چهره‌های ارشد سیاسی به جرم تخلفات مالی.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Associated Press News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/paraguay-charges-ex-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/ar-AA2iI3AP",
+        "clean_url": "https://www.msn.com/en-us/news/other/paraguay-charges-ex-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/ar-AA2iI3AP",
+        "image": "http://www.bing.com/th?id=ONUT.g1UXKm2OLbkwznosk37NqA&pid=News",
+        "timestamp": 1796200198.0
+    },
+    {
         "id": "06062e6d73",
         "title_fa": "چرخش ناگهانی ترامپ درباره پرونده اتمی و تهران",
         "title_en": "Trump contradicts US intelligence on Iran, doesn't address regime change as before - ABC News",
@@ -978,6 +1030,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHhhMjFLbWxjZG1TOFh3d2d5SWE2azZqOG5MT2o5blgwOHJmNExXN242V0M4bzdCSEpPcE9DZnNyYXZVRkF2S3ZsUkt0S1lfZ19WaDRKU1NZSjQtbTZLWW5VMDJrQ2ZtTXFYQjlscHRBelBDZlFFWTVyT3ZSQU5Sd1ZhcnpLaGJzeldZc0ctVzhMQURrX0JfZ25SNC1tbmhSLWhuNUxMcThXbGlo0gGyAUFVX3lxTE9wQVFOc01tMjRpYndlY0RrSVFmQjhkNmJkUllnckh6T1Y2aXpwLUxoMkZhTUJ0Mnp0M0JwLW9kNXRtdmpRcWJqYkxoOHJCaktRbDVGYllGenFCZDJyazFXaUl6Vk9aM0VGQWtYOFdWVUNJUEFQMHFvMUNSb1FrODBpdkRETEZvdDlSTGlkMlIyOWhEUy05REQzck1zQUxYUnN6RTlNeDRVZ0pYYk1sdWtWMlE",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796199412.0
+    },
+    {
+        "id": "4eb562ec5d",
+        "title_fa": "دفاع جنجالی دادستان فدرال شیکاگو در دادگاه",
+        "title_en": "US Attorney Andrew Boutros to take witness stand, says he wants to explain edits in ‘Broadview Six’ filing",
+        "summary": [
+            "اندرو بوتروس، ارشدترین دادستان فدرال شیکاگو، در یک جلسه پرتنش از عملکرد دفتر خود در پرونده جنجالی معترضان دفاع کرد.",
+            "این مقام قضایی اتهام گمراه‌کردن دادگاه را رد کرد اما با چالش جدی از سوی قاضی پرونده روبه‌رو شد."
+        ],
+        "impact": "ایجاد شکاف و تنش کم‌سابقه میان نهادهای قضایی و دادستان‌های ارشد ایالات متحده.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "The Press Democrat",
+        "url": "https://www.pressdemocrat.com/2026/12/02/us-attorney-andrew-boutros-witness-stand-broadview-six-filing/",
+        "clean_url": "https://www.pressdemocrat.com/2026/12/02/us-attorney-andrew-boutros-witness-stand-broadview-six-filing",
+        "image": "https://www.pressdemocrat.com/wp-content/uploads/2026/12/CTC-L-us-attorney-interview30_261269064.jpg?w=2000&h=1333",
+        "timestamp": 1796197740.0
     },
     {
         "id": "15561367a8",
@@ -1014,6 +1084,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcE1qLUVYMW1RYTFLdVcxWUppSUFUTmhLYXFKTkpWakh1ZThhRmdZWGYxTHh2eUU3eVdRSllqWHZ3SWRoMl9ENWYyVU5VWWhuRHlQaEUyTHZNNjdkalBCVk84Rk5ZSkFrelVISmh1dGxESWRJQnA3Tmd4bGc5ZmNLUlBlNnk",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796194918.0
+    },
+    {
+        "id": "acc1e913e6",
+        "title_fa": "توجیه ترامپ درباره رسوایی انویدیا و دولت بایدن",
+        "title_en": "Trump Blames Nvidia Scandal On Biden: 'It's A Big Deal'",
+        "summary": [
+            "دونالد ترامپ دولت قبل را مقصر اصلی پرونده جنجالی انویدیا و استعفای مدیرعامل آن دانست.",
+            "این رسوایی پس از اعتراف مدیرعامل انویدیا به رابطه با یک جاسوس چینی ابعاد گسترده‌ای پیدا کرد.",
+            "منتقدان ترامپ بار دیگر او را به فرار از مسئولیت و انداختن مشکلات به گردن دولت‌های قبلی متهم کردند."
+        ],
+        "impact": "افزایش تنش‌های سیاسی در واشنگتن بر سر امنیت سایبری و نفوذ فناوری‌های چین.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/trump-blames-biden-nvidia-scandal-jensen-huang_n_6b0ffae1e4b06e99eba3f578",
+        "clean_url": "https://www.huffpost.com/entry/trump-blames-biden-nvidia-scandal-jensen-huang_n_6b0ffae1e4b06e99eba3f578",
+        "image": "http://www.bing.com/th?id=ONUT.MAdrQrAV5QkY_unD1lsH7Q&pid=News",
+        "timestamp": 1796193660.0
     },
     {
         "id": "67a5cee820",
@@ -1125,6 +1214,24 @@
         "timestamp": 1796189463.0
     },
     {
+        "id": "d2ea039dea",
+        "title_fa": "وداع با وارن بافت؛ پایان یک دوران در بازارهای مالی",
+        "title_en": "What Warren Buffett Meant for Business, Markets and More",
+        "summary": [
+            "جهان اقتصاد در پی درگذشت وارن بافت، یکی از بزرگترین سرمایه‌گذاران تاریخ، در سوگ نشست.",
+            "سبک منحصربه‌فرد او در سرمایه‌گذاری و مدیریت کسب‌وکار الگویی ماندگار برای فعالان بازار بود."
+        ],
+        "impact": "تغییرات روانی در بازارهای مالی و یادآوری پایان یک عصر طلایی سرمایه‌گذاری.",
+        "tag": "ارز",
+        "urgency": 4,
+        "sentiment": 0.1,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
+        "clean_url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
+        "image": "http://www.bing.com/th?id=ONUT.TLGivA_MhwLfpnkEM2Rcqg&pid=News",
+        "timestamp": 1796189340.0
+    },
+    {
         "id": "426ca89c6e",
         "title_fa": "پیش‌بینی سال سیاه ایران توسط وزیر خارجه سابق",
         "title_en": "Zarif's 'Audacity' may have anticipated Iran's worst year",
@@ -1141,6 +1248,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VV1MydWlkT1JIY29rQTVKa2N5V2gzYzAyTHFPQ1loSFNHOUFlcm9pLXBJT0ZWejdCaHVqbk82d1hpdmtvN0FmZ3kyVGNTS0RyMHExNzctNTM4bU9FY1E",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796188164.0
+    },
+    {
+        "id": "2deec4c44a",
+        "title_fa": "آزمایش موفق سلاح فضایی چین و هشدار پنتاگون",
+        "title_en": "Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space",
+        "summary": [
+            "مقام‌های نظامی آمریکا تست یک سلاح جنبشی در فضا توسط چین را رسماً تأیید کردند.",
+            "این آزمایش در مدار پایین زمین انجام شده و زنگ خطری جدی برای منافع امنیت ملی ایالات متحده به شمار می‌رود.",
+            "واشنگتن و قدرت‌های بزرگ مسابقه تسلیحاتی جدیدی را برای تسلط بر فضا آغاز کرده‌اند."
+        ],
+        "impact": "تشدید رقابت‌های نظامی فضایی میان آمریکا، چین و روسیه به بالاترین سطح.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/",
+        "clean_url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space",
+        "image": "http://www.bing.com/th?id=ONUT.5FizNohEt8JaMLnJd8SqFg&pid=News",
+        "timestamp": 1796187480.0
     },
     {
         "id": "0ec8732c62",
@@ -1196,6 +1322,23 @@
         "clean_url": "https://www.msn.com/en-au/news/other/jd-vance-brutally-mocked-for-his-interpretation-of-the-trump-dance/ar-AA2iIe3f",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796186686.0
+    },
+    {
+        "id": "6a79ffde21",
+        "title_fa": "ثبات نسبی قیمت بنزین در ایالات متحده",
+        "title_en": "Gas prices for 12/02/26: Where are the least expensive and most expensive states to buy gas?",
+        "summary": [
+            "روند کاهشی بهای سوخت در آمریکا متوقف شده و قیمت متوسط هر گالن بنزین روی رقم ۳.۴۹ دلار ثابت ماند."
+        ],
+        "impact": "آرامش موقت در بازار انرژی و هزینه‌های مصرف‌کنندگان آمریکایی.",
+        "tag": "ارز",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "mlive",
+        "url": "https://www.mlive.com/news/2026/12/gas-prices-for-120226-where-are-the-least-expensive-and-most-expensive-states-to-buy-gas.html",
+        "clean_url": "https://www.mlive.com/news/2026/12/gas-prices-for-120226-where-are-the-least-expensive-and-most-expensive-states-to-buy-gas.html",
+        "image": "http://www.bing.com/th?id=ONUT.jtbT3WBCTcATIiQu-oGmSw&pid=News",
+        "timestamp": 1796185620.0
     },
     {
         "id": "3c65b21fac",
@@ -5311,152 +5454,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/irans-pezeshkian-says-country-has-no-money-as-blackouts-and-bread-cuts-spread-under-us-blockade/ar-AA2ix9Jr",
         "image": "http://www.bing.com/th?id=ONUT.ZDamP3F7P1Lmk6-TAUURxQ&pid=News",
         "timestamp": 1796000783.0
-    },
-    {
-        "id": "c553222045",
-        "title_fa": "تهدید محسن رضایی به حمله به دیتاسنترهای آمریکا در منطقه",
-        "title_en": "Iran warns of 'greatest economic crisis of century' if Trump restarts war",
-        "summary": [
-            "محسن رضایی با ادعای بروز بحران اقتصادی بی‌سابقه‌تر از سال ۱۹۲۹، مراکز داده و زیرساخت‌های دیجیتال مرتبط با آمریکا در خلیج فارس را تهدید کرد.",
-            "تکرار تهدیدات تکراری درباره انسداد تنگه هرمز، صرفاً خط کلامی ج.ا برای ایجاد ارعاب و فرار از سایه اقدام نظامی ترامپ است."
-        ],
-        "impact": "افزایش تنش‌های لفظی و بالا رفتن ریسک سایبری برای زیرساخت‌های تجاری منطقه.",
-        "tag": "جنگ روانی",
-        "urgency": 7,
-        "sentiment": -0.7,
-        "source": "Moneycontrol",
-        "url": "https://www.moneycontrol.com/world/iran-warns-of-greatest-economic-crisis-of-century-if-trump-restarts-war-article-14091799.html",
-        "clean_url": "https://www.moneycontrol.com/world/iran-warns-of-greatest-economic-crisis-of-century-if-trump-restarts-war-article-14091799.html",
-        "image": "http://www.bing.com/th?id=ONUT.eDBZoW4__KR-y67s2MQxFA&pid=News",
-        "timestamp": 1796000520.0
-    },
-    {
-        "id": "fddd1f936f",
-        "title_fa": "فشار اقتصاد آمریکا بر تـ.ـکـ.ـا بـ.ـه بـ.ـکـ.ـای جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی",
-        "title_en": "Analysis • U.S. pressure deepens Iran's economic woes but may not spark mass protests",
-        "summary": [
-            "فشارهای اقتصادی ایالات متحده عرصه را بر جـ.ـهـ.ـاز مـ.ـالـ.ـی حـ.ـکـ.ـومـ.ـت تنگ‌تر کرده است.",
-            "با وجود بحران معیشتی، شرایط برای شکل‌گیری اعتراصات سراسری هنوز به نقطه جوش نرسیده است."
-        ],
-        "impact": "تداوم سقوط ارزش پول ملی بدون چشم‌انداز روشن برای بهبود اوضاع.",
-        "tag": "اقتصاد",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Haaretz",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNkZMQTJyTE9HZEFXbHpXMHZUT3dkS016aXVUTGRRTUVoZk1QVy1US0k3SndHVGZhUEYzazM4UVA0cDlUZzFLenR5emtXek85Y3lkT1JwZ1hsME9GbzlPelJTN1VNOVlCNTNUSzFmaEJCRWxBU2lUYUNaTnVzazJNX1B2blQxbV9KeUZVakNyelpBV1V0ZmFDcVEwNTYxTkJBQ1l0OEYwUFVvLUFHTFEyVFZ5TWc2elNrdXhqeUxiYjJJLW5FTjZCY3UtNHZ5NnpTbjBPaC1jd014UHZ0UU50S002NVlQVXNQT0pZa1E1ZWlYOFVEanRHRWd2NENOZXk5cHl3VmJpUFdhc3o2bmM3MlBlczk?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNkZMQTJyTE9HZEFXbHpXMHZUT3dkS016aXVUTGRRTUVoZk1QVy1US0k3SndHVGZhUEYzazM4UVA0cDlUZzFLenR5emtXek85Y3lkT1JwZ1hsME9GbzlPelJTN1VNOVlCNTNUSzFmaEJCRWxBU2lUYUNaTnVzazJNX1B2blQxbV9KeUZVakNyelpBV1V0ZmFDcVEwNTYxTkJBQ1l0OEYwUFVvLUFHTFEyVFZ5TWc2elNrdXhqeUxiYjJJLW5FTjZCY3UtNHZ5NnpTbjBPaC1jd014UHZ0UU50S002NVlQVXNQT0pZa1E1ZWlYOFVEanRHRWd2NENOZXk5cHl3VmJpUFdhc3o2bmM3MlBlczk",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795999320.0
-    },
-    {
-        "id": "90c22868a1",
-        "title_fa": "بن‌بست در ائتلاف سیاسی تل‌آویو",
-        "title_en": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
-        "summary": [
-            "مذاکرات بنیامین نتانیاهو و گدعون آیزنکوت برای تشکیل دولت وحدت ملی بدون هیچ نتیجه‌ای شکست خورد.",
-            "اختلافات درون‌حکومتی در اسرائیل همزمان با فشارهای سنگین امنیتی و جنگی ادامه دارد."
-        ],
-        "impact": "تشدید بحران‌های سیاسی داخلی و تضعیف موقعیت کابینه فعلی اسرائیل در مدیریت جنگ.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "KVUE",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUzJwME1GZXphRXRBek9Sc21tMTZQWUsyTVc1aTdSSVdyVGlMMnAtTDNNc0NLZFZiZFRoZTlTaGthU3RYZFRpX1JLYUNJNUZzZjJKVjNLdWo5SDlWQmx4SXFMVFkzeU4xUzFvbFJiaDFseHFncUo1MG5tc0gtc2p2OGN4TFl2NFp2WTVURkdSZ2s4OUdjWnQ5VVlVLWlab1VhdkxSSFZyQWVTQ29rcE9rZVpPTEJER05aUFBTazljRzJGZEI2U0JfYm1SWGFBYWF0M2lNNWRYMVdpYlBlU01wRlFZQng1RC13b1pSenlvLW5wZjZPUGx0NmtYbUhxdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUzJwME1GZXphRXRBek9Sc21tMTZQWUsyTVc1aTdSSVdyVGlMMnAtTDNNc0NLZFZiZFRoZTlTaGthU3RYZFRpX1JLYUNJNUZzZjJKVjNLdWo5SDlWQmx4SXFMVFkzeU4xUzFvbFJiaDFseHFncUo1MG5tc0gtc2p2OGN4TFl2NFp2WTVURkdSZ2s4OUdjWnQ5VVlVLWlab1VhdkxSSFZyQWVTQ29rcE9rZVpPTEJER05aUFBTazljRzJGZEI2U0JfYm1SWGFBYWF0M2lNNWRYMVdpYlBlU01wRlFZQng1RC13b1pSenlvLW5wZjZPUGx0NmtYbUhxdw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795998051.0
-    },
-    {
-        "id": "d821e4ec26",
-        "title_fa": "فروپاشی اقتصادی و بحران ارز در جـمـهـوری اسـلامـی",
-        "title_en": "Iran's deepening economic crisis raises fears of renewed protests",
-        "summary": [
-            "سقوط آزاد ارزش ریال و عبور نرخ دلار از مرز سه میلیون ریال، قدرت خرید مردم را به شدت نابود کرده است.",
-            "قطعی‌های برنامه‌ریزی‌شده برق و کمبود احتمالی گاز و نان، فشار زندگی روزمره بر شهروندان را به اوج رسانده است.",
-            "محدودیت‌های صادرات نفت ناشی از فشار خارجی، مسیر ورود ارز به کشور را به شدت مسدود کرده است."
-        ],
-        "impact": "تشدید بحران معیشتی و گسترش نارضایتی عمومی احتمال شکل‌گیری اعتراضات خیابانی را به شدت بالا برده است.",
-        "tag": "اقتصادی",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Syrian Arab News Agency",
-        "url": "https://sana.sy/en/middle-east/2363096/",
-        "clean_url": "https://sana.sy/en/middle-east/2363096",
-        "image": "https://cdn.sananews.sy/2026/11/Irans-deepening-economic-crisis-raises-fears-of-renewed-protests.jpg",
-        "timestamp": 1795995360.0
-    },
-    {
-        "id": "373685aa86",
-        "title_fa": "ادعای قالیباف در گزارش جروزالم پست درباره آمادگی جنگی ایران",
-        "title_en": "Ghalibaf claims Iran ready for another war, was victorious over Israel, US",
-        "summary": [
-            "به گزارش روزنامه جروزالم پست، محمدباقر قالیباف، رئیس مجلس ایران، ادعا کرده است که تهران برای یک جنگ دیگر آمادگی دارد.",
-            "بر اساس این گزارش، قالیباف همچنین مدعی پیروزی ایران در برابر ایالات متحده و اسرائیل شده است."
-        ],
-        "impact": "انتشار این مواضع در رسانه‌های بین‌المللی، بازتاب‌دهنده تداوم تنش‌های لفظی میان مقامات تهران با واشنگتن و تل‌آویو است.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GM1ZDNWVIakVUc1FjUFhuazFiVUx6WElZQ2RhWUc3aTJLVXNkNVN4dGlYNXJSNG5pek1PX2hZejNVZ1lCcXJ5Um5IVnN6d1RWZUctR19ZLXNQbGV0WW1sREp0Rng5MDJiVHc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GM1ZDNWVIakVUc1FjUFhuazFiVUx6WElZQ2RhWUc3aTJLVXNkNVN4dGlYNXJSNG5pek1PX2hZejNVZ1lCcXJ5Um5IVnN6d1RWZUctR19ZLXNQbGV0WW1sREp0Rng5MDJiVHc",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795994897.0
-    },
-    {
-        "id": "294a8e22b1",
-        "title_fa": "گسترش اعتصاب سراسری کامیون‌داران به ۲۰ شهر ایران",
-        "title_en": "Iran allocates funds for bonuses to army and IRGC personnel, MP says",
-        "summary": [
-            "اعتصاب رانندگان خودروهای سنگین و وانت‌بارها در اعتراض به وضعیت معیشتی، پس از شش روز به ۲۰ شهر از جمله تهران، شیراز و بندرعباس رسید.",
-            "جهش ناگهانی قیمت لاستیک، روغن موتور، قطعات یدکی و هزینه‌های سنگین بیمه، ادامه کار را برای رانندگان غیرممکن کرده است.",
-            "توقف حمل‌ونقل بار در پایگاه‌های مرزی مانند ایلام، شریان صادرات و واردات کشور را با چالش جدی مواجه می‌کند."
-        ],
-        "impact": "خطر اختلال شدید در زنجیره تامین کالا و سوخت در سراسر کشور",
-        "tag": "اعتصاب",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611305554",
-        "clean_url": "https://www.iranintl.com/en/202611305554",
-        "image": "http://www.bing.com/th?id=ONUT.Ik_s61wgbm4FsxuyJdHwUg&pid=News",
-        "timestamp": 1795994460.0
-    },
-    {
-        "id": "04f5f829a8",
-        "title_fa": "تهدید ج.م به فروپاشی اقتصاد آمریکا همزمان با جنگ ارزی",
-        "title_en": "Iran threatens US economy with collapse amid war risk escalation",
-        "summary": [
-            "دبیر شورای عالی امنیت ملی از بحران جهانی اقتصاد در صورت جنگ با آمریکا می‌گوید.",
-            "مسعود پزشکیان رسماً وضعیت کشور را جنگ اقتصادی اعلام کرد.",
-            "خزانه‌داری آمریکا بلافاصله تور تنگناهای مالی را سفت‌تر کرد."
-        ],
-        "impact": "تشدید فشار اقتصادی و مهار بیشتر مجاری مالی توسط خزانه‌داری آمریکا",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Asianet Newsable on MSN",
-        "url": "https://www.msn.com/en-in/news/other/iran-threatens-us-economy-with-collapse-amid-war-risk-escalation/ar-AA2iwzd8",
-        "clean_url": "https://www.msn.com/en-in/news/other/iran-threatens-us-economy-with-collapse-amid-war-risk-escalation/ar-AA2iwzd8",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795993207.0
-    },
-    {
-        "id": "9589f2f91f",
-        "title_fa": "ناتوانی آمریکا در نابودی موشک‌های j.h.r.i.j.e",
-        "title_en": "U.S. Can't Destroy Iran's Missiles. China's Will Be a Far Greater Challenge",
-        "summary": [
-            "پنتاگون اعتراف کرده که انهدام کامل انبارهای موشک ایران برای ارتش آمریکا غیرممکن است.",
-            "تمرکز اصلی واشنگتن روی مهار توان موشکی چین است که چالش به مراتب بزرگتری محسوب می‌شود."
-        ],
-        "impact": "آشکار شدن نقاط ضعف ارتش آمریکا در برابر دکترین موشک‌های زیرزمینی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "The Maritime Executive",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVU5X2FRNUNGWmdwV1NpRjVCTXYwZjRsZFoyVUlQRVJWVlhTeWcxVC02TGZMYlBtQVNHbDNBZEZuSzI4MFY5b19qX3NqdDR0OUI2djdtZ3lWVnRmeUY4WWRhZ0xSa05GbUlUWi1RYmdZUjFOUTYtbEFmQ1U3NGF5SjFaNDhiMVA2RXNEVGNHcnM1NjVoQk9hRTB1a09yNkpGd0pkSUF6Uld0MTJkYlFPZg?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZVU5X2FRNUNGWmdwV1NpRjVCTXYwZjRsZFoyVUlQRVJWVlhTeWcxVC02TGZMYlBtQVNHbDNBZEZuSzI4MFY5b19qX3NqdDR0OUI2djdtZ3lWVnRmeUY4WWRhZ0xSa05GbUlUWi1RYmdZUjFOUTYtbEFmQ1U3NGF5SjFaNDhiMVA2RXNEVGNHcnM1NjVoQk9hRTB1a09yNkpGd0pkSUF6Uld0MTJkYlFPZg",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795992780.0
     }
 ]
