@@ -488,6 +488,24 @@
         "timestamp": 1796146674.0
     },
     {
+        "id": "da685165c1",
+        "title_fa": "عقب‌نشینی نتانیاهو از حمله به ایران با فشار ترامپ",
+        "title_en": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say",
+        "summary": [
+            "نتانیاهو برای حمله مستقیم به اهداف ج.ا.ا چراغ سبز آمریکا را می‌خواست اما با مخالفت تیم ترامپ مواجه شد.",
+            "این گزارش نشان می‌دهد که واشینگتن فعلاً تمایلی به درگیری نظامی مستقیم در منطقه ندارد و ترجیح می‌دهد فشارها را در مسیر دیگری هدایت کند."
+        ],
+        "impact": "توقف موقت تنش نظامی مستقیم و تمرکز بر فشارهای غیرنظامی و دیپلماتیک.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "Public Broadcasting Service (PBS)",
+        "url": "https://www.pbs.org/newshour/world/ap-report-netanyahu-backed-off-from-striking-iran-after-failing-to-get-u-s-support-officials-say",
+        "clean_url": "https://www.pbs.org/newshour/world/ap-report-netanyahu-backed-off-from-striking-iran-after-failing-to-get-u-s-support-officials-say",
+        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-30T142554Z_1825068369_RC2EYOA9U4XS_RTRMADP_3_ISRAEL-POLITICS-1024x683.jpg",
+        "timestamp": 1796146320.0
+    },
+    {
         "id": "abda6bd3c3",
         "title_fa": "تلاش حکومتی برای مشروعیت‌بخشی به رهبری مجتبی خ...ی",
         "title_en": "Can clerical endorsements bolster Iran's absent leader?",
@@ -5446,23 +5464,5 @@
         "clean_url": "https://www.iranintl.com/en/202611298425",
         "image": "http://www.bing.com/th?id=ONUT.vOU-CsRibbQ9b9A3dPmNaA&pid=News",
         "timestamp": 1795889460.0
-    },
-    {
-        "id": "496b94af2c",
-        "title_fa": "جهش قیمت نفت همزمان با تشدید تحریم‌های واشنگتن علیه ج.ا",
-        "title_en": "Oil Prices Rise After Washington Tightens Sanctions on Iran: 7 outlets compared",
-        "summary": [
-            "واشنگتن با اعمال تحریم‌های تازه‌، ابزارهای فشار اقتصادی علیه صادرات انرژی تـ.هـ.ر‌ان را تنگ‌تر کرده است.",
-            "بازار جهانی انرژی بلافاصله به این تصمیم واکنش نشان داد و قیمت نفت روند صعودی به خود گرفت."
-        ],
-        "impact": "محدودیت بیشتر در فروش نفت، درآمد ارزی حکومت را باز هم کاهش می‌دهد.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "NewsCord",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnZ0NkZ6S0ZkTG5JQnBDdDkxWHYtMVFjbXlJM2p4WF9tM3piQVJRcUdLRWVHejN4NVpVSU0tbWlpRnV2YzdSdlR3RjBwdW9yNVJwTHllS21oX3Z6cnBOaVZROTY0TlZaZEZ4VDFGanVIOEIxek5EcURLRjM4d3k2ck81bFhjZGFQMXl5NXRGRkZJdGZnOHNxTWROSFhrODVqenNhZ0ZsbmFNb1lWSmhUSmpVMkF3c0FiVU40MEEtU0llT3JsVVZKRDIwLXJNQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSnZ0NkZ6S0ZkTG5JQnBDdDkxWHYtMVFjbXlJM2p4WF9tM3piQVJRcUdLRWVHejN4NVpVSU0tbWlpRnV2YzdSdlR3RjBwdW9yNVJwTHllS21oX3Z6cnBOaVZROTY0TlZaZEZ4VDFGanVIOEIxek5EcURLRjM4d3k2ck81bFhjZGFQMXl5NXRGRkZJdGZnOHNxTWROSFhrODVqenNhZ0ZsbmFNb1lWSmhUSmpVMkF3c0FiVU40MEEtU0llT3JsVVZKRDIwLXJNQQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795887511.0
     }
 ]
