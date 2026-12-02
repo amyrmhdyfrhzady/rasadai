@@ -1,5 +1,23 @@
 [
     {
+        "id": "4d4c0ceea0",
+        "title_fa": "هشدار امنیتی اسرائیل درباره احتمال حملات برون‌مرزی در ایام حنوکا",
+        "title_en": "Israel warns that Hanukkah events abroad may be terror targets, a year after Bondi massacre",
+        "summary": [
+            "شورای امنیت ملی اسرائیل هشدار داد مراسم‌های حنوکا در خارج از کشور ممکن است هدف حملات ج‌ا‌ا یا گروه‌های نیابتی قرار گیرد.",
+            "این هشدار موجب آماده‌باش کامل سرویس‌های اطلاعاتی غرب و تشدید تدابیر حفاظتی حول مراکز مرتبط شده است."
+        ],
+        "impact": "افزایش سطح هشدار امنیتی و احتمال برخورد مستقیم سرویس‌های غربی با شبکه‌های برون‌مرزی.",
+        "tag": "امنیتی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2025/12/AFP__20251220__88PX882__v1__HighRes__AustraliaAttackBondi.jpg",
+        "timestamp": 1796203020.0
+    },
+    {
         "id": "cda7fe4061",
         "title_fa": "ارزیابی علی‌اف در کاخ سفید: وضعیت نظامی و اقتصادی ایران خراب است",
         "title_en": "Aliyev tells Trump Iran is failing, says Iranians must choose their rulers",
@@ -35,6 +53,24 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/russia-said-assisting-iran-with-technologies-for-intercontinental-ballistic-missiles",
         "image": "https://static-cdn.toi-media.com/www/uploads/2024/11/AP24324537848470.jpg",
         "timestamp": 1796200860.0
+    },
+    {
+        "id": "390560ee69",
+        "title_fa": "نوسان بازارهای خلیج فارس تحت فشار تنش‌های دریایی ایران",
+        "title_en": "Gulf markets mixed as Iran conflict, maritime risks weigh on investors",
+        "summary": [
+            "سایه ناامنی در خطوط کشتیرانی و بیم از گسترش درگیری با ج‌ا‌ا، سرمایه‌گذاران بازارهای مالی خلیج فارس را سردرگم کرده است.",
+            "افزایش ریسک در حمل‌ونقل دریایی مانع ورود سرمایه‌های جدید شده و شاخص‌های بورس منطقه را نوسانی کرده است."
+        ],
+        "impact": "تداوم بحران کشتیرانی هزینه بیمه و ریسک سرمایه‌گذاری در شهرهای مالی منطقه را بالا برده است.",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1NGQzRlNGd5aXJYUklUbnd6V1dlLU9DN2pISjRWejVERS10Q0Jqd0c1MThaQ1JGdGN1ZjlHUkNiMkc3bEh0bGZ5VVI2WFdxRE1JNXBfREFxQVFieHpVcnJjWHViNmE5SnRSOUhLV1ZrTFNsOHJfckN2QUZjNjg0U1Z3MTlhNDFURHZEV3dkNlBBcFA1dVdNMUluZ0N3X3dyRUY1RjlpVXJ6cF83WWozblNvcHhCM3Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1NGQzRlNGd5aXJYUklUbnd6V1dlLU9DN2pISjRWejVERS10Q0Jqd0c1MThaQ1JGdGN1ZjlHUkNiMkc3bEh0bGZ5VVI2WFdxRE1JNXBfREFxQVFieHpVcnJjWHViNmE5SnRSOUhLV1ZrTFNsOHJfckN2QUZjNjg0U1Z3MTlhNDFURHZEV3dkNlBBcFA1dVdNMUluZ0N3X3dyRUY1RjlpVXJ6cF83WWozblNvcHhCM3Zw",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796200745.0
     },
     {
         "id": "254f121402",
@@ -5427,42 +5463,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/trump-s-kennedy-center-drama-has-just-had-another-humiliating-development/ar-AA2isVjT",
         "image": "http://www.bing.com/th?id=ONUT.cLp_RgKIIWHsENHMkHXwPg&pid=News",
         "timestamp": 1795911359.0
-    },
-    {
-        "id": "bf88f8fc4d",
-        "title_fa": "درخواست ۱۵۲ نماینده حزب دموکرات کره جنوبی برای توقف اختلافات",
-        "title_en": "152 Democratic Party lawmakers demand end to factional conflict; Kim, Jung absent",
-        "summary": [
-            "به گزارش روزنامه چوسان ایلبو، ۹۴ درصد از نمایندگان حزب دموکرات کره جنوبی با امضای بیانیه‌ای مشترک خواستار پایان درگیری‌های جناحی درون‌حزبی شدند.",
-            "بر اساس این گزارش، نمایندگان بر تمرکز حزب بر مسائل معیشتی مردم تأکید کرده‌اند و غیبت کیم و جونگ در این بیانیه مشهود بوده است."
-        ],
-        "impact": "تشدید فشار از سوی بدنه پارلمانی حزب دموکرات کره جنوبی برای بازگشت به انسجام سیاسی و اولویت‌بخشی به اقتصاد.",
-        "tag": "سیاست",
-        "urgency": 3,
-        "sentiment": -0.2,
-        "source": "The Chosun Ilbo on MSN",
-        "url": "https://www.msn.com/en-xl/news/other/152-democratic-party-lawmakers-demand-end-to-factional-conflict-kim-jung-absent/ar-AA2isvsa",
-        "clean_url": "https://www.msn.com/en-xl/news/other/152-democratic-party-lawmakers-demand-end-to-factional-conflict-kim-jung-absent/ar-AA2isvsa",
-        "image": "http://www.bing.com/th?id=ONUT.LYBOHigFvJDAxprwj7KlOA&pid=News",
-        "timestamp": 1795910514.0
-    },
-    {
-        "id": "3b0c1a0a69",
-        "title_fa": "تشدید درگیری‌ها؛ از مین‌گذاری در هرمز تا بمباران صنعا",
-        "title_en": "Iran war live: Tankers hit mines in Hormuz; Yemen's capital targeted",
-        "summary": [
-            "حملات هوایی ائتلاف به پایتخت یمن نشان‌دهنده تداوم درگیری‌های نیابتی در منطقه است.",
-            "ارتش ای-ران از حمله پهپادی آمریکا به یک قایق صیادی خبر داد که فضای تنش دریایی را متراکم‌تر کرده است.",
-            "انفجار نفت‌کش در تنگه هرمز بر اثر برخورد با مین دریایی، ریسک امنیت انرژی و ترانزیت نفت را به شدت بالا برده است."
-        ],
-        "impact": "افزایش ریسک بحران در آب‌های جنوبی و بالاتر رفتن احتمال درگیری مستقیم نظامی در منطقه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
-        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261128__D8VY7CQ__v1__HighRes__YemenSaudiIranUsIsraelWar-1795949408.jpg?resize=1920%2C1440",
-        "timestamp": 1795910400.0
     }
 ]
