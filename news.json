@@ -1,5 +1,24 @@
 [
     {
+        "id": "3755d46d56",
+        "title_fa": "تورم سالانه ایران از مرز ۹۱ درصد گذشت",
+        "title_en": "Iran's year-on-year inflation hits 91%, food prices more than double",
+        "summary": [
+            "تورم نقطه‌به‌نقطه در ماه آبان به ۹۱ درصد رسید و فشار سنگینی روی معیشت مردم گذاشت.",
+            "قیمت مواد غذایی، نوشیدنی‌ها و دخانیات بیش از ۱۱۴ درصد رشد کرده است.",
+            "بخش حمل‌ونقل و ارتباطات بیشترین جهش قیمتی ماهانه را ثبت کردند."
+        ],
+        "impact": "سقوط آزاد قدرت خرید و بحران شدید در تامین هزینه‌های اولیه زندگی.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612021048",
+        "clean_url": "https://www.iranintl.com/en/202612021048",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/252c890be7096988e553a26d69b084388de8a076-1200x800.jpg?rect=419,125,576,576&w=200&h=200&q=90&fit=crop&auto=format",
+        "timestamp": 1796219160.0
+    },
+    {
         "id": "12b5503fc4",
         "title_fa": "هشدار درباره خطرات دست‌کم گرفتن تهدیدهای شیمیایی جـ.ـهـ.ـورئ اِسـ.ـلـ.ـا‌مـ.ـئ",
         "title_en": "The dangerous delusion of downplaying Iran’s chemical threat",
@@ -5440,23 +5459,5 @@
         "clean_url": "https://www.ynetnews.com/article/h1b1h9fjmx",
         "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/Bk6OgqFy7g/Bk6OgqFy7g_0_0_850_479_0_large.jpg",
         "timestamp": 1795956900.0
-    },
-    {
-        "id": "cfbfd8be62",
-        "title_fa": "شکاف در اردوگاه جمهوری‌خواهان؛ هشدار درباره آینده سیاسی حزب",
-        "title_en": "Scott Jennings Delivers Blunt 2028 Advice To JD Vance And Marco Rubio: 'I Will Say This...'",
-        "summary": [
-            "چهره‌های رسانه‌ای حامی محافظه‌کاران به نامزدهای احتمالی ۲۰۲۸ توصیه کردند از دولت ترامپ فاصله بگیرند.",
-            "شکست در انتخابات میادترم به سیاست‌های خارجی و جنگ‌های انتخابی هزینه سنگینی به حزب تحمیل کرده است."
-        ],
-        "impact": "افزایش تنش‌های درون‌حزبی میان جمهوری‌خواهان همزمان با تلاش برای بازسازی پایگاه رای.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "HuffPost",
-        "url": "https://www.huffpost.com/entry/scott-jennings-jd-vance-marco-rubio_n_6b0c6d26e4b01f494a0456e4",
-        "clean_url": "https://www.huffpost.com/entry/scott-jennings-jd-vance-marco-rubio_n_6b0c6d26e4b01f494a0456e4",
-        "image": "http://www.bing.com/th?id=ONUT.tx2BK8qD6MMhomz2FgE3ZA&pid=News",
-        "timestamp": 1795956360.0
     }
 ]
