@@ -217,6 +217,24 @@
         "timestamp": 1796159932.0
     },
     {
+        "id": "64a5fa367e",
+        "title_fa": "تهدید مراکز داده خلیج فارس توسط تـ.ـهـ.ـران",
+        "title_en": "Iran says attacks on data centers would threaten a great depression. Experts disagree",
+        "summary": [
+            "مقام ارشد امنیت ملی جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی به شبکه سی‌ان‌ان گفت در صورت درگیری با آمریکا، دیتاسنترهای کشورهای حاشیه خلیج فارس هدف قرار می‌گیرند.",
+            "تـ.ـهـ.ـران مدعی است این حملات می‌تواند بحران اقتصادی بزرگی ایجاد کند، اما کارشناسان این ادعا را رد می‌کنند."
+        ],
+        "impact": "افزایش تنش امنیتی و ایجاد نگرانی شدید برای زیرساخت‌های فناوری در کشورهای خلیج فارس.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "CNN on MSN",
+        "url": "https://www.msn.com/en-us/technology/cybersecurity/iran-says-attacks-on-data-centers-would-threaten-a-great-depression-experts-disagree/ar-AA2iG5Px",
+        "clean_url": "https://www.msn.com/en-us/technology/cybersecurity/iran-says-attacks-on-data-centers-would-threaten-a-great-depression-experts-disagree/ar-AA2iG5Px",
+        "image": "http://www.bing.com/th?id=ONUT.dWSXVF3L9EEnfCW4iFi5ww&pid=News",
+        "timestamp": 1796158876.0
+    },
+    {
         "id": "36ed575705",
         "title_fa": "کاهش قیمت بنزین در آمریکا همزمان با تحولات بازار انرژی",
         "title_en": "Gas prices fall below $3.50 for the first time since early days of Iran war",
@@ -5446,23 +5464,5 @@
         "clean_url": "https://www.msn.com/en-us/autos/hybrids/automakers-poured-billions-into-evs-now-they-re-racing-to-build-hybrids/ar-AA2irKLw",
         "image": "http://www.bing.com/th?id=ONUT.BCs4Zguw3qnNiSKeb3dB3g&pid=News",
         "timestamp": 1795885200.0
-    },
-    {
-        "id": "62719988cf",
-        "title_fa": "جنجال اجرای جنجالی رژه روز شکرگزاری با لباس‌های نامتعارف",
-        "title_en": "Macy’s Thanksgiving Day Parade sparks backlash over ‘Rocky Horror’ performance in lingerie-style costumes",
-        "summary": [
-            "نمایش موزیکال در رژه سالانه مک‌سی با انتقاد تند مخاطبان و چهره‌های رسانه‌ای مواجه شد.",
-            "منتقدان شبکه ان‌بی‌سی را به پخش برنامه‌های نامناسب برای کودکان در یک رویداد خانوادگی متهم کردند."
-        ],
-        "impact": "این جنجال موجب فشار رسانه‌ای شدید بر شبکه‌های تلویزیونی برای بازنگری در محتوای برنامه‌های زنده خانوادگی شد.",
-        "tag": "فرهنگی",
-        "urgency": 3,
-        "sentiment": -0.6,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/media/macys-thanksgiving-day-parade-sparks-backlash-rocky-horror-performance-lingerie-style-costumes",
-        "clean_url": "https://www.foxnews.com/media/macys-thanksgiving-day-parade-sparks-backlash-rocky-horror-performance-lingerie-style-costumes",
-        "image": "http://www.bing.com/th?id=ONUT.L09_GDc0PVWfYMJ4s1DbHg&pid=News",
-        "timestamp": 1795884840.0
     }
 ]
