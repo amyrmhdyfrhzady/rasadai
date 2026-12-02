@@ -1251,6 +1251,25 @@
         "timestamp": 1796171040.0
     },
     {
+        "id": "dbf56ec99f",
+        "title_fa": "فروپاشی اقتصادی و خیزش نیروهای مسلح علیه حاکمیت",
+        "title_en": "Iran: Persia Emerges from the Nightmare",
+        "summary": [
+            "تورم نود درصدی و سهمیه‌بندی انرژی، شیرازه اقتصاد را از هم پاشیده و کشور را تا مرز نابودی کشانده است.",
+            "بخش بزرگی از بدنه‌ نظامی آماده پیوستن به انقلاب شده‌اند تا خانواده‌هایشان را از بحران معیشتی نجات دهند.",
+            "صادرات نفت تقریباً صفر شده و حتی مقامات ارشد نیز به عدم پایداری وضعیت موجود اعتراف می‌کنند."
+        ],
+        "impact": "فلج کامل اقتصاد و ریزش بدنه مسلح، ساختار قدرت را در آستانه فروپاشی قرار داده است.",
+        "tag": "امنیتی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "StrategyPage",
+        "url": "https://www.strategypage.com/qnd/iran/articles/20261202122011.aspx",
+        "clean_url": "https://www.strategypage.com/qnd/iran/articles/20261202122011.aspx",
+        "image": "https://m.media-amazon.com/images/I/41DDuynUnhL._SL160_.jpg",
+        "timestamp": 1796169600.0
+    },
+    {
         "id": "a28ac8f050",
         "title_fa": "حملات تند خوانندگان نیویورک دیلی نیوز به حزب جمهوری‌خواه",
         "title_en": "Readers sound off on the Republican Party, data centers and a heroic child",
@@ -5439,23 +5458,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yQmdsSl9XcmdfUGJnZEktUzJ0eWNLQ09KUndKRE45Y3FJUkdvSjhDMXJEVTlVUUV2bnZCaTJJZXltRFllSkdEQXdFQ1RMVmkzNlhQZ3NfaVJuLThxMkVuLTFFMHVmbW13LWY3MFVn",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795972842.0
-    },
-    {
-        "id": "b57e857a96",
-        "title_fa": "ترس جـهـوری اسـلـامـی از شـورش تـرکیدگی بـازار ارز",
-        "title_en": "Iran’s Regime Restructures Intelligence Apparatus as Currency Crisis Fuels Political Unrest - National Council of Resistance of Iran",
-        "summary": [
-            "بحران شدید قیمت ارز و سقوط ارزش پول ملی، حاکمیت را به صرافت تغییر ساختار دستگاه‌های امنیتی و اطلاعاتی انداخته است.",
-            "تلاش مذابحانه نهادهای سرکوب برای مهار اعتصابات و اعتراضات مردمی که از سفره‌های خالی ناشی می‌شود."
-        ],
-        "impact": "افزایش پتانسیل سرکوب خیابانی همزمان با فروپاشی اقتصادی.",
-        "tag": "امنیت",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "National Council of Resistance of Iran - NCRI",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZDE3cFFWMmIzLVhTMkpsUWR0eU15NTlEMTNwTHF6WWdCQUg1dnVqZUhaRnUzYXc1OGliMkxMWDZ6Y3ZWS2ZpLWV4UjNSdWpfTWRIRklGOTlCSnduX0QxbW4tX2MzYktnUFY1c1FoaDJQOHJqaEttWTFhQ19JZnUxWk5jMjlXWVc5SHU3T0QtTEhGM3IzSjk2UG5EZmI5cDRiRDA1QkZGT1c3RkZ6RWRWd0gwVWxvZWZtWjkydFMwN25KcldnWXVGa21GNzdkX2prbE91Nw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZDE3cFFWMmIzLVhTMkpsUWR0eU15NTlEMTNwTHF6WWdCQUg1dnVqZUhaRnUzYXc1OGliMkxMWDZ6Y3ZWS2ZpLWV4UjNSdWpfTWRIRklGOTlCSnduX0QxbW4tX2MzYktnUFY1c1FoaDJQOHJqaEttWTFhQ19JZnUxWk5jMjlXWVc5SHU3T0QtTEhGM3IzSjk2UG5EZmI5cDRiRDA1QkZGT1c3RkZ6RWRWd0gwVWxvZWZtWjkydFMwN25KcldnWXVGa21GNzdkX2prbE91Nw",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795972749.0
     }
 ]
