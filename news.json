@@ -18,6 +18,26 @@
         "timestamp": 1796249543.0
     },
     {
+        "id": "3a43dbcdff",
+        "title_fa": "فشار حداکثری واشنگتن؛ صادرات نفت جـ.ـمـ.ـهـ.ـوری اِسـ.ـلامـ.ـی صفر شد",
+        "title_en": "US energy secretary says maximum pressure on Iran is delivering results",
+        "summary": [
+            "وزیر انرژی آمریکا از اثربخشی سیاست فشار حداکثری در صدمین روز عملیات طرد اقتصادی خبر داد.",
+            "مقامات واشنگتن تأکید کردند از اواخر مرداد ماه حتی یک بشکه نفت ایران بارگیری نشده است.",
+            "برداشتن تحریم‌ها منوط به عقب‌نشینی کامل از برنامه‌های اتمی و دستشتن از تهدید کشتیرانی است.",
+            "خزانه‌داری آمریکا بیش از ۲۸۰ هدف مرتبط را تحریم کرده و فشارهای امنیتی در اروپا نیز تشدید شده است."
+        ],
+        "impact": "فلج شدن صادرات نفت، درآمدهای ارزی حکومت را به شدت کاهش داده و بحران اقتصادی را عمیق‌تر می‌کند.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612024477",
+        "clean_url": "https://www.iranintl.com/en/202612024477",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/13092bc5df04696bc6e79a828eef35afcb607f0e-3229x2172.jpg?rect=0,10,3229,2153&w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1796243220.0
+    },
+    {
         "id": "47c18eab40",
         "title_fa": "خطرات وضعیت نه جنگ و نه صلح میان واشنگتن و تهران",
         "title_en": "The Risks of “No War, No Peace” between Washington and Tehran",
@@ -5437,24 +5457,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV21OTnBPMVJ6VkNrdkRjaUg0eVNCd1hhTlZadXhtcHoyRWdORVdYVkN5bjg2U0NZa0pJMFVUMjZ3blJSbVZDMVBSMHJ2M3VmcVVxMm5ma1VIYnhnREg3eElYam9WaHFGdHhFWDhCMi15aFpNVThLbzlSM05fR3lEQ003NGE0bEtKYUhPc2haM19BWTJnNmtDWUs1cW5zZW5UUTcxQlRGQWY5a095Y1BxRlFMT1hiZUhVMjMw",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796003550.0
-    },
-    {
-        "id": "d9f92ee5f5",
-        "title_fa": "سقوط آزاد ریال؛ عبور دلار از مرز ۳ میلیون تومان",
-        "title_en": "Iran's rial breaks through IRR3mn per dollar as goods inflation hits 118%",
-        "summary": [
-            "نرخ دلار در بازار آزاد به بیش از سه میلیون ریال رسید تا بحران ارزی ابعاد تازه‌ای به خود بگیرد.",
-            "بانک مرکزی برای مهار فرار سرمایه، دسترسی صرافی‌های رمزارز به برداشت الکترونیکی را محدود کرد.",
-            "تورم نقطه به نقطه کالاها در اقتصاد ایران به رقم بی‌سابقه ۱۱۸ درصد رسید."
-        ],
-        "impact": "فروپاشی بیشتر قدرت خرید مردم و هجوم نقدینگی به سمت بازارهای امن برای حفظ سرمایه",
-        "tag": "ارز",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/policy/articles/irans-rial-breaks-irr3mn-per-095123679.html",
-        "clean_url": "https://finance.yahoo.com/economy/policy/articles/irans-rial-breaks-irr3mn-per-095123679.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/ab37a419939f5c8401fa8760210ed126e3fe91cfbc666085ed49f0bcb74e643a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fintellinews_516%2Fcaecfb94aae481a0d3d16d806ff5ace2.png_up.jpg",
-        "timestamp": 1796003460.0
     }
 ]
