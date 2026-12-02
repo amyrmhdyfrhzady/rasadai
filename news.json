@@ -380,6 +380,24 @@
         "timestamp": 1796173352.0
     },
     {
+        "id": "8aafaa09aa",
+        "title_fa": "احتمال سقوط کابینه نتانیاهو با قدرت‌گرفتن آیزنکوت",
+        "title_en": "Israeli opposition leader on the verge of forming new government",
+        "summary": [
+            "گادی آیزنکوت در آستانه تشکیل کابینه جدید و برکناری طولانی‌ترین نخست‌وزیر اسرائیل قرار دارد.",
+            "این تحول سیاسی می‌تواند تغییرات مهمی در استراتژی‌های منطقه‌ای تل‌آویو ایجاد کند."
+        ],
+        "impact": "زلزله سیاسی در تل‌آویو و احتمال تغییر رویکردهای امنیتی اسرائیل در منطقه.",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": 0.2,
+        "source": "Associated Press News",
+        "url": "https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83",
+        "clean_url": "https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83",
+        "image": "http://www.bing.com/th?id=ONUT.kzr78ZAcPLn8VT_EBxg2AQ&pid=News",
+        "timestamp": 1796171040.0
+    },
+    {
         "id": "a28ac8f050",
         "title_fa": "حملات تند خوانندگان نیویورک دیلی نیوز به حزب جمهوری‌خواه",
         "title_en": "Readers sound off on the Republican Party, data centers and a heroic child",
@@ -632,6 +650,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0lCbzdoWFJxNGlreXFyaUloX1dNbXdzZWQzYUdWbndKS3ZqaXhkTWZMekdiZ0FXNHpmZHJnTHc1d0hsaXJkV0pMU2lScmc0RTY0RlYwOEN1aDZnRlQ3NWs3RkhUZWFTRWo1Qm0yZE1hNWRXMXRmNk1ROTRlNmdxaDhiczFROUJ4QWpnOWUyU3hLZDRKV3hQZ21JMzRiWkFNYUVBeV9R",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796159932.0
+    },
+    {
+        "id": "cf8c1e77d3",
+        "title_fa": "افشای پرونده امنیتی مدیرعامل انویدیا و ارتباط با چین",
+        "title_en": "Jensen Huang admitted to leaving devices alone with suspected Chinese asset, House Foreign Affairs chair says",
+        "summary": [
+            "رئیس کمیته روابط خارجی مجلس نمایندگان آمریکا اعلام کرد جنسن هوانگ تجهیزات خود را در اختیار یک فرد مشکوک به وابستگی به چین قرار داده است.",
+            "مقام‌های آمریکایی هنوز شواهد قطعی مبنی بر هک یا افشای اطلاعات حیاتی پیدا نکرده‌اند."
+        ],
+        "impact": "افزایش فشار نهادهای امنیتی آمریکا بر غول‌های فناوری برای قطع کامل وابستگی به چین.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "HuffPost on MSN",
+        "url": "https://www.msn.com/en-us/technology/hardware-and-devices/jensen-huang-admitted-to-leaving-devices-alone-with-suspected-chinese-asset-house-foreign-affairs-chair-says/ar-AA2iFzwy",
+        "clean_url": "https://www.msn.com/en-us/technology/hardware-and-devices/jensen-huang-admitted-to-leaving-devices-alone-with-suspected-chinese-asset-house-foreign-affairs-chair-says/ar-AA2iFzwy",
+        "image": "http://www.bing.com/th?id=ONUT.YIy6Ztm347SzUo3vNnFuIg&pid=News",
+        "timestamp": 1796159014.0
     },
     {
         "id": "64a5fa367e",
@@ -5426,42 +5462,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdng2WUN4VWlENDUycHcxeVhWeDlqbFZVSHNPU09kRy1YNHQwWHRhLTNkWDZZV2NCZF9tRDRQSmlXaXI2d3I5REVWZC05R2Z4SWlYNFBmZmRNWVlrc293WDNjNF96QU5BbUs1bmc1d1BjSVk1aFZ0Z1dxbzBYRU1FZG5EcngzUmY5cGZrQnlUZzM0RzBwVTlrWmg3VWp6UElrcHpzOXZSYWxFZlJWN3dGTDVhVnVreUx4RGdzWA",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795919018.0
-    },
-    {
-        "id": "0f4c1a2cce",
-        "title_fa": "تهدید به بستن تنگه هرمز و تصاعد جنگ روانی در خلیج فارس",
-        "title_en": "Iran live updates: Strait of Hormuz closed until US accepts terms, army chief says",
-        "summary": [
-            "ادعای بستن تنگه هرمز بیش از آنکه قابلیت عملیاتی مداوم داشته باشد، ابزار باج‌گیری و فشار بر واشنگتن برای تحمیل شروط ر‌ژ‌ي‌م است.",
-            "تداوم حمله به کشتی‌های تجاری نشان‌دهنده استراتژی انتحاری برای بحرانی کردن خطوط انتقال انرژی و بالا بردن هزینه ناامنی برای غرب است.",
-            "هرگونه اقدام عملی برای مسدودسازی کامل هرمز، خط قرمز واشنگتن است و پاسخ نظامی مستقیم ایالات متحده را کلید خواهد زد."
-        ],
-        "impact": "جهش فوری قیمت جهانی نفت و اوج‌گیری بی‌سابقه هزینه بیمه کشتی‌رانی در منطقه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.85,
-        "source": "ABC News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-live-updates-strait-of-hormuz-closed-until-us-accepts-terms-army-chief-says/ar-AA2i2ecW",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-live-updates-strait-of-hormuz-closed-until-us-accepts-terms-army-chief-says/ar-AA2i2ecW",
-        "image": "http://www.bing.com/th?id=ONUT.F7iqpzI5v6pSPuWEdP0pfA&pid=News",
-        "timestamp": 1795916009.0
-    },
-    {
-        "id": "a436689db9",
-        "title_fa": "اعتراف پزشکیان به جنگ اقتصادی و اجرای اقدامات اضطراری",
-        "title_en": "Iran president declares economic war and announces emergency measures",
-        "summary": [
-            "دولت ج.ه با وجود تحریم‌های جدید آمریکا علیه سیستم مالی و ارزی، ناچار به دور زدن قوانین داخلی شده است.",
-            "فشار تحریم‌ها به حدی رسیده که مقامات ارشد ساختار وضعیت فوق‌العاده اقتصادی اعلام کرده‌اند."
-        ],
-        "impact": "تشدید بحران ارزی و تلاش مذابحانه سیستم برای فرار از تنگنای مالی",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Asianet Newsable on MSN",
-        "url": "https://www.msn.com/en-in/news/other/iran-president-declares-economic-war-and-announces-emergency-measures/ar-AA2itayl",
-        "clean_url": "https://www.msn.com/en-in/news/other/iran-president-declares-economic-war-and-announces-emergency-measures/ar-AA2itayl",
-        "image": "http://www.bing.com/th?id=ONUT.Imilm-slk7wopOvrLOmEwA&pid=News",
-        "timestamp": 1795915803.0
     }
 ]
