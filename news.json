@@ -1,5 +1,24 @@
 [
     {
+        "id": "96ca33fc73",
+        "title_fa": "سیل در غزه؛ باران چادرها و بیمارستان‌ها را غرق کرد",
+        "title_en": "'I don't know what else to do anymore': Heavy rain floods tents, hospitals in Gaza",
+        "summary": [
+            "بارش شدید باران هزاران چادر آوارگان را ویران کرده و گل‌ولای به داخل بخش‌های بیمارستانی نفوذ کرده است.",
+            "در حالی که ج*م*ه*و*ر*ی ا*س*ل*ا*م*ی همچنان بر طبل جنگ نیابتی می‌کوبد، غیرنظامیان در غزه زیر باران و سیل بدون سرپناه مانده‌اند.",
+            "نبود زیرساخت‌های اولیه و تخریب گسترده، جان هزاران نفر را که از جنگ جان سالم به در برده بودند، حالا با سرما و بیماری تهدید می‌کند."
+        ],
+        "impact": "تشدید بحران انسانی و افزایش فشار بر حماس برای پذیرش توافق‌های آتش‌بس.",
+        "tag": "انسانی",
+        "urgency": 5,
+        "sentiment": -0.8,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/i-dont-know-what-else-to-do-anymore-heavy-rain-floods-tents-hospitals-in-gaza/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/i-dont-know-what-else-to-do-anymore-heavy-rain-floods-tents-hospitals-in-gaza",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AFP__20261202__D99R6K2__v2__HighRes__PalestinianIsraelGazaConflictWeatherRain.jpg",
+        "timestamp": 1796220240.0
+    },
+    {
         "id": "3755d46d56",
         "title_fa": "تورم سالانه ایران از مرز ۹۱ درصد گذشت",
         "title_en": "Iran's year-on-year inflation hits 91%, food prices more than double",
@@ -5439,25 +5458,6 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUhSRWxGUDBteFJnVkwwaXZ1dmVwb21YYW8tUWY1R3hpNkFzVWtBaUx0WDZQLUtoN1Fyczd2eDkwQjE4TGx5R1dOSUthWi1MRzJSeHQ0TzRrbnpiZTRxbVc5NGZhYjV3UXcyTmlaSWZrczFPX2I5NlVHaWFEWEhFUGROM3IwamctV0xpUXNGRFZXWGdKMHdRMVUtSExybWEtaElBRTd4YTlwQ0tKUGp5SEdqLXZkcm1qeVQ5MGVjSnBTTXc?oc=5&hl=en-US&gl=US&ceid=US:en",
         "clean_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUhSRWxGUDBteFJnVkwwaXZ1dmVwb21YYW8tUWY1R3hpNkFzVWtBaUx0WDZQLUtoN1Fyczd2eDkwQjE4TGx5R1dOSUthWi1MRzJSeHQ0TzRrbnpiZTRxbVc5NGZhYjV3UXcyTmlaSWZrczFPX2I5NlVHaWFEWEhFUGROM3IwamctV0xpUXNGRFZXWGdKMHdRMVUtSExybWEtaElBRTd4YTlwQ0tKUGp5SEdqLXZkcm1qeVQ5MGVjSnBTTXc",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1795956900.0
-    },
-    {
-        "id": "ccc94a2c54",
-        "title_fa": "سقوط آزاد ریال؛ عبور دلار از مرز ۳ میلیون تومان",
-        "title_en": "'They're panicking': Iran's currency hits historic low as US blockade deepens economic crisis",
-        "summary": [
-            "ارزش پول ملی در سه ماه گذشته یک‌سوم افت کرده است.",
-            "فشار تحریم‌های ایالات متحده و هزینه‌کرد منابع کشور برای جنگ‌افروزی نیابتی عامل اصلی این فروپاشی اقتصادی است.",
-            "سوءمدیریت ساختاری و فساد حاکمتی اقتصاد ایران را به لبه پرتگاه رسانده است."
-        ],
-        "impact": "فلج شدن قدرت خرید مردم و تشدید بحران معیشتی در سایه فشارهای حداکثری.",
-        "tag": "ارز",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "ynetnews",
-        "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
-        "clean_url": "https://www.ynetnews.com/article/h1b1h9fjmx",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/Bk6OgqFy7g/Bk6OgqFy7g_0_0_850_479_0_large.jpg",
         "timestamp": 1795956900.0
     }
 ]
