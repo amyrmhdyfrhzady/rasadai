@@ -434,6 +434,25 @@
         "timestamp": 1796179080.0
     },
     {
+        "id": "c70b3fd7e1",
+        "title_fa": "غرق شدن کشتی حامل غلات در بندر انزلی",
+        "title_en": "Ship carrying Russian corn sinks on Iran's Caspian lifeline, 11 missing",
+        "summary": [
+            "کشتی مروارید دریا با محموله ذرت روسی در دریای خزر واژگون شد و ۱۱ خدمه آن ناپدید شدند.",
+            "این مسیر دریایی به دلیل تحریم‌های آمریکا و محدودیت بنادر جنوبی، به شریان حیاتی ج.ا برای واردات کالا تبدیل شده است.",
+            "شرایط جوی نامساعد و امواج ۵ متری، عملیات جست‌وجو برای نجات مفقودین را با چالش جدی روبرو کرده است."
+        ],
+        "impact": "اختلال در زنجیره تامین کالاهای اساسی از مسیر روسیه به دلیل وابستگی شدید به این کریدور دریایی.",
+        "tag": "اقتصادی",
+        "urgency": 6,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612027002",
+        "clean_url": "https://www.iranintl.com/en/202612027002",
+        "image": "http://www.bing.com/th?id=ONUT.LByp5BgxTA6YQ20iN2JdFA&pid=News",
+        "timestamp": 1796179020.0
+    },
+    {
         "id": "a207a205cf",
         "title_fa": "تهدید تـهـران علیه واشینگتن: پایان محاصره یا اقدام متقابل",
         "title_en": "Iran says to take action if US doesn't end blockade, accept conditions",
@@ -5442,23 +5461,5 @@
         "clean_url": "https://www.iranintl.com/en/202611290797",
         "image": "http://www.bing.com/th?id=ONUT.FZweRn4oPwzafScWdLKm3Q&pid=News",
         "timestamp": 1795931280.0
-    },
-    {
-        "id": "21b302a8f9",
-        "title_fa": "تمدید قرارداد گازی ترکیه و ج.ا در سایه ناترازی شدید",
-        "title_en": "Houthi leader says support for Iran and Hezbollah will continue",
-        "summary": [
-            "قرارداد ۲۵ ساله گاز بین آنکارا و تهران بی‌سرصدا تمدید شد تا ج.ا مشتری سنتی خود را حفظ کند.",
-            "این توافق در حالی امضا شده که مسئولان داخلی از ناترازی و کمبود ۴۳۰ میلیون مترمکعبی گاز در زمستان خبر می‌دهند."
-        ],
-        "impact": "تضمین درآمد قطره‌چکانی ارزی برای تهران در اوج بحران انرژی داخلی.",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611291539",
-        "clean_url": "https://www.iranintl.com/en/202611291539",
-        "image": "http://www.bing.com/th?id=ONUT.vOU-CsRibbQ9b9A3dPmNaA&pid=News",
-        "timestamp": 1795931040.0
     }
 ]
