@@ -653,6 +653,25 @@
         "timestamp": 1796209835.0
     },
     {
+        "id": "ddd73ca79b",
+        "title_fa": "صد روز فروپاشی اقتصادی جـ.ـهـ.ـوری اسـ.ـلامی با فشار حداکثری واشنگتن",
+        "title_en": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
+        "summary": [
+            "وزارت خزانه‌داری آمریکا اعلام کرد عملیات صد روزه طرد اقتصادی، شریان‌های مالی حکومت را به شدت فلج کرده است.",
+            "فروش نفت جـ.ـهـ.ـوری اسـ.ـلامی متوقف شده و ارزش پول ملی به پایین‌ترین سطح تاریخ خود سقوط کرده است.",
+            "واشنگتن تاکید کرد تا زمان توقف کامل برنامه‌های هسته‌ای، سیاست فشار اقتصادی بدون اغماض ادامه خواهد داشت."
+        ],
+        "impact": "فلج شدن کامل درآمدهای نفتی و فروپاشی بی‌سابقه ارزش ریال در بازار ارز.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Fiscal Service",
+        "url": "https://home.treasury.gov/news/press-releases/sb0701/",
+        "clean_url": "https://home.treasury.gov/news/press-releases/sb0701",
+        "image": "https://home.treasury.gov/system/files/291/treasury-preview-1900x950.jpg",
+        "timestamp": 1796209200.0
+    },
+    {
         "id": "4b85121688",
         "title_fa": "واکنش واتیکان به حملات شهرک‌نشینان به کلیساهای کرانه باختری",
         "title_en": "Pope Leo urges religious freedom for Palestinian Christians after church attacks",
@@ -5440,24 +5459,5 @@
         "clean_url": "https://www.iranintl.com/en/202611292793",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
         "timestamp": 1795992120.0
-    },
-    {
-        "id": "fa85239aed",
-        "title_fa": "فشار واشنگتن بر تـ-ـهـ-ـران با تحریم‌های تازه و احضار سفیر",
-        "title_en": "Live Updates: Israelis ring in 78th Independence Day as Lebanon, Iran ceasefire talks loom",
-        "summary": [
-            "دولت ترامپ مهلت آتش‌بس را تا زمان دریافت پیشنهاد اتمی و پایان مذاکرات تمدید کرد.",
-            "وزارت خزانه‌داری آمریکا شبکه تأمین‌کنندگان تسلیحاتی جـ-ـمـ-ـهـ-ـوری اسـ-ـلامـ-ـی را هدف تحریم‌های جدید قرار داد.",
-            "مایک هاکبی سفیر آمریکا در اسـ-ـراییل برای شرکت در نشست‌های اضطراری درباره تحولات ایران به واشنگتن فراخوانده شد."
-        ],
-        "impact": "تنگ‌تر شدن حلقه محاصره مالی و امنیتی بر روی مقامات ارشد نظام در آستانه تصمیمات سرنوشت‌ساز.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "The Jerusalem Post",
-        "url": "https://www.jpost.com/onlybody/blog/893667",
-        "clean_url": "https://www.jpost.com/onlybody/blog/893667",
-        "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/717286",
-        "timestamp": 1795990920.0
     }
 ]
