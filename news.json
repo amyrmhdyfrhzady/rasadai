@@ -852,6 +852,24 @@
         "timestamp": 1796178442.0
     },
     {
+        "id": "b4f713ae3b",
+        "title_fa": "مخالفت قاطع رای‌دهندگان آمریکایی با جنگ خلیج فارس",
+        "title_en": "Democrats Can’t Get Outflanked on Iran",
+        "summary": [
+            "بیش از ۷۰ درصد رای‌دهندگان آمریکایی دخالت نظامی در خلیج فارس را فاکتور اصلی در انتخابات خود دانستند.",
+            "مداخله‌جویی نظامی هزینه‌های سنگینی روی دست واشنگتن گذاشته و فضا را برای موج جدیدی از بحران‌ها باز کرده است."
+        ],
+        "impact": "فشار افکار عمومی آمریکا بر دولت برای دوری از درگیری نظامی مستقیم با ایران",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "The American Prospect",
+        "url": "https://prospect.org/2026/12/02/democrats-cant-get-outflanked-on-iran/",
+        "clean_url": "https://prospect.org/2026/12/02/democrats-cant-get-outflanked-on-iran",
+        "image": "http://www.bing.com/th?id=ONUT.xEGs8lpHqooO7E6gLAXTnw&pid=News",
+        "timestamp": 1796176740.0
+    },
+    {
         "id": "47804a2ec7",
         "title_fa": "هوش مصنوعی و زنگ خطر تروریسم سایبری",
         "title_en": "A.I. Has a Terrorism Problem",
@@ -5440,23 +5458,5 @@
         "clean_url": "https://www.huffpost.com/entry/scott-jennings-jd-vance-marco-rubio_n_6b0c6d26e4b01f494a0456e4",
         "image": "http://www.bing.com/th?id=ONUT.tx2BK8qD6MMhomz2FgE3ZA&pid=News",
         "timestamp": 1795956360.0
-    },
-    {
-        "id": "8418d5b5df",
-        "title_fa": "تمدید قرارداد گازی ترکیه و جـمـهـورۍ اسـلا‌مـۍ",
-        "title_en": "IRGC threatens vessels crossing Hormuz without Iran's authorization",
-        "summary": [
-            "قرارداد گازی بین آنکارا و تهران برای دوره جدیدی تمدید شد اما حجم و جزئیات مالی آن محرمانه باقی مانده است.",
-            "این توافق در حالی امضا شده که شبکه داخلی گاز با ناترازی شدید و کمبودهای کم‌سابقه در زمستان روبه‌رو است."
-        ],
-        "impact": "تضمین یک مشتری صادراتی برای تهران در روزهای تحریم و تنوع‌بخشی به سبد انرژی ترکیه.",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611292307",
-        "clean_url": "https://www.iranintl.com/en/202611292307",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
-        "timestamp": 1795956000.0
     }
 ]
