@@ -36,6 +36,24 @@
         "timestamp": 1796237945.0
     },
     {
+        "id": "2950493518",
+        "title_fa": "تهدید کشورهای منطقه درباره مشارکت در محاصره دریایی",
+        "title_en": "Iran warns regional countries against assisting US naval blockade",
+        "summary": [
+            "دستگاه دیپلماسی ج.ا.ر با انتشار بیانیه‌ای رسمی، کشورهای همسایه را از همراهی با تحریم‌ها و محاصره دریایی ایالات متحده برحذر داشت.",
+            "این موضع‌گیری تند نشان‌دهنده نگرانی شدید از تنگ‌تر شدن حلقه تحریم‌های اقتصادی و اخلال در صادرات نفت است."
+        ],
+        "impact": "افزایش تنش‌های دیپلماتیک و نظامی در آب‌های خلیج فارس و تنگه هرمز",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "iranintl",
+        "url": "https://www.iranintl.com/en/202612022325",
+        "clean_url": "https://www.iranintl.com/en/202612022325",
+        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
+        "timestamp": 1796236200.0
+    },
+    {
         "id": "1993cf84d9",
         "title_fa": "اعتراض خیابانی حامیان ح.ز.ب.ا.ل.ل.ه در بیروت",
         "title_en": "The New York Times. . Thousands of supporters of Hezbollah, an Iranian-backed militant group, protested against Lebanon’s cabinet in Beirut after it voted to refer an explosives smuggling case to court. https://nytimes.visitlink.me/2inoyw",
@@ -52,6 +70,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZU96a3diOTNpWVlVdjIxQVhJeG8zV1UxOFVoSy1TT1BKenAxR2VLV0JrVUJWeUh3ZVJlVlIyWnEycW1YbzdMODY5alN1MURLTG4wRFp6TEwyeVM4RnhobnpkNGhLcWk1MHk3RVdXdzEtTlF1NFdTcU1WRWlsRHZTNHR3alR0ckhlTU95WjhOVlBUb3RGWjlNOHBlUFpoZ3lhSVU1bmh1U2Z5SEVuYWYzeEJGRE9IQkd3NEtoeVJJM2hkaEotNWdFbHhfOEJBd21yVk80",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796235903.0
+    },
+    {
+        "id": "8635726031",
+        "title_fa": "رایزنی مسکو و قاهره درباره ایران و بازداشت‌های امنیتی در لندن",
+        "title_en": "Russian deputy foreign minister discusses Iran with Egyptian ambassador",
+        "summary": [
+            "معاون وزیر خارجه روسیه و سفیر مصر در مسکو تحولات منطقه‌ای پیرامون ایران را بررسی کردند.",
+            "هم‌زمان، پلیس ضدتروریسم بریتانیا دو نفر را به اتهام همکاری با شبکه اطلاعاتی ج.ا.ر دستگیر کرد."
+        ],
+        "impact": "گسترش دایره تحرکات دیپلماتیک مسکو و تشدید نظارت‌های امنیتی اروپا بر شبکه عوامل نیابتی",
+        "tag": "امنیت",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612028570",
+        "clean_url": "https://www.iranintl.com/en/202612028570",
+        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
+        "timestamp": 1796234640.0
     },
     {
         "id": "cca877735e",
@@ -5423,41 +5459,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/exclusive-iran-s-top-security-official-vows-to-inflict-economic-crisis-if-us-restarts-conflict/ar-AA2iwecZ",
         "image": "http://www.bing.com/th?id=ONUT.BF-SJw0cRdg1IKE2CMWIQg&pid=News",
         "timestamp": 1795986090.0
-    },
-    {
-        "id": "0ec44230ab",
-        "title_fa": "استقرار نظامی پاکستان در عربستان همزمان با درگیری یمن",
-        "title_en": "Saudi-Houthi fighting continues, Pakistan to send troops to support Riyadh",
-        "summary": [
-            "ارتش پاکستان به طور رسمی از اعزام نظامیان خود به خاک عربستان برای کمک به ریاض خبر داد.",
-            "ائتلاف تحت رهبری عربستان اعلام کرده تا زمانی که گروه های وابسته به ایـران صلح را نپذیرند، حملات خود را ادامه می دهد."
-        ],
-        "impact": "تغییر موازنه‌های امنیتی در مرزهای جنوبی عربستان با ورود مستقیم نیروهای پاکستانی.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "The New Arab",
-        "url": "https://www.newarab.com/news/saudi-houthi-fighting-continues-pakistan-send-troops",
-        "clean_url": "https://www.newarab.com/news/saudi-houthi-fighting-continues-pakistan-send-troops",
-        "image": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2306717599.jpeg?itok=OvMqCP5m",
-        "timestamp": 1795984620.0
-    },
-    {
-        "id": "b63a8bba30",
-        "title_fa": "اعتصاب سراسری کامیون‌داران در شهرهای مختلف ایـران",
-        "title_en": "UN special coordinator for Lebanon meets Iran’s foreign minister in Tehran",
-        "summary": [
-            "اعتصاب رانندگان خودروهای سنگین به دلیل گرانی شدید لوازم یدکی، لاستیک و هزینه‌های بیمه گسترش یافته است.",
-            "رانندگان معترض در استان‌های مختلف از بارگیری خودداری کرده و تا تحقق مطالباتشان بر ادامه اعتصاب پافشاری می‌کنند."
-        ],
-        "impact": "فلج شدن سیستم حمل‌ونقل کالا و مختل شدن توزیع مواد اولیه و آذوقه در بسیاری از شهرهای کشور",
-        "tag": "اعتراض",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611306729",
-        "clean_url": "https://www.iranintl.com/en/202611306729",
-        "image": "http://www.bing.com/th?id=ONUT.vOU-CsRibbQ9b9A3dPmNaA&pid=News",
-        "timestamp": 1795978380.0
     }
 ]
