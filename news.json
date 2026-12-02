@@ -37,6 +37,24 @@
         "timestamp": 1796212620.0
     },
     {
+        "id": "65d2f9a6bb",
+        "title_fa": "روبیو: ترامپ فعلاً دلیلی برای حمله نظامی نمی‌بیند",
+        "title_en": "Rubio: Trump sees no reason to attack Iran right now",
+        "summary": [
+            "مارکو روبیو اعلام کرد که تحریم‌های شدید و محاصره اقتصادی فعلی علیه تـهـران کارساز بوده است.",
+            "واشنگتن در شرایط کنونی نیازی به اقدام نظامی فوری نمی‌بیند و فشار حداکثری را ترجیح می‌دهد."
+        ],
+        "impact": "تداوم فشار اقتصادی به جای گزینه نظامی در دستور کار کاخ سفید.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": 0.1,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/rubio-trump-sees-no-reason-to-attack-iran-right-now/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/rubio-trump-sees-no-reason-to-attack-iran-right-now",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796210760.0
+    },
+    {
         "id": "6eec42bb22",
         "title_fa": "ادعای خزانه‌داری آمریکا درباره اثرگذاری فشارها بر اقتصاد ج.ا",
         "title_en": "US Treasury says its moves to isolate Iran's economy are working",
@@ -5441,25 +5459,5 @@
         "clean_url": "https://thehill.com/people/benjamin-netanyahu",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1795940220.0
-    },
-    {
-        "id": "57c92740c3",
-        "title_fa": "نگرانی تهران از محاصره منطقه‌ای و انتقاد مجلس از گرانی",
-        "title_en": "Iran Fears American Encirclement as Parliament Blames Government for Rising Cost of Living",
-        "summary": [
-            "به گزارش یورپ‌سیز، ایران با فشار راهبردی آمریکا در تنگه هرمز و قفقاز جنوبی روبه‌روست و نگران است کریدور حمل‌ونقل TRIPP با حمایت واشنگتن، اهمیت اقتصادی تهران را کاهش دهد.",
-            "بر اساس این گزارش، نمایندگان مجلس ایران تلاش دولت برای نسبت دادن بحران اقتصادی به عوامل خارجی را به چالش کشیده و سوءمدیریت داخلی و سیاست‌های پولی ناکارآمد را عامل تورم معرفی می‌کنند.",
-            "این منبع می‌افزاید کاهش قدرت خرید، ناکافی بودن حقوق بازنشستگان و ناامنی شغلی فشارهای معیشتی بر شهروندان را افزایش داده است.",
-            "طبق تحلیل یورپ‌سیز، با نبود پیشرفت در مذاکرات هسته‌ای، توجیه و فرافکنی مسئولیت ناکامی‌های داخلی برای رهبری ایران دشوارتر شده است."
-        ],
-        "impact": "افزایش شکاف میان دولت و مجلس بر سر ریشه تورم، هم‌زمان با خطر کاهش نقش ترانزیتی ایران در قفقاز.",
-        "tag": "ژئوپلیتیک و اقتصاد",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "europesays",
-        "url": "https://www.europesays.com/3408585/",
-        "clean_url": "https://www.europesays.com/3408585",
-        "image": "https://www.europesays.com/wp-content/uploads/2026/11/1795939149.png",
-        "timestamp": 1795939080.0
     }
 ]
