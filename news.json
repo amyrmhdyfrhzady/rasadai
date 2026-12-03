@@ -1,5 +1,23 @@
 [
     {
+        "id": "606adb9cf9",
+        "title_fa": "ردپای تراشه‌های انویدیا در هوش مصنوعی ماهواره‌ای متعلق به ج-ه-م-ه-و-ر-ی ا-س-ل-ا-م-ی",
+        "title_en": "Nvidia chips trained AI of satellite sold to Iran",
+        "summary": [
+            "استفاده از تکنولوژی‌های پیشرفته آمریکایی در سیستم‌های فضایی تهران، ابعاد جدیدی از دور زدن تحریم‌ها را آشکار کرد.",
+            "تراشه‌های هوش مصنوعی انویدیا نقش کلیدی در ارتقای قابلیت‌های پردازشی ماهواره‌های نظامی داشته‌اند."
+        ],
+        "impact": "آسیب‌پذیری زنجیره تامین فناوری‌های پیشرفته و زنگ خطری برای نهادهای نظارتی غرب",
+        "tag": "فناوری",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Israel Hayom",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmJ0QlJtd1NOdXlBOXRGOXNHOWExS0ZDYVBvVjNCYTRScE1jOWNiNnZlcE9JRExvei10NWZLNmk3a0hKQXlZM1JiRGpGbTlIcnptRVJDUDgxUkxXaEVwMS1DQ19XRDFHaU1FaXZZRWYya0xjdDdXckxNSkNxMFZOTFlXbXdNdWt3ZUZpWTBNaFdrb000U0lQT1ln?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmJ0QlJtd1NOdXlBOXRGOXNHOWExS0ZDYVBvVjNCYTRScE1jOWNiNnZlcE9JRExvei10NWZLNmk3a0hKQXlZM1JiRGpGbTlIcnptRVJDUDgxUkxXaEVwMS1DQ19XRDFHaU1FaXZZRWYya0xjdDdXckxNSkNxMFZOTFlXbXdNdWt3ZUZpWTBNaFdrb000U0lQT1ln",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796305548.0
+    },
+    {
         "id": "1058523e6c",
         "title_fa": "هدف قرار گرفتن دو فرمانده کلیدی حماس توسط اسرائیل",
         "title_en": "Strikes kill two Hamas commanders who took part in October 7 attack — IDF",
@@ -5432,24 +5450,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YWEJSRmVmMEZCNUFSRGJGeDYxWHpsdGVjWFNFM2FfQ0tYczZiWURDc1VJbXdGUGh4T2hoMWtheU45OFJSaHg3TWkzT3JIc0pia09UQjNNY0hEU05kRmdQM05yUDQ5TGwxWmNYbHhMMG5iem5qZktybkxVa3ZrZDA",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796077724.0
-    },
-    {
-        "id": "8c8e4dd07c",
-        "title_fa": "تهدید محسن رضایی به هدف‌گیری زیرساخت‌های اقتصادی و هوش مصنوعی آمریکا",
-        "title_en": "Iran threatens U.S. economic targets as two tankers explode near Hormuz",
-        "summary": [
-            "محسن رضایی در گفتگو با سی‌ان‌ان مدعی شد در صورت هرگونه حمله جدید واشنگتن، پاسخ ایران فقط محدود به اهداف نظامی نخواهد بود و دیتاسنترهای هوش مصنوعی و غول‌های نفتی آمریکا هدف قرار می‌گیرند.",
-            "این تهدیدها هم‌زمان با انفجار دو نفت‌کش در نزدیکی تنگه هرمز و ادعای تهران برای تقابل با محاصره دریایی آمریکا مطرح شده است.",
-            "خط‌ونشان کشیدن برای ایجاد بزرگ‌ترین بحران اقتصادی قرن، بیش از آنکه قابلیت اجرایی داشته باشد، یک مانور جنگ روانی برای عقب راندن آمریکا از گزینه‌های نظامی است."
-        ],
-        "impact": "تنش جهشی در خطوط کشتیرانی تنگه هرمز، افزایش هزینه‌های بیمه دریایی و احتمال صعودی شدن قیمت جهانی نفت.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.75,
-        "source": "anewz",
-        "url": "https://anewz.tv/region/middle-east/27523/iran-threatens-us-economic-targets-as-2-tankers-explode/news",
-        "clean_url": "https://anewz.tv/region/middle-east/27523/iran-threatens-us-economic-targets-as-2-tankers-explode/news",
-        "image": "https://anewz.tv/data/images/2026-12-01/40357_2026-11-20t111157z-1982061155-rc2kroa0z8yc-rtrmadp-3-iran-crisis_gd.JPG?t=1796113990",
-        "timestamp": 1796077200.0
     }
 ]
