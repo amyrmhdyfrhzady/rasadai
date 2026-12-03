@@ -18,6 +18,24 @@
         "timestamp": 1796324815.0
     },
     {
+        "id": "d88535af2e",
+        "title_fa": "زلزله سیاسی در تل‌آویو با چراغ سبز نمایندگان شورشی",
+        "title_en": "After split from Bennett, B'Yachad rebels said to pledge support for any Eisenkot-led government",
+        "summary": [
+            "نمایندگان جداشده از نفتالی بنت اعلام کردند از هر کابینه‌ای به ریاست گادی آیزنکوت حمایت می‌کنند.",
+            "این تغییر موضع ناگهانی، معادلات قدرت و ائتلاف‌های سیاسی داخلی را به هم ریخته است."
+        ],
+        "impact": "تغییر موازنه در پارلمان اسرائیل و کاهش شانس بازگشت بنت به قدرت.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/after-split-from-bennett-byachad-rebels-said-to-pledge-support-for-any-eisenkot-led-government/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/after-split-from-bennett-byachad-rebels-said-to-pledge-support-for-any-eisenkot-led-government",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/09/F260906FFFF0080.jpg",
+        "timestamp": 1796322840.0
+    },
+    {
         "id": "e88119b55a",
         "title_fa": "هشدار تل‌آویو درباره ساخت موشک‌های شیمیایی توسط طهران",
         "title_en": "Israel Says Iran Developing Missiles with Chemical Warheads",
@@ -836,6 +854,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZXhwWFh1TGwzMUktMllwamVTMmZydFBBUWFkbERVNENwQTVHbWZheERrU2JnbFk5dDhrak0xalU1bXNBZWx0cDNmVTF1TEg5SWxpa0djRlhYaG45c0ZBUUdLN093TzJBeGM1TDE2NWxLdG5GeVRrOUp6UFBiRHd1WVNvSlp4Rks1aE1oMGR4c0NtbG5mdmotS1FQcEdrMVNvc0UwMHlXazVuNlJtYi03b1ZncWZBMG5uYzZ2SWthMEJKX2xQRFE",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796276654.0
+    },
+    {
+        "id": "4f8c9858a7",
+        "title_fa": "هدف‌گیری قلب ریاض توسط حملات پهپادی و موشکی",
+        "title_en": "Live: Riyadh city centre hit for the first time in suspected Houthi strike",
+        "summary": [
+            "ریاض برای نخستین بار هدف حمله مستقیم منسوب به انصارالله قرار گرفت.",
+            "سقوط ترکش‌های موشک رهگیری‌شده در مرکز شهر، زنگ خطر جدی را برای امنیت پایتخت عربستان به صدا درآورد.",
+            "تنش‌های نظامی در مرزهای یمن پس از ماه‌ها آرامش نسبی دوباره شدت گرفته است."
+        ],
+        "impact": "افزایش ریسک امنیتی در پایتخت عربستان و بالرفتن احتمال پاسخ نظامی سنگین ائئتلاف.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
+        "clean_url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
+        "image": "https://s.france24.com/media/display/04ccb914-e862-11f1-8fc9-29d00e23de9a/w:1024/p:16x9/000-D8G83KF.jpg",
+        "timestamp": 1796274900.0
     },
     {
         "id": "d2f754365a",
@@ -5412,41 +5449,5 @@
         "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Boosts-Gas-Supply-with-New-Projects.html",
         "image": "http://www.bing.com/th?id=ONUT.gU2GwkEm4YwGvfjA1ji6mw&pid=News",
         "timestamp": 1796106600.0
-    },
-    {
-        "id": "b7dc29eed8",
-        "title_fa": "زلزله سیاسی در اسرائیل؛ ائتلاف مخالفان برای سرنگونی نتانیاهو",
-        "title_en": "آیزنکوت از تکمیل توافق با متحدانش برای تشکیل دولت خبر داد؛ نتانیاهو فراخوان تجمع داد",
-        "summary": [
-            "گادی آیزنکوت با ائتلاف با بنت و لاپید، در آستانه تشکیل دولت جدید و کنار زدن قدرت قرار دارد.",
-            "نتانیاهو با احساس خطر جدی، حامیانش را برای فشار خیابانی به میدان فراخوانده است."
-        ],
-        "impact": "تغییر احتمالی ترکیب دولت اسرائیل می‌تواند رویکرد منطقه‌ای این کشور و معادلات امنیتی را کاملاً دگرگون کند.",
-        "tag": "سیاسی",
-        "urgency": 8,
-        "sentiment": 0.2,
-        "source": "رادیو فردا",
-        "url": "https://www.radiofarda.com/a/eisenkot-vows-to-be-israel-pm-soon-after-coalition-deals-trump-call/33909287.html",
-        "clean_url": "https://www.radiofarda.com/a/eisenkot-vows-to-be-israel-pm-soon-after-coalition-deals-trump-call/33909287.html",
-        "image": "http://www.bing.com/th?id=ONUT.rSbTiuDOll1o2RY42ruUAg&pid=News",
-        "timestamp": 1796106360.0
-    },
-    {
-        "id": "474394ce75",
-        "title_fa": "واکنش تند وزارت خاجه ج.ا به تحریم‌های جدید آمریکا",
-        "title_en": "Iran's Baqaei slams US Treasury Secretary’s sanctions campaign as 'shameful'",
-        "summary": [
-            "سخنگوی وزارت خارجه ج.ا تحریم‌های جدید خزانه‌داری آمریکا را شرم‌آور خواند.",
-            "تهران همچنان تحت فشار شدید اقتصادی ناشی از سیاست فشار حداکثری قرار دارد."
-        ],
-        "impact": "تداوم تنش‌های اقتصادی و بی‌اثر بودن اعتراضات دیپلماتیک ج.ا در برابر تحریم‌ها.",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": -0.5,
-        "source": "Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSEY2X0RINDdnb1BNcXBYOGZNT3FsWVBGME9iWmhDX3NIM3lJbThJdXNKSGNFaDBsN3NsQXN0alhhcGJON2l3OFNuTkNieEtXNm1SaFhiODREQTRjUkJ2U0JkcTFWVFd2Zm1lWUNyMFZ0RFFQbGx1MHVpQWVYMHhQN0hzZGNDQVg3clJ6M2F1aEN0dDlwZWJ1SElWQk9uaF90YkRDQkc0RVAySVItazhCcURUXzRuUWt5UUdMVWVKYjVqUm8tMXNQM3gxNHpQNTRkZkdWLUxFckF4Uk45My1qWTIyWnlkMkcxR2hvcmc4QUg5RDNLVlk2eUtRMy1sMktwd2NzRGxkTnpCbFk5VXd6WnQya2o3a21XYUE?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSEY2X0RINDdnb1BNcXBYOGZNT3FsWVBGME9iWmhDX3NIM3lJbThJdXNKSGNFaDBsN3NsQXN0alhhcGJON2l3OFNuTkNieEtXNm1SaFhiODREQTRjUkJ2U0JkcTFWVFd2Zm1lWUNyMFZ0RFFQbGx1MHVpQWVYMHhQN0hzZGNDQVg3clJ6M2F1aEN0dDlwZWJ1SElWQk9uaF90YkRDQkc0RVAySVItazhCcURUXzRuUWt5UUdMVWVKYjVqUm8tMXNQM3gxNHpQNTRkZkdWLUxFckF4Uk45My1qWTIyWnlkMkcxR2hvcmc4QUg5RDNLVlk2eUtRMy1sMktwd2NzRGxkTnpCbFk5VXd6WnQya2o3a21XYUE",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796105700.0
     }
 ]
