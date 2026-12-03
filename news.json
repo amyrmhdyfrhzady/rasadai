@@ -438,6 +438,24 @@
         "timestamp": 1796277598.0
     },
     {
+        "id": "65939e2ccf",
+        "title_fa": "آماده‌سازی نظامی ج-م-ه-و-ر-ی ا-س-لا-م-ی در سواحل مکران",
+        "title_en": "Iran has formed units to counter helicopter-borne operations, commander says",
+        "summary": [
+            "فرماندهی زمینی ارتش از تشکیل و تجهیز یگان‌های ویژه برای مقابله با عملیات هلی‌برن خبر داده است.",
+            "بیش از ۵۰ یگان رزمی و پشتیبانی در مناطق مرزی و سواحل مکران مستقر شده‌اند."
+        ],
+        "impact": "افزایش تحركات نظامی در مناطق مرزی و تلاش برای بازدارندگی در برابر تهدیدات احتمالی هوایی.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.2,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612030560",
+        "clean_url": "https://www.iranintl.com/en/202612030560",
+        "image": "http://www.bing.com/th?id=ONUT.TSYj16VBVql2E4LxEsJ8Vw&pid=News",
+        "timestamp": 1796276940.0
+    },
+    {
         "id": "137f77c24c",
         "title_fa": "شکست کامل کارزار فشار بر ج--ری--م--ه",
         "title_en": "Bessent Calls US Campaign To Isolate Iran An 'Unprecedented' Success On Its 100th Day",
@@ -5433,23 +5451,5 @@
         "clean_url": "https://anewz.tv/region/middle-east/27523/iran-threatens-us-economic-targets-as-2-tankers-explode/news",
         "image": "https://anewz.tv/data/images/2026-12-01/40357_2026-11-20t111157z-1982061155-rc2kroa0z8yc-rtrmadp-3-iran-crisis_gd.JPG?t=1796113990",
         "timestamp": 1796077200.0
-    },
-    {
-        "id": "51a565f397",
-        "title_fa": "ادامه درگیری‌ها و حملات توپخانه‌ای در دونتسک",
-        "title_en": "Kiev troops bombard Donetsk People's Republic 26 times over past day",
-        "summary": [
-            "نیروهای اوکراینی مناطق مسکونی در دونتسک را طی ۲۴ ساعت گذشته هدف حملات توپخانه‌ای قرار دادند.",
-            "این حملات خسارت زیادی به زیرساخت‌های شهری، خطوط ریلی و خانه‌های مسکونی وارد کرده است."
-        ],
-        "impact": "تخریب بیشتر زیرساخت‌های شهری و تداوم تلفات غیرنظامیان در خط مقدم جنگ اوکراین.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/defense/2227197",
-        "clean_url": "https://tass.com/defense/2227197",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1796076120.0
     }
 ]
