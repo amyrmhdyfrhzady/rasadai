@@ -507,6 +507,25 @@
         "timestamp": 1796251020.0
     },
     {
+        "id": "f015e71920",
+        "title_fa": "فلج‌شدن کامل صادرات نفت ج.م.ا با فشار حداکثری آمریکا",
+        "title_en": "Iran has not loaded crude oil onto vessels since August 25",
+        "summary": [
+            "وزارت خزانه‌داری آمریکا اعلام کرد صادرات نفت ج.م.ا از اواخر مرداد ماه کاملاً متوقف شده است.",
+            "عملیات موسوم به طرد اقتصادی با هدایت دونالد ترامپ و اجرای اسکات بسنت، شریان‌های مالی سپـاه را هدف قرار داده است.",
+            "آمریکا بیش از ۲۸۰ هدف مرتبط با شبکه فروش نفت پنهانی را تحریم کرده و ذخایر شناور نفت نیز تخلیه شده‌اند."
+        ],
+        "impact": "قطع کامل درآمدهای نفتی، ماشین جنگی و نیابتی ج.م.ا را در تنگنای شدید مالی قرار داده است.",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Trend News Agency",
+        "url": "https://www.trend.az/world/us/4253465.html",
+        "clean_url": "https://www.trend.az/world/us/4253465.html",
+        "image": "https://www.trend.az/media/2026/11/18/iran_oil_field_pump_181126.jpg",
+        "timestamp": 1796250780.0
+    },
+    {
         "id": "dbae2a67a1",
         "title_fa": "پایان توافق؛ تــرمپ دیگر به دنبال معامله با تــهران نیست",
         "title_en": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal",
@@ -5435,23 +5454,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8zSldiNktYS3ZEX2VabGQ0aDQ0aU1vcy1uaW8wbjJ2TnY4R2NIcTRlRnJqLUV1Tzk2R25MY29IbFF5ZldJ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796038544.0
-    },
-    {
-        "id": "863ba583a9",
-        "title_fa": "ادعای وزارت خارجه ج.ا درباره امنیت منطقه و دخالت خارجی",
-        "title_en": "Baghaei: Iran Firmly Defends Its Security and Territorial Integrity",
-        "summary": [
-            "سخنگوی وزارت خارجه ج.ا بر حفظ روابط با عراق و دفع تلاش‌های بازیگران خارج از منطقه تاکید کرد.",
-            "تهران مدعی شد که از امنیت و تمامیت ارضی خود با تمام قوا دفاع می‌کند."
-        ],
-        "impact": "تلاش دستگاه دیپلماسی برای کاهش فشارهای منطقه‌ای از طریق فرافکنی و متهم کردن بازیگران خارجی.",
-        "tag": "دیپلماسی",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "wanaen",
-        "url": "https://wanaen.com/baghaei-iran-firmly-defends-its-security-and-territorial-integrity/",
-        "clean_url": "https://wanaen.com/baghaei-iran-firmly-defends-its-security-and-territorial-integrity",
-        "image": "https://wanaen.com/wp-content/uploads/2026/08/WANA-6-3.jpg?v=1786977019",
-        "timestamp": 1796038260.0
     }
 ]
