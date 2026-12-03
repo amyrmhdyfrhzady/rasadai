@@ -37,6 +37,25 @@
         "timestamp": 1796293062.0
     },
     {
+        "id": "d69f9309f0",
+        "title_fa": "دوازدهمین روز اعتصاب سراسری کامیون‌داران در ایران",
+        "title_en": "Iran's nationwide truckers' strike enters 12th day",
+        "summary": [
+            "اعتصاب رانندگان کامیون به دلیل کمبود سوخت و گرانی لوازم یدکی وارد روز دوازدهم شد.",
+            "وعده افزایش ۲۲ درصدی کرایه‌ها عملی نشده و رانندگان ادامه کار را غیرممکن می‌دانند.",
+            "اعتراضات به بیش از ۳۰ شهر از جمله تهران، اصفهان و شیراز کشیده شده است."
+        ],
+        "impact": "فلج شدن سیستم حمل‌ونقل کالا و مختل شدن توزیع مایحتاج عمومی در شهرهای مختلف",
+        "tag": "اعتراضات",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612030820",
+        "clean_url": "https://www.iranintl.com/en/202612030820",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/b74243155498e3c22e4bb40df1c6305ba0bbceed-1448x1086.png?rect=0,163,1448,760&w=1200&h=630&q=66&fit=max&auto=format",
+        "timestamp": 1796292780.0
+    },
+    {
         "id": "e6f31d5c65",
         "title_fa": "هزینه‌های سیاسی سنگین جنگ فرسایشی",
         "title_en": "The political price of a dead-end war in Iran",
@@ -5433,24 +5452,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckU5MUd4bkZWZHFTRXp5bU4wQW42eGFNRjB3QnhKdnRwNU5tamdiQmpUT1NqS29PLUFzZjJEaEFNRHhOX1F5dnR3c0N4QWJjT1dkNDAzRHZ0aU5OMmtLcFI3Rm1zd2lhTXJHYlZ5QWJZLVNMdlplMUp2UWk2WVdjVDgzbUFUUkRaZW4wQdIBkgFBVV95cUxQT0c5ZWd3bDVJY3Zudi1UOHZfa0FrWkFzRW9ONVZXby1GVjRmdERlVk1QX2N3eFhFTVpGQ0FHdFpHaUEzeDNQcjdaYVk2eXpndFdWZEdoeVNRYllfRFJVeVppQ3JjV2lIMUpTOTU0NkVtaGxFcTFpbkdXa2Y5bW1DMWh6ZHpxV2h0NElsVDItRFNIdw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796055300.0
-    },
-    {
-        "id": "44dc80b622",
-        "title_fa": "پشت پرده دیپلماسی تهران و واشنگتن برای توافق",
-        "title_en": "An Iran-US deal is still possible",
-        "summary": [
-            "میانجی‌گری‌ها پشت درهای بسته برای رسیدن به توافق میان تهران و واشنگتن همچنان ادامه دارد.",
-            "آمریکا خواهان توافق جامع و یکباره شامل باز شدن تنگه هرمز و نظارت آژانس است.",
-            "حکومت ایران به دنبال توافق مرحله‌ای و لغو گام‌به‌گام تحریم‌هاست."
-        ],
-        "impact": "ادامه رایزنی‌های پنهانی می‌تواند نشانه‌ای از تلاش دو طرف برای مدیریت تنش‌ها باشد.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible",
-        "clean_url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible",
-        "image": "http://www.bing.com/th?id=ONUT.MCGJvvE5r5STuiOa4QJwrg&pid=News",
-        "timestamp": 1796054400.0
     }
 ]
