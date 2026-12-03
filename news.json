@@ -415,6 +415,25 @@
         "timestamp": 1796248815.0
     },
     {
+        "id": "da0a277229",
+        "title_fa": "تهدید اتمی و انرژی مـقـامـات جـمـهـوری اسـلامـی علیه منطقه",
+        "title_en": "Iran threatens to retaliate regionwide if its energy sites are hit",
+        "summary": [
+            "علی عبداللهی، فرمانده ارشد نظامی، تهدید کرد در صورت حمله به تاسیسات انرژی ایران، کل زیرساخت‌های انرژی خاورمیانه نابود خواهد شد.",
+            "تهران رسماً اعلام کرده نیازی به بستن تنگه هرمز نیست چون چیزی برای صادر کردن باقی نخواهد گذاشت.",
+            "این لفاظی‌های تند همزمان با تشدید درگیری‌ها با نیروهای آمریکایی و حملات نیابتی حوثی‌ها مطرح شده است."
+        ],
+        "impact": "افزایش شدید ریسک ژئوپلیتیک و جهش احتمالی قیمت نفت در بازارهای جهانی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+        "clean_url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+        "image": "http://www.bing.com/th?id=ONUT.-dT1jT5xHDDqXnDRDy0uCA&pid=News",
+        "timestamp": 1796247780.0
+    },
+    {
         "id": "45853706ec",
         "title_fa": "بازداشت مهره کلیدی اسد با پیوندهای عمیق با سپاه در فرانسه",
         "title_en": "Assad aide with Soleimani ties extradited to France",
@@ -5433,24 +5452,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3ejNyY3VrdUZkSHdXMk80X2V6eFMtemJzTHBUdmI4NFRGY0hTNVJrTlI4UFZCTTVzYzZXS2pXRmR0RU96Xy1adkdXTFFzRTZObGc",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796034104.0
-    },
-    {
-        "id": "855619e54a",
-        "title_fa": "تنگنای اقتصادی و تشدید کنترل امنیتی در تقابل با آمریکا",
-        "title_en": "Iran's 'battle of endurance' comes with a tighter security grip",
-        "summary": [
-            "آمریکا با فشار اقتصادی سنگین به دنبال فرسایشی کردن تقابل است و حاکمیت ج.ا نیز با امنیتی‌تر کردن فضا به دنبال امتیازگیری از طریق تنگه هرمز است.",
-            "مخالفان داخلی در آمریکا ترامپ را به سمت خروج از مخمصه سوق می‌دهند، در حالی که نهادهای امنیتی در تهران قدرت خود را بیشتر متمرکز کرده‌اند.",
-            "هیچ‌یک از طرفین راهکار روشنی برای پایان دادن به این وضعیت بدون عقب‌نشینی از اهداف اصلی خود ندارند."
-        ],
-        "impact": "افزایش فشار معیشتی بر جامعه و سنگین‌تر شدن سایه امنیتی بر کشور",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611300261",
-        "clean_url": "https://www.iranintl.com/en/202611300261",
-        "image": "http://www.bing.com/th?id=ONUT.K_1cLauQnoJPeganUvYVYQ&pid=News",
-        "timestamp": 1796033640.0
     }
 ]
