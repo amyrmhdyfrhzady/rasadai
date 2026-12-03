@@ -472,6 +472,25 @@
         "timestamp": 1796231280.0
     },
     {
+        "id": "9bf90c7bfc",
+        "title_fa": "فشار حداکثری آمریکا؛ اقتصاد ای-ران در آستانه فروپاشی کامل",
+        "title_en": "Iran’s economy is on the brink as Operation Economic Outcast hits 100-day mark, Treasury says",
+        "summary": [
+            "وزارت خزانه‌داری آمریکا اعلام کرد صدمین روز عملیات طرد اقتصادی با موفقیت علیه تشکیلات ح-ک-و-م-ت پشت سر گذاشته شد.",
+            "ارزش پول ملی به پایین‌ترین سطح تاریخی خود سقوط کرده و بحران ارزی معیشت مردم را فلج کرده است.",
+            "سیاست تحریم‌های فلج‌کننده واشنگتن منابع مالی نهادهای امنیتی و نظامی را به شدت تحت فشار گذاشته است."
+        ],
+        "impact": "سقوط آزاد ارزش ریال و تشدید بحران‌های مالی، توان تامین هزینه‌های نیروهای نیابتی را به شدت کاهش داده است.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "New York Post on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-s-economy-is-on-the-brink-as-operation-economic-outcast-hits-100-day-mark-treasury-says/ar-AA2iJVU2",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-s-economy-is-on-the-brink-as-operation-economic-outcast-hits-100-day-mark-treasury-says/ar-AA2iJVU2",
+        "image": "http://www.bing.com/th?id=ONUT.yC2npaUlWFpQTyj-FvKpRw&pid=News",
+        "timestamp": 1796230811.0
+    },
+    {
         "id": "706d651927",
         "title_fa": "بال گرفتن تنش‌های تهران و واشنگتن در دریای خزر",
         "title_en": "US-Iranian Conflict Heats the Caspian",
@@ -5435,24 +5454,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkVHckVTUlByTzg5aG9ZZTdRemlrMXBQbTNjak1xSnlzWndram5GRFR0MUUxYXVEUTZGUGZYSi1BeEdNejVFRGNPbDNkV1h1c2lVUmkzQ1FnVnMxV2habm16eE1IVk9aSXhpTl81MGJxNmJONGstbS1PSmpqQjdLTG1zT2syVm9GanZuazBrQVhIcTdZR01RckFoSHB6Y0FRZUlwSW84WFBCdEdCYVNPWXhPNHd2Z9IBuwFBVV95cUxOdFdwejJ1ZjRpazE4VzE4M3RIQWR3dGFhdHZQOEFFZ1lrNWJXb05hYVkxTThmRzV0MUdPZnpxaDVaUy13YzZjaTl0SENUdjlPM3lidVFOYy02NGZCOXB0UlluVGJ0Tk5ILTEyeF9zck5Nb09KaEVfQ2F2X3ptSEptalViVjNncklHcTBsci10TVV6cEpUN3hORnUxVDRKRDdSdmtyS1BfNnpTMTBDcTB2QnV0QThaZmhfUXRV",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796021155.0
-    },
-    {
-        "id": "aa4715dfae",
-        "title_fa": "اعتصاب سراسری کامیون‌داران در شهرهای مختلف ایـران",
-        "title_en": "Iran security chief vows to target US data centers in region if war resumes",
-        "summary": [
-            "اعتصاب کامیون‌داران که از بیست‌ودوم آبان آغاز شده بود، حالا به بیست شهر از جمله تهران، شیراز و اهواز رسیده است.",
-            "رانندگان به گرانی سرسام‌آور لاستیک، روغن موتور، قطعات یدکی و بیمه معترضند و خواستار تحقق مطالباتشان هستند.",
-            "کامیون‌داران در استان‌های غربی و مرکزی خودروهای خود را متوقف کرده و بارگیری را متوقف کرده‌اند."
-        ],
-        "impact": "فلج شدن سیستم حمل‌ونقل بار و افزایش فشار اقتصادی بر پیکر نیمه‌جان سیستم",
-        "tag": "اعتراضات",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611302939",
-        "clean_url": "https://www.iranintl.com/en/202611302939",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
-        "timestamp": 1796018160.0
     }
 ]
