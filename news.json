@@ -18,6 +18,25 @@
         "timestamp": 1796309828.0
     },
     {
+        "id": "7f3674b96a",
+        "title_fa": "استقرار پانصد نظامی آمریکایی در غزه؛ فاز تازه طرح ترامپ",
+        "title_en": "US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news",
+        "summary": [
+            "ژنرال ارشد آمریکایی از احتمال اعزام ۵۰۰ نظامی به غزه طی دو ماه آینده خبر داد.",
+            "این اقدام در راستای اجرای طرح صلح ترامپ و با کمک کشورهای هم‌پیمان انجام می‌شود.",
+            "اصابت ترکش موشک حوثی‌ها به ریاض و حملات هوایی به صنعا، تنش‌ها در منطقه را داغ‌تر کرده است."
+        ],
+        "impact": "آغاز عملیاتی‌سازی طرح‌های نظامی-امنیتی جدید در غزه و تشدید درگیری‌های نیابتی در یمن و عربستان.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "Orlando Sentinel",
+        "url": "https://www.orlandosentinel.com/2026/12/03/troops-gaza-deployment-mideast-news/",
+        "clean_url": "https://www.orlandosentinel.com/2026/12/03/troops-gaza-deployment-mideast-news",
+        "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/Israel_Palestinians_Gaza_18773.jpg",
+        "timestamp": 1796308080.0
+    },
+    {
         "id": "606adb9cf9",
         "title_fa": "ردپای تراشه‌های انویدیا در هوش مصنوعی ماهواره‌ای متعلق به ج-ه-م-ه-و-ر-ی ا-س-ل-ا-م-ی",
         "title_en": "Nvidia chips trained AI of satellite sold to Iran",
@@ -5431,24 +5450,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUHlReldGNTdvMUxTdnhndU14cUpZaXdwall0ZFd4U0JIUmZQMTNkZXJnRkxnS1RDMnhUQVR6cUdmVkZvOFl0X2lkQ2l2VFpxcU1tcG9Wa3BHNGkyaXRIY0wwcW00YXQ1WkF4clFrOE5QbS1nbEtLdk5jMA",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796084700.0
-    },
-    {
-        "id": "12a95af03f",
-        "title_fa": "تهدید تهران به شکستن محاصره دریایی آمریکا",
-        "title_en": "US Iran War Live Updates: Tehran says it's prepared to 'break US blockade' and 'go through it'",
-        "summary": [
-            "مقام‌های نظامی جـمـهـورى اسـلامـى مدعی شدند برای عبور از تحریم و محاصره آمریکا آماده‌اند.",
-            "درگیری‌ها در منطقه پس از یک وقفه کوتاه با حملات پهپادی به تاسیسات گازی در عربستان و انفجارها در جنوب شرقی ایران دوباره شدت گرفته است.",
-            "سپاه پاسداران ادعا کرد ضربات قاطع این نیرو پایگاه‌های آمریکا را غیرقابل استفاده کرده است."
-        ],
-        "impact": "افزایش شدید تنش‌های نظامی و خطر درگیری مستقیم در آب‌های خلیج فارس",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "The Indian Express",
-        "url": "https://indianexpress.com/article/world/us-iran-war-live-updates-bessent-warns-of-fresh-action-on-tehran-trump-israel-india-hormuz-shipping-oil-prices-latest-10985685/",
-        "clean_url": "https://indianexpress.com/article/world/us-iran-war-live-updates-bessent-warns-of-fresh-action-on-tehran-trump-israel-india-hormuz-shipping-oil-prices-latest-10985685",
-        "image": "https://images.indianexpress.com/2026/12/US-10.jpg?w=1024",
-        "timestamp": 1796084100.0
     }
 ]
