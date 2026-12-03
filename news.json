@@ -54,6 +54,24 @@
         "timestamp": 1796265002.0
     },
     {
+        "id": "9c2f603844",
+        "title_fa": "استیضاح ۱۵ وزیر در مجلس؛ بحران درون حاکمیت",
+        "title_en": "Iran Lawmakers Move to Impeach 15 of 19 Ministers",
+        "summary": [
+            "مجلس شورا تیغ استیضاح را روی گلوی اکثریت کابینه گذاشته و ۱۵ وزیر از ۱۹ وزیر دولت را زیر ذره‌بین برده است.",
+            "این اقدام نشان‌دهنده تعمیق شکاف‌ها و نارضایتی مهره‌های داخلی از وضعیت بحرانی مدیریت کشور است."
+        ],
+        "impact": "تشدید ناکارآمدی و فلج شدن تصمیم‌گیری‌های کلان در پی درگیری‌های سیاسی درون سیستم.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "الحرة",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6QWNncGNJbUJLQW9UQUVrdFBGbUZjaXp5RlRfTjNvZ2tsRW5IV25oTGJzU1lzcFdUdEs4OU16bDEydw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6QWNncGNJbUJLQW9UQUVrdFBGbUZjaXp5RlRfTjNvZ2tsRW5IV25oTGJzU1lzcFdUdEs4OU16bDEydw",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796263961.0
+    },
+    {
         "id": "1b2b77fc40",
         "title_fa": "پایان تحقیقات ارتش آمریکا بدون مقصر شناختن کسی در حمله کویت",
         "title_en": "US Army probe assigns no blame over deadly Iran strike in Kuwait",
@@ -5433,24 +5451,5 @@
         "clean_url": "https://tass.com/economy/2227141",
         "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261130/1494827.jpg",
         "timestamp": 1796030580.0
-    },
-    {
-        "id": "746c5cb51f",
-        "title_fa": "اعتصاب سراسری کامیون‌داران در ۲۰ شهر کشور",
-        "title_en": "IRGC vows to break US naval blockade, says plans are in place",
-        "summary": [
-            "رانندگان کامیون و خودروهای باربری در چندین استان کشور در اعتراض به گرانی سرسام‌آور لوازم یدکی، لاستیک و هزینه‌های بیمه دست از کار کشیدند.",
-            "این اعتراضات که از بیست‌ودوم آبان ماه کلید خورده بود، تاکنون به حداقل بیست شهر از جمله تهران، شیراز، اهواز و بندرعباس گسترش یافته است.",
-            "رانندگان معترض تا تحقق کامل مطالبات صنفی و معیشتی خود بر ادامه اعتصاب و خودداری از بارگیری پافشاری می‌کنند."
-        ],
-        "impact": "فلج شدن زنجیره توزیع کالا و ترابر زمینی در بسیاری از شهرهای کلیدی کشور به دلیل مشکلات معیشتی رانندگان.",
-        "tag": "اعتراضات",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202611306282",
-        "clean_url": "https://www.iranintl.com/en/202611306282",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/c2d044c923ad8c0cc67bd81e0d79bd604a628b8c-960x1162.jpg?rect=116,141,710,710&w=200&h=200&q=90&fit=crop&auto=format",
-        "timestamp": 1796030460.0
     }
 ]
