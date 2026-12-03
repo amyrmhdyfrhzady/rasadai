@@ -564,6 +564,25 @@
         "timestamp": 1796269980.0
     },
     {
+        "id": "399e8b17ae",
+        "title_fa": "فروپاشی ارزش ریال همزمان با فشار حداکثری واشنگتن",
+        "title_en": "Iran faces record rial low after 100 days of US economic pressure",
+        "summary": [
+            "صد روز از اجرای عملیات اقتصادی جدید آمریکا برای قطع کامل ارتباط سیستم مالی ج.ه.ا با جهان می‌گذرد.",
+            "فشار تحریم‌ها و مسدودسازی تجارت نفت، تورم و قیمت کالاهای اساسی را به شدت افزایش داده است.",
+            "مقام‌های واشنگتن از ضربه سنگین به اقتصاد تهران خبر می‌دهند، در حالی که حاکمیت همچنان به ادعای داشتن ذخایر جایگزین ادامه می‌دهد."
+        ],
+        "impact": "سقوط آزاد ارزش پول ملی و بحران شدید در تامین کالاهای اساسی.",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "operativmm",
+        "url": "https://operativmm.az/en/post/iran-faces-record-rial-low-after-100-days-of-us-economic-pressure/90208",
+        "clean_url": "https://operativmm.az/en/post/iran-faces-record-rial-low-after-100-days-of-us-economic-pressure/90208",
+        "image": "https://operativmm.az/storage/posts/iran-faces-record-rial-low-after-100-days-of-us-economic-pre-46c162.webp?v=1796304699",
+        "timestamp": 1796268600.0
+    },
+    {
         "id": "d1bbcd8083",
         "title_fa": "بن‌بست سیاسی در تل‌آویو با شکست طرح کابینه وحدت",
         "title_en": "Israel Hamas war",
@@ -5432,23 +5451,5 @@
         "clean_url": "https://tass.com/defense/2227197",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1796076120.0
-    },
-    {
-        "id": "da51ae448c",
-        "title_fa": "سقوط آزاد ریال؛ نرخ دلار به بیش از ۳ میلیون تومان رسید",
-        "title_en": "Will Iran's Declining Rial Lead to Renewed War?",
-        "summary": [
-            "تشدید تحریم‌های آمریکا و بحران‌های ساختاری، ارزش پول ملی را به کف تاریخی جدیدی رساند.",
-            "فشار تورم سنگین و انسدادهای مالی، اقتصاد کشور را در آستانه فروپاشی کامل قرار داده است."
-        ],
-        "impact": "تشدید بحران معیشتی و افزایش احتمال بروز اعتراضات عمومی از سوی اقشار مختلف.",
-        "tag": "ارز",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "The Media Line",
-        "url": "https://themedialine.org/top-stories/will-irans-declining-rial-lead-to-renewed-war/",
-        "clean_url": "https://themedialine.org/top-stories/will-irans-declining-rial-lead-to-renewed-war",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796075880.0
     }
 ]
