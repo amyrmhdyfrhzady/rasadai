@@ -164,6 +164,24 @@
         "timestamp": 1796308080.0
     },
     {
+        "id": "64faf61ffa",
+        "title_fa": "خیز لوپن برای ابطال رسمیت فلسطین؛ پایان میراث مکرون",
+        "title_en": "Le Pen vows to revoke France's Palestinian state recognition if elected president",
+        "summary": [
+            "مارین لوپن وعده داده در صورت پیروزی، شناسایی کشور فلسطین را لغو کند؛ او معتقد است این اقدام مکرون فقط باعث تقویت حـ‌مـ‌اس شده است.",
+            "لوپن با این موضع‌گیری، مرز خود را با چپ‌گرایان اروپا مشخص کرده و بر ضرورت نابودی تـ‌روریـ‌سـ‌م قبل از هرگونه توافق سـ‌یـ‌اسـ‌ی تاکید دارد."
+        ],
+        "impact": "چرخش احتمالی سیاست خارجی فرانسه به سمت حمایت مطلق از اسرائیل در صورت تغییر دولت.",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.3,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/le-pen-vows-to-revoke-frances-palestinian-state-recognition-if-elected-president/",
+        "clean_url": "https://www.timesofisrael.com/le-pen-vows-to-revoke-frances-palestinian-state-recognition-if-elected-president",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26336452804773-e1796304077883.jpg",
+        "timestamp": 1796307900.0
+    },
+    {
         "id": "606adb9cf9",
         "title_fa": "ردپای تراشه‌های انویدیا در هوش مصنوعی ماهواره‌ای متعلق به ج-ه-م-ه-و-ر-ی ا-س-ل-ا-م-ی",
         "title_en": "Nvidia chips trained AI of satellite sold to Iran",
@@ -400,6 +418,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORDdaUkVCSEZXLTNRdXNjWHFUd05JcnlrdW9nNXI5QjZhWjdjZEFkZEpKMUlCU29rZjZuaWp0c1VQNjNMNTQ0eWtYUlJpemxtTW42ZFdWWklHTzFxM01tSnlKaGM2ZVQyT0Z5Wi1FMXU0RFNUMjZucldMRGF4U3ZfUm05NWxvUG8",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796292523.0
+    },
+    {
+        "id": "108e73b75e",
+        "title_fa": "مـ‌هـ‌نـ‌دسـ‌ی جـ‌انـ‌شـ‌یـ‌نـ‌ی؛ مـ‌جـ‌تـ‌بـ‌ی خـ‌امـ‌نـ‌ه‌ای در یک قدمی تـ‌خـ‌ت",
+        "title_en": "Iran calls at ICC for US, Israel to face criminal accountability over war",
+        "summary": [
+            "جامعه مدرسین حوزه علمیه قم با صدور بیانیه‌ای، مـ‌جـ‌تـ‌بـ‌ی خـ‌امـ‌نـ‌ه‌ای را به عنوان مـ‌رجـ‌ع تـ‌قـ‌لـ‌یـ‌د معرفی کرد تا مشروعیت مذهبی لازم برای جـ‌انـ‌شـ‌یـ‌نـ‌ی را دست‌وپا کند.",
+            "تغییرات گسترده در وزارت اطـ‌لـ‌اعـ‌ات و انتصاب فرماندهان سـ‌پـ‌اه در پست‌های امنیتی، از یک کـ‌ودتـ‌ای خـ‌زنده برای تثبیت قـ‌درت مـ‌جـ‌تـ‌بـ‌ی حکایت دارد.",
+            "این جابجایی‌ها ثابت می‌کند نـ‌ظـ‌ام برای دوران پس از عـ‌لـ‌ی خـ‌امـ‌نـ‌ه‌ای، گزینه سـ‌رکـ‌وب و نـ‌ظـ‌امـ‌ی‌گری مطلق را انتخاب کرده است."
+        ],
+        "impact": "یکپارچه‌سازی نـ‌ظـ‌امـ‌ی-امنیتی برای مقابله با اعتراضات احتمالی در دوران انتقال قـ‌درت.",
+        "tag": "جـ‌انـ‌شـ‌یـ‌نـ‌ی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612033369",
+        "clean_url": "https://www.iranintl.com/en/202612033369",
+        "image": "http://www.bing.com/th?id=ONUT.rOVe16GeJpQUHPLemVcPMw&pid=News",
+        "timestamp": 1796291400.0
     },
     {
         "id": "bf318d3c65",
@@ -5411,43 +5448,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95V3AxT1dDa3pqRDNGUTdLMlJvREJ1V3E3WU5SNlRRY1YycGYyelpQb3NJekwxbWZjUDhfaWVoRGIyNEdSVXg3WVVPZkpFNEw4eXpwSEpKQXhURjFG",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796105264.0
-    },
-    {
-        "id": "99ca15c62c",
-        "title_fa": "ممانعت ترامپ از حمله نظامی اسرائیل به ایـران",
-        "title_en": "Trump blocked Netanyahu's request to launch Israeli strike on Iran this week, AP reports",
-        "summary": [
-            "بنیامین نتانیاهو در تلاش برای کسب مجوز حمله به ایـران بود اما دولت دونالد ترامپ مانع این اقدام شد.",
-            "دفتر نخست‌وزیری اسرائیل این گزارش را رد کرده، اما منابع امنیتی از آمادگی کامل برای این ضربه خبر می‌دهند.",
-            "اسرائیل درخواست کرده بود در صورت واکنش متقابل، آمریکا از دفاع هوایی پشتیبانی کند که با مقاومت واشنگتن روبرو شد."
-        ],
-        "impact": "سایه جنگ از سر منطقه موقتاً دور شد اما تنش‌ها همچنان در بالاترین سطح باقی می‌ماند.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-blocked-netanyahus-request-launch-134705533.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-blocked-netanyahus-request-launch-134705533.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/b325007bdc0d28b5ae6edb3423a525bea905cdf3e22d78984085aa782ed5fbff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjerusalem_post_articles_818%2F59e7877f6d471c3283570d18e553edc3.jpg",
-        "timestamp": 1796104020.0
-    },
-    {
-        "id": "45af22c6f7",
-        "title_fa": "استقرار سنگین ارتش لبنان در بیروت برای مهار فشار حزب‌الله",
-        "title_en": "Lebanese Army steps up security in Beirut in response to threats from Hezbollah",
-        "summary": [
-            "ارتش لبنان با مسدود کردن مسیرهای منتهی به کاخ ریاست‌جمهوری، مانع پیشروی کاروان‌های معترض وابسته به حزب‌الله شد.",
-            "تمرکز نیروهای ویژه ارتش بر نقاط تقاطع محله‌های شیعه و مسیحی، از ترس شعله‌ور شدن مجدد درگیری‌های قومی-مذهبی انجام شده است.",
-            "این مانور امنیتی نشان‌دهنده تصمیم جدّی دولت لبنان برای مقابله با فشارهای خیابانی و حفظ ثبات شکننده در مرکز بیروت است."
-        ],
-        "impact": "افزایش سطح هشدار امنیتی در بیروت، احتمال رویارویی مستقیم ارتش و شبه‌نظامیان را شدت بخشیده است.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2227609",
-        "clean_url": "https://tass.com/world/2227609",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1796103420.0
     }
 ]
