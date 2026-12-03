@@ -1,5 +1,23 @@
 [
     {
+        "id": "b514f5a8f5",
+        "title_fa": "استفاده از هوش مصنوعی برای هدف‌گیری پایگاه‌های آمریکایی",
+        "title_en": "Iran’s IRGC used satellite with Nvidia-trained AI to target US bases – CNBC",
+        "summary": [
+            "سپاه پاسداران برای هدایت ماهواره‌های خود به منظور شناسایی و هدف‌گیری پایگاه‌های نظامی ایالات متحده از سیستم‌های هوش مصنوعی آموزش‌دیده با تکنولوژی انویدیا استفاده کرده است.",
+            "این مسئله ابعاد جدیدی از دسترسی نهادهای نظامی به فناوری‌های پیشرفته غربی و چالش‌های نظارت بر صادرات تکنولوژی را آشکار می‌کند."
+        ],
+        "impact": "افزایش ریسک امنیتی برای نیروهای آمریکایی و تشدید فشارها بر شرکت‌های فناوری برای مسدود کردن دسترسی به ابزارهای هوش مصنوعی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WN2lESURMcl9tZ19zZE4tTHhIRjRCYWE3aUktdlNfODktRVdIU3RaTjBwdWN4Tk96WTVvUjNobklsb3ZjOFNtWlFnYnZwV1B4VHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WN2lESURMcl9tZ19zZE4tTHhIRjRCYWE3aUktdlNfODktRVdIU3RaTjBwdWN4Tk96WTVvUjNobklsb3ZjOFNtWlFnYnZwV1B4VHc",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796309828.0
+    },
+    {
         "id": "606adb9cf9",
         "title_fa": "ردپای تراشه‌های انویدیا در هوش مصنوعی ماهواره‌ای متعلق به ج-ه-م-ه-و-ر-ی ا-س-ل-ا-م-ی",
         "title_en": "Nvidia chips trained AI of satellite sold to Iran",
@@ -5432,23 +5450,5 @@
         "clean_url": "https://indianexpress.com/article/world/us-iran-war-live-updates-bessent-warns-of-fresh-action-on-tehran-trump-israel-india-hormuz-shipping-oil-prices-latest-10985685",
         "image": "https://images.indianexpress.com/2026/12/US-10.jpg?w=1024",
         "timestamp": 1796084100.0
-    },
-    {
-        "id": "a080c1d2cc",
-        "title_fa": "مرور پربازدیدترین تحلیل‌های استیمسون در سال ۲۰۲۶",
-        "title_en": "Stimson’s Top 10: Our Most-Read Pieces in 2026",
-        "summary": [
-            "مرکز پژوهشی استیمسون پربازدیدترین مقالات خود را منتشر کرد.",
-            "این گزارش بازتاب‌دهنده مهم‌ترین دغدغه‌های امنیتی و سیاسی سال است."
-        ],
-        "impact": "بازنخست مطالعات راهبردی بدون تاثیر مستقیم بر بازارهای آنی.",
-        "tag": "دیپلماسی",
-        "urgency": 2,
-        "sentiment": 0.0,
-        "source": "Stimson Center",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YWEJSRmVmMEZCNUFSRGJGeDYxWHpsdGVjWFNFM2FfQ0tYczZiWURDc1VJbXdGUGh4T2hoMWtheU45OFJSaHg3TWkzT3JIc0pia09UQjNNY0hEU05kRmdQM05yUDQ5TGwxWmNYbHhMMG5iem5qZktybkxVa3ZrZDA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YWEJSRmVmMEZCNUFSRGJGeDYxWHpsdGVjWFNFM2FfQ0tYczZiWURDc1VJbXdGUGh4T2hoMWtheU45OFJSaHg3TWkzT3JIc0pia09UQjNNY0hEU05kRmdQM05yUDQ5TGwxWmNYbHhMMG5iem5qZktybkxVa3ZrZDA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796077724.0
     }
 ]
