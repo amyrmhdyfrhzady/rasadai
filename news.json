@@ -256,6 +256,24 @@
         "timestamp": 1796356320.0
     },
     {
+        "id": "d7ac050364",
+        "title_fa": "فدرال رزرو در مسیر افزایش نرخ بهره",
+        "title_en": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
+        "summary": [
+            "بازار کار قوی دست فدرال رزرو را برای تمرکز بر مهار تورم باز گذاشته است",
+            "احتمال افزایش مجدد نرخ بهره در نشست دسامبر قوت گرفت"
+        ],
+        "impact": "افزایش نرخ بهره می‌تواند منجر به تقویت دلار و فشار بر بازارهای نوظهور شود",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+        "clean_url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+        "image": "http://www.bing.com/th?id=ONUT.WqK9wPBx4FLD9bbrp46ISw&pid=News",
+        "timestamp": 1796352180.0
+    },
+    {
         "id": "4e1ebe2590",
         "title_fa": "شکست بانکی جمهوری اسلامی در خاک انگلیس",
         "title_en": "UPDATES: US War on Iran, Day 280 — Amid Sanctions, Iran’s Bank Sepah Collapses In UK",
@@ -347,6 +365,24 @@
         "timestamp": 1796348898.0
     },
     {
+        "id": "f39d89228e",
+        "title_fa": "اتهام دموکرات‌ها به دولت ترامپ: ارعاب شاهدان",
+        "title_en": "Democrats warn Trump administration against 'criminal witness tampering'",
+        "summary": [
+            "دموکرات‌ها دولت را به استفاده از روش‌های مافیایی برای سکوت پیمانکاران متهم کردند",
+            "تلاش برای جلوگیری از افشای حقایق در تعاملات پیمانکاران با کنگره"
+        ],
+        "impact": "افزایش شکاف سیاسی و احتمال آغاز تحقیقات نظارتی جدید علیه دولت",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "HuffPost on MSN",
+        "url": "https://www.msn.com/en-us/news/other/democrats-warn-trump-administration-against-criminal-witness-tampering/ar-AA2iRaeL",
+        "clean_url": "https://www.msn.com/en-us/news/other/democrats-warn-trump-administration-against-criminal-witness-tampering/ar-AA2iRaeL",
+        "image": "http://www.bing.com/th?id=ONUT.d4e3p3dq-9eZIGXkW1BZCA&pid=News",
+        "timestamp": 1796348717.0
+    },
+    {
         "id": "1562d285f5",
         "title_fa": "نوسان نفت زیر سایه ریسک‌های خاورمیانه",
         "title_en": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
@@ -436,6 +472,63 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ORjg4dER2cW9NcGlHUW1WeVpRY3hIX3FUWEJZYzFFZXhPeXZ6ajh6NnUyeW51YUgzV212Unk2aDNQQQ",
         "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796346141.0
+    },
+    {
+        "id": "bcfd70c69a",
+        "title_fa": "فشار بر ترامپ برای برکناری وزیر دفاع",
+        "title_en": "Former Defense Secretary Urges Donald Trump To Dump Pete Hegseth: ‘It Is Imperative'",
+        "summary": [
+            "لئون پانتا، وزیر دفاع پیشین، هگست را مهره‌ای سوخته و فاقد اعتبار خواند",
+            "اتهام پنهان‌کاری در مورد جنگ ایران و ارائه اطلاعات غلط به کنگره",
+            "تزلزل در جایگاه وزیر دفاع، توانایی دولت در پیشبرد بودجه نظامی را مختل کرده است"
+        ],
+        "impact": "تنش در کابینه ترامپ می‌تواند روند تصمیم‌گیری‌های نظامی در خاورمیانه را کند کند",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/leon-panetta-pete-hegseth-donald-trump_n_6b126703e4b022c33b4a905f",
+        "clean_url": "https://www.huffpost.com/entry/leon-panetta-pete-hegseth-donald-trump_n_6b126703e4b022c33b4a905f",
+        "image": "http://www.bing.com/th?id=ONUT.mnFyfRy6DuxeNy3ICXfriQ&pid=News",
+        "timestamp": 1796346120.0
+    },
+    {
+        "id": "b0bbe842f0",
+        "title_fa": "بسیج فرماندهان نظامی برای بودجه ۱.۵ تریلیون دلاری",
+        "title_en": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request",
+        "summary": [
+            "ترامپ با انتشار نامه ۸۰ ستاره، حمایت کامل فرماندهان ارشد را برای بودجه دفاعی جلب کرد",
+            "هشدار فرماندهان ارشد نسبت به تضعیف آمادگی نظامی در صورت تاخیر در تامین بودجه",
+            "تاکید بر ضرورت نوسازی ارتش در برابر تهدیدات امنیت ملی"
+        ],
+        "impact": "تلاش برای افزایش توان نظامی آمریکا و ارسال پیام قدرت به رقبا",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": 0.5,
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
+        "clean_url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
+        "image": "http://www.bing.com/th?id=ONUT.kv6XosP1sYsgQr-qqBhz5g&pid=News",
+        "timestamp": 1796344860.0
+    },
+    {
+        "id": "6b58ad08ba",
+        "title_fa": "شکایت جرد کوشنر از نویسنده کتاب افشاگرانه",
+        "title_en": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties",
+        "summary": [
+            "کوشنر به اتهام نشر اکاذیب درباره روابطش با خاورمیانه از ناشر شکایت کرد",
+            "کتاب مدعی تبانی مخفیانه کوشنر با مقامات امارات و عربستان برای پیشبرد دستور کار شخصی است",
+            "ادامه رویه ترامپ و نزدیکانش در سرکوب رسانه‌های منتقد از طریق ابزارهای حقوقی"
+        ],
+        "impact": "تلاش برای کنترل روایت‌های رسانه‌ای پیرامون نفوذ خانواده ترامپ در منطقه",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.4,
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/politics/trump-administration/jared-kushner-sues-simon-schuster-journalist-book-middle-east-ties-rcna612769",
+        "clean_url": "https://www.nbcnews.com/politics/trump-administration/jared-kushner-sues-simon-schuster-journalist-book-middle-east-ties-rcna612769",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-kushner-rs-ac13b3.jpg",
+        "timestamp": 1796344800.0
     },
     {
         "id": "40ad0ec7a3",
@@ -5361,95 +5454,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QaGJGNTZzSnpLSXcxSHJJVVU4SEFwWEZsSzA5U3F5ZlNuMDVrbkZtbnhoWHlQYy1FSWRCLU9Wd082UmQ5NkNyVThhQW1IM0RFMlR1MUtfcnY",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796178442.0
-    },
-    {
-        "id": "b4f713ae3b",
-        "title_fa": "مخالفت قاطع رای‌دهندگان آمریکایی با جنگ خلیج فارس",
-        "title_en": "Democrats Can’t Get Outflanked on Iran",
-        "summary": [
-            "بیش از ۷۰ درصد رای‌دهندگان آمریکایی دخالت نظامی در خلیج فارس را فاکتور اصلی در انتخابات خود دانستند.",
-            "مداخله‌جویی نظامی هزینه‌های سنگینی روی دست واشنگتن گذاشته و فضا را برای موج جدیدی از بحران‌ها باز کرده است."
-        ],
-        "impact": "فشار افکار عمومی آمریکا بر دولت برای دوری از درگیری نظامی مستقیم با ایران",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "The American Prospect",
-        "url": "https://prospect.org/2026/12/02/democrats-cant-get-outflanked-on-iran/",
-        "clean_url": "https://prospect.org/2026/12/02/democrats-cant-get-outflanked-on-iran",
-        "image": "http://www.bing.com/th?id=ONUT.xEGs8lpHqooO7E6gLAXTnw&pid=News",
-        "timestamp": 1796176740.0
-    },
-    {
-        "id": "47804a2ec7",
-        "title_fa": "هوش مصنوعی و زنگ خطر تروریسم سایبری",
-        "title_en": "A.I. Has a Terrorism Problem",
-        "summary": [
-            "رشد ابزارهای هوش مصنوعی تهدیدات امنیتی جدیدی را خلق کرده است.",
-            "ناظران امنیتی نسبت به غفلت از خطرات تروریستی مرتبط با تکنولوژی هشدار می‌دهند."
-        ],
-        "impact": "افزایش چالش‌های امنیتی و نیاز به نظارت سخت‌گیرانه‌تر بر فناوری‌های نوین.",
-        "tag": "امنیت سایبری",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/video/opinion/100000011295740/ai-has-a-terrorism-problem.html",
-        "clean_url": "https://www.nytimes.com/video/opinion/100000011295740/ai-has-a-terrorism-problem.html",
-        "image": "http://www.bing.com/th?id=ONUT.WNhBdCCUQAAJk6-vLixRBA&pid=News",
-        "timestamp": 1796176500.0
-    },
-    {
-        "id": "3c7a47a37a",
-        "title_fa": "جدال در کنگره بر سر بودجه مرتبط با ایران",
-        "title_en": "A triumphant Chuck Schumer dives into Iran funding brawl",
-        "summary": [
-            "رهبر اکثریت سنا با چالش سنگین مهار مناقشه بودجه‌ای روبه‌روست.",
-            "اختلافات مالی بر سر سیاست‌های مربوط به ایران می‌تواند به تعطیلی دولت منجر شود."
-        ],
-        "impact": "ریسک بالای تعطیلی دولت آمریکا همزمان با تغییرات سیاسی در ژانویه.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/02/chuck-schumer-iran-war-funding-01188178",
-        "clean_url": "https://www.politico.com/news/2026/12/02/chuck-schumer-iran-war-funding-01188178",
-        "image": "http://www.bing.com/th?id=ONUT.HzlE0cZpSnfC9rrWEqqgTw&pid=News",
-        "timestamp": 1796175900.0
-    },
-    {
-        "id": "4813bd4833",
-        "title_fa": "تلاش حکومتی برای تثبیت جایگاه مذهبی مجتبی",
-        "title_en": "Iran summons Bosnian envoy after Sarajevo expels four Iranians over spying",
-        "summary": [
-            "خبرگزاری تسنیم وابسته به سپاه با انتشار بیانیه‌ای از سوی ۲۴ آخوند حکومتی، تلاش کرد مقام مذهبی بالایی برای فرزند علی خامنه‌ای دست‌وپا کند.",
-            "این مهندسی مذهبی با هدف متمرکز کردن ابزارهای قدرت و ثروت در بیت رهبری صورت می‌گیرد، در حالی که حوزه علمیه نجف هیچ واکنشی به این ترفند نشان نداده است."
-        ],
-        "impact": "آشکار شدن تلاش‌های پشت‌پرده برای مهندسی جانشینی در ساختار قدرت.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612023401",
-        "clean_url": "https://www.iranintl.com/en/202612023401",
-        "image": "http://www.bing.com/th?id=ONUT.l4RlISzj_P-1xfUssvL8Bg&pid=News",
-        "timestamp": 1796175180.0
-    },
-    {
-        "id": "90dad3ec21",
-        "title_fa": "پیشنهاد مسیر تجاری جدید ارمنستان به ج‌ام‌هوری اسلامی",
-        "title_en": "Armenia pitches new Trump trade route to Iran as ‘opportunity’ amid war: ‘They trust us’",
-        "summary": [
-            "ارمنستان در حال مذاکره برای ایجاد یک کریدور تجاری جدید مرتبط با ج‌ام‌هوری اسلامی است.",
-            "ایروان این طرح را فرصتی مناسب برای دور زدن تنش‌ها و تحریم‌ها ارزیابی می‌کند."
-        ],
-        "impact": "تلاش ارمنستان برای حفظ منافع اقتصادی خود در سایه تحریم‌های غرب و ج‌ام‌هوری اسلامی.",
-        "tag": "اقتصادی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "www.wfiwradio.com",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbG01cVdLeWNDOUVoekoyV09OUDRlcFVVUWU0YzI4QkNUTzVhY2M4bW1BajVuNFE3d1pUV1JKZk1CS0FZNW5KWkc3RnZhM0lVbktXcWlfRVlQM0FYRHUzT3YwS0JBQUV1TlNpNE9pNkR1LVA3NjJKenZzazJYNlIzbHBwYThHek1uVmhOQ3dUaXB2dC1DeUNRX3Q2YW9NMExGN3lHMklsWHpjNEdMLVZWZGdsVm5xRllBa0lZU253?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbG01cVdLeWNDOUVoekoyV09OUDRlcFVVUWU0YzI4QkNUTzVhY2M4bW1BajVuNFE3d1pUV1JKZk1CS0FZNW5KWkc3RnZhM0lVbktXcWlfRVlQM0FYRHUzT3YwS0JBQUV1TlNpNE9pNkR1LVA3NjJKenZzazJYNlIzbHBwYThHek1uVmhOQ3dUaXB2dC1DeUNRX3Q2YW9NMExGN3lHMklsWHpjNEdMLVZWZGdsVm5xRllBa0lZU253",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796173352.0
     }
 ]
