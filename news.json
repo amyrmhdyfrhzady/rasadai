@@ -406,6 +406,60 @@
         "timestamp": 1796367440.0
     },
     {
+        "id": "846c8c026b",
+        "title_fa": "رکوردشکنی کاهش ذخایر استراتژیک نفت آمریکا همزمان با تنش با تهران",
+        "title_en": "US oil emergency? Iran empties Trump’s crude shield; American strategic reserve hits 40-year low",
+        "summary": [
+            "ذخایر اضطراب نفت آمریکا به پایین‌ترین حد خود در چهار دهه اخیر سقوط کرد.",
+            "رویارویی واشنگتن با ایران در تنگه هرمز فشار مضاعفی بر منابع انرژی ایالات متحده وارد کرده است."
+        ],
+        "impact": "آسیب‌پذیری شدید امنیت انرژی آمریکا در برابر تنش‌های خلیج فارس.",
+        "tag": "نفت",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The Times of India on MSN",
+        "url": "https://www.msn.com/en-in/news/other/us-oil-emergency-iran-empties-trump-s-crude-shield-american-strategic-reserve-hits-40-year-low/vi-AA2iQjUk",
+        "clean_url": "https://www.msn.com/en-in/news/other/us-oil-emergency-iran-empties-trump-s-crude-shield-american-strategic-reserve-hits-40-year-low/vi-AA2iQjUk",
+        "image": "http://www.bing.com/th?id=ONUT.ccb5niscflK1t7HbDCGX6A&pid=News",
+        "timestamp": 1796366703.0
+    },
+    {
+        "id": "707c351ad4",
+        "title_fa": "عقب‌نشینی تدریجی ترامپ از حمایت همه‌جانبه از مدیرعامل انویدیا",
+        "title_en": "Trump softens support for Jensen Huang, saying his future will be ‘up largely to the senators’",
+        "summary": [
+            "فشار سناتورها در کنگره باعث شد تا ترامپ سرنوشت مدیریتی جنسن هوانگ را به تصمیم سنا واگذار کند.",
+            "مدیرعامل انویدیا به دلیل فروش تراشه‌ها به چین و چالش‌های امنیتی تحت بازخواست شدید قرار گرفت."
+        ],
+        "impact": "تضعیف موقعیت غول‌های فناوری آمریکا در مواجهه با قوانین سخت‌گیرانه امنیت ملی.",
+        "tag": "فناوری",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/04/politics/live-news/trump-jensen-huang-testimony-fallout",
+        "clean_url": "https://www.cnn.com/2026/12/04/politics/live-news/trump-jensen-huang-testimony-fallout",
+        "image": "http://www.bing.com/th?id=ONUT.bho7opoRac4hnoEB_b6Jdw&pid=News",
+        "timestamp": 1796365380.0
+    },
+    {
+        "id": "d15ed82676",
+        "title_fa": "غیبت احتمالی پوتین در نشست گروه ۲۰ به میزبانی فلوریدا",
+        "title_en": "Trump says he doesn’t expect Putin to attend Florida G20 summit but Russia will send a top official",
+        "summary": [
+            "رئیس‌جمهور آمریکا اعلام کرد که ولادیمیر پوتین احتمالا در نشست گروه ۲۰ حضور نخواهد یافت و مسکو سطح پایین‌تری را اعزام می‌کند.",
+            "دعوت جنجالی ترامپ از رهبر روسیه با حاشیه‌های زیادی همراه بوده اما مسکو همچنان در انزوای غرب باقی مانده است."
+        ],
+        "impact": "کاهش شانس دیالوگ مستقیم مسکو و واشنگتن برای حل بحران‌های جهانی در خاک آمریکا.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0.0,
+        "source": "Daily Press",
+        "url": "https://www.dailypress.com/2026/12/04/trump-putin-florida-g20-russia/",
+        "clean_url": "https://www.dailypress.com/2026/12/04/trump-putin-florida-g20-russia",
+        "image": "http://www.bing.com/th?id=ONUT.fxUdeURqiflWJ4IH297n5A&pid=News",
+        "timestamp": 1796365200.0
+    },
+    {
         "id": "4fd8db72f8",
         "title_fa": "اعتراف نماینده مجلس به پیگیری بمب اتم حین مذاکرات",
         "title_en": "Iran can pursue nuclear bomb while negotiating, senior lawmaker says",
@@ -5405,60 +5459,5 @@
         "clean_url": "https://www.huffpost.com/entry/trump-blames-biden-nvidia-scandal-jensen-huang_n_6b0ffae1e4b06e99eba3f578",
         "image": "http://www.bing.com/th?id=ONUT.MAdrQrAV5QkY_unD1lsH7Q&pid=News",
         "timestamp": 1796193660.0
-    },
-    {
-        "id": "67a5cee820",
-        "title_fa": "گزارش ارتش آمریکا از عبور پهپاد ساخت ایران از پدافند پایگاه",
-        "title_en": "US Army probe finds Iranian drone that killed 6 soldiers in Kuwait eluded defenses",
-        "summary": [
-            "به گزارش روزنامه تایمز اسرائیل، نتایج تحقیقات ارتش آمریکا نشان می‌دهد پهپاد ساخت ایران توانسته با دور زدن سیستم‌های دفاع هوایی، به کشته شدن شش نیروی آمریکایی در کویت منجر شود.",
-            "این گزارش بر آسیب‌پذیری پایگاه‌های منطقه‌ای در برابر پرنده‌های ارتفاع پست و لزوم بازنگری در پروتکل‌های کشف زودهنگام تمرکز دارد.",
-            "بررسی فرماندهی نظامی آمریکا نشان می‌دهد شبکه‌های راداری مستقر، موفق به رهگیری این مسیر پروازی نشده بودند."
-        ],
-        "impact": "بازنگری فوری در آرایش پدافندی نیروهای آمریکایی در خاورمیانه و تشدید تمهیدات ضدپهپادی در پایگاه‌های حساس منطقه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWdCeDFHc3RabEhMb2l2WkNyMVNwdGZGVWpGZ1hRdm1DMGM2aVFtX25rVU1aNkVPR2NnR3hsRVcyZzYwTFZjN0pheXFzYVd2SUw2Z2YxNmR5WGdmX1lic1IxUExCTlE0Y2RxN2NoRlQ0UXIzWkJrcXBvaVZIbDBTekZsRm5nUmNGaWd6UkRlb2lQUk9VSjItOGpjYmhUN3c0X0o2ZHhuVVQzZWRrNHBjQ3Uxd9IBuAFBVV95cUxObTdzUmtDUGFvNDJiRWMwOWp1VWFXd1hBUnZzenJ2RmtNY2MteVhNTDM2aG9RWEg3SUFrWmlnendrSl80MmxTS2o3WFpfLUNmcjhXT2JIN19CVFhrNEw0U0hUMDU0MmllaEh5aFdLeU5QZmotY19Gbk1Ray1lbldqVmNmUFdBeVViSlgxRDdOVmVoLXdacXJZUW5TUmFHaW5LMkl4VDZNX3RSSWdjSm5WdGg2b3hHckhN?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWdCeDFHc3RabEhMb2l2WkNyMVNwdGZGVWpGZ1hRdm1DMGM2aVFtX25rVU1aNkVPR2NnR3hsRVcyZzYwTFZjN0pheXFzYVd2SUw2Z2YxNmR5WGdmX1lic1IxUExCTlE0Y2RxN2NoRlQ0UXIzWkJrcXBvaVZIbDBTekZsRm5nUmNGaWd6UkRlb2lQUk9VSjItOGpjYmhUN3c0X0o2ZHhuVVQzZWRrNHBjQ3Uxd9IBuAFBVV95cUxObTdzUmtDUGFvNDJiRWMwOWp1VWFXd1hBUnZzenJ2RmtNY2MteVhNTDM2aG9RWEg3SUFrWmlnendrSl80MmxTS2o3WFpfLUNmcjhXT2JIN19CVFhrNEw0U0hUMDU0MmllaEh5aFdLeU5QZmotY19Gbk1Ray1lbldqVmNmUFdBeVViSlgxRDdOVmVoLXdacXJZUW5TUmFHaW5LMkl4VDZNX3RSSWdjSm5WdGg2b3hHckhN",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796193433.0
-    },
-    {
-        "id": "c08f0ecf64",
-        "title_fa": "دست رد ترامپ به توافق با ج.ا و ابهام در آینده",
-        "title_en": "Trump dismisses deal with Iran, leaving path to peace unclear",
-        "summary": [
-            "دونالد ترامپ هرگونه توافق با حکومت ایران را رد کرد.",
-            "موضع تازه واشنگتن مسیر هرگونه توافق دیپلماتیک را مبهم‌تر ساخت."
-        ],
-        "impact": "بازگشت احتمالی به سیاست فشار حداکثری و افزایش چالش‌های اقتصادی برای حکومت.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Middle East Online",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWttWEtQWWVrblJBSXlOMEk1YjNkVEs3eDc5MktIV3hQbmRjUDZreWVBR2twRFptOF8tbDlVaF9yTE9nV3pnbHFLeEhBMUFsSTJtc0EwTU5ZdmRELU1NUGFIOTgtWDdPb2hoUWxlaHloUm41a1FfX25oc21KSmJEMnQ5QTRjTFVkdFh1VUM3dw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWttWEtQWWVrblJBSXlOMEk1YjNkVEs3eDc5MktIV3hQbmRjUDZreWVBR2twRFptOF8tbDlVaF9yTE9nV3pnbHFLeEhBMUFsSTJtc0EwTU5ZdmRELU1NUGFIOTgtWDdPb2hoUWxlaHloUm41a1FfX25oc21KSmJEMnQ5QTRjTFVkdFh1VUM3dw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796192296.0
-    },
-    {
-        "id": "2145f361a1",
-        "title_fa": "هشدار سازمان ملل درباره پیامدهای خطرناک بحران ایران",
-        "title_en": "UN chief warns Iran impasse carries ‘extremely high’ global price",
-        "summary": [
-            "دبیرکل سازمان ملل نسبت به بن‌بست سیاسی و تنش‌های پیرامون ایران هشدار داد.",
-            "این مقام ارشد جهانی تاکید کرد که تداوم وضعیت کنونی هزینه سنگینی برای امنیت و اقتصاد جهانی خواهد داشت."
-        ],
-        "impact": "افزایش نگرانی‌های بین‌المللی از تشقشق ثبات در منطقه و جهان.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "Muslim Network TV",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHozU3NuQ0xodEthOE9MaEZwOGI3NTBrVzMwNm1PeXQxWlRXTnFqU1dCNGFYRi02bjhOYS1rbXlGZTZ3dTNVekphaUxmQXZwMEZSMDZoMmIyY2FiV1BzYlpxbkJGQ1dDUjRsdEZjcjBmVTRLSWJQVTcwTXp2NXphcDJoWXFVY3JFTWRnTXcwVWRrNkNrTm1LSUlmQUVpVmNRUHU0YzJ6dUhfVTBmcS0zUDZuSVJsZ2FtUXNIZFZfWGQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHozU3NuQ0xodEthOE9MaEZwOGI3NTBrVzMwNm1PeXQxWlRXTnFqU1dCNGFYRi02bjhOYS1rbXlGZTZ3dTNVekphaUxmQXZwMEZSMDZoMmIyY2FiV1BzYlpxbkJGQ1dDUjRsdEZjcjBmVTRLSWJQVTcwTXp2NXphcDJoWXFVY3JFTWRnTXcwVWRrNkNrTm1LSUlmQUVpVmNRUHU0YzJ6dUhfVTBmcS0zUDZuSVJsZ2FtUXNIZFZfWGQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796191687.0
     }
 ]
