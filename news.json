@@ -276,6 +276,24 @@
         "timestamp": 1796396253.0
     },
     {
+        "id": "4c76bedd3a",
+        "title_fa": "جان بولتون به شش ماه زندان محکوم شد",
+        "title_en": "AP reporter explains Bolton’s 6-month prison sentence for mishandling classified information",
+        "summary": [
+            "مشاور امنیت ملی سابق دولت ترامپ به اتهام افشای اسناد محرمانه به نزدیکانش دادگاهی شد.",
+            "قاضی پرونده با وجود درخواست تخفیف، حکم شش ماه زندان فدرال را برای او صادر کرد."
+        ],
+        "impact": "برخورد قضایی سنگین با یک چهره ارشد امنیتی آمریکا به دلیل تخلف در نگهداری اسناد.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "Associated Press News",
+        "url": "https://apnews.com/video/ap-reporter-explains-boltons-6-month-prison-sentence-for-mishandling-classified-information-abc93f9dd37c495db84e486220c75087",
+        "clean_url": "https://apnews.com/video/ap-reporter-explains-boltons-6-month-prison-sentence-for-mishandling-classified-information-abc93f9dd37c495db84e486220c75087",
+        "image": "http://www.bing.com/th?id=ONUT.KokCjzdl1-bxxmkSov65Uw&pid=News",
+        "timestamp": 1796394660.0
+    },
+    {
         "id": "4846725de1",
         "title_fa": "بازی دوگانه تهران؛ ادعای صلح‌طلبی کنار اصرار بر دفاع مشروع",
         "title_en": "Iran stresses right to self-defense while calling for peaceful settlement",
@@ -292,6 +310,24 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/iran-stresses-right-to-self-defense-while-calling-for-peaceful-settlement",
         "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/AP26315584785940.jpg",
         "timestamp": 1796394660.0
+    },
+    {
+        "id": "ef1da7e58c",
+        "title_fa": "اعتراف بولتون به خطای جدی امنیتی",
+        "title_en": "Ex-national security adviser Bolton tells judge he 'erred seriously' in mishandling classified info",
+        "summary": [
+            "مشاور سابق امنیت ملی آمریکا در دادگاه اعتراف کرد که در حفظ اطلاعات دفاعی لغزش داشته است.",
+            "درخواست وکیل او برای مجازات تعلیقی و آزادی مشروط توسط قاضی رد شد."
+        ],
+        "impact": "تشدید حساسیت نهادهای قضایی آمریکا روی پرونده‌های مرتبط با افشای اسناد دولتی.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "Los Angeles Times on MSN",
+        "url": "https://www.msn.com/en-us/news/other/ex-national-security-adviser-bolton-tells-judge-he-erred-seriously-in-mishandling-classified-info/ar-AA2iSVRo",
+        "clean_url": "https://www.msn.com/en-us/news/other/ex-national-security-adviser-bolton-tells-judge-he-erred-seriously-in-mishandling-classified-info/ar-AA2iSVRo",
+        "image": "http://www.bing.com/th?id=ONUT.PGmut_kIF438UhGqKKPu4A&pid=News",
+        "timestamp": 1796394600.0
     },
     {
         "id": "45ffd53177",
@@ -347,6 +383,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVDlIazVLWS1xcDd1N2s1aDA4bVc3Y0laa3ZLazNITjEwelMzdDNXVzQyNk9nQXZkYWNOeW1oWkRISk1heWx1UnUtMG13NnVNaFY0OVJmVXFLNlBXLXVUS28xV2JkeU1oRGdOM0tMS2lyR1dFS3AyVmo5WTlBcFRNQmpwRmtxTk5FTURweHJlVVRHNG1QOWNPYnlOR2p1dUJkYU83akZPVThzcDlVVmdhcVhHZlN6WUlDampUOE53",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796393510.0
+    },
+    {
+        "id": "74d6914577",
+        "title_fa": "لغو دسترسی امنیتی ارشد مدیرعامل انویدیا",
+        "title_en": "Jensen Huang said he wasn't sure if he still has security clearance, but it ended when he resigned from Nvidia",
+        "summary": [
+            "مجوز دسترسی فوق‌محرمانه جنسن هوانگ پس از حواشی اخیر لغو شد.",
+            "این تصمیم توسط آژانس ملی امنیت هسته‌ای آمریکا اجرایی شده است."
+        ],
+        "impact": "محدود شدن دسترسی شرکت‌های فناوری به پروژه‌های حساس انرژی و هسته‌ای آمریکا.",
+        "tag": "امنیت",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
+        "clean_url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation",
+        "image": "http://www.bing.com/th?id=ONUT.bQPw4ZgslCnP5l0-AJJVFg&pid=News",
+        "timestamp": 1796392920.0
     },
     {
         "id": "f4e1114e8e",
@@ -624,6 +678,42 @@
         "timestamp": 1796382498.0
     },
     {
+        "id": "379e5684ae",
+        "title_fa": "چالش‌های مدیرعامل انویدیا درباره روابط با چین",
+        "title_en": "Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China",
+        "summary": [
+            "شهادت جنسن هوانگ در کنگره ابهامات زیادی درباره رویکرد امنیتی این شرکت ایجاد کرد.",
+            "ناظران سیاسی نسبت به بی‌توجهی شرکت‌های بزرگ فناوری به خطرات امنیت ملی هشدار می‌دهند."
+        ],
+        "impact": "افزایش فشار نظارتی بر غول‌های فناوری آمریکا برای قطع وابستگی به بازار چین.",
+        "tag": "فناوری",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+        "clean_url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+        "image": "http://www.bing.com/th?id=ONUT.WIirF6kSFy2C8oCMfosBIg&pid=News",
+        "timestamp": 1796382300.0
+    },
+    {
+        "id": "6034c38a2b",
+        "title_fa": "تعطیلی موقت مرکز هنری کندی برای بازسازی",
+        "title_en": "Judge allows Kennedy Center to close for renovations",
+        "summary": [
+            "دادگاه مجوز لازم برای تعطیلی این مجموعه فرهنگی را صادر کرد.",
+            "پروژه نوسازی این مکان از هفته‌های آینده کلید می‌خورد."
+        ],
+        "impact": "توقف فعالیت‌های فرهنگی مرکز کندی تا پایان عملیات عمرانی.",
+        "tag": "فرهنگی",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "USA TODAY",
+        "url": "https://www.usatoday.com/story/news/politics/2026/12/04/kennedy-center-closing-renovations-judge-ruling/93086626007/",
+        "clean_url": "https://www.usatoday.com/story/news/politics/2026/12/04/kennedy-center-closing-renovations-judge-ruling/93086626007",
+        "image": "http://www.bing.com/th?id=ONUT.fKKhm9t4IDEWuPVxGh7WjA&pid=News",
+        "timestamp": 1796381340.0
+    },
+    {
         "id": "e8b9c53a54",
         "title_fa": "تورم ۹۱ درصدی و سقوط آزاد ریال در جبهه اقتصاد",
         "title_en": "Iran's Inflation Hits 91% and Food Prices More Than Double",
@@ -714,6 +804,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfVnJnRnk0UVd0b1dieC1pUS0zNndKSHA4aEVwbHNWUXlnaGpad3F4aDZuRkhYb21ZTXFGemxwOUl2NXBKaGd6THVBTQ",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796378662.0
+    },
+    {
+        "id": "b65ece09c6",
+        "title_fa": "وضعیت رکودی بازار کار ایالات متحده",
+        "title_en": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+        "summary": [
+            "کاهش استخدام‌ها در ماه نوامبر نشان‌دهنده رکود خفیف در اقتصاد آمریکا است.",
+            "افت نرخ بیکاری هم‌زمان با کاهش تقاضا برای نیروی کار ثبت شد."
+        ],
+        "impact": "ایجاد تردید در سیاست‌های اقتصادی فدرال رزرو برای تصمیم‌گیری درباره نرخ بهره.",
+        "tag": "ارز",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+        "clean_url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+        "image": "http://www.bing.com/th?id=ONUT.l1hZeVeVGnplVhxiY4kEzQ&pid=News",
+        "timestamp": 1796378280.0
     },
     {
         "id": "0fa36448bf",
@@ -954,6 +1062,24 @@
         "clean_url": "https://www.msn.com/en-us/news/other/the-latest-trump-signs-63-pardons-and-commutations-outpacing-his-first-term-clemencies/ar-AA2iS2W6",
         "image": "http://www.bing.com/th?id=ONUT.QpemFGjFCda5yb5T06PvMA&pid=News",
         "timestamp": 1796369734.0
+    },
+    {
+        "id": "d8b9b7bf3a",
+        "title_fa": "درگیری لفظی سیاستمداران آمریکایی بر سر اسرائیل",
+        "title_en": "‘Losing is hard:’ Elissa Slotkin jabs back after Haley Stevens’ criticism",
+        "summary": [
+            "نمایندگان حزب دموکرات در سنا و مجلس بر سر مواضع خاورمیانه‌ای وارد چالش شدند.",
+            "اختلاف‌نظرها درباره حمایت از سیاست‌های اسرائیل در واشنگتن بالا گرفته است."
+        ],
+        "impact": "شکاف در بدنه حزبی آمریکا بر سر پرونده‌های سیاست خارجی و خاورمیانه.",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "mlive",
+        "url": "https://www.mlive.com/politics/2026/12/losing-is-hard-elissa-slotkin-jabs-back-after-haley-stevens-criticism.html",
+        "clean_url": "https://www.mlive.com/politics/2026/12/losing-is-hard-elissa-slotkin-jabs-back-after-haley-stevens-criticism.html",
+        "image": "http://www.bing.com/th?id=ONUT.J7_IP-UqCUILLacv_AMsjg&pid=News",
+        "timestamp": 1796369700.0
     },
     {
         "id": "e1dad8b4f7",
@@ -5335,132 +5461,5 @@
         "clean_url": "https://www.iranintl.com/en/202612025446",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/13092bc5df04696bc6e79a828eef35afcb607f0e-3229x2172.jpg?rect=0,10,3229,2153&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1796227440.0
-    },
-    {
-        "id": "79cf623970",
-        "title_fa": "چانه‌زنی دموکرات‌ها و جمهوری‌خواهان بر سر جنگ با ایران",
-        "title_en": "Republicans negotiating with Democrats on Iran war restrictions",
-        "summary": [
-            "دموکرات‌ها تهدید تعطیلی دولت را اهرمی برای مهار ماجراجویی‌های نظامی کرده‌اند.",
-            "مخالفت با جنگ تازه در کنگره جدی‌تر شده است."
-        ],
-        "impact": "محدود شدن دست‌باز دولت آمریکا برای آغاز درگیری نظامی جدید.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.1,
-        "source": "HuffPost on MSN",
-        "url": "https://www.msn.com/en-us/news/other/republicans-negotiating-with-democrats-on-iran-war-restrictions/ar-AA2iKmJ8",
-        "clean_url": "https://www.msn.com/en-us/news/other/republicans-negotiating-with-democrats-on-iran-war-restrictions/ar-AA2iKmJ8",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796227438.0
-    },
-    {
-        "id": "303231bbae",
-        "title_fa": "اسرائیل در نقطه عطف؛ چالش‌های دولت جدید",
-        "title_en": "Israel at a Turning Point: Can Its New Government Navigate a Changing World?",
-        "summary": [
-            "دولت جدید اسرائیل با تحولات ژئوپلیتیک پیچیده‌ای در سطح منطقه و جهان روبرو است.",
-            "سیاست خارجی و امنیتی تل‌آویو باید با سرعت خود را با شرایط جدید تطبیق دهد."
-        ],
-        "impact": "آرایش سیاسی و امنیتی جدید اسرائیل بر معادلات خاورمیانه تاثیر مستقیم دارد.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "TV7 Israel News",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByck5qVUR4dzF2d200M1BET2NiUzlFTWdRcEloZTRwV3liRGw5ZkVyTjV0T0VIR0JaVVBqQ2tZaEVUQzhtN0Q5NzlzVlJTUE1CWHp1ZnliaTRxZUxJUzN6NVZmSm53clB1Y29tMkxDeEpNcmdCQnVTTzJn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByck5qVUR4dzF2d200M1BET2NiUzlFTWdRcEloZTRwV3liRGw5ZkVyTjV0T0VIR0JaVVBqQ2tZaEVUQzhtN0Q5NzlzVlJTUE1CWHp1ZnliaTRxZUxJUzN6NVZmSm53clB1Y29tMkxDeEpNcmdCQnVTTzJn",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796227425.0
-    },
-    {
-        "id": "cc5604c3f6",
-        "title_fa": "چالش مدیرعامل انویدیا در کنگره بر سر رقابت هوش مصنوعی با چین",
-        "title_en": "What the interrogation of Jensen Huang is really all about",
-        "summary": [
-            "جلسه بازخواست جنسن هوانگ در کنگره آمریکا بازتاب رقابت نفس‌گیر واشنگتن و پکن در حوزه هوش مصنوعی است.",
-            "آمریکا نگران است که سرمایه‌گذاری‌های عظیم حزب کمونیست چین، برتری تکنولوژیک ایالات متحده را به خطر بیندازد."
-        ],
-        "impact": "فشار بر شرکت‌های بزرگ فناوری آمریکا برای مهار پیشرفت‌های چین به شدت افزایش یافته است.",
-        "tag": "فناوری",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/03/business/china-us-ai-race-jensen-huang-nvidia",
-        "clean_url": "https://www.cnn.com/2026/12/03/business/china-us-ai-race-jensen-huang-nvidia",
-        "image": "http://www.bing.com/th?id=ONUT.n5BLWm8NQqdOeTy8DTWryg&pid=News",
-        "timestamp": 1796227200.0
-    },
-    {
-        "id": "fd01184f6b",
-        "title_fa": "فشار حداکثری واشنگتن و تهدیدهای منطقه‌ای حاکمیت",
-        "title_en": "NATO chief backs US Iran policy, Tehran warns against blockade support",
-        "summary": [
-            "خزانه داری آمریکا قصد دارد شبکه های بانکی، ارز دیجیتال و تجارت جـمـهـورۍ اسـلامـۍ را کاملاً فلج کند.",
-            "روسیه و ایران برای دور زدن تحریم ها روی پروژه های دیجیتال مشترک کار می کنند.",
-            "ستاد کل ارتش جـمـهـورۍ اسـلامـۍ تهدید کرده است در صورت حمله به تاسیسات داخلی، کل زیرساخت انرژی منطقه را نابود می کند."
-        ],
-        "impact": "تنگ شدن حلقه تحریم های مالی و افزایش احتمال درگیری های انرژی در منطقه",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/liveblog/202612032147",
-        "clean_url": "https://www.iranintl.com/en/liveblog/202612032147",
-        "image": "http://www.bing.com/th?id=ONUT.Tj_3wEVHsp8c80ZGJ7Ex1Q&pid=News",
-        "timestamp": 1796227200.0
-    },
-    {
-        "id": "6e30a0e3b0",
-        "title_fa": "امتناع دولت ترامپ از افشای یادداشت جنجالی هواپیمای قطر",
-        "title_en": "Trump administration invokes executive privilege to avoid turning over Qatari Air Force One memo",
-        "summary": [
-            "دولت ترامپ با استناد به مصونیت اجرایی، از تحویل یادداشت حقوقی مربوط به پذیرش هواپیمای اهدایی قطر سر باز زد.",
-            "این یادداشت توسط دادستان کل سابق برای توجیه قانونی پذیرش این جت نگارش شده بود."
-        ],
-        "impact": "ایجاد ابهام و جنجال سیاسی جدید پیرامون روابط مالی و هدایای دولتی.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "Associated Press News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/trump-administration-invokes-executive-privilege-to-avoid-turning-over-qatari-air-force-one-memo/ar-AA2iK05V",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-administration-invokes-executive-privilege-to-avoid-turning-over-qatari-air-force-one-memo/ar-AA2iK05V",
-        "image": "http://www.bing.com/th?id=ONUT.QV_3v2ChDMTGSrBSvsh3PQ&pid=News",
-        "timestamp": 1796227001.0
-    },
-    {
-        "id": "71807735c9",
-        "title_fa": "عقب‌نشینی جمهوری‌خواهان سنا؛ طرح محدودیت بودجه جنگ با ای-ران",
-        "title_en": "Momentum grows for Iran war funding guardrails ahead of shutdown deadline",
-        "summary": [
-            "سناتورهای حزب جمهوری‌خواه در حال بررسی تعیین مانع و چهارچوب قانونی برای بودجه جنگ احتمالی هستند.",
-            "این اقدام در ازای موافقت با بودجه کلی دفاعی و جلوگیری از تعطیلی دولت شکل گرفته است."
-        ],
-        "impact": "تلاش کنگره برای مهار اختیارات نظامی دولت در قبال تنش‌های خاورمیانه.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": 0.1,
-        "source": "Politico on MSN",
-        "url": "https://www.msn.com/en-us/news/other/momentum-grows-for-iran-war-funding-guardrails-ahead-of-shutdown-deadline/ar-AA2iJw6L",
-        "clean_url": "https://www.msn.com/en-us/news/other/momentum-grows-for-iran-war-funding-guardrails-ahead-of-shutdown-deadline/ar-AA2iJw6L",
-        "image": "http://www.bing.com/th?id=ONUT.RkOvwdqLK5WQBbTL65MxXA&pid=News",
-        "timestamp": 1796225899.0
-    },
-    {
-        "id": "1a5f4941b1",
-        "title_fa": "خط و نشان هوایی ج.مهوری ا.سلامی در تنگه هرمز",
-        "title_en": "Iran says capabilities displayed in Hormuz only part of its strength",
-        "summary": [
-            "فرمانده پدافند هوایی ارتش مدعی شد توانمندی‌های به نمایش گذاشته شده در تنگه هرمز تنها بخش کوچکی از قدرت نظامی کشور است.",
-            "مقام‌های ارشد نظامی تهدید کرده‌اند که در صورت حمله به تاسیسات انرژی داخل خاک کشور، زیرساخت‌های انرژی منطقه نابود خواهد شد."
-        ],
-        "impact": "افزایش تنش‌های نظامی و روانی در خلیج فارس و تهدید مستقیم شریان‌های انرژی منطقه.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612026421",
-        "clean_url": "https://www.iranintl.com/en/202612026421",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/13092bc5df04696bc6e79a828eef35afcb607f0e-3229x2172.jpg?rect=0,10,3229,2153&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1796225340.0
     }
 ]
