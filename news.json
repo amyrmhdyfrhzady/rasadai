@@ -309,6 +309,25 @@
         "timestamp": 1796342893.0
     },
     {
+        "id": "f6d7f3c7cb",
+        "title_fa": "افشای گزارش محرمانه؛ ناکامی رادارهای آمریکا در برابر پهپادهای ایرانی",
+        "title_en": "Missiles intercepted over Riyadh and Taiz hit by strikes as Yemen war rages on",
+        "summary": [
+            "گزارش محرمانه ارتش آمریکا نشان می‌دهد پدافند و رادارهای این کشور در شناسایی پهپاد انتحاری ایران کاملاً ناکام ماندند؛ حمله‌ای که ۶ کشته و ۳۵ مجروح روی دست آمریکایی‌ها گذاشت.",
+            "سربازان بازمانده پنتگون را متهم کرده‌اند که تهدیدات پهپادی ایران را نادیده گرفته و پایگاه را بدون دفاع رها کرده بود.",
+            "این افتضاح پدافندی در کویت، ضعف کلیدی واشنگتن را در مقابله با تکنولوژی پهپادی و تاکتیک‌های نبرد ناهمطراز افشا کرد."
+        ],
+        "impact": "اثبات ناکارآمدی پدافند آمریکا در برابر نبرد پهپادی و احتمال تغییر چیدمان دفاعی واشنگتن در منطقه.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "The New Arab",
+        "url": "https://www.newarab.com/news/interception-over-riyadh-strikes-taiz-hit-yemen-war-rages",
+        "clean_url": "https://www.newarab.com/news/interception-over-riyadh-strikes-taiz-hit-yemen-war-rages",
+        "image": "https://www.newarab.com/sites/default/files/styles/image_345x195/public/2307084868.jpeg?h=199d8c1f&itok=UgjLwJZs",
+        "timestamp": 1796342400.0
+    },
+    {
         "id": "3c08307f93",
         "title_fa": "تغییر اولویت‌های پکن در قبال پیونگ‌یانگ و سایه روسیه",
         "title_en": "What Kim’s state visit reveals about China’s evolving priorities on North Korea",
@@ -5431,23 +5450,5 @@
         "clean_url": "https://www.msn.com/en-us/money/markets/senate-democrats-move-to-curb-iran-war-funds-as-oil-slips-past-us-blockade/ar-AA2iFN4u",
         "image": "http://www.bing.com/th?id=ONUT.5ioqiDV7QFmxhhTG5zkdLA&pid=News",
         "timestamp": 1796164734.0
-    },
-    {
-        "id": "967cd42863",
-        "title_fa": "حملات جدید در تنگه هرمز همزمان با هشدار ترامپ به چین",
-        "title_en": "New Attacks Reported on Ships Near Hormuz as Trump Discusses Iran with Xi",
-        "summary": [
-            "ثبت حملات تازه به کشتی‌های تجاری در آب‌های نزدیک تنگه هرمز که امنیت خلیج فارس را دوباره به بحران کشیده است.",
-            "رئیس‌جمهور آمریکا همزمان پرونده مهار جمهوری اسلامی و خرید نفت توسط پکن را با شی جین‌پینگ روی میز گذاشته است."
-        ],
-        "impact": "افزایش ریسک امنیت دریایی و فشار اقتصادی همه‌جانبه بر نفتکش‌ها.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTlGWjlEeGYtdkpEckRTT3pFMDk3OER0NVZaNVhVS1dOazRXMU14VVR1QlhkV0daYlUxLWtNR1dRdHphU0Rxd2hETExKNmtlNl80ekNXN2Fpa1hCY3ZreEQ5c0VYYVgycFEtX1c4UkdweGRqVWZfWkdMbkJUTl9CNTZKQzBhMGdGWjBjS0VKajZlWU9yWkE2WWxPWW8wZjlUMTVNT0tmdw?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTlGWjlEeGYtdkpEckRTT3pFMDk3OER0NVZaNVhVS1dOazRXMU14VVR1QlhkV0daYlUxLWtNR1dRdHphU0Rxd2hETExKNmtlNl80ekNXN2Fpa1hCY3ZreEQ5c0VYYVgycFEtX1c4UkdweGRqVWZfWkdMbkJUTl9CNTZKQzBhMGdGWjBjS0VKajZlWU9yWkE2WWxPWW8wZjlUMTVNT0tmdw",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796164332.0
     }
 ]
