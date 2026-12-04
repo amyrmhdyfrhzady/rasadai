@@ -109,6 +109,25 @@
         "timestamp": 1796376080.0
     },
     {
+        "id": "68085013dc",
+        "title_fa": "ورود شهباز شریف به تهران برای نشست سران اکو",
+        "title_en": "Pakistan's Sharif arrives in Tehran for ECO summit, to meet Pezeshkian",
+        "summary": [
+            "بر اساس گزارش ایران اینترنشنال به نقل از دفتر نخست‌وزیر پاکستان، شهباز شریف روز جمعه برای شرکت در هجدهمین نشست سازمان همکاری اقتصادی (اکو) و دیدار با مسعود پزشکیان وارد تهران شد و در فرودگاه مهرآباد مورد استقبال اسکندر مومنی، وزیر کشور ایران، قرار گرفت.",
+            "اسحاق دار، معاون نخست‌وزیر و وزیر خارجه پاکستان، شریف را در این سفر همراهی می‌کند و محور گفت‌وگوهای این نشست شامل چالش‌های منطقه‌ای و جهانی، گسترش تجارت، بهبود مسیرهای حمل‌ونقل و تقویت همکاری‌های انرژی اعلام شده است.",
+            "دفتر نخست‌وزیر پاکستان همچنین اعلام کرده است که این کشور ریاست دوره‌ای سازمان اکو را برای سال‌های ۲۰۲۶ تا ۲۰۲۷ بر عهده گرفته و میزبان نشست بعدی سران خواهد بود."
+        ],
+        "impact": "این دیدارها می‌تواند چارچوبی برای پیگیری همکاری‌های تجاری، ترانزیتی و انرژی میان تهران و اسلام‌آباد در سطح سازمان اکو فراهم کند.",
+        "tag": "دیپلماسی",
+        "urgency": 4,
+        "sentiment": 0.2,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612040917",
+        "clean_url": "https://www.iranintl.com/en/202612040917",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/ec803488fe0af2ea7131c43471aa54140cf610b5-1672x941.png?w=576&h=324&q=90&fit=max&auto=format",
+        "timestamp": 1796376060.0
+    },
+    {
         "id": "d4ccf520e6",
         "title_fa": "ادعای معاون وزیر خارجه برای پیگرد قضایی مقامات آمریکایی",
         "title_en": "Iran to hold US accountable for sanctions, deputy foreign minister says",
@@ -5437,22 +5456,5 @@
         "clean_url": "https://www.msn.com/en-au/news/other/jd-vance-brutally-mocked-for-his-interpretation-of-the-trump-dance/ar-AA2iIe3f",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796186686.0
-    },
-    {
-        "id": "6a79ffde21",
-        "title_fa": "ثبات نسبی قیمت بنزین در ایالات متحده",
-        "title_en": "Gas prices for 12/02/26: Where are the least expensive and most expensive states to buy gas?",
-        "summary": [
-            "روند کاهشی بهای سوخت در آمریکا متوقف شده و قیمت متوسط هر گالن بنزین روی رقم ۳.۴۹ دلار ثابت ماند."
-        ],
-        "impact": "آرامش موقت در بازار انرژی و هزینه‌های مصرف‌کنندگان آمریکایی.",
-        "tag": "ارز",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "mlive",
-        "url": "https://www.mlive.com/news/2026/12/gas-prices-for-120226-where-are-the-least-expensive-and-most-expensive-states-to-buy-gas.html",
-        "clean_url": "https://www.mlive.com/news/2026/12/gas-prices-for-120226-where-are-the-least-expensive-and-most-expensive-states-to-buy-gas.html",
-        "image": "http://www.bing.com/th?id=ONUT.jtbT3WBCTcATIiQu-oGmSw&pid=News",
-        "timestamp": 1796185620.0
     }
 ]
