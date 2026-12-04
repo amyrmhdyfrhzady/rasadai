@@ -1,5 +1,24 @@
 [
     {
+        "id": "6217f62dbe",
+        "title_fa": "درگیری بالگردهای ارتش اسرائیل با افراد مسلح در جنوب سوریه",
+        "title_en": "IDF troops fire at suspects in southern Syria from helicopter amid gunfight",
+        "summary": [
+            "عناصر مسلح در منطقه حائل جنوب سوریه به سمت پهپاد شناسایی ارتش اسرائیل شلیک کردند.",
+            "نیروی هوایی اسرائیل بلافاصله با اعزام بالگردهای رزمی، مواضع افراد مسلح را زیر آتش گرفت.",
+            "تل‌آویو استراتژی برخورد مستقیم و بی‌درنگ با هرگونه تحرک مشکوک در منطقه حائل مرزی را به اجرا گذاشته است."
+        ],
+        "impact": "تشدید کنترل نظامی اسرائیل در مرزهای شمالی و افزایش احتمال درگیری‌های هوایی-زمینی در جنوب سوریه.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/idf-troops-fire-at-suspects-in-southern-syria-from-helicopter-amid-gunfight/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/idf-troops-fire-at-suspects-in-southern-syria-from-helicopter-amid-gunfight",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/45345565-e1795794994140-640x400.jpg",
+        "timestamp": 1796388060.0
+    },
+    {
         "id": "e8b1dc8b69",
         "title_fa": "بازتعریف خاورمیانه در سایه تقابل واشنگتن و تهران",
         "title_en": "2026 review: US-Iran conflict reshapes the Middle East",
@@ -5437,25 +5456,6 @@
         "url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/",
         "clean_url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space",
         "image": "http://www.bing.com/th?id=ONUT.5FizNohEt8JaMLnJd8SqFg&pid=News",
-        "timestamp": 1796187480.0
-    },
-    {
-        "id": "0ec8732c62",
-        "title_fa": "مرگ وارن بافت و سایه سنگین تحریم‌های ایـران بر امپراتوری مالی‌اش",
-        "title_en": "Warren Buffett: How he built his fortune and what he thought of Iran",
-        "summary": [
-            "وارن بافت، سرمایه‌گذار بزرگ آمریکایی در ۹۶ سالگی درگذشت.",
-            "شرکت‌های زیرمجموعه او پیش‌تر به دلیل نقض تحریم‌های ایـران جریمه‌های سنگینی پرداخت کرده بودند.",
-            "او از حامیان توافق اتمی با تهران بود."
-        ],
-        "impact": "یادآوری ردپای تحریم‌های مالی ایـران در پرونده یکی از بزرگ‌ترین سرمایه‌داران جهان.",
-        "tag": "تحریم",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612027272",
-        "clean_url": "https://www.iranintl.com/en/202612027272",
-        "image": "http://www.bing.com/th?id=ONUT.O3Qs4LD8nsq9ozubleUgzQ&pid=News",
         "timestamp": 1796187480.0
     }
 ]
