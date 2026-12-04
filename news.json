@@ -1,5 +1,24 @@
 [
     {
+        "id": "f4e1114e8e",
+        "title_fa": "حمله گالانت به معامله سیاسی بر سر سربازی حریدی‌ها",
+        "title_en": "'How dare you abandon the IDF?': Ex-defense minister Gallant blasts Yashar-UTJ draft deal",
+        "summary": [
+            "یوآو گالانت توافق احتمالی برای معافیت مذهبی‌ها از خدمت سربازی را خیانت به ارتش می‌داند.",
+            "این درگیری داخلی نشان‌دهنده شکاف عمیق در کابینه اسرائیل بر سر اولویت‌های امنیتی در زمان جنگ است.",
+            "گالانت معتقد است اولویت دادن به بقای دولت بر امنیت ملی، توان رزمی ارتش را تضعیف می‌کند."
+        ],
+        "impact": "افزایش تنش‌های سیاسی در تل‌آویو و فشار بر کابینه نتانیاهو برای مدیریت بحران سربازگیری.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/how-dare-you-abandon-the-idf-ex-defense-minister-gallant-blasts-yashar-utj-draft-deal/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/how-dare-you-abandon-the-idf-ex-defense-minister-gallant-blasts-yashar-utj-draft-deal",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2024/11/F241105MA208.jpg",
+        "timestamp": 1796392380.0
+    },
+    {
         "id": "e2670c91ef",
         "title_fa": "اعتراف ناخواسته به رانت‌خواری نفتی آقازاده‌ها در سایه تحریم‌ها",
         "title_en": "Iran's Untouchables: Oil, Power, Billions and Poverty",
@@ -5440,23 +5459,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORDhrMnY5ZEhaSWd0X0ZrQmFuMFRGNWx4YjdIaXhBZnVhTzIyMkZrMVUyWXowd2FTVFRpV1FiQ2huR1RUbWVSd1oxX2NkNWJ0NkVGLXVRdnVwbWZKeklkSWJ2MXVPZjdFNlpZNExITEpYdkxXYjhzT21qOS1RdHNfZl9VMVBJQ0xkR05VczdkaXhUYUloSVhsQXBqckFpTk43WjM1RGtWbkZ4bzd2RjUwc1dNYUFwcmtTQi13MkMtRzJ3d05xSER6Vm1TR2U4TzVldmpDRVBDOWtDTUZSNG5LT1lvUEdLZmfSAewBQVVfeXFMTmc5SUM0TEc4YVAtZlZfOFdESjBHOTJiVXlTWUFwX2VWeVFNMGZia2oybHVQUFVCWFUycEVlM1JPSWl4Q1BYVHUxYi0tamdSbXdpTklNUEFHWkZoUDB2WnJaV3djRFBTTlAtZEFIQXRyN2RxQjlpNUpGSUJxNVZJb2s2dmtkYTVfbDI4NkRkRC00TnB2QVotbGNnNHVFNXJmaUZFbnFHUnZoLUJmZ2xwRHJHVXBpSDJpcDF0dWNUUFdoamk2Nnh0bHVNRndFb1A4Mjg5eU9FQ0RVSXVPVGJ6X0tFNTFodElNRkhmSUQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796189463.0
-    },
-    {
-        "id": "d2ea039dea",
-        "title_fa": "وداع با وارن بافت؛ پایان یک دوران در بازارهای مالی",
-        "title_en": "What Warren Buffett Meant for Business, Markets and More",
-        "summary": [
-            "جهان اقتصاد در پی درگذشت وارن بافت، یکی از بزرگترین سرمایه‌گذاران تاریخ، در سوگ نشست.",
-            "سبک منحصربه‌فرد او در سرمایه‌گذاری و مدیریت کسب‌وکار الگویی ماندگار برای فعالان بازار بود."
-        ],
-        "impact": "تغییرات روانی در بازارهای مالی و یادآوری پایان یک عصر طلایی سرمایه‌گذاری.",
-        "tag": "ارز",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
-        "clean_url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
-        "image": "http://www.bing.com/th?id=ONUT.TLGivA_MhwLfpnkEM2Rcqg&pid=News",
-        "timestamp": 1796189340.0
     }
 ]
