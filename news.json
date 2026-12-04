@@ -346,6 +346,24 @@
         "timestamp": 1796338883.0
     },
     {
+        "id": "16f728a577",
+        "title_fa": "افزایش نارضایتی جوانان آمریکایی از اسرائیل",
+        "title_en": "Half of young Americans view Israel as an enemy of the US, Reagan Institute poll finds",
+        "summary": [
+            "نیمی از جوانان آمریکایی اکنون اسرائیل را به عنوان دشمن ایالات متحده می‌بینند.",
+            "مخالفت با ارسال تسلیحات نظامی به اسرائیل برای نخستین بار از حمایت آن پیشی گرفت."
+        ],
+        "impact": "شکاف عمیقی در حمایت‌های سنتی واشنگتن از تل‌آویو در نسل جدید شکل گرفته است.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "The Jerusalem Post on MSN",
+        "url": "https://www.msn.com/en-ca/news/other/half-of-young-americans-view-israel-as-an-enemy-of-the-us-reagan-institute-poll-finds/ar-AA2iPyXU",
+        "clean_url": "https://www.msn.com/en-ca/news/other/half-of-young-americans-view-israel-as-an-enemy-of-the-us-reagan-institute-poll-finds/ar-AA2iPyXU",
+        "image": "http://www.bing.com/th?id=ONUT.P1AJ2ZpKVUERGgA65sbtJA&pid=News",
+        "timestamp": 1796338380.0
+    },
+    {
         "id": "3ed57c3a06",
         "title_fa": "خسارت‌های جنگ به زیرساخت‌های انرژی خلیج فارس",
         "title_en": "Here’s a List of Gulf Energy Infrastructure Damaged in Iran War",
@@ -398,6 +416,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2k3cG9QSEZlWnJkQk52NTNyTnlaUWFFdlFvVDRaSFlzRml5RTlmaHRvVHUwRFZkVmgxSzBsWUE5b1JHakYwZklTUlVBQnpvSkY3UzBBOUduVVNraWVlR2dzWjNOMmtPS3J3NHFQMldxLWliUFFrRU5kOVdYd21IT0RB",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796332763.0
+    },
+    {
+        "id": "9f0a667d4d",
+        "title_fa": "محکومیت مشاور سابق امنیت ملی آمریکا",
+        "title_en": "Ex-Trump adviser John Bolton to be sentenced for sending classified material to relatives",
+        "summary": [
+            "جان بولتون به دلیل ارسال اطلاعات طبقه‌بندی شده به بستگان خود محکوم می‌شود.",
+            "دادستان‌ها این اقدام را جرمی جدی و نقض امنیت ملی تلقی کرده‌اند."
+        ],
+        "impact": "این حکم ضربه دیگری به اعتبار چهره‌های سیاسی سنتی واشنگتن است.",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.5,
+        "source": "Associated Press News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/ex-trump-adviser-john-bolton-to-be-sentenced-for-sending-classified-material-to-relatives/ar-AA2iQclT",
+        "clean_url": "https://www.msn.com/en-us/news/other/ex-trump-adviser-john-bolton-to-be-sentenced-for-sending-classified-material-to-relatives/ar-AA2iQclT",
+        "image": "http://www.bing.com/th?id=ONUT.mKpkYN-dBgg1j0WC7zPLUQ&pid=News",
+        "timestamp": 1796331798.0
     },
     {
         "id": "960b1d5c2a",
@@ -759,6 +795,60 @@
         "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDU3BqUWpuV2VSREVJb0RQaERKTHN5N1JMYms0OVN6eVR6SlFybGpUSlBwZnZGSmxyTDdBcm5Wb0M5SVV6TnNaWThCWVNUM0I4RHB2YTBnSHVHUkZpZ0UzejhiY0NlNUpia2dqVlRR",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796315077.0
+    },
+    {
+        "id": "1c63e2434e",
+        "title_fa": "سبقت انرژی‌های تجدیدپذیر از زغال‌سنگ",
+        "title_en": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+        "summary": [
+            "تولید برق از انرژی‌های پاک برای نخستین بار از زغال‌سنگ پیشی گرفت.",
+            "رشد چشمگیر انرژی خورشیدی سهم تجدیدپذیرها را به نزدیک ۳۴ درصد رساند."
+        ],
+        "impact": "بازار جهانی انرژی با سرعتی غیرقابل توقف به سمت منابع پاک حرکت می‌کند.",
+        "tag": "انرژی",
+        "urgency": 4,
+        "sentiment": 0.6,
+        "source": "Newsday",
+        "url": "https://www.newsday.com/business/climate-talks-cop31-turkey-renewables-energy-e82723",
+        "clean_url": "https://www.newsday.com/business/climate-talks-cop31-turkey-renewables-energy-e82723",
+        "image": "http://www.bing.com/th?id=ONUT.46DW_8cJbAPvE7JFApnb-g&pid=News",
+        "timestamp": 1796313600.0
+    },
+    {
+        "id": "2199ab952e",
+        "title_fa": "آزمایش سلاح فضایی چین و خطر جنگ مداری",
+        "title_en": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
+        "summary": [
+            "آزمایش سلاح فضایی چین در مدار زمین، تهدیدی جدی برای ماهواره‌های حساس آمریکایی است.",
+            "کارشناسان هشدار می‌دهند درگیری احتمالی بر سر تایوان می‌تواند به سرعت به فضا کشیده شود."
+        ],
+        "impact": "رقابت نظامی پکن و واشنگتن حالا وارد فاز خطرناک خارج از جو زمین شده است.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/china-space-weapon-test-raises-024125697.html",
+        "clean_url": "https://www.yahoo.com/news/us/articles/china-space-weapon-test-raises-024125697.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/01b73a16a8fe7bb2e9c0c83fc3c13875ce25a7fafc1853e4ebcbd070cfdb1cac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2F52a1cbdbc67b7509b5b8bc748efbb88f.jpg",
+        "timestamp": 1796313600.0
+    },
+    {
+        "id": "4e620a9e22",
+        "title_fa": "محکومیت قاتلان مدل سرشناس در هنگ‌کنگ",
+        "title_en": "Hong Kong jury finds three men guilty in murder of Abby Choi",
+        "summary": [
+            "دادگاهی در هنگ‌کنگ شوهر سابق و بستگانش را در پرونده قتل فجیع ابی چوی مجرم شناخت.",
+            "این پرونده هولناک که امنیت شهر را لرزانده بود، پس از چهار سال به نتیجه رسید."
+        ],
+        "impact": "پایان یکی از جنجالی‌ترین پرونده‌های جنایی سال‌های اخیر در شرق آسیا.",
+        "tag": "اجتماعی",
+        "urgency": 3,
+        "sentiment": -0.8,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/04/world/video/abby-choi-murder-husband-watson-pkg-tsi-120312aseg1-cnni-world-fast",
+        "clean_url": "https://www.cnn.com/2026/12/04/world/video/abby-choi-murder-husband-watson-pkg-tsi-120312aseg1-cnni-world-fast",
+        "image": "http://www.bing.com/th?id=ONUT.XrQUew59B0-ZArPc6iC8Vg&pid=News",
+        "timestamp": 1796313600.0
     },
     {
         "id": "700bf12840",
@@ -5359,95 +5449,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0lCbzdoWFJxNGlreXFyaUloX1dNbXdzZWQzYUdWbndKS3ZqaXhkTWZMekdiZ0FXNHpmZHJnTHc1d0hsaXJkV0pMU2lScmc0RTY0RlYwOEN1aDZnRlQ3NWs3RkhUZWFTRWo1Qm0yZE1hNWRXMXRmNk1ROTRlNmdxaDhiczFROUJ4QWpnOWUyU3hLZDRKV3hQZ21JMzRiWkFNYUVBeV9R",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796159932.0
-    },
-    {
-        "id": "cf8c1e77d3",
-        "title_fa": "افشای پرونده امنیتی مدیرعامل انویدیا و ارتباط با چین",
-        "title_en": "Jensen Huang admitted to leaving devices alone with suspected Chinese asset, House Foreign Affairs chair says",
-        "summary": [
-            "رئیس کمیته روابط خارجی مجلس نمایندگان آمریکا اعلام کرد جنسن هوانگ تجهیزات خود را در اختیار یک فرد مشکوک به وابستگی به چین قرار داده است.",
-            "مقام‌های آمریکایی هنوز شواهد قطعی مبنی بر هک یا افشای اطلاعات حیاتی پیدا نکرده‌اند."
-        ],
-        "impact": "افزایش فشار نهادهای امنیتی آمریکا بر غول‌های فناوری برای قطع کامل وابستگی به چین.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "HuffPost on MSN",
-        "url": "https://www.msn.com/en-us/technology/hardware-and-devices/jensen-huang-admitted-to-leaving-devices-alone-with-suspected-chinese-asset-house-foreign-affairs-chair-says/ar-AA2iFzwy",
-        "clean_url": "https://www.msn.com/en-us/technology/hardware-and-devices/jensen-huang-admitted-to-leaving-devices-alone-with-suspected-chinese-asset-house-foreign-affairs-chair-says/ar-AA2iFzwy",
-        "image": "http://www.bing.com/th?id=ONUT.YIy6Ztm347SzUo3vNnFuIg&pid=News",
-        "timestamp": 1796159014.0
-    },
-    {
-        "id": "64a5fa367e",
-        "title_fa": "تهدید مراکز داده خلیج فارس توسط تـ.ـهـ.ـران",
-        "title_en": "Iran says attacks on data centers would threaten a great depression. Experts disagree",
-        "summary": [
-            "مقام ارشد امنیت ملی جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی به شبکه سی‌ان‌ان گفت در صورت درگیری با آمریکا، دیتاسنترهای کشورهای حاشیه خلیج فارس هدف قرار می‌گیرند.",
-            "تـ.ـهـ.ـران مدعی است این حملات می‌تواند بحران اقتصادی بزرگی ایجاد کند، اما کارشناسان این ادعا را رد می‌کنند."
-        ],
-        "impact": "افزایش تنش امنیتی و ایجاد نگرانی شدید برای زیرساخت‌های فناوری در کشورهای خلیج فارس.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "CNN on MSN",
-        "url": "https://www.msn.com/en-us/technology/cybersecurity/iran-says-attacks-on-data-centers-would-threaten-a-great-depression-experts-disagree/ar-AA2iG5Px",
-        "clean_url": "https://www.msn.com/en-us/technology/cybersecurity/iran-says-attacks-on-data-centers-would-threaten-a-great-depression-experts-disagree/ar-AA2iG5Px",
-        "image": "http://www.bing.com/th?id=ONUT.dWSXVF3L9EEnfCW4iFi5ww&pid=News",
-        "timestamp": 1796158876.0
-    },
-    {
-        "id": "052024ce46",
-        "title_fa": "همکاری مسکو و تهران در پروژه موشک‌های قاره‌پیما",
-        "title_en": "Russian experts are helping Iran with ICBM technologies",
-        "summary": [
-            "مسکو در زمینه فناوری موشک‌های قاره‌پیما به تـهـرآن مشاوره می‌دهد.",
-            "این همکاری خطر قرار گرفتن آمریکا و تمام اروپا در تیررس موشک‌های ایران را به شدت بالا می‌برد."
-        ],
-        "impact": "تغییر موازنه‌های امنیتی و نزدیک‌تر شدن تهدید موشکی ایران به مرزهای غرب.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "The Wall Street Journal on MSN",
-        "url": "https://www.msn.com/en-us/technology/general/russian-experts-are-helping-iran-with-icbm-technologies/ar-AA2iFH26",
-        "clean_url": "https://www.msn.com/en-us/technology/general/russian-experts-are-helping-iran-with-icbm-technologies/ar-AA2iFH26",
-        "image": "http://www.bing.com/th?id=ONUT.TPRWJEOGseW0X4FAhFpobA&pid=News",
-        "timestamp": 1796158800.0
-    },
-    {
-        "id": "36ed575705",
-        "title_fa": "کاهش قیمت بنزین در آمریکا همزمان با تحولات بازار انرژی",
-        "title_en": "Gas prices fall below $3.50 for the first time since early days of Iran war",
-        "summary": [
-            "بهای هر گالن بنزین در ایالات متحده به زیر ۳.۵۰ دلار سقوط کرد.",
-            "این افت قیمت برای نخستین بار از زمان آغاز تنش‌های مرتبط با ايران ثبت شده است."
-        ],
-        "impact": "ثبات نسبی در بازار سوخت آمریکا و کاهش فشارهای تورمی موقت بر مصرف‌کنندگان.",
-        "tag": "انرژی",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "NBC News",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalY3dWlqbGlnOWlidzlUSy02Ym1BaV81VmNJVERCTnJxVmMySVhIQllGMDd3RS1TbDc4TTJ3di1zeGdLcV9Jb09uazJLWmc5OEVwQzVZMHZncTZIaHVaaTJ1MmNUNjR1R2tpY3lfMWtLblR0THcxUVlVWnl4X2R5UUh4c2ctTVh6WldvQzZfWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalY3dWlqbGlnOWlidzlUSy02Ym1BaV81VmNJVERCTnJxVmMySVhIQllGMDd3RS1TbDc4TTJ3di1zeGdLcV9Jb09uazJLWmc5OEVwQzVZMHZncTZIaHVaaTJ1MmNUNjR1R2tpY3lfMWtLblR0THcxUVlVWnl4X2R5UUh4c2ctTVh6WldvQzZfWQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796157736.0
-    },
-    {
-        "id": "7f05e6962a",
-        "title_fa": "پاسخ‌گویی مدیرعامل انویدیا به کنگره درباره امنیت ملی",
-        "title_en": "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy",
-        "summary": [
-            "جنسن هوانگ در نشستی فشرده با قانون‌گذاران آمریکایی، اتهامات امنیتی پیرامون شرکت خود را رد کرد.",
-            "فشار نهادهای امنیتی آمریکا بر غول‌های فناوری برای صیانت از اسرار رایانه‌ای افزایش یافته است."
-        ],
-        "impact": "تشدید نظارت دولت آمریکا بر زنجیره تأمین هوش مصنوعی و شرکت‌های سخت‌افزاری.",
-        "tag": "امنیت ملی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "The Washington Post on MSN",
-        "url": "https://www.msn.com/en-us/news/other/nvidia-ceo-jensen-huang-tells-lawmakers-he-did-not-believe-alice-huang-was-a-chinese-spy/ar-AA2iC4Jo",
-        "clean_url": "https://www.msn.com/en-us/news/other/nvidia-ceo-jensen-huang-tells-lawmakers-he-did-not-believe-alice-huang-was-a-chinese-spy/ar-AA2iC4Jo",
-        "image": "http://www.bing.com/th?id=ONUT.2agCkIWdO56UJ0ZHTTOV2Q&pid=News",
-        "timestamp": 1796156918.0
     }
 ]
