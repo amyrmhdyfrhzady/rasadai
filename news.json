@@ -589,6 +589,24 @@
         "timestamp": 1796367440.0
     },
     {
+        "id": "a4ba5443a5",
+        "title_fa": "خطای امنیتی سایت CounterPunch",
+        "title_en": "The Case for Peace and the Courage to Make It",
+        "summary": [
+            "دسترسی به متن کامل خبر به دلیل فعال شدن سیستم دفاع امنیتی کلودفلر مسدود شده است.",
+            "هیچ اطلاعات مفیدی درباره صلح یا تحولات سیاسی از این منبع قابل استخراج نیست."
+        ],
+        "impact": "عدم دسترسی به منبع خبری به دلیل موانع فنی شبکه.",
+        "tag": "فنی",
+        "urgency": 1,
+        "sentiment": 0.0,
+        "source": "CounterPunch",
+        "url": "https://www.counterpunch.org/2026/12/04/the-case-for-peace-and-the-courage-to-make-it/",
+        "clean_url": "https://www.counterpunch.org/2026/12/04/the-case-for-peace-and-the-courage-to-make-it",
+        "image": "https://www.counterpunch.org/wp-content/uploads/2026/12/Airstrike_on_the_residential_town_of_Shahid_Boroujerdi_20_Avash-680x453.webp",
+        "timestamp": 1796367000.0
+    },
+    {
         "id": "846c8c026b",
         "title_fa": "رکوردشکنی کاهش ذخایر استراتژیک نفت آمریکا همزمان با تنش با تهران",
         "title_en": "US oil emergency? Iran empties Trump’s crude shield; American strategic reserve hits 40-year low",
@@ -5442,23 +5460,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3BGdU5KMkwwNVNINnRuYnZBdWZpYUNjSHlXSGh2MWJWck1INVRtbXNyS2t5WXZPRGxlVEpGcnM5NUkyQnlmNEtLazBSM2dFcDROdVJ1RC1Bd1haYUlXbnphM2tzenhjNm1PQUNnRkNRYi1SNVBxX2RsNTJhY19vVUU4ejhtRlRlUkdpcmxvd1YtRXZ1dVBuaVBLWQ",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796203025.0
-    },
-    {
-        "id": "4d4c0ceea0",
-        "title_fa": "هشدار امنیتی اسرائیل درباره احتمال حملات برون‌مرزی در ایام حنوکا",
-        "title_en": "Israel warns that Hanukkah events abroad may be terror targets, a year after Bondi massacre",
-        "summary": [
-            "شورای امنیت ملی اسرائیل هشدار داد مراسم‌های حنوکا در خارج از کشور ممکن است هدف حملات ج‌ا‌ا یا گروه‌های نیابتی قرار گیرد.",
-            "این هشدار موجب آماده‌باش کامل سرویس‌های اطلاعاتی غرب و تشدید تدابیر حفاظتی حول مراکز مرتبط شده است."
-        ],
-        "impact": "افزایش سطح هشدار امنیتی و احتمال برخورد مستقیم سرویس‌های غربی با شبکه‌های برون‌مرزی.",
-        "tag": "امنیتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2025/12/AFP__20251220__88PX882__v1__HighRes__AustraliaAttackBondi.jpg",
-        "timestamp": 1796203020.0
     }
 ]
