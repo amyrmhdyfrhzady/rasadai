@@ -442,6 +442,25 @@
         "timestamp": 1796368473.0
     },
     {
+        "id": "b0da0cbdf1",
+        "title_fa": "فشار حداکثری واشنگتن و شرط‌گذاری اتمی و منطقه‌ای",
+        "title_en": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+        "summary": [
+            "دونالد ترامپ از موثر بودن محاصره اقتصادی علیه ج.ا خبر داد و گفت توافق یا اقدام نظامی جدیدی لازم نیست.",
+            "مقامات ارشد ج.ا شرایط هفت‌گانه برای بازگشایی تنگه هرمز را غیرقابل مذاکره دانستند.",
+            "بنیامین نتانیاهو و ترامپ آماده بازگشت به حملات ضربتی علیه اهداف نظامی پس از تشکیل دولت جدید در اسرائیل هستند."
+        ],
+        "impact": "تنگ‌تر شدن حلقه محاصره دریایی و فلج بیشتر اقتصاد بحران‌زده.",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/iran-doubles-down-demands-end-132035590.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/iran-doubles-down-demands-end-132035590.html",
+        "image": "http://www.bing.com/th?id=ONUT.Mwx5VNPfzydqZdg81tgGoQ&pid=News",
+        "timestamp": 1796368080.0
+    },
+    {
         "id": "81f0ff40e4",
         "title_fa": "تایید حکم اعدام چهار معترض دی‌ماه در دیوان عالی",
         "title_en": "Iran upholds death sentences of four January protesters",
@@ -676,6 +695,24 @@
         "clean_url": "https://www.iranintl.com/en/202612046182",
         "image": "http://www.bing.com/th?id=ONUT.5zypK-RgMZudqX3Hiq6TPA&pid=News",
         "timestamp": 1796357700.0
+    },
+    {
+        "id": "5453c9462b",
+        "title_fa": "ضرورت مهار ساختاری تهدیدات اتمی و نیابتی",
+        "title_en": "Winning the Long War Against Iran’s Revolutionary Regime",
+        "summary": [
+            "کارشناسان بر این باورند که ساختار ج.ا تغییرپذیر نیست و باید با راهبرد بلندمدت مهار شود.",
+            "پیشرفت برنامه‌های موشکی و فضایی تهدیدی مستقیم برای امنیت ایالات متحده و منطقه ایجاد کرده است."
+        ],
+        "impact": "افزایش همگرایی بین‌المللی برای بستن منافذ تنفسی ساختار نظامی سپاه.",
+        "tag": "ژئوپلیتیک",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "RealClearDefense",
+        "url": "https://www.realcleardefense.com/iran/articles/winning-the-long-war-against-irans-revolutionary-regime-2026-12-04",
+        "clean_url": "https://www.realcleardefense.com/iran/articles/winning-the-long-war-against-irans-revolutionary-regime-2026-12-04",
+        "image": "https://www.realcleardefense.com/api/media/file/66f3b651-6885-4159-b423-4fe483715321/marines-barracks-1983-attack-ap-rc-171023-1200x630.jpg",
+        "timestamp": 1796356800.0
     },
     {
         "id": "2a0da846f7",
@@ -1024,6 +1061,24 @@
         "clean_url": "https://www.nbcnews.com/politics/trump-administration/jared-kushner-sues-simon-schuster-journalist-book-middle-east-ties-rcna612769",
         "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-kushner-rs-ac13b3.jpg",
         "timestamp": 1796344800.0
+    },
+    {
+        "id": "f1f75cf7bb",
+        "title_fa": "گسترش عملیات دریایی سپاه در تنگه هرمز و تهدیدهای جدید",
+        "title_en": "Iran's Guards widen Hormuz operations, say blockade response will be network-based",
+        "summary": [
+            "نیروی دریایی سپاه گستره عملیاتی خود را در تنگه هرمز افزایش داده و ناوگان تجاری را تهدید می‌کند.",
+            "تهران هشدار داد کشورهایی که در محاصره دریایی آمریکا همکاری کنند را مسئول می‌داند و اهداف خود را گسترش می‌دهد."
+        ],
+        "impact": "اختلال جدی در امنیت آبراه‌های حیاتی انرژی و جهش احتمالی قیمت نفت.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/world/articles/irans-guards-widen-hormuz-operations-082121477.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/irans-guards-widen-hormuz-operations-082121477.html",
+        "image": "http://www.bing.com/th?id=ONUT.rgZil3ddQb3eGZhnQYXu6Q&pid=News",
+        "timestamp": 1796343660.0
     },
     {
         "id": "40ad0ec7a3",
@@ -5405,58 +5460,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrTGl6U1hmN1BtQjNfbG12ZUNmcVBOSWh0a2xNZ0dWOFJlOUUyUjU0MFhTRW1kNVFXdG1yRTBfc054YmFDaGpMSXppejdOaWtLd1VYYV9tZjI1R2g1VVBaNkYyT2xoRjlvbzM4UDUwZU5CaEF4VWJSMA",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796200740.0
-    },
-    {
-        "id": "5f54d70e6d",
-        "title_fa": "دیدار ترامپ و نتانیاهو در سایه تنش‌های منطقه",
-        "title_en": "Trump meets Netanyahu amid rising tensions with Iran - ABC News",
-        "summary": [
-            "دونالد ترامپ و بنیامین نتانیاهو پشت درهای بسته درباره تهدیدهای رو به رشد ایران گفتگو کردند.",
-            "این دیدار در حالی انجام شده که فشارهای سیاسی و امنیتی علیه ساختار حاکم در تهران به نقطه حساسی رسیده است."
-        ],
-        "impact": "هماهنگی‌های فشرده واشنگتن و تل‌آویو برای مهار تحرکات منطقه‌ای جمهوری اسلامی وارد فاز تازه‌ای می‌شود.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOFBtR3pQZnJQeVNBazZSZ21jLXNKa0dkcjlxLXFLc2FZUmdqOVZCMFFEQUlwRkZCSTRXZWE3VlRkUUhsQUsxbXRQelAxLTNjd1JqTTFQYXZVRl9lSHJicjNONllLaUktN3FmczFSVGFMZWZYT3E3NWZrWTdFRmlNdV9Pc1ExaUtYZWZyWEJBRENQZlE2LVppc2ozY9IBoAFBVV95cUxNTTRGaU5JY3ZhS1FYOFV1LWQ0YjN1eFhzY0xSeGhOalF5UHZ1SGNCZTdXNFN0Y2NpMTBhVW41cnZwblAxYS1YTkV3Zl9rWG9MOEp0cHNrWnFOWmNvY2FDSUk5d1U3Rk1rZjdJeWlzNzBuSkJiN01idWljQ3J5ZWNIQ0ttalBVOXNzOVFoOE9TMDAxaTdQcW0tdWZQQ3ZTTFky?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOFBtR3pQZnJQeVNBazZSZ21jLXNKa0dkcjlxLXFLc2FZUmdqOVZCMFFEQUlwRkZCSTRXZWE3VlRkUUhsQUsxbXRQelAxLTNjd1JqTTFQYXZVRl9lSHJicjNONllLaUktN3FmczFSVGFMZWZYT3E3NWZrWTdFRmlNdV9Pc1ExaUtYZWZyWEJBRENQZlE2LVppc2ozY9IBoAFBVV95cUxNTTRGaU5JY3ZhS1FYOFV1LWQ0YjN1eFhzY0xSeGhOalF5UHZ1SGNCZTdXNFN0Y2NpMTBhVW41cnZwblAxYS1YTkV3Zl9rWG9MOEp0cHNrWnFOWmNvY2FDSUk5d1U3Rk1rZjdJeWlzNzBuSkJiN01idWljQ3J5ZWNIQ0ttalBVOXNzOVFoOE9TMDAxaTdQcW0tdWZQQ3ZTTFky",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796200605.0
-    },
-    {
-        "id": "212988aa12",
-        "title_fa": "اتهام پولشویی به همسر رئیس‌جمهور سابق پاراگوئه",
-        "title_en": "Paraguay charges ex-first lady with laundering $350,000 in cash used to furnish summer home",
-        "summary": [
-            "دادستان‌های پاراگوئه لتیسیا اوکامپوس را به اتهام پولشویی و ثروت‌اندوزی غیرقانونی بازداشت و تفهیم اتهام کردند."
-        ],
-        "impact": "برخورد قضایی با چهره‌های ارشد سیاسی به جرم تخلفات مالی.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "Associated Press News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/paraguay-charges-ex-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/ar-AA2iI3AP",
-        "clean_url": "https://www.msn.com/en-us/news/other/paraguay-charges-ex-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/ar-AA2iI3AP",
-        "image": "http://www.bing.com/th?id=ONUT.g1UXKm2OLbkwznosk37NqA&pid=News",
-        "timestamp": 1796200198.0
-    },
-    {
-        "id": "06062e6d73",
-        "title_fa": "چرخش ناگهانی ترامپ درباره پرونده اتمی و تهران",
-        "title_en": "Trump contradicts US intelligence on Iran, doesn't address regime change as before - ABC News",
-        "summary": [
-            "موضع‌گیری جدید ترامپ در تضاد با ارزیابی‌های نهادهای اطلاعاتی آمریکا قرار دارد.",
-            "برخلاف دوره‌های گذشته، سخنی از براندازی سیستم به میان نیامده است."
-        ],
-        "impact": "چشم‌انداز دیپلماسی و فشارهای آتی واشنگتن دچار ابهام جدی شده است.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.3,
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHhhMjFLbWxjZG1TOFh3d2d5SWE2azZqOG5MT2o5blgwOHJmNExXN242V0M4bzdCSEpPcE9DZnNyYXZVRkF2S3ZsUkt0S1lfZ19WaDRKU1NZSjQtbTZLWW5VMDJrQ2ZtTXFYQjlscHRBelBDZlFFWTVyT3ZSQU5Sd1ZhcnpLaGJzeldZc0ctVzhMQURrX0JfZ25SNC1tbmhSLWhuNUxMcThXbGlo0gGyAUFVX3lxTE9wQVFOc01tMjRpYndlY0RrSVFmQjhkNmJkUllnckh6T1Y2aXpwLUxoMkZhTUJ0Mnp0M0JwLW9kNXRtdmpRcWJqYkxoOHJCaktRbDVGYllGenFCZDJyazFXaUl6Vk9aM0VGQWtYOFdWVUNJUEFQMHFvMUNSb1FrODBpdkRETEZvdDlSTGlkMlIyOWhEUy05REQzck1zQUxYUnN6RTlNeDRVZ0pYYk1sdWtWMlE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHhhMjFLbWxjZG1TOFh3d2d5SWE2azZqOG5MT2o5blgwOHJmNExXN242V0M4bzdCSEpPcE9DZnNyYXZVRkF2S3ZsUkt0S1lfZ19WaDRKU1NZSjQtbTZLWW5VMDJrQ2ZtTXFYQjlscHRBelBDZlFFWTVyT3ZSQU5Sd1ZhcnpLaGJzeldZc0ctVzhMQURrX0JfZ25SNC1tbmhSLWhuNUxMcThXbGlo0gGyAUFVX3lxTE9wQVFOc01tMjRpYndlY0RrSVFmQjhkNmJkUllnckh6T1Y2aXpwLUxoMkZhTUJ0Mnp0M0JwLW9kNXRtdmpRcWJqYkxoOHJCaktRbDVGYllGenFCZDJyazFXaUl6Vk9aM0VGQWtYOFdWVUNJUEFQMHFvMUNSb1FrODBpdkRETEZvdDlSTGlkMlIyOWhEUy05REQzck1zQUxYUnN6RTlNeDRVZ0pYYk1sdWtWMlE",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796199412.0
     }
 ]
