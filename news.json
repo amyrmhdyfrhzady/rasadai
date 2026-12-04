@@ -606,6 +606,25 @@
         "timestamp": 1796382498.0
     },
     {
+        "id": "e8b9c53a54",
+        "title_fa": "تورم ۹۱ درصدی و سقوط آزاد ریال در جبهه اقتصاد",
+        "title_en": "Iran's Inflation Hits 91% and Food Prices More Than Double",
+        "summary": [
+            "نرخ تورم سالانه در آبان ماه به ۹۱ درصد رسید و فشار بر معیشت خانواده‌ها به نقطه بحرانی نزدیک شد.",
+            "قیمت مواد غذایی جهش کم‌سابقه ۱۱۴ درصدی را ثبت کرد تا سفره مردم بیش از پیش کوچک شود.",
+            "نرخ دلار در بازار آزاد به نزدیکی ۳ میلیون تومان سقوط کرد و ارزش پول ملی فروپاشید."
+        ],
+        "impact": "اقتصاد ایران زیر بار هزینه‌های درگیری نظامی و تحریم‌ها عملاً زمین‌گیر شده است.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Latin Times",
+        "url": "https://www.latintimes.com/iran-inflation-food-prices-rial-slides-602162",
+        "clean_url": "https://www.latintimes.com/iran-inflation-food-prices-rial-slides-602162",
+        "image": "http://www.bing.com/th?id=ONUT.DdV63BZFVnZWbZAWAKNN4A&pid=News",
+        "timestamp": 1796380980.0
+    },
+    {
         "id": "349770b9a4",
         "title_fa": "ترامپ: به دنبال توافق با ج.ا.ا نیستم",
         "title_en": "Iran live updates: Trump says US 'not looking' for agreement with Iran",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://www.iranintl.com/en/202612024004",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/13092bc5df04696bc6e79a828eef35afcb607f0e-3229x2172.jpg?rect=0,10,3229,2153&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1796222100.0
-    },
-    {
-        "id": "f1bb714b88",
-        "title_fa": "برچیدن ۸ پاسگاه غیرقانونی در کرانه باختری",
-        "title_en": "IDF says 8 outposts dismantled so far in West Bank operation",
-        "summary": [
-            "ارتش اسراییل عملیات جدیدی را با نام میلستون برای مقابله با خشونت شهرک‌نشینان در کرانه باختری آغاز کرده است.",
-            "این عملیات توسط یک واحد مشترک میان ارتش، شاباک و پلیس فرماندهی مرکزی اجرا می‌شود."
-        ],
-        "impact": "تلاش برای کنترل ناامنی‌های داخلی و کاهش درگیری‌ها در مناطق اشغالی کرانه باختری.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-8-outposts-dismantled-so-far-in-west-bank-operation/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/idf-says-8-outposts-dismantled-so-far-in-west-bank-operation",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/F261102FFF0008.jpg",
-        "timestamp": 1796222040.0
     }
 ]
