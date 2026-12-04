@@ -344,6 +344,42 @@
         "timestamp": 1796318340.0
     },
     {
+        "id": "8fdc03ec7f",
+        "title_fa": "تکمیل پیروزی دموکرات‌ها در مجلس نمایندگان با بازشماری آرا",
+        "title_en": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+        "summary": [
+            "جیک جانسون با پیروزی در بازشماری آرا، دویست و شصتمین کرسی دموکرات‌ها را قطعی کرد.",
+            "این نتیجه مهر تاییدی بر روند موفقیت‌های انتخاباتی اخیر دموکرات‌ها در حوزه‌های کلیدی است."
+        ],
+        "impact": "تغییر جزئی در توازن قوا و تثبیت موقعیت دموکرات‌ها در مجلس.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": 0.3,
+        "source": "Politico",
+        "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+        "clean_url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+        "image": "http://www.bing.com/th?id=ONUT.T5J7MGkLTS7HeQE_NfZosA&pid=News",
+        "timestamp": 1796317560.0
+    },
+    {
+        "id": "c81dcfa076",
+        "title_fa": "افشای قصور ارتش آمریکا در حفاظت از سربازان مقابل پهپادها",
+        "title_en": "US soldiers’ accounts contradict Army’s finding that it made ‘every effort’ to deter Iranian strike",
+        "summary": [
+            "گزارش‌های میدانی سربازان، ادعای ارتش مبنی بر تلاش حداکثری برای حفاظت از نیروها در برابر حمله پهپادی را رد می‌کند.",
+            "شواهد نشان می‌دهد فرماندهی نظامی تهدیدات پهپادی ج.ا را جدی نگرفته و پایگاه در کویت فاقد استحکامات لازم بوده است."
+        ],
+        "impact": "تضعیف اعتبار فرماندهی ارتش آمریکا و افزایش فشار سیاسی برای پاسخگویی در قبال تلفات نیروها.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Orange County Register",
+        "url": "https://www.ocregister.com/2026/12/03/iran-us-port-shuaiba-attack-takeaways/",
+        "clean_url": "https://www.ocregister.com/2026/12/03/iran-us-port-shuaiba-attack-takeaways",
+        "image": "http://www.bing.com/th?id=ONUT.NOJBpUDxADGRid372jXfHw&pid=News",
+        "timestamp": 1796316300.0
+    },
+    {
         "id": "e35c74858f",
         "title_fa": "فشار حداکثری ترامپ علیه جـمـهـورۍ اسـلامـۍ با ابزار ناوگان دریایی",
         "title_en": "US Iran War Live Updates: Donald Trump says US ‘kicking hell out of Iran’",
@@ -1126,6 +1162,24 @@
         "timestamp": 1796289781.0
     },
     {
+        "id": "0edb19c215",
+        "title_fa": "هراس مهاجران در اسپانیا از قدرت‌گیری راست‌گرایان افراطی",
+        "title_en": "‘Very discouraging’: Immigrants in Spain worry after the election results",
+        "summary": [
+            "پیروزی حزب محافظه‌کار و احتمال ائتلاف با حزب وکس، موجی از نگرانی میان مهاجران ایجاد کرده است.",
+            "پناهجویان نگرانند که تغییر دولت منجر به سخت‌گیری‌های شدید و محدودیت در حقوق قانونی آن‌ها شود."
+        ],
+        "impact": "ایجاد فضای ناامنی روانی و احتمال افزایش تنش‌های اجتماعی در اسپانیا.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/world/spain/immigrants-spain-worry-election-results-rcna612610",
+        "clean_url": "https://www.nbcnews.com/world/spain/immigrants-spain-worry-election-results-rcna612610",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-spain-election-mn-1140-d647b7.jpg",
+        "timestamp": 1796289780.0
+    },
+    {
         "id": "d2c9f13667",
         "title_fa": "مهره‌چینی امنیتی برای جانشینی م ج ت ب ا خ ا م ن ی",
         "title_en": "Is Iran's power balance shifting under Mojtaba Khamenei?",
@@ -1143,6 +1197,24 @@
         "clean_url": "https://www.iranintl.com/en/202612030956",
         "image": "http://www.bing.com/th?id=ONUT.adfvgVSLyTuSpDvcdzZpQQ&pid=News",
         "timestamp": 1796289780.0
+    },
+    {
+        "id": "5d5e9c6859",
+        "title_fa": "درخشش مستندهای افشاگرانه در رقابت‌های اسکار ۲۰۲۵",
+        "title_en": "Doc Talk Podcast: Laura Poitras, Rachel Lauren Mueller, New York Times Op-Docs Filmmakers On Their Oscar-Contending Shorts",
+        "summary": [
+            "مستندهای کوتاه با موضوعات سیاسی و اجتماعی، از جمله بررسی عملکرد نیروهای دولتی، مدعیان اصلی جوایز هستند.",
+            "آثار جدید لورا پویترس با تمرکز بر حوادث امنیتی، بار دیگر قدرت سینمای مستند در به چالش کشیدن روایت‌های رسمی را نشان می‌دهد."
+        ],
+        "impact": "افزایش توجه افکار عمومی به روایت‌های غیررسمی از حوادث امنیتی و سیاسی.",
+        "tag": "فرهنگی",
+        "urgency": 2,
+        "sentiment": 0.2,
+        "source": "Deadline",
+        "url": "https://deadline.com/2026/12/doc-talk-podcast-laura-poitras-new-york-times-op-docs-1237240317/",
+        "clean_url": "https://deadline.com/2026/12/doc-talk-podcast-laura-poitras-new-york-times-op-docs-1237240317",
+        "image": "http://www.bing.com/th?id=ONUT.3DZBKx_pqe2gOBca9i7Z-A&pid=News",
+        "timestamp": 1796289240.0
     },
     {
         "id": "368cbe31ff",
@@ -1197,6 +1269,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ2hlRlY5RFh4YWgtOFBHaFNnc1dKRXh6Q243VXU0bUFUWk5TeThyVFM2Yk1jWUpnYWRUQkV6eGhZM3YzNzBzY296NXNwRlRXbWl1eFFVb0dvckZ4aUhsVHctOERRMkJJRTNZbVo1ZjVqejViYWxuaDRIY2Q0STZ2al9EVHlXVlgtbE9lSVhQbjZCSzZwTmtpM01uUWdxS2tPLWRj0gGoAUFVX3lxTE1wUUM0QkFNelExVzUzcVBxdnM2c1l4bklTdndFT3pzcEZVQXZkOVA0VHFRYXREZjAtcVhXcktBVi12VEZ6dVFRcEpVSEJZb0thLUs3NGY1d2pBV3BJOXdBS2NkWnJ1T0RrTWpzNm8yS2R5Q3ZnaDYyYmRMejdKYm5kd2RNZmhZOE9BdHRrU1NfdmlicXJUR3hZMDVTQldmN3lCWUFFYWIxdw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796288521.0
+    },
+    {
+        "id": "c89a83a0ad",
+        "title_fa": "حمله لفظی تند نماینده دموکرات به معاون ترامپ",
+        "title_en": "Rising Dem uses 3 words to deliver scathing takedown of JD Vance after Huang testimony",
+        "summary": [
+            "رو کانا با سه کلمه عملکرد جی.دی ونس را به باد انتقاد گرفت.",
+            "این تقابل نشان‌دهنده شکاف عمیق و فضای متشنج میان دموکرات‌ها و تیم جدید کاخ سفید است."
+        ],
+        "impact": "افزایش تنش‌های حزبی در واشینگتن و تداوم فضای دوقطبی در کنگره.",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.6,
+        "source": "mlive",
+        "url": "https://www.mlive.com/politics/2026/12/rising-dem-uses-3-words-to-deliver-scathing-takedown-of-jd-vance-after-huang-testimony.html",
+        "clean_url": "https://www.mlive.com/politics/2026/12/rising-dem-uses-3-words-to-deliver-scathing-takedown-of-jd-vance-after-huang-testimony.html",
+        "image": "http://www.bing.com/th?id=ONUT.e-f4TdGIziHUjFOX0wN0yQ&pid=News",
+        "timestamp": 1796288400.0
     },
     {
         "id": "f732d1eee3",
@@ -5358,96 +5448,5 @@
         "clean_url": "https://en.apa.az/official-news/governments-of-azerbaijan-and-united-states-signed-charter-on-comprehensive-strategic-partnership-in-washington-photo-updated-539715",
         "image": "https://en.apa.az/storage/news/2026/december/02/big/6b0f8f3c1bfbc6b0f8f3c1bfbd17961818196b0f8f3c1bfba6b0f8f3c1bfbb.jpg",
         "timestamp": 1796142120.0
-    },
-    {
-        "id": "5a1214c801",
-        "title_fa": "تهدید خلیج فارس: اگر نفت ما صادر نشود، هیچ‌کس نفت نمی‌برد",
-        "title_en": "If we can't export oil, no one else can, Iran's chief negotiator Qalibaf threatens",
-        "summary": [
-            "محمدباقر قالیباف با صراحت از مسدود کردن صادرات انرژی منطقه در صورت تداوم تحریم‌های نفتی سخن گفت.",
-            "این موضع‌گیری نشان‌دهنده بن‌بست اقتصادی نظام و متوسل شدن به ابزار تهدید نظامی برای باج‌خواهی است."
-        ],
-        "impact": "افزایش آنی قیمت نفت در بازارهای جهانی و بالا رفتن ریسک امنیتی در آب‌های جنوب.",
-        "tag": "نفت",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/if-we-cant-export-oil-no-one-else-can-irans-chief-negotiator-qalibaf-threatens/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/if-we-cant-export-oil-no-one-else-can-irans-chief-negotiator-qalibaf-threatens",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/08/AP26231246526785.jpg",
-        "timestamp": 1796140920.0
-    },
-    {
-        "id": "bf130d910f",
-        "title_fa": "نامه سرگشاده اقتصاددانان برجسته علیه الیگارش‌ها",
-        "title_en": "The Masses Against the Oligarchs: Some Clear Thinking",
-        "summary": [
-            "انتشار نامه سرگشاده چهره‌های برجسته اقتصادی در روزنامه گاردین",
-            "تمرکز بر نابرابری‌های ساختاری و مقابله با قدرت الیگارشی‌ها"
-        ],
-        "impact": "افزایش فشار اجتماعی بر سیاست‌گذاران اقتصادی برای اصلاح توزیع ثروت.",
-        "tag": "اقتصاد",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "CounterPunch",
-        "url": "https://www.counterpunch.org/2026/12/02/the-masses-against-the-oligarchs-some-clear-thinking/",
-        "clean_url": "https://www.counterpunch.org/2026/12/02/the-masses-against-the-oligarchs-some-clear-thinking",
-        "image": "http://www.bing.com/th?id=ONUT.z0ljb1Trnye0CtqYTmKPPQ&pid=News",
-        "timestamp": 1796140800.0
-    },
-    {
-        "id": "f5aa5a874b",
-        "title_fa": "رمزگشایی لبران جیمز از هماهنگی عالی با جوئل امبیید",
-        "title_en": "76ers’ LeBron James Reveals Why Joel Embiid Partnership Is Working",
-        "summary": [
-            "توضیح لبران درباره بازی بدون نقص در کنار امبیید در ترکیب فیلادلفیا",
-            "تاکید بر پاس‌کاری‌های دقیق و درک متقابل دو ستاره بزرگ در زمین"
-        ],
-        "impact": "تبدیل شدن زوج جیمز و امبیید به خطرناک‌ترین ترکیب لیگ بسکتبال.",
-        "tag": "ورزشی",
-        "urgency": 1,
-        "sentiment": 0.8,
-        "source": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/nba/articles/76ers-lebron-james-reveals-why-061217213.html",
-        "clean_url": "https://sports.yahoo.com/nba/articles/76ers-lebron-james-reveals-why-061217213.html",
-        "image": "http://www.bing.com/th?id=ONUT.vudQL-IwSLLPNV4bN0kgwQ&pid=News",
-        "timestamp": 1796140800.0
-    },
-    {
-        "id": "1e83ee5db3",
-        "title_fa": "سردرگمی تیم سیاست خارجی ترامپ بر سر پرونده ایران",
-        "title_en": "Trump’s Iran Comments Leave Rubio Scrambling | Command Post",
-        "summary": [
-            "اظهارات جنجالی دونالد ترامپ درباره ایران و عراق، تیم دیپلماسی او را در وضعیت انفعال و پاسخگویی قرار داده است.",
-            "موضع‌گیری‌های ناگهانی در فضای مجازی بدون پشتوانه کارشناسی، راهبرد مشخصی در قبال خاورمیانه باقی نگذاشته است."
-        ],
-        "impact": "آشفتگی در تصمیم‌گیری‌های کلان واشنگتن، دست بازیگران منطقه‌ای را بازتر می‌گذارد.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "The Bulwark",
-        "url": "https://www.thebulwark.com/p/trumps-iran-comments-leave-rubio",
-        "clean_url": "https://www.thebulwark.com/p/trumps-iran-comments-leave-rubio",
-        "image": "http://www.bing.com/th?id=ONUT.hmlsRSDYASH0OyeiMOfplQ&pid=News",
-        "timestamp": 1796140800.0
-    },
-    {
-        "id": "ac39b5e8dc",
-        "title_fa": "فشار حداکثری ترامپ و سقوط آزاد ارزش ریال",
-        "title_en": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-        "summary": [
-            "صد روز از اجرای کارزار فشار اقتصادی آمریکا علیه جـمـهـورۍ اسـلامـۍ گذشت و ضربات سنگینی به تجارت خارجی و ارزش پول ملی وارد شد.",
-            "وزیر خزانه‌داری آمریکا با کنایه به فرماندهان سـپـاه و مقام‌های حکومتی، از سقوط تاریخی ریال استقبال کرد.",
-            "دستگاه دیپلماسی حکومت این تحریم‌ها را به محاصره‌های دوران جنگ جهانی دوم تشبیه کرد."
-        ],
-        "impact": "فلج شدن بیشتر شریان‌های مالی و افزایش بی‌سابقه قیمت‌ها در بازار داخلی.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered",
-        "clean_url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0ed13d-1796133181.jpg?resize=1920%2C1440",
-        "timestamp": 1796140800.0
     }
 ]
