@@ -291,6 +291,24 @@
         "timestamp": 1796346540.0
     },
     {
+        "id": "9e8754ac31",
+        "title_fa": "سبقت تجدیدپذیرها از نفت رغم مقاومت کشورهای نفتی",
+        "title_en": "Renewables gain ground globally despite resistance from fossil-powered countries",
+        "summary": [
+            "سرمایه‌گذاری در انرژی خورشیدی و بادی با وجود کارشکنی کشورهای متکی به سوخت فسیلی در اجلاس‌های بین‌المللی، به اوج رسیده است.",
+            "تغییر ساختار مصرف انرژی جهان، صادرات نفت و نفوذ ژئوپلیتیک صادرکنندگان بزرگ انرژی فسیلی را هدف گرفته است."
+        ],
+        "impact": "افت تدریجی تقاضای جهانی برای نفت و فشار بلندمدت بر بودجه کشورهای متکی به درآمد نفتی.",
+        "tag": "انرژی",
+        "urgency": 4,
+        "sentiment": 0.3,
+        "source": "Euronews on MSN",
+        "url": "https://www.msn.com/en-au/news/other/renewables-gain-ground-globally-despite-resistance-from-fossil-powered-countries/ar-AA2iQoxY",
+        "clean_url": "https://www.msn.com/en-au/news/other/renewables-gain-ground-globally-despite-resistance-from-fossil-powered-countries/ar-AA2iQoxY",
+        "image": "http://www.bing.com/th?id=ONUT.PgUR3Q1oE9XuWEpwNbXD7A&pid=News",
+        "timestamp": 1796346307.0
+    },
+    {
         "id": "055dc2306e",
         "title_fa": "بررسی پیشنهاد آتش‌بس در تهران همزمان با سیگنال‌های متناقض آمریکا",
         "title_en": "Iran Reviews Ceasefire Proposal Amid Conflicting Signals from Washington",
@@ -381,6 +399,25 @@
         "clean_url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-state-visit-denuclearisation-6602256",
         "image": "https://www.bing.com/th?id=ONUT.EJv4TtGEq3T784Dutx_D3g",
         "timestamp": 1796342168.007136
+    },
+    {
+        "id": "2ec9f67cad",
+        "title_fa": "تبدیل شبه‌جزیره مسندم به خط مقدم جنگ دریایی ج.ا",
+        "title_en": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+        "summary": [
+            "شبکه قاچاق ج.ا از جغرافیای پیچیده شبه‌جزیره مسندم عمان برای دور زدن رادارهای بین‌المللی و هدف قرار دادن کشتیرانی تجاری استفاده می‌کند.",
+            "این منطقه به کانون پشتیبانی لوجستیکی و نقل‌وانتقال غیرقانونی برای ناامن‌سازی تنگه هرمز تبدیل شده است.",
+            "افزایش تحرکات در این آبراه حیاتی، فشار واشنگتن بر مسقط را برای بستن مسیرهای خاکستری ج.ا دوچندان کرده است."
+        ],
+        "impact": "تشدید ریسک ناامنی در تنگه هرمز و احتمال افزایش هزینه‌های بیمه و حمل‌ونقل نفت در خلیج فارس.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "Reuters on MSN",
+        "url": "https://www.msn.com/en-us/news/other/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping/ar-AA2iPY7g",
+        "clean_url": "https://www.msn.com/en-us/news/other/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping/ar-AA2iPY7g",
+        "image": "http://www.bing.com/th?id=ONUT.tugTsDi9VYIh4z9TIvjNag&pid=News",
+        "timestamp": 1796340864.0
     },
     {
         "id": "d53e193eaf",
@@ -5413,41 +5450,5 @@
         "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination",
         "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T040222Z_756917507_RC29ZOAP1W1H_RTRMADP_3_IRAN-CRISIS-SAUDI-QATAR-1796188207_7cfd82-1796191855.jpg?resize=1200%2C630&quality=80",
         "timestamp": 1796169600.0
-    },
-    {
-        "id": "e53b300326",
-        "title_fa": "پیمان پکن و پیونگ‌یانگ در سایه تنش‌های جهانی",
-        "title_en": "China's Xi says 'important' agreements reached during 'historic' visit by North Korea's Kim",
-        "summary": [
-            "شی جین‌پینگ و کیم جونگ اون بر سر توافق‌های مهمی به نتیجه رسیده‌اند.",
-            "این دیدار در رسانه‌های دولتی چین تاریخی توصیف شده است."
-        ],
-        "impact": "تقویت محور استبداد و همکاری‌های راهبردی میان پکن و کره‌شمالی برابر فشار غرب.",
-        "tag": "بین‌الملل",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/chinas-xi-says-important-agreements-reached-during-historic-visit-by-north-koreas-kim/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/chinas-xi-says-important-agreements-reached-during-historic-visit-by-north-koreas-kim",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AFP__20261202__D98B6WE__v1__HighRes__ChinaNkoreaDiplomacy.jpg",
-        "timestamp": 1796169600.0
-    },
-    {
-        "id": "fc8c7602e2",
-        "title_fa": "انتقاد شدید از تقلید ناموفق جی‌دی ونس از ترامپ",
-        "title_en": "JD Vance’s attempt at copying a Donald Trump move is genuinely painful to watch",
-        "summary": [
-            "واکنش تمسخرآمیز تیم رسانه‌ای فرماندار کالیفرنیا به تلاش‌های سیاسی ونس",
-            "شکست در کپی‌برداری از استراتژی‌های رسانه‌ای دونالد ترامپ"
-        ],
-        "impact": "آسیب به جایگاه سیاسی ونس در میان حامیان دو آتشه جمهوری‌خواه.",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": -0.4,
-        "source": "HuffPost on MSN",
-        "url": "https://www.msn.com/en-us/entertainment/celebrities/jd-vance-s-attempt-at-copying-a-donald-trump-move-is-genuinely-painful-to-watch/ar-AA2iGrCh",
-        "clean_url": "https://www.msn.com/en-us/entertainment/celebrities/jd-vance-s-attempt-at-copying-a-donald-trump-move-is-genuinely-painful-to-watch/ar-AA2iGrCh",
-        "image": "http://www.bing.com/th?id=ONUT.odpb_S1hBSSyoye9qV9pWQ&pid=News",
-        "timestamp": 1796169348.0
     }
 ]
