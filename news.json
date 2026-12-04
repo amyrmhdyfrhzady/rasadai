@@ -870,6 +870,42 @@
         "timestamp": 1796315077.0
     },
     {
+        "id": "1ac095b70e",
+        "title_fa": "مطلب کانترپانچ درباره جین فوندا؛ خطای دسترسی به متن",
+        "title_en": "Jane Fonda Stars in Gaslit",
+        "summary": [
+            "رسانه کانترپانچ تیتر «جین فوندا در گس‌لیت بازی می‌کند» را در خروجی خود قرار داده است.",
+            "صفحه مربوط به این مطلب با پیام امنیتی کلودفلر مسدود شده و هیچ اطلاعاتی از متن گزارش ارائه نشده است."
+        ],
+        "impact": "نبود محتوای متنی در منبع، بررسی تاثیر سیاسی یا رسانه‌ای این گزارش را ناممکن کرده است.",
+        "tag": "رسانه",
+        "urgency": 1,
+        "sentiment": 0.0,
+        "source": "CounterPunch",
+        "url": "https://www.counterpunch.org/2026/12/04/jane-fonda-stars-in-gaslit/",
+        "clean_url": "https://www.counterpunch.org/2026/12/04/jane-fonda-stars-in-gaslit",
+        "image": "http://www.bing.com/th?id=ONUT.LHkAHKccuM71oZBjbrM9Xg&pid=News",
+        "timestamp": 1796313600.0
+    },
+    {
+        "id": "a4a5749f1f",
+        "title_fa": "گزارش کانترپانچ درباره تراشه‌های چین؛ متن مسدود است",
+        "title_en": "China Got the Chips, Who Cares If Alice Huang is a Spy?",
+        "summary": [
+            "وب‌سایت کانترپانچ مطلبی با عنوان «چین تراشه‌ها را به دست آورد، چه اهمیتی دارد که آلیس هوانگ جاسوس باشد؟» منتشر کرده است.",
+            "دسترسی به متن اصلی این گزارش به دلیل سد امنیتی کلودفلر ممکن نشده و جزئیات بیشتری از محتوای آن در دسترس نیست."
+        ],
+        "impact": "به دلیل در دسترس نبودن متن کامل مقاله در منبع، امکان ارزیابی پیامدهای واقعی این گزارش وجود ندارد.",
+        "tag": "فناوری",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "CounterPunch",
+        "url": "https://www.counterpunch.org/2026/12/04/china-got-the-chips-who-cares-if-alice-huang-is-a-spy/",
+        "clean_url": "https://www.counterpunch.org/2026/12/04/china-got-the-chips-who-cares-if-alice-huang-is-a-spy",
+        "image": "http://www.bing.com/th?id=ONUT.p7HvO-X58ACkk8_btLTLVg&pid=News",
+        "timestamp": 1796313600.0
+    },
+    {
         "id": "1c63e2434e",
         "title_fa": "سبقت انرژی‌های تجدیدپذیر از زغال‌سنگ",
         "title_en": "Renewable energy is still growing globally, despite collapse of UN climate talks",
@@ -5413,42 +5449,5 @@
         "clean_url": "https://www.miamiherald.com/news/nation-world/national/article318354690.html",
         "image": "http://www.bing.com/th?id=ONUT.mJqqW4rDwgRshgvWFlmcrA&pid=News",
         "timestamp": 1796168760.0
-    },
-    {
-        "id": "7b9f416429",
-        "title_fa": "فروپاشی بانک وابسته به جـمـهوری اسـلامی در لندن زیر فشار تحریم‌ها",
-        "title_en": "Will ever-tightening economic squeeze force Iran to make concessions?",
-        "summary": [
-            "بانک سپه بین‌الملل در لندن پس از سال‌ها فعالیت به دلیل فشار سنگین تحریم‌های بین‌المللی اعلام ورشکستگی کرد.",
-            "فشار مالی واشینگتن حلقه محاصره اقتصادی علیه نظام را تنگ‌تر کرده است.",
-            "تحلیلگران هشدار می‌دهند فشار اقتصادی شدید به جای وادار کردن حاکمیت به عقب‌نشینی، ممکن است بحران‌های منطقه‌ای را تشدید کند."
-        ],
-        "impact": "قطع یکی از شریان‌های مالی مهم حاکمیت در اروپا و تشدید بحران ارزی داخلی",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Arab News PK",
-        "url": "https://www.arabnews.pk/middle-east/will-ever-tightening-economic-squeeze-force-iran-to-make-concessions-3008701",
-        "clean_url": "https://www.arabnews.pk/middle-east/will-ever-tightening-economic-squeeze-force-iran-to-make-concessions-3008701",
-        "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/2427d604-7fd4-4e6b-b4ab-57d0967e8f86.webp",
-        "timestamp": 1796164740.0
-    },
-    {
-        "id": "40f19574d3",
-        "title_fa": "تلاش دموکرات‌های سنا برای مهار بودجه جنگ با ج. ا",
-        "title_en": "Senate Democrats move to curb Iran war funds as oil slips past US blockade",
-        "summary": [
-            "سناتورهای دموکرات طرحی را برای محدود کردن منابع مالی عملیات نظامی علیه ج. ا کلید زدند.",
-            "محموله‌های نفتی همچنان موفق می‌شوند از محاصره دریایی آمریکا عبور کنند."
-        ],
-        "impact": "شکاف در اراده سیاسی واشنگتن برای مقابله با درآمدهای نفتی ج. ا.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "CNBC on MSN",
-        "url": "https://www.msn.com/en-us/money/markets/senate-democrats-move-to-curb-iran-war-funds-as-oil-slips-past-us-blockade/ar-AA2iFN4u",
-        "clean_url": "https://www.msn.com/en-us/money/markets/senate-democrats-move-to-curb-iran-war-funds-as-oil-slips-past-us-blockade/ar-AA2iFN4u",
-        "image": "http://www.bing.com/th?id=ONUT.5ioqiDV7QFmxhhTG5zkdLA&pid=News",
-        "timestamp": 1796164734.0
     }
 ]
