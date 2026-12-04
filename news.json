@@ -1032,6 +1032,25 @@
         "timestamp": 1796303100.0
     },
     {
+        "id": "2032bd6b0d",
+        "title_fa": "نتانیاهو: زمان برای مقابله با برنامه هسته‌ای ج.ا.ا رو به پایان است",
+        "title_en": "Benjamin Netanyahu",
+        "summary": [
+            "نتانیاهو با تاکید بر فوریت تهدید اتمی، از احتمال اقدامات مستقیم علیه زیرساخت‌های هسته‌ای خبر می‌دهد.",
+            "تغییر لحن تل‌آویو نشان‌دهنده عبور از مرحله هشدار و ورود به فاز عملیاتی برای خنثی‌سازی توان اتمی است.",
+            "فشار بر متحدان غربی برای بازگشت به سیاست فشار حداکثری، محور اصلی دیپلماسی فعلی نتانیاهو است."
+        ],
+        "impact": "افزایش احتمال حملات هدفمند به تاسیسات اتمی و تشدید تنش‌های نظامی در منطقه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Hill",
+        "url": "https://thehill.com/people/benjamin-netanyahu/",
+        "clean_url": "https://thehill.com/people/benjamin-netanyahu",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796302680.0
+    },
+    {
         "id": "1daaee9750",
         "title_fa": "آمادگی کاخ سفید برای عفوهای گسترده جدید",
         "title_en": "Trump set to announce more than 60 pardons, sources say",
@@ -5429,23 +5448,5 @@
         "clean_url": "https://www.msn.com/en-ae/money/news/iran-economy-to-shrink-9-in-2026-27-as-oil-exports-fall-to-near-zero-due-to-blockade/ar-AA2iFmK7",
         "image": "http://www.bing.com/th?id=ONUT.Pcs5Zpf_IS55xMmy-3cqXA&pid=News",
         "timestamp": 1796156216.0
-    },
-    {
-        "id": "bd7db13b92",
-        "title_fa": "پیروزی سخت فیلادلفیا ۷۶رز مقابل ممفیس گریزلیز",
-        "title_en": "LeBron James Breaks Down Events Leading Up To His Clutch Shot vs. Grizzlies",
-        "summary": [
-            "درخشش لبران جیمز و هم‌تیمی‌ها با ثبت امتیازات کلیدی در کوارتر پایانی",
-            "عملکرد دفاعی خیره‌کننده فیلادلفیا در دقایق پایانی بازی"
-        ],
-        "impact": "ثبت سومین پیروزی در چهار بازی اخیر برای تیم فیلادلفیا.",
-        "tag": "ورزشی",
-        "urgency": 1,
-        "sentiment": 0.6,
-        "source": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/nba/articles/lebron-james-breaks-down-events-063344237.html",
-        "clean_url": "https://sports.yahoo.com/nba/articles/lebron-james-breaks-down-events-063344237.html",
-        "image": "http://www.bing.com/th?id=ONUT.-hAAXkapUKo0zHvNcVp__Q&pid=News",
-        "timestamp": 1796155500.0
     }
 ]
