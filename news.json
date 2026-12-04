@@ -1,5 +1,42 @@
 [
     {
+        "id": "5ddce32dd2",
+        "title_fa": "بحران دارو و یارگیری امنیتی در بیت رهبری",
+        "title_en": "Medicine shortages affect 1.6 million people in Iran as drug prices soar",
+        "summary": [
+            "کمبود دارو زندگی یک میلیون و ششصد هزار نفر را مختل کرده و قیمت‌ها سر به فلک کشیده است.",
+            "مهره‌چینی سپاه در ارکان امنیتی، قبضه قدرت توسط نظامیان را سرعت بخشیده است.",
+            "تلاش حوزه‌های علمیه قم برای اعطای مرجعیت به مجتبی خامنه‌ای، تلاش برای تلفیق قدرت سیاسی و مذهبی است."
+        ],
+        "impact": "فشار معیشتی بر بیماران همزمان با کودتای خزنده نظامیان در ساختار حاکمیت.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612042426",
+        "clean_url": "https://www.iranintl.com/en/202612042426",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/02aee56dbb3db9b17bb3f30bad1b37fa7a354142-1280x853.jpg?w=480&h=320&q=90&fit=max&auto=format",
+        "timestamp": 1796346540.0
+    },
+    {
+        "id": "b19542375f",
+        "title_fa": "سقوط آزاد اقتصاد ایران",
+        "title_en": "Iran’s Economy Is Collapsing",
+        "summary": [
+            "اقتصاد کشور زیر بار تحریم‌ها و سوءمدیریت کاملاً متلاشی شده است.",
+            "نشانه‌های فروپاشی سیستم مالی، معیشتی و ارزش پول ملی به نقطه بحرانی رسیده است."
+        ],
+        "impact": "فلج شدن کامل چرخ‌های اقتصادی و تشدید فقر عمومی.",
+        "tag": "اقتصادی",
+        "urgency": 7,
+        "sentiment": -0.9,
+        "source": "الحرة",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ORjg4dER2cW9NcGlHUW1WeVpRY3hIX3FUWEJZYzFFZXhPeXZ6ajh6NnUyeW51YUgzV212Unk2aDNQQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ORjg4dER2cW9NcGlHUW1WeVpRY3hIX3FUWEJZYzFFZXhPeXZ6ajh6NnUyeW51YUgzV212Unk2aDNQQQ",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796346141.0
+    },
+    {
         "id": "40ad0ec7a3",
         "title_fa": "بررسی سناریوهای پیش‌روی آمریکا، اسرائیل و ایران پس از انتخابات",
         "title_en": "Post-Elections: What’s Next for the U.S., Israel and Iran? with Shira Efron, Aaron David Miller and Robert Siegel",
@@ -5412,41 +5449,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/no-deal-no-exit-america-s-incoherent-endgame-in-iran/ar-AA2iEcuy",
         "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDqA6.img?w=600&h=400&m=4&q=81",
         "timestamp": 1796144400.0
-    },
-    {
-        "id": "e7ea244c46",
-        "title_fa": "امضای سند شراکت استراتژیک آمریکا و باکو در کاخ سفید",
-        "title_en": "Official news",
-        "summary": [
-            "دونالد ترامپ در کاخ سفید اعلام کرد که جنگ میان باکو و ایروان رسماً به پایان رسیده است.",
-            "این توافق مسیر را برای همکاری‌های تجاری گسترده و توافقات بزرگ‌تر اقتصادی باز می‌کند."
-        ],
-        "impact": "تغییر توازن ژئوپلیتیک قفقاز و گسترش حضور اقتصادی آمریکا در منطقه",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": 0.8,
-        "source": "APA.AZ",
-        "url": "https://en.apa.az/official-news/governments-of-azerbaijan-and-united-states-signed-charter-on-comprehensive-strategic-partnership-in-washington-photo-video-updated-539715",
-        "clean_url": "https://en.apa.az/official-news/governments-of-azerbaijan-and-united-states-signed-charter-on-comprehensive-strategic-partnership-in-washington-photo-video-updated-539715",
-        "image": "https://en.apa.az/storage/news/2026/december/02/big/6b0f8f3c1bfbc6b0f8f3c1bfbd17961818196b0f8f3c1bfba6b0f8f3c1bfbb.jpg",
-        "timestamp": 1796142120.0
-    },
-    {
-        "id": "e6e36ad632",
-        "title_fa": "امضای سند شراکت استراتژیک آمریکا و باکو در کاخ سفید",
-        "title_en": "Governments of Azerbaijan and United States signed Charter on Comprehensive Strategic Partnership in Washington-PHOTO-UPDATED",
-        "summary": [
-            "دونالد ترامپ در کاخ سفید سند شراکت استراتژیک جامع میان ایالات متحده و جمهوری آذربایجان را امضا کرد.",
-            "ترامپ پایان جنگ طولانی‌مدت با ارمنستان را اعلام کرد و از گشایش مسیرهای تجاری جدید خبر داد."
-        ],
-        "impact": "این توافق مسیر همکاری‌های اقتصادی و تجاری گسترده‌تری را میان واشنگتن و باکو هموار می‌کند.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.8,
-        "source": "APA.AZ",
-        "url": "https://en.apa.az/official-news/governments-of-azerbaijan-and-united-states-signed-charter-on-comprehensive-strategic-partnership-in-washington-photo-updated-539715",
-        "clean_url": "https://en.apa.az/official-news/governments-of-azerbaijan-and-united-states-signed-charter-on-comprehensive-strategic-partnership-in-washington-photo-updated-539715",
-        "image": "https://en.apa.az/storage/news/2026/december/02/big/6b0f8f3c1bfbc6b0f8f3c1bfbd17961818196b0f8f3c1bfba6b0f8f3c1bfbb.jpg",
-        "timestamp": 1796142120.0
     }
 ]
