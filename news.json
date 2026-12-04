@@ -1,5 +1,24 @@
 [
     {
+        "id": "78d03f30c5",
+        "title_fa": "شکست مضحک نمایش دیپلماتیک جـ.ا در نشست اکو",
+        "title_en": "Iran hosts first ECO summit in 17 years, but most leaders stay home",
+        "summary": [
+            "تهران پس از ۱۷ سال میزبان نشست سازمان همکاری اقتصادی بود، اما بیشتر رهبران ارشد کشورهای عضو از حضور در آن سر باز زدند.",
+            "تنها نخست‌وزیر پاکستان و رئیس‌جمهور تاجیکستان شخصاً به تهران آمدند و سایر کشورها سطوح پایین‌تری از مقامات خود را فرستادند.",
+            "مقام‌های حکومتی این نشست را پیروزی خواندند، در حالی که غیبت رهبران اصلی نشانگر انزوای عمیق منطقه‌ای است."
+        ],
+        "impact": "این نشست بی‌سرصدا بار دیگر ناکامی دستگاه دیپلماتیک در شکستن تحریم‌ها را عیان کرد.",
+        "tag": "دیپلماتیک",
+        "urgency": 4,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612048393",
+        "clean_url": "https://www.iranintl.com/en/202612048393",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/c1652f46c15c46abf9758c318eaead3addffb3f5-2550x1700.jpg?rect=0,2,2550,1697&w=320&h=213&q=90&fit=max&auto=format",
+        "timestamp": 1796389740.0
+    },
+    {
         "id": "6217f62dbe",
         "title_fa": "درگیری بالگردهای ارتش اسرائیل با افراد مسلح در جنوب سوریه",
         "title_en": "IDF troops fire at suspects in southern Syria from helicopter amid gunfight",
@@ -5438,24 +5457,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VV1MydWlkT1JIY29rQTVKa2N5V2gzYzAyTHFPQ1loSFNHOUFlcm9pLXBJT0ZWejdCaHVqbk82d1hpdmtvN0FmZ3kyVGNTS0RyMHExNzctNTM4bU9FY1E",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796188164.0
-    },
-    {
-        "id": "2deec4c44a",
-        "title_fa": "آزمایش موفق سلاح فضایی چین و هشدار پنتاگون",
-        "title_en": "Pentagon confirms China tested a space weapon as U.S., China and Russia race to militarize space",
-        "summary": [
-            "مقام‌های نظامی آمریکا تست یک سلاح جنبشی در فضا توسط چین را رسماً تأیید کردند.",
-            "این آزمایش در مدار پایین زمین انجام شده و زنگ خطری جدی برای منافع امنیت ملی ایالات متحده به شمار می‌رود.",
-            "واشنگتن و قدرت‌های بزرگ مسابقه تسلیحاتی جدیدی را برای تسلط بر فضا آغاز کرده‌اند."
-        ],
-        "impact": "تشدید رقابت‌های نظامی فضایی میان آمریکا، چین و روسیه به بالاترین سطح.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "CBS News",
-        "url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/",
-        "clean_url": "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space",
-        "image": "http://www.bing.com/th?id=ONUT.5FizNohEt8JaMLnJd8SqFg&pid=News",
-        "timestamp": 1796187480.0
     }
 ]
