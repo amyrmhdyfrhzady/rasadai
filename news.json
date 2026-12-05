@@ -35,6 +35,25 @@
         "timestamp": 1796508960.0
     },
     {
+        "id": "5fc45cce63",
+        "title_fa": "فروپاشی ارزش ریال و بسته شدن مسیر مذاکرات یمن",
+        "title_en": "Yemeni government has no plans to resume talks with Iran-backed Houthis",
+        "summary": [
+            "دولت رسمی یمن هرگونه برنامه برای از سرگیری مذاکرات با حوثی‌های وابسته به تـهـران را رد کرد.",
+            "نرخ دلار در بازار آزاد ایران برای دومین بار از مرز ۳ میلیون ریال عبور کرد و تتر نیز رکورد جدیدی ثبت کرد.",
+            "انتقادات از دولت به دلیل بحران ارزی و عدم کنترل بازار ارز به شدت افزایش یافته است."
+        ],
+        "impact": "سقوط آزاد ارزش ریال فشار اقتصادی بر جامعه را به نقطه بحرانی رساند.",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612050661",
+        "clean_url": "https://www.iranintl.com/en/202612050661",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/7a310ed4d785fc7d4bf8f6fdea4bc8ee0ce31b4b-1200x800.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1796508000.0
+    },
+    {
         "id": "d551c906fa",
         "title_fa": "رکوردشکنی دلار و حملات سنگین در یمن",
         "title_en": "Iran-backed Houthis say Saudi Arabia launched 91 strikes on Yemen in 24 hours",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQODdURi1GMU9mbmZlMURjQlJCbm1VNUVmV2lsZkVHYVIyUHdNSEdUVHNoUmRPTDJ2dDc2TVpnVDM3NWlxbU05elRjbVNjVmo5WTdqNkpEUV9wX2gtb0dONmdwbmgwY1RlMTZESk9UWWdROGswbWVlV1VuRGxodGhDWlgxc3l5QU1pVGJPSUxtTXNBN1kwQUVEdHlyQkhzWklZQ1JiU0ZpYkhUbmEzeWpKc1U3Vk0zSVRScV9JamIxcw",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796281200.0
-    },
-    {
-        "id": "3866093556",
-        "title_fa": "نگرانی وال‌استریت از ریسک‌های فناوری و هوش مصنوعی",
-        "title_en": "Trading Day: AI, tech doubts swirl",
-        "summary": [
-            "بازارهای سهام آمریکا به دنبال چالش مدیرعامل انویدیا در کنگره واکنش ترکیبی نشان دادند.",
-            "رهبران بخش فناوری نسبت به خطرات امنیتی داده‌های رمزگذاری‌شده هشدار دادند."
-        ],
-        "impact": "نوسان و سردرگمی سرمایه‌گذاران در بخش سهام فناوری",
-        "tag": "اقتصادی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "The Sacramento Bee",
-        "url": "https://www.sacbee.com/news/nation-world/national/article318385393.html",
-        "clean_url": "https://www.sacbee.com/news/nation-world/national/article318385393.html",
-        "image": "http://www.bing.com/th?id=ONUT.ji39XqelLIPl6-m4PO7c5Q&pid=News",
-        "timestamp": 1796281140.0
     }
 ]
