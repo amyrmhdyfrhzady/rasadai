@@ -291,6 +291,24 @@
         "timestamp": 1796450409.0
     },
     {
+        "id": "57738e977a",
+        "title_fa": "بحران آنفولانزا و مدارس تعطیل در سایه تحریم‌ها",
+        "title_en": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
+        "summary": [
+            "شیوع آنفولانزایB در ۲۷ استان ایران منجر به تعطیلی مدارس و مرگ دست‌کم ۱۰ نفر شده است.",
+            "ناتوانی سیستم بهداشتی در مهار ویروس، بحران سلامت را تشدید کرده است."
+        ],
+        "impact": "فلج شدن سیستم آموزشی و افزایش فشار روانی و اقتصادی بر خانواده‌ها در فصل سرما.",
+        "tag": "سلامت",
+        "urgency": 6,
+        "sentiment": -0.8,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites",
+        "clean_url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1409d300631-1796475347.jpg?resize=1920%2C1440",
+        "timestamp": 1796446200.0
+    },
+    {
         "id": "073ff783f2",
         "title_fa": "تاکید ترامپ بر موفقیت‌های نظامی در مجمع دفاعی",
         "title_en": "Trump Highlights Military Successes During Defense Forum",
@@ -5442,23 +5460,5 @@
         "clean_url": "https://apnews.com/video/zendaya-and-timothee-chalamet-arrive-at-dune-part-three-premiere-0b84d15b249b428891b8be3afa7099d7",
         "image": "http://www.bing.com/th?id=ONUT.vQ2NVDosLtNYIcyEWpi-JA&pid=News",
         "timestamp": 1796258400.0
-    },
-    {
-        "id": "01eaa6c8d1",
-        "title_fa": "حمله موشکی حوثی‌ها به ریاض چند ساعت پس از انکار تهران",
-        "title_en": "Houthis target Riyadh hours after Iran denies interference in Yemen",
-        "summary": [
-            "شلیک موشک به پایتخت عربستان همزمان با تکذیب دخالت در یمن از سوی مقامات ایران، پوچ بودن ادعاهای عدم حمایت از گروه‌های نیابتی را ثابت کرد.",
-            "این اقدام نشان می‌دهد سناریوی جنگ نیابتی همچنان ابزار اصلی تهران برای پیشبرد اهداف منطقه‌ای خود است."
-        ],
-        "impact": "تشدید تنش‌های امنیتی در خلیج فارس و به خطر افتادن آتش‌بس‌های منطقه‌ای.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ON0p5MzFhZnktUWpsRVpOczJNZVhvYktBaWZ2bWgwUWtwTEFNS0pOcU1LZ1ctLVVVckFaWkVvd1pQak11QXk2ZzBOM2U?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ON0p5MzFhZnktUWpsRVpOczJNZVhvYktBaWZ2bWgwUWtwTEFNS0pOcU1LZ1ctLVVVckFaWkVvd1pQak11QXk2ZzBOM2U",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796256595.0
     }
 ]
