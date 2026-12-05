@@ -600,6 +600,24 @@
         "timestamp": 1796434772.0
     },
     {
+        "id": "431361b148",
+        "title_fa": "ادعای وزیر خارجه ج.ا درباره ناکامی آمریکا در جنگ",
+        "title_en": "Iran war live: Araghchi says US achieved none of its goals in war with Iran",
+        "summary": [
+            "عباس عراقچی در مجمع دوحه مدعی شد ایالات متحده به هیچ‌کدام از اهداف خود از جمله تغییر رژیم و تسلیم بی‌قید و شرط دست نیافته است.",
+            "ستاد کل نیروهای مسلح ج.ا مدعی شد سقوط جنگنده آمریکایی در تنگه هرمز ناشی از شلیک خودی توسط یک فروند اف-۱۶ دیگر بوده است."
+        ],
+        "impact": "تلاش برای بزرگنمایی پیروزی‌های توهمی و فرافکنی درباره حوادث نظامی منطقه.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP26292530001121-1-1792607264.jpg?resize=1920%2C1440",
+        "timestamp": 1796432820.0
+    },
+    {
         "id": "e5c7f3bbd7",
         "title_fa": "دور زدن تـحـریـم‌هـای آمـریـکـا با رمـزارز توسـط جـمـهـوری اسـلامـی",
         "title_en": "Iran crypto evasion networks test US sanctions after 100-day Treasury drive",
@@ -5441,24 +5459,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04UW9STmFmREpIWHQxWktOaC1hdHVhUVZ1Z2JxRTA0eWgwSng3ZUVjdElNajdXMlBsdFhJcUYyQjR5bC1ua2c4ZEMxU2w",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796262331.0
-    },
-    {
-        "id": "20835a4d0f",
-        "title_fa": "ادعای ترامپ درباره فشار سخت بر خـ-ـمـ-ـیـ-ـنـ-ـی‌ها و رد شایعات",
-        "title_en": "Iran war live: Trump says US kicking hell out of Iran, denies Hegseth story",
-        "summary": [
-            "دونالد ترامپ مدعي شد با قوی‌ترین محاصره دریایی تاریخ و بدون استفاده از نیروی نظامی گسترده، ضربات سختی به جـ-ـمـ-ـهـ-ـوری اسـ-ـلامـ-ـی وارد کرده است.",
-            "رئیس‌جمهور آمریکا گزارش رسانه‌ها درباره تلاش برای برکناری وزیر دفاع، پیت هگست، را به شدت تکذیب کرد.",
-            "همزمان ارتش ایـ-ـران مدعی شد یک پهپاد شناسایی را در نزدیکی تنگه هرمز هدف قرار داده است."
-        ],
-        "impact": "تشدید فشار اقتصادی و جنگ روانی ایالات متحده علیه سیستم حاکم.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
-        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/7676926-1-1786983993.jpg?resize=1920%2C1440",
-        "timestamp": 1796261400.0
     }
 ]
