@@ -382,6 +382,25 @@
         "timestamp": 1796472900.0
     },
     {
+        "id": "7451cad208",
+        "title_fa": "بحران انرژی و زمستان سیاه خاموشی‌ها در راه ای*****ران",
+        "title_en": "Iran Braces for a Winter of Blackouts and Gas Shortages",
+        "summary": [
+            "فشار تحریم‌ها و محاصره دریایی آمریکا اقتصاد و زیرساخت‌های انرژی ای*****ران را زمین‌گیر کرده است.",
+            "سخنگوی دولت اعتراف کرده که ناترازی گاز در زمستان پیش رو رکورد جدیدی ثبت خواهد کرد.",
+            "آسيب دیدن پالایشگاه‌ها در درگیری‌ها، ظرفیت تولید گاز را به شدت کاهش داده است."
+        ],
+        "impact": "فلج شدن صنایع و قطعی گسترده برق و گاز در شهرهای مختلف با شروع فصل سرما.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+        "clean_url": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+        "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_kcmwv6jx8i.jpg",
+        "timestamp": 1796472000.0
+    },
+    {
         "id": "db18150562",
         "title_fa": "پیشنهاد بازگشایی تنگه هرمز در ازای پذیرش اتمی",
         "title_en": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
@@ -5445,23 +5464,5 @@
         "clean_url": "https://laist.com/news/ai-weapons-maker-anduril-gets-50-million-tax-break-to-finish-long-beach-campus-spur-hiring",
         "image": "http://www.bing.com/th?id=ONUT.HB1bxYWudSV2Ku9j0GS-oQ&pid=News",
         "timestamp": 1796274000.0
-    },
-    {
-        "id": "d2f754365a",
-        "title_fa": "افت واردات ال‌ان‌جی آسیا در ۲۰۲۶ با تشدید تنش‌ها",
-        "title_en": "Asia's LNG imports set for 2026 drop as Iran conflict bites: Russell",
-        "summary": [
-            "بحران‌های منطقه‌ای پیرامون تهران بازار انرژی آسیا را به هم ریخته است.",
-            "پیش‌بینی‌ها نشان از کاهش چشمگیر واردات گاز طبیعی مایع دارد."
-        ],
-        "impact": "افزایش فشار بر بازارهای انرژی و صعودی شدن قیمت‌ها در شرق آسیا",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdnh0UWM4MWtldC1aeEx2UmFfTGhZVjVZb0tFMUtCTkZBRnYtNmcxekwtZk5HZlhHVDNxaGhidklYbGlUT3gxcVliZERXS1JwRHVXMTFCRnQ3Tl9POGY3Q1lCaFVmTExqOXFuZlphNmZ6OGhGOVRjUjA1U0Zjdjl1aFh1SFI2YkJrYlZzNjIzbXB6NHl0ZlV1QnNIRm9FSmgtOFk4LTlpZzFkNGRKZ2lnN0U2X2JpTmlGNjl6VTRwd01zajJhcnRiR0ZGUGFWUFNXdFFZ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdnh0UWM4MWtldC1aeEx2UmFfTGhZVjVZb0tFMUtCTkZBRnYtNmcxekwtZk5HZlhHVDNxaGhidklYbGlUT3gxcVliZERXS1JwRHVXMTFCRnQ3Tl9POGY3Q1lCaFVmTExqOXFuZlphNmZ6OGhGOVRjUjA1U0Zjdjl1aFh1SFI2YkJrYlZzNjIzbXB6NHl0ZlV1QnNIRm9FSmgtOFk4LTlpZzFkNGRKZ2lnN0U2X2JpTmlGNjl6VTRwd01zajJhcnRiR0ZGUGFWUFNXdFFZ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796273760.0
     }
 ]
