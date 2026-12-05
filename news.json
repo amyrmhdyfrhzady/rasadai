@@ -473,6 +473,24 @@
         "timestamp": 1796456911.0
     },
     {
+        "id": "bbf1093cd0",
+        "title_fa": "نشست اکو در تهران و تمرکزی بر مسیرهای ترانزیتی",
+        "title_en": "Opportunity for ECO's corridor capacities",
+        "summary": [
+            "نشست سازمان همکاری اقتصادی اکو در تهران روی ظرفیت‌های ترانزیتی و کریدورهای منطقه‌ای تمرکز دارد.",
+            "کشورهای آسیای مرکزی برای دسترسی به آب‌های آزاد وابستگی زیادی به مسیرهای ترانزیتی ایران دارند."
+        ],
+        "impact": "تلاش برای فعال‌سازی مسیرهای تجاری منطقه‌ای با وجود تحریم‌ها و انزوای مالی.",
+        "tag": "اقتصادی",
+        "urgency": 4,
+        "sentiment": 0.2,
+        "source": "Tehran Times",
+        "url": "https://www.tehrantimes.com/news/532861/Opportunity-for-ECO-s-corridor-capacities",
+        "clean_url": "https://www.tehrantimes.com/news/532861/Opportunity-for-ECO-s-corridor-capacities",
+        "image": "https://media.mehrnews.com/d/2026/12/05/4/6290841.jpg?ts=1796493018878",
+        "timestamp": 1796455200.0
+    },
+    {
         "id": "bcfddf5da8",
         "title_fa": "ادعای پزشکیان: پایان درگیری‌ها از «موضع قدرت»",
         "title_en": "Iran's president: Time to end war in 'position of strength'",
@@ -5441,24 +5459,6 @@
         "url": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat",
         "clean_url": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat",
         "image": "http://www.bing.com/th?id=ONUT.CXUG-Mk7GiWprpj1bMufeA&pid=News",
-        "timestamp": 1796266800.0
-    },
-    {
-        "id": "ccfa0a53a9",
-        "title_fa": "طوفان‌های مخرب و هشدارهای جدی پدیده ال‌نینو",
-        "title_en": "Why This Year’s El Niño Is So Terrifying",
-        "summary": [
-            "افزایش دمای اقیانوس‌ها باعث فروپاشی چرخه‌های زیست‌محیطی و بروز طوفان‌های کم‌سابقه شده است.",
-            "حوادث جوی اخیر از جمله سیل و توفان‌های سهمگین، زیرساخت‌های شهری را در نقاط مختلف مختل کرده است."
-        ],
-        "impact": "خسارت‌های سنگین به بخش کشاورزی، حمل‌ونقل و افزایش هزینه‌های مدیریت بحران",
-        "tag": "محیط زیست",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "The New Yorker",
-        "url": "https://www.newyorker.com/science/elements/why-this-years-el-nino-is-so-terrifying",
-        "clean_url": "https://www.newyorker.com/science/elements/why-this-years-el-nino-is-so-terrifying",
-        "image": "http://www.bing.com/th?id=ONUT.s9akVIrAd9BDACQp6fCBsg&pid=News",
         "timestamp": 1796266800.0
     }
 ]
