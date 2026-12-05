@@ -438,6 +438,25 @@
         "timestamp": 1796448540.0
     },
     {
+        "id": "bd2c0d9dc8",
+        "title_fa": "تشدید تنش‌ها: تهدید حوثی‌ها به حمله به ریاض و سقوط جنگنده آمریکایی",
+        "title_en": "Middle East War: US fighter jet crashes near Iran, Riyadh targeted for third straight night",
+        "summary": [
+            "حوثی‌های یمن با تهدید مستقیم برج الفیصلیه و مقر آرامکو، عملاً استراتژی جنگ نیابتی ج.ا را برای باج‌گیری از عربستان به فاز جدیدی بردند.",
+            "سقوط جنگنده آمریکایی در نزدیکی مرزهای ایران، پتانسیل درگیری مستقیم نظامی را به بالاترین سطح رسانده است.",
+            "نعیم قاسم با اعتراف به وضعیت دفاعی حزب‌الله، نشان داد که این گروه در لبنان به شدت تحت فشار است و بقای خود را در خطر می‌بیند."
+        ],
+        "impact": "افزایش ریسک امنیتی در خلیج فارس و احتمال جهش قیمت نفت به دلیل تهدید زیرساخت‌های حیاتی عربستان.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "Gulf News",
+        "url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+        "clean_url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+        "image": "https://media.assettype.com/gulfnews/2026-11-19/2nsfus2j/202611194017897.jpg?rect=45,0,369,277&w=640&auto=format,compress&fit=max",
+        "timestamp": 1796447220.0
+    },
+    {
         "id": "57738e977a",
         "title_fa": "بحران آنفولانزا و مدارس تعطیل در سایه تحریم‌ها",
         "title_en": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
@@ -5443,23 +5462,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6QWNncGNJbUJLQW9UQUVrdFBGbUZjaXp5RlRfTjNvZ2tsRW5IV25oTGJzU1lzcFdUdEs4OU16bDEydw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796263961.0
-    },
-    {
-        "id": "1b2b77fc40",
-        "title_fa": "پایان تحقیقات ارتش آمریکا بدون مقصر شناختن کسی در حمله کویت",
-        "title_en": "US Army probe assigns no blame over deadly Iran strike in Kuwait",
-        "summary": [
-            "ارتش ایالات متحده پرونده بررسی حمله مرگبار مرتبط با ای-ران در کویت را بدون تعیین مقصر مشخص بست.",
-            "این تصمیم ابعاد پنهان امنیتی و ابهام در نحوه پاسخگویی به تحرکات نیابتی را بیشتر می‌کند."
-        ],
-        "impact": "آشکار شدن چالش‌های امنیتی واشنگتن در مواجهه با تهدیدات منطقه‌ای",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Al-Monitor",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xPM1BwQXFjWlprVlg2VW5xUXJXM2p1MTdGRWY3UlVwemNuSmhIS1hiQUxmYS1NbC1UNW9Nd2twaHlGUXdXVE1RNXRRellQY1hGbVJIakVzc1pvazBRYkFzMUs5SHphd1BRQ1UzZzU3WGFwMWt1SGxYa0NMTlFMVjZOcGVmMnB4ZHJYUkRXUUFveHF4S3AwQ2RrNEJDbkIycExXNENqeFdpUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xPM1BwQXFjWlprVlg2VW5xUXJXM2p1MTdGRWY3UlVwemNuSmhIS1hiQUxmYS1NbC1UNW9Nd2twaHlGUXdXVE1RNXRRellQY1hGbVJIakVzc1pvazBRYkFzMUs5SHphd1BRQ1UzZzU3WGFwMWt1SGxYa0NMTlFMVjZOcGVmMnB4ZHJYUkRXUUFveHF4S3AwQ2RrNEJDbkIycExXNENqeFdpUQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796263582.0
     }
 ]
