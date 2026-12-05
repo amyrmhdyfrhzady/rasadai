@@ -600,6 +600,25 @@
         "timestamp": 1796450409.0
     },
     {
+        "id": "f5a343bf1c",
+        "title_fa": "حضور فرمانده ارشد ارتش آمریکا در مذاکرات عمان با تهران",
+        "title_en": "Oman mediates indirect U.S.-Iran talks over Tehran's nuclear program",
+        "summary": [
+            "مذاکرات غیرمستقیم میان نمایندگان ایالات متحده و جمهوری اسلامی با میانجگری عمان برگزار شد.",
+            "حضور فرمانده سنتکام در لباس نظامی رسمی، پیام آشکاری درباره حضور ناوهای جنگی آمریکا در نزدیکی آب‌های ایران داشت.",
+            "دونالد ترامپ بارها تهدید کرده که برای مهار برنامه‌های اتمی و سرکوب‌ اعتراضات مردمی، از گزینه نظامی استفاده می‌کند."
+        ],
+        "impact": "افزایش شدید فشار نظامی و دیپلماتیک روی حاکمیت برای عقب‌نشینی از برنامه‌های اتمی.",
+        "tag": "هسته‌ای",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/06/us-iran-indirect-nuclear-negotiations",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/06/us-iran-indirect-nuclear-negotiations",
+        "image": "https://s7d2.scene7.com/is/image/TWCNews/Iran_AP_26037413366112_NAT_020826?wid=1250&hei=703&$wide-bg$",
+        "timestamp": 1796450040.0
+    },
+    {
         "id": "d0e3bfe21d",
         "title_fa": "سقوط جنگنده آمریکایی در خاورمیانه و ابهام در علت حادثه",
         "title_en": "Cause of F-16 jet crash in Mideast under investigation, CENTCOM says",
@@ -5442,23 +5461,5 @@
         "clean_url": "https://www.aol.com/articles/trump-approval-rating-changes-direction-110619000.html",
         "image": "http://www.bing.com/th?id=ONUT.uZ5pV7nm5CdRyZNd_xIM2w&pid=News",
         "timestamp": 1796267160.0
-    },
-    {
-        "id": "5a0eb89153",
-        "title_fa": "تقابل مستقیم در تنگه هرمز و بن بست ج.ا",
-        "title_en": "Iran is testing the limits of Trump's blockade, but struggling to break through",
-        "summary": [
-            "محسن رضایی از آمادگی برای شکستن محاصره دریایی سخن می‌گوید اما شواهد میدانی نشان می‌دهد حکومت در این چالش به بن‌بست رسیده است.",
-            "فشار حداکثری دولت ترامپ اقتصاد نفت‌محور تهران را فلج کرده و حملات نیابتی هم نتوانسته معادلات واشنگتن را تغییر دهد."
-        ],
-        "impact": "تداوم محاصره دریایی و فشارهای اقتصادی، حاکمیت را بیش از پیش به لبه پرتگاه مالی کشانده است.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/iran-testing-limits-trump-blockade-110512052.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/iran-testing-limits-trump-blockade-110512052.html",
-        "image": "http://www.bing.com/th?id=ONUT.Suzb9duO8Avk2gT9QgM0Cw&pid=News",
-        "timestamp": 1796267100.0
     }
 ]
