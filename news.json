@@ -344,6 +344,25 @@
         "timestamp": 1796467116.0
     },
     {
+        "id": "c731e1e85f",
+        "title_fa": "نقطه عطف در جنگ فرای مرزها با ایران",
+        "title_en": "Opinion",
+        "summary": [
+            "بنیامین نتانیاهو برای بقای سیاسی و فرار از شکست‌های داخلی ممکن است دست به تنش‌زایی نظامی یک‌جانبه علیه ایران بزند.",
+            "دونالد ترامپ پس از شکست سنگین در انتخابات میان‌دوره‌ای و از دست دادن کنترل کنگره، شرایط متفاوتی برای مداخله دارد.",
+            "وضعیت نه جنگ و نه صلح فعلی برای هیچ‌یک از بازیگران اصلی قابل ادامه نیست و فشارها به اوج رسیده است."
+        ],
+        "impact": "افزایش احتمال تحرکات نظامی پیش‌دستانه در منطقه به دلیل بحران‌های داخلی رهبران اسرائیل و آمریکا.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/opinion-sides-iran-war-finding-180000684.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/opinion-sides-iran-war-finding-180000684.html",
+        "image": "http://www.bing.com/th?id=ONUT._7nUWX-am37ABYFPrqRwfw&pid=News",
+        "timestamp": 1796464800.0
+    },
+    {
         "id": "29b5fa1bf7",
         "title_fa": "شتاب اقتصاد جهانی به سوی تشدید تنش با ج.ا",
         "title_en": "Opinion: All sides of the Iran war are finding incentives to escalate",
@@ -5441,23 +5460,5 @@
         "clean_url": "https://www.iranintl.com/en/202612033684",
         "image": "http://www.bing.com/th?id=ONUT.nz_VlalorynuwG0aotRsIQ&pid=News",
         "timestamp": 1796269980.0
-    },
-    {
-        "id": "12f4f2d75f",
-        "title_fa": "رونمایی لاکهید مارتین از موشک ارزان‌قیمت جدید",
-        "title_en": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-        "summary": [
-            "شرکت تسلیحاتی لاکهید مارتین از یک موشک دوربرد جدید با نصف قیمت تجهیزات موجود رونمایی کرد.",
-            "این اقدام پاسخی به نیاز کشورهای اروپایی برای افزایش توان دفاعی با هزینه‌های کمتر است."
-        ],
-        "impact": "کاهش هزینه‌های دفاعی اروپا و افزایش آمادگی تسلیحاتی در برابر تهدیدات",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
-        "clean_url": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
-        "image": "http://www.bing.com/th?id=ONUT.MCRCaHd3G1ORud4oe1S-0g&pid=News",
-        "timestamp": 1796268960.0
     }
 ]
