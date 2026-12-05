@@ -54,6 +54,25 @@
         "timestamp": 1796474033.0
     },
     {
+        "id": "f3d8185172",
+        "title_fa": "حمله موشکی به بندر فرسان عربستان",
+        "title_en": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+        "summary": [
+            "ارتش عربستان از اصابت موشک بالستیک منسوب به نیروهای نیابتی یمن به یک اسکله در بندر فرسان خبر داد.",
+            "مقام‌های سعودی این اقدام را بی‌تاسیس نگذاشته و وعده پاسخ متقابل داده‌اند.",
+            "سقوط یک جنگنده آمریکایی در نزدیکی تنگه هرمز هم‌زمان با این تنش‌ها در دست بررسی است."
+        ],
+        "impact": "افزایش تنش‌های مرزی و ریسک امنیتی در آبراه حیاتی تنگه هرمز.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Associated Press",
+        "url": "https://www.yahoo.com/news/articles/saudi-arabia-accuses-houthis-port-120455253.html",
+        "clean_url": "https://www.yahoo.com/news/articles/saudi-arabia-accuses-houthis-port-120455253.html",
+        "image": "https://media.zenfs.com/en/ap.org/24ff68528ede3814ac497d4f8165f432.jpg",
+        "timestamp": 1796473867.0
+    },
+    {
         "id": "689d090ac7",
         "title_fa": "آماده‌باش ارتش اسرائیل در پی احتمال حمله موشکی ایران",
         "title_en": "IDF on high alert for Iranian attack amid missile threat",
@@ -5442,23 +5461,5 @@
         "clean_url": "https://www.iranintl.com/en/202612032368",
         "image": "http://www.bing.com/th?id=ONUT.4eMKn1gqCK8-IsAnNEFrhQ&pid=News",
         "timestamp": 1796263140.0
-    },
-    {
-        "id": "5aa5f687cb",
-        "title_fa": "احکام سنگین زندان برای دو برادر معترض در تهران",
-        "title_en": "Iran sentences two brothers to 17 years in prison over January protests",
-        "summary": [
-            "دادگاه انقلاب تهران دو برادر به نام‌های علی و فرامرز سهرابی را به مجموعاً ۱۷ سال زندان محکوم کرد.",
-            "این احکام به اتهام واهی اقدام علیه امنیت ملی به دلیل شرکت در اعتراضات دی‌ماه صادر شده است."
-        ],
-        "impact": "تشدید ارعاب و سرکوب قضایی برای مهار خشم انباشته شده مردم.",
-        "tag": "سرکوب",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612039138",
-        "clean_url": "https://www.iranintl.com/en/202612039138",
-        "image": "http://www.bing.com/th?id=ONUT.1gpsnpCLX3vR3Nceiv1XTQ&pid=News",
-        "timestamp": 1796262480.0
     }
 ]
