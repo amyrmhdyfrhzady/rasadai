@@ -1,5 +1,24 @@
 [
     {
+        "id": "0464718fde",
+        "title_fa": "توافق موقت آمریکا و ایران برای آتش‌بس و مذاکره",
+        "title_en": "U.S. and Iranian negotiators reach tentative deal to extend ceasefire and launch nuclear talks",
+        "summary": [
+            "مذاکره‌کنندگان آمریکایی و ایرانی به یک توافق اولیه برای تمدید ۶۰ روزه آتش‌بس و آغاز گفتگوهای اتمی دست یافته‌اند.",
+            "این توافق مشروط هنوز به امضای دونالد ترامپ نرسیده و تهران نیز آن را به‌طور رسمی تایید نکرده است.",
+            "بر اساس این طرح، ایران باید ظرف ۳۰ روز مین‌های تنگه هرمز را پاکسازی کند و حق دریافت عوارض در این آبراه حیاتی را نخواهد داشت."
+        ],
+        "impact": "کاهش تنش‌های نظامی در خلیج فارس و گشایش نسبی در مسیر انرژی صورت می‌گیرد.",
+        "tag": "دیپلماسی",
+        "urgency": 8,
+        "sentiment": 0.4,
+        "source": "spectrumlocalnews",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/28/shaky-ceasefire-in-iran-war-is-challenged-again-as-kuwait-faces-a-missile-attack",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/28/shaky-ceasefire-in-iran-war-is-challenged-again-as-kuwait-faces-a-missile-attack",
+        "image": "https://s7d2.scene7.com/is/image/TWCNews/strait_of_hormuz_AP_26124419258830_NAT_0504",
+        "timestamp": 1796440620.0
+    },
+    {
         "id": "44a16f216b",
         "title_fa": "دفاع تمام‌قد ترامپ از جنگ با ایران",
         "title_en": "Trump strongly defends war with Iran even after midterms drubbing",
@@ -5445,23 +5464,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZU96a3diOTNpWVlVdjIxQVhJeG8zV1UxOFVoSy1TT1BKenAxR2VLV0JrVUJWeUh3ZVJlVlIyWnEycW1YbzdMODY5alN1MURLTG4wRFp6TEwyeVM4RnhobnpkNGhLcWk1MHk3RVdXdzEtTlF1NFdTcU1WRWlsRHZTNHR3alR0ckhlTU95WjhOVlBUb3RGWjlNOHBlUFpoZ3lhSVU1bmh1U2Z5SEVuYWYzeEJGRE9IQkd3NEtoeVJJM2hkaEotNWdFbHhfOEJBd21yVk80",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796235903.0
-    },
-    {
-        "id": "4cfdc0e502",
-        "title_fa": "اعتراضات ضدجنگ به آی-ران در مراسم کریسمس کنگره آمریکا",
-        "title_en": "Mike Johnson takes jab at protesters who heckled him during US Capitol Christmas tree lighting",
-        "summary": [
-            "مایک جانسون در مراسم درخت کریسمس کنگره با شعارهای ضدجنگ معترضان روبه‌رو شد.",
-            "معترضان در میان سخنرانی رئیس مجلس نمایندگان، نام ای-ران را فریاد زدند که با واکنش پلیس مواجه شد."
-        ],
-        "impact": "افزایش تنش‌های لفظی و حاشیه‌های سیاسی پیرامون سیاست خارجی آمریکا در محافل عمومی.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/mike-johnson-takes-jab-protesters-heckled-us-capitol-christmas-tree-lighting",
-        "clean_url": "https://www.foxnews.com/politics/mike-johnson-takes-jab-protesters-heckled-us-capitol-christmas-tree-lighting",
-        "image": "http://www.bing.com/th?id=ONUT.fkak4rpMZ_64tgHDHfVhBA&pid=News",
-        "timestamp": 1796235480.0
     }
 ]
