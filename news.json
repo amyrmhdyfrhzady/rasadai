@@ -165,6 +165,24 @@
         "timestamp": 1796421979.0
     },
     {
+        "id": "961f88839e",
+        "title_fa": "انهدام پهپاد دریایی س...پاه در تنگه هرمز",
+        "title_en": "US destroys Iranian sea drone attempting to lay mines in Strait of Hormuz",
+        "summary": [
+            "ارتش آمریکا یک فروند پهپاد دریایی متعلق به ن...یروی دریایی س...پاه را که در حال مین‌گذاری در تنگه هرمز بود، هدف قرار داد و نابود کرد.",
+            "این دومین بار است که در روزهای اخیر تحرکات این چنينی برای ناامن کردن آبراه حیاتی خلیج فارس توسط ارتش آمریکا خنثی می‌شود."
+        ],
+        "impact": "افزایش فوری تنش‌های نظامی در آب‌های خلیج فارس و آمادگی بالاتر نیروهای آمریکایی برای پاسخ به تحرکات دریایی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/us-destroys-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/us-destroys-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/941591226_1373200744800850_2274199190319529554_n-e1796409468472-640x400.jpeg",
+        "timestamp": 1796418900.0
+    },
+    {
         "id": "c359b4a132",
         "title_fa": "چالش‌های گادی آیزنکوت برای رسیدن به نخست‌وزیری اسرائیل",
         "title_en": "Eight critical questions Gadi Eisenkot has yet to answer about Israel's future",
@@ -5445,23 +5463,5 @@
         "clean_url": "https://www.foxnews.com/politics/mike-johnson-takes-jab-protesters-heckled-us-capitol-christmas-tree-lighting",
         "image": "http://www.bing.com/th?id=ONUT.fkak4rpMZ_64tgHDHfVhBA&pid=News",
         "timestamp": 1796235480.0
-    },
-    {
-        "id": "8635726031",
-        "title_fa": "رایزنی مسکو و قاهره درباره ایران و بازداشت‌های امنیتی در لندن",
-        "title_en": "Russian deputy foreign minister discusses Iran with Egyptian ambassador",
-        "summary": [
-            "معاون وزیر خارجه روسیه و سفیر مصر در مسکو تحولات منطقه‌ای پیرامون ایران را بررسی کردند.",
-            "هم‌زمان، پلیس ضدتروریسم بریتانیا دو نفر را به اتهام همکاری با شبکه اطلاعاتی ج.ا.ر دستگیر کرد."
-        ],
-        "impact": "گسترش دایره تحرکات دیپلماتیک مسکو و تشدید نظارت‌های امنیتی اروپا بر شبکه عوامل نیابتی",
-        "tag": "امنیت",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612028570",
-        "clean_url": "https://www.iranintl.com/en/202612028570",
-        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
-        "timestamp": 1796234640.0
     }
 ]
