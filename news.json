@@ -1,5 +1,23 @@
 [
     {
+        "id": "cbbd613f91",
+        "title_fa": "حمله موشکی بالستیک روسیه به کی‌یف با ۱۹ کشته و زخمی",
+        "title_en": "Russia pummels Kyiv with ballistic missiles, killing 2 people and wounding 17, officials say",
+        "summary": [
+            "طبق گزارش تایمز اسرائیل به نقل از مقامات محلی اوکراین، در جریان حمله شبانه موشک‌های بالستیک روسیه به کی‌یف دست‌کم ۲ نفر کشته و ۱۷ نفر دیگر زخمی شدند.",
+            "ویتالی کلیچکو شهردار کی‌یف تایید کرد که اصابت موشک‌ها و خسارات ناشی از آن تا ساعات اولیه صبح مناطق مسکونی پایتخت را تحت تأثیر قرار داده است."
+        ],
+        "impact": "تداوم حملات موشکی به پایتخت اوکراین فشار عملیاتی بر سامانه‌های پدافندی این کشور را افزایش می‌دهد.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/russia-pummels-kyiv-with-ballistic-missiles-killing-2-people-and-wounding-17-officials-say/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/russia-pummels-kyiv-with-ballistic-missiles-killing-2-people-and-wounding-17-officials-say",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26338700699405-e1796460338834.jpg",
+        "timestamp": 1796460360.0
+    },
+    {
         "id": "56a69fa16a",
         "title_fa": "ادعای توقیف شناور بی‌سرنشین آمریکا در تنگه هرمز",
         "title_en": "Iran claims it seized unmanned US vessel in Strait of Hormuz",
@@ -5444,23 +5462,5 @@
         "clean_url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
         "image": "http://www.bing.com/th?id=ONUT.-dT1jT5xHDDqXnDRDy0uCA&pid=News",
         "timestamp": 1796247780.0
-    },
-    {
-        "id": "45853706ec",
-        "title_fa": "بازداشت مهره کلیدی اسد با پیوندهای عمیق با سپاه در فرانسه",
-        "title_en": "Assad aide with Soleimani ties extradited to France",
-        "summary": [
-            "بسام حسن، مشاور ارشد اسد و مرتبط با نیروی قدس، در فرودگاه پاریس بازداشت شد.",
-            "این مقام سابق به اتهام دخالت در حملات شیمیایی سال ۲۰۱۳ در دمشق تحویل دادگاه فرانسه شد."
-        ],
-        "impact": "تنگ‌تر شدن حلقه محاصره امنیتی پیرامون شبکه نیابتی و بازماندگان رژیم سوریه در اروپا",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612024143",
-        "clean_url": "https://www.iranintl.com/en/202612024143",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/2b10c57849bc335065565219138b0a0412f319f4-800x567.jpg?rect=0,74,800,420&w=1200&h=630&q=66&fit=max&auto=format",
-        "timestamp": 1796246280.0
     }
 ]
