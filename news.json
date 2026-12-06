@@ -640,6 +640,24 @@
         "timestamp": 1796521800.0
     },
     {
+        "id": "069d2996a7",
+        "title_fa": "دستور ترامپ برای تغییر واژه هوش مصنوعی در ادارات",
+        "title_en": "Trump's superintelligence rebrand causes confusion among federal agencies",
+        "summary": [
+            "کاخ سفید به تمامی نهادهای دولتی دستور داده واژه هوش مصنوعی را به هوش برتر تغییر دهند.",
+            "این تغییر نام ناگهانی سردرگمی‌هایی را در میان سازمان‌های فدرال ایجاد کرده است."
+        ],
+        "impact": "تغییر دستورالعمل‌های فناوری در دولت آمریکا چالش‌های اجرایی جدیدی به همراه دارد.",
+        "tag": "فناوری",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trumps-superintelligence-rebrand-causes-confusion-092000076.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trumps-superintelligence-rebrand-causes-confusion-092000076.html",
+        "image": "http://www.bing.com/th?id=ONUT.yOQBPwZ9hBK3xzs5MEau1g&pid=News",
+        "timestamp": 1796520000.0
+    },
+    {
         "id": "66edc5d936",
         "title_fa": "تهدید تهران: تمام مذاکرات با آمریکا به جنگ ختم می‌شود",
         "title_en": "‘All negotiations with the US have ended up with war’: Iran warns of fresh conflict",
@@ -5451,24 +5469,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GeFlSb2ZTeEJEaG9QZnR5VmRRWFU0Y3dlajBwM0g1VkoxdUdjWGw5T3M4Qk5fSnktTndxQ1hLQ3BTZ0JDc1NPTGZ2MTBoQW5pQVhnendZTEE4b0tP",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796308381.0
-    },
-    {
-        "id": "7f3674b96a",
-        "title_fa": "استقرار پانصد نظامی آمریکایی در غزه؛ فاز تازه طرح ترامپ",
-        "title_en": "US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news",
-        "summary": [
-            "ژنرال ارشد آمریکایی از احتمال اعزام ۵۰۰ نظامی به غزه طی دو ماه آینده خبر داد.",
-            "این اقدام در راستای اجرای طرح صلح ترامپ و با کمک کشورهای هم‌پیمان انجام می‌شود.",
-            "اصابت ترکش موشک حوثی‌ها به ریاض و حملات هوایی به صنعا، تنش‌ها در منطقه را داغ‌تر کرده است."
-        ],
-        "impact": "آغاز عملیاتی‌سازی طرح‌های نظامی-امنیتی جدید در غزه و تشدید درگیری‌های نیابتی در یمن و عربستان.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Orlando Sentinel",
-        "url": "https://www.orlandosentinel.com/2026/12/03/troops-gaza-deployment-mideast-news/",
-        "clean_url": "https://www.orlandosentinel.com/2026/12/03/troops-gaza-deployment-mideast-news",
-        "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/Israel_Palestinians_Gaza_18773.jpg",
-        "timestamp": 1796308080.0
     }
 ]
