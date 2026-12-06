@@ -235,6 +235,24 @@
         "timestamp": 1796522665.0
     },
     {
+        "id": "1fe5c1efb2",
+        "title_fa": "ریسک جبهه چهارم بحران؛ خیزش اعتراضات در بحرین",
+        "title_en": "Iran’s Hidden Fourth Front Looms in Saudi Arabia’s Backyard",
+        "summary": [
+            "بحرین به دلیل میزبانی از پایگاه کلیدی نیروی دریایی آمریکا و جمعیت عمده شیعه، کانون جدید تنش برای عربستان و متحدان غربی‌اش شده است.",
+            "سرکوب اعتراضات مردمی پس از محاکمه جنجالی روحانیون شیعه، زنگ خطر را برای گشایش جبهه جدیدی علیه منافع تهران و واشنگتن در منطقه به صدا درآورده است."
+        ],
+        "impact": "افزایش ریسک امنیتی برای ناوگان آمریکا و تشدید بی‌ثباتی در حیاط خلوت عربستان",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/irans-hidden-fourth-front-looms-in-saudi-arabias-backyard-12788024",
+        "clean_url": "https://www.newsweek.com/irans-hidden-fourth-front-looms-in-saudi-arabias-backyard-12788024",
+        "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2282697283.jpg?w=1200&crop=1",
+        "timestamp": 1796522400.0
+    },
+    {
         "id": "66edc5d936",
         "title_fa": "تهدید تهران: تمام مذاکرات با آمریکا به جنگ ختم می‌شود",
         "title_en": "‘All negotiations with the US have ended up with war’: Iran warns of fresh conflict",
@@ -5446,23 +5464,5 @@
         "clean_url": "https://www.washingtonexaminer.com/op-eds/4822123/permitting-reform-key-restoring-us-capacity-build",
         "image": "https://www.washingtonexaminer.com/wp-content/uploads/2023/12/ap-97072202367-e1796324358897.jpg?resize=1200,683",
         "timestamp": 1796296020.0
-    },
-    {
-        "id": "a9fd75290f",
-        "title_fa": "ورود غول فناوری دفاعی آمریکا به بازار تل‌آویو",
-        "title_en": "US defense contractor Anduril to set up shop in Israel",
-        "summary": [
-            "شرکت صنایع دفاعی آندوریل قصد دارد دفتر رسمی خود را در تل‌آویو باز کند.",
-            "هدف این شرکت آمریکایی استفاده از فناوری‌های پیشرفته محلی و گسترش همکاری‌های نظامی است."
-        ],
-        "impact": "تقویت زنجیره تامین فناوری‌های نظامی مشترک بین آمریکا و اسرائیل",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.4,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/us-defense-contractor-anduril-to-set-up-shop-in-israel/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/us-defense-contractor-anduril-to-set-up-shop-in-israel",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/F261123CG90-640x400.jpg",
-        "timestamp": 1796294760.0
     }
 ]
