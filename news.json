@@ -91,6 +91,24 @@
         "timestamp": 1796508780.0
     },
     {
+        "id": "1eef10f626",
+        "title_fa": "نشست منطقه‌ای در دوحه همزمان با سقوط ریال",
+        "title_en": "Saudi, Iranian and four other regional foreign ministers meet in Doha",
+        "summary": [
+            "وزرای خارجه ایران، عربستان و چهار کشور دیگر در حاشیه مجمع دوحه دیدار کردند.",
+            "نرخ دلار در بازار آزاد ایران برای دومین بار از مرز ۳ میلیون ریال گذشت و تتر هم این کانال را شکست."
+        ],
+        "impact": "تشدید بحران ارزی در بازار آزاد در کنار رایزنی‌های دیپلماتیک منطقه‌ای.",
+        "tag": "ارز",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612059330",
+        "clean_url": "https://www.iranintl.com/en/202612059330",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/7a310ed4d785fc7d4bf8f6fdea4bc8ee0ce31b4b-1200x800.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1796508300.0
+    },
+    {
         "id": "5fc45cce63",
         "title_fa": "فروپاشی ارزش ریال و بسته شدن مسیر مذاکرات یمن",
         "title_en": "Yemeni government has no plans to resume talks with Iran-backed Houthis",
@@ -5447,23 +5465,5 @@
         "clean_url": "https://www.twincities.com/2026/12/03/carney-canada-climate-targets",
         "image": "http://www.bing.com/th?id=ONUT.ahLbBHh_qfj9sfjrpNfjUw&pid=News",
         "timestamp": 1796283540.0
-    },
-    {
-        "id": "ba638137cc",
-        "title_fa": "برگزاری همایش اقتصادی در تهران همزمان با فروپاشی مالی",
-        "title_en": "Iranonomics: Iran hosts economic summit as its own economy unravels",
-        "summary": [
-            "جمهوری اسلامی در حالی میزبان یک اجلاس بین‌المللی با محوریت همکاری‌های اقتصادی است که اقتصاد داخلی با بحران عمیقی دست‌به‌گریبان است.",
-            "این‌گونه نشست‌ها بیشتر نمایشی بوده و کمکی به حل بحران‌های ساختاری اقتصاد داخلی نمی‌کند."
-        ],
-        "impact": "تلاش ناکام حکومت برای نمایش ثبات اقتصادی در سطح بین‌المللی",
-        "tag": "ارز",
-        "urgency": 4,
-        "sentiment": -0.4,
-        "source": "The Jerusalem Post on MSN",
-        "url": "https://www.msn.com/en-us/money/economy/iranonomics-iran-hosts-economic-summit-as-its-own-economy-unravels/ar-AA2iMHEz",
-        "clean_url": "https://www.msn.com/en-us/money/economy/iranonomics-iran-hosts-economic-summit-as-its-own-economy-unravels/ar-AA2iMHEz",
-        "image": "http://www.bing.com/th?id=ONUT.uqmOxlKnEk1cHH_4t8W4dQ&pid=News",
-        "timestamp": 1796283533.0
     }
 ]
