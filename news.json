@@ -201,6 +201,26 @@
         "timestamp": 1796549040.0
     },
     {
+        "id": "80337c7ec2",
+        "title_fa": "هشدار میانجی‌گران خلیج فارس به دموکرات‌ها درباره ایران",
+        "title_en": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+        "summary": [
+            "میانجی‌گران عرب به دموکرات‌های آمریکا هشدار دادند که اختلاف سیاسی داخلی نباید این سیگنال را به تهران بدهد که فشارها در حال کاهش است.",
+            "سیاست مسدودسازی صادرات نفت ایران در تنگه هرمز اقتصاد ج.ه. را در تنگنای شدید قرار داده است.",
+            "رئیس سیا اعلام کرد که تحریم‌های دریایی تا پایان سال آینده میلادی درآمد نفتی تهران را کاملاً صفر خواهد کرد.",
+            "واشنگتن و دونالد ترامپ معتقدند برای پایان دادن به این وضعیت، هیچ نیازی به توافق جدید با حاکمیت ایران وجود ندارد."
+        ],
+        "impact": "تداوم فشار حداکثری دریایی، درآمدهای نفتی ایران را تا آستانه نابودی کامل پیش می‌برد.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+        "clean_url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+        "image": "https://i.guim.co.uk/img/media/86d33acf8ee9dcf15547418aae5bec74ab3ecad2/566_0_3867_3095/master/3867.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=76ec64b838bfc19141f958539cc5feba",
+        "timestamp": 1796542800.0
+    },
+    {
         "id": "350587016d",
         "title_fa": "التماس تهران برای توافق موقت و پایان جنگ لبنان",
         "title_en": "Middle East conflict: Iran seeks end to hostilities in Lebanon as part of interim deal with US",
@@ -5450,24 +5470,6 @@
         "url": "https://www.yahoo.com/news/us/articles/china-space-weapon-test-raises-024125697.html",
         "clean_url": "https://www.yahoo.com/news/us/articles/china-space-weapon-test-raises-024125697.html",
         "image": "https://s.yimg.com/lo/mysterio/api/01b73a16a8fe7bb2e9c0c83fc3c13875ce25a7fafc1853e4ebcbd070cfdb1cac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2F52a1cbdbc67b7509b5b8bc748efbb88f.jpg",
-        "timestamp": 1796313600.0
-    },
-    {
-        "id": "4e620a9e22",
-        "title_fa": "محکومیت قاتلان مدل سرشناس در هنگ‌کنگ",
-        "title_en": "Hong Kong jury finds three men guilty in murder of Abby Choi",
-        "summary": [
-            "دادگاهی در هنگ‌کنگ شوهر سابق و بستگانش را در پرونده قتل فجیع ابی چوی مجرم شناخت.",
-            "این پرونده هولناک که امنیت شهر را لرزانده بود، پس از چهار سال به نتیجه رسید."
-        ],
-        "impact": "پایان یکی از جنجالی‌ترین پرونده‌های جنایی سال‌های اخیر در شرق آسیا.",
-        "tag": "اجتماعی",
-        "urgency": 3,
-        "sentiment": -0.8,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/04/world/video/abby-choi-murder-husband-watson-pkg-tsi-120312aseg1-cnni-world-fast",
-        "clean_url": "https://www.cnn.com/2026/12/04/world/video/abby-choi-murder-husband-watson-pkg-tsi-120312aseg1-cnni-world-fast",
-        "image": "http://www.bing.com/th?id=ONUT.XrQUew59B0-ZArPc6iC8Vg&pid=News",
         "timestamp": 1796313600.0
     }
 ]
