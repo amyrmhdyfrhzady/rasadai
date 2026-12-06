@@ -1,5 +1,24 @@
 [
     {
+        "id": "4b07278b97",
+        "title_fa": "سقوط آزاد پول ملی و عبور دلار از مرز ۳ میلیون ریال",
+        "title_en": "Iran war's impact on energy supply seven times that of Ukraine war, Turkish minister says",
+        "summary": [
+            "نرخ دلار در بازار آزاد تهران بار دیگر از کانال ۳ میلیون ریال عبور کرد و تتر نیز برای نخستین بار به این رقم رسید.",
+            "فشار سقوط ارزش ریال موجب انتقاد شدید حتی از سوی نمایندگان تندرو از تیم اقتصادی دولت شده است.",
+            "وزیر خزانه‌داری آمریکا با انتشار نموداری از سقوط ارزش ریال، مقام‌های ارشد و سپاه را به دلیل بحران اقتصادی مسخره کرد."
+        ],
+        "impact": "تشدید بحران ارزی و افزایش فشار تورمی بر معیشت مردم، خطر اعتراضات اجتماعی را پررنگ‌تر کرده است.",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612057707",
+        "clean_url": "https://www.iranintl.com/en/202612057707",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/7a310ed4d785fc7d4bf8f6fdea4bc8ee0ce31b4b-1200x800.jpg?w=480&h=320&q=90&fit=max&auto=format",
+        "timestamp": 1796513940.0
+    },
+    {
         "id": "12ff5d4950",
         "title_fa": "فشار پنتاگون بر کنگره برای تصویب بودجه دفاعی",
         "title_en": "US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel integration debate",
@@ -5446,23 +5465,5 @@
         "clean_url": "https://www.msn.com/en-us/money/economy/iranonomics-iran-hosts-economic-summit-as-its-own-economy-unravels/ar-AA2iMHEz",
         "image": "http://www.bing.com/th?id=ONUT.uqmOxlKnEk1cHH_4t8W4dQ&pid=News",
         "timestamp": 1796283533.0
-    },
-    {
-        "id": "9b0e143374",
-        "title_fa": "توسعه زره فضایی جدید برای حفاظت از فضانوردان",
-        "title_en": "New space armor stops debris traveling at 16,100 mph",
-        "summary": [
-            "یک شرکت هوافضا فناوری جدیدی برای محافظت از فضانوردان در برابر ذرات پرسرعت فضایی توسعه داده است.",
-            "این ماده سبک‌وزن که پیش‌تر برای ماهواره‌ها ساخته شده بود، اکنون برای لباس‌های فضایی آزمایش می‌شود."
-        ],
-        "impact": "افزایش ایمنی سفرهای فضایی و حفاظت از تجهیزات در برابر زباله‌های فضایی",
-        "tag": "نظامی",
-        "urgency": 3,
-        "sentiment": 0.5,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/tech/new-space-armor-stops-debris-traveling-16100-mph",
-        "clean_url": "https://www.foxnews.com/tech/new-space-armor-stops-debris-traveling-16100-mph",
-        "image": "http://www.bing.com/th?id=ONUT.p_0yMnsd3SLCk9HUh9C46Q&pid=News",
-        "timestamp": 1796282700.0
     }
 ]
