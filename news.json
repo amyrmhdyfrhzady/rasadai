@@ -328,6 +328,24 @@
         "timestamp": 1796550360.0
     },
     {
+        "id": "f5ee9eb3e0",
+        "title_fa": "خطای فنی در انتشار گزارش اسرائیل هیوم",
+        "title_en": "Eight questions for Eisenkot",
+        "summary": [
+            "لینک مرجع مربوط به گزارش روزنامه اسرائیل هیوم با خطای سرور مواجه شده است.",
+            "محتوای اصلی درباره پرسش‌ها از آیزنکوت در دسترس نیست."
+        ],
+        "impact": "این خبر به دلیل نقص فنی قابلیت تحلیل ژئوپلیتیک ندارد.",
+        "tag": "فنی",
+        "urgency": 1,
+        "sentiment": 0.0,
+        "source": "Israel Hayom",
+        "url": "https://www.israelhayom.com/opinions/eight-questions-for-eisenkot/",
+        "clean_url": "https://www.israelhayom.com/opinions/eight-questions-for-eisenkot",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796549100.0
+    },
+    {
         "id": "e3aec88bec",
         "title_fa": "بازیگری اسـراییل؛ مانع اصلی توافق هسته‌ای تهران و واشنگتن",
         "title_en": "Israel’s involvement complicates efforts to resolve US-Iran nuclear dispute: Turkish foreign minister",
@@ -5453,23 +5471,5 @@
         "clean_url": "https://www.iranintl.com/en/202612040201",
         "image": "http://www.bing.com/th?id=ONUT.wPTHfj_s0Zpx-ES1UUBHVA&pid=News",
         "timestamp": 1796323440.0
-    },
-    {
-        "id": "d88535af2e",
-        "title_fa": "زلزله سیاسی در تل‌آویو با چراغ سبز نمایندگان شورشی",
-        "title_en": "After split from Bennett, B'Yachad rebels said to pledge support for any Eisenkot-led government",
-        "summary": [
-            "نمایندگان جداشده از نفتالی بنت اعلام کردند از هر کابینه‌ای به ریاست گادی آیزنکوت حمایت می‌کنند.",
-            "این تغییر موضع ناگهانی، معادلات قدرت و ائتلاف‌های سیاسی داخلی را به هم ریخته است."
-        ],
-        "impact": "تغییر موازنه در پارلمان اسرائیل و کاهش شانس بازگشت بنت به قدرت.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/after-split-from-bennett-byachad-rebels-said-to-pledge-support-for-any-eisenkot-led-government/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/after-split-from-bennett-byachad-rebels-said-to-pledge-support-for-any-eisenkot-led-government",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/09/F260906FFFF0080.jpg",
-        "timestamp": 1796322840.0
     }
 ]
