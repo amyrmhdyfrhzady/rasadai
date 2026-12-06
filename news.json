@@ -528,6 +528,25 @@
         "timestamp": 1796523660.0
     },
     {
+        "id": "ce88586209",
+        "title_fa": "حملات پهپادی حوثی‌ها به ریاض همزمان با هشدار هوانوردی ایران",
+        "title_en": "Middle East War: Houthis target Riyadh as US-Iran talks face deadlock",
+        "summary": [
+            "ائتلاف تحت رهبری عربستان دو پهپاد پرتاب شده به سمت ریاض و مناطق جنوبی را رهگیری و منهدم کرد.",
+            "سازمان هواپیمایی ایران نسبت به اختلال جی‌پی‌اس و ریسک بالای تردد هوایی در دریای عمان و شمال دریای عرب هشدار داد.",
+            "این هشدار امنیتی تا ژانویه ۲۰۲۷ معتبر است و نشان‌دهنده آمادگی پدافندی بالا در منطقه است."
+        ],
+        "impact": "افزایش ریسک پروازهای تجاری و تشدید تنش‌های نظامی در منطقه خلیج فارس و شبه‌جزیره عربستان.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Gulf News",
+        "url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797",
+        "clean_url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797",
+        "image": "https://media.assettype.com/gulfnews/import/2019/01/14/riyadhsaudi_resources1_16a3106ef7d_large.jpg?rect=0,0,750,563&w=480&auto=format,compress&fit=max",
+        "timestamp": 1796523480.0
+    },
+    {
         "id": "abc4457c6e",
         "title_fa": "پایان عصر چاک شومر؛ بازنشستگی رهبر دموکرات‌ها در ۲۰۲۸",
         "title_en": "Chuck Schumer to retire in 2028, veteran Democratic senator tells the NYT",
@@ -5451,23 +5470,5 @@
         "clean_url": "https://www.orlandosentinel.com/2026/12/03/troops-gaza-deployment-mideast-news",
         "image": "https://www.orlandosentinel.com/wp-content/uploads/2026/12/Israel_Palestinians_Gaza_18773.jpg",
         "timestamp": 1796308080.0
-    },
-    {
-        "id": "64faf61ffa",
-        "title_fa": "خیز لوپن برای ابطال رسمیت فلسطین؛ پایان میراث مکرون",
-        "title_en": "Le Pen vows to revoke France's Palestinian state recognition if elected president",
-        "summary": [
-            "مارین لوپن وعده داده در صورت پیروزی، شناسایی کشور فلسطین را لغو کند؛ او معتقد است این اقدام مکرون فقط باعث تقویت حـ‌مـ‌اس شده است.",
-            "لوپن با این موضع‌گیری، مرز خود را با چپ‌گرایان اروپا مشخص کرده و بر ضرورت نابودی تـ‌روریـ‌سـ‌م قبل از هرگونه توافق سـ‌یـ‌اسـ‌ی تاکید دارد."
-        ],
-        "impact": "چرخش احتمالی سیاست خارجی فرانسه به سمت حمایت مطلق از اسرائیل در صورت تغییر دولت.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.3,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/le-pen-vows-to-revoke-frances-palestinian-state-recognition-if-elected-president/",
-        "clean_url": "https://www.timesofisrael.com/le-pen-vows-to-revoke-frances-palestinian-state-recognition-if-elected-president",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP26336452804773-e1796304077883.jpg",
-        "timestamp": 1796307900.0
     }
 ]
