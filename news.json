@@ -855,6 +855,24 @@
         "timestamp": 1796484042.0
     },
     {
+        "id": "107520865c",
+        "title_fa": "تقابل حزب‌الله و دولت لبنان بر سر خلع سلاح",
+        "title_en": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+        "summary": [
+            "بر اساس گزارش روزنامه نیویورک تایمز، رهبر حزب‌الله رویارویی با دولت لبنان را نبردی برای بقای این گروه توصیف کرده است.",
+            "این رسانه می‌نویسد تشدید اعتراضات روزهای اخیر در بیروت، اختلافات موجود بر سر تلاش‌های دولت لبنان برای خلع سلاح این نیروی مورد حمایت ایران را آشکار کرده است."
+        ],
+        "impact": "طبق گزارش نیویورک تایمز، تداوم این اعتراضات تنش‌های سیاسی و امنیتی میان دولت لبنان و حزب‌الله را در بیروت علنی کرده است.",
+        "tag": "امنیتی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+        "clean_url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+        "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-hezbollah-leader-bqcf/05int-hezbollah-leader-bqcf-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+        "timestamp": 1796483580.0
+    },
+    {
         "id": "aa36557f4d",
         "title_fa": "تهدید حوثی‌ها به حمله موشکی به برج‌های آرامکو",
         "title_en": "Houthis vow to target landmark Saudi skyscraper, Aramco HQ if Riyadh-backed coalition attacks Sanaa",
@@ -5447,24 +5465,5 @@
         "clean_url": "https://www.yahoo.com/news/politics/articles/fighting-iran-appears-escalate-despite-104500469.html",
         "image": "https://s.yimg.com/lo/mysterio/api/7462f4cd8811bb1f35bf4ac16e80a0081bc52f885f09079aefcd2742c076b265/lightyear_networkapi/resizefill_w1200;quality_80;format_jpg/https://media.zenfs.com/en/time_72/3a6b0b3ca2c62681c48bdf72d935fbaf.jpg_up.jpg",
         "timestamp": 1796294700.0
-    },
-    {
-        "id": "55533e3b8f",
-        "title_fa": "کودتای خاموش نظامیان در ساختار قدرت تـهران",
-        "title_en": "Iran deputy speaker rules out concessions over Lebanon, Gaza and Yemen",
-        "summary": [
-            "انتصاب یک فرمانده پیشین سپاه به پستی کلیدی در امنیت ملی، سیگنال روشنی از حذف نهادهای غیرنظامی است.",
-            "تلاش حوزه قم برای اعطای مرجعیت به مجتبی خامنه، تلاشی مهندسی‌شده برای ترکیب قدرت سیاسی و مذهبی است.",
-            "مخالفت مراجع دیگر با این انتصاب مذهبی، شکاف عمیقی را درون حاکمیت ایجاد کرده است."
-        ],
-        "impact": "تسریع روند امنیتی شدن ساختار حکومت و تمرکز بیشتر قدرت در دست نظامیان.",
-        "tag": "سیاسی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612032830",
-        "clean_url": "https://www.iranintl.com/en/202612032830",
-        "image": "http://www.bing.com/th?id=ONUT.naFFWQ3RN0QH5tWAlSWunw&pid=News",
-        "timestamp": 1796293320.0
     }
 ]
