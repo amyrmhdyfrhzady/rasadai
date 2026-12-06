@@ -127,6 +127,24 @@
         "timestamp": 1796519940.0
     },
     {
+        "id": "1f980266d8",
+        "title_fa": "هدف‌گیری ارشد نظامی حماس در حمله شبانه ارتش اسـراییل",
+        "title_en": "Commander of Hamas military wing targeted in overnight Gaza strike",
+        "summary": [
+            "نخست‌وزیر و وزیر جنگ اسـراییل در بیانیه‌ای مشترک از حمله سنگین شب گذشته به غزه با هدف حذف فرمانده شاخه نظامی حماس خبر دادند.",
+            "این عملیات نشان‌دهنده تداوم ضربات هدفمند به بدنه رهبری گروه‌های نیابتی در غزه است."
+        ],
+        "impact": "تضعیف بیشتر ساختار فرماندهی نظامی حماس در غزه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/commander-of-hamass-military-wing-targeted-in-overnight-gaza-strike/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/commander-of-hamass-military-wing-targeted-in-overnight-gaza-strike",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/1-640x400.png",
+        "timestamp": 1796515260.0
+    },
+    {
         "id": "dccea85a65",
         "title_fa": "آتش‌سوزی پنج نفتکش در تنگه هرمز و ادعای سپاه",
         "title_en": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
@@ -327,6 +345,24 @@
         "clean_url": "https://www.iranintl.com/en/202612053478",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/f2a8bb7b60fe3db2e6192c14f600be2d8a508af5-1074x622.jpg?rect=175,5,816,612&w=576&h=432&q=90&fit=max&auto=format",
         "timestamp": 1796505060.0
+    },
+    {
+        "id": "f777550017",
+        "title_fa": "دیدار وزرای خارجه جـمـهوری اسـلامی و عربستان در دوحه همزمان با تنش یمن",
+        "title_en": "Top diplomats of Iran and Saudi Arabia meet in Doha amid fight with Houthis",
+        "summary": [
+            "عباس عراقچی و همسایه‌اش فیصل بن فرحان در دوحه درباره تحولات منطقه‌ای رایزنی کردند.",
+            "این دیدار در حالی انجام شد که درگیری‌ها میان انصارالله یمن و ارتش عربستان شدت گرفته است."
+        ],
+        "impact": "تلاش دیپلماتیک برای مدیریت تنش‌های منطقه‌ای و مهار درگیری‌های نیابتی.",
+        "tag": "دیپلماتیک",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/top-diplomats-of-iran-and-saudi-arabia-meet-in-doha-amid-fight-with-houthis/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/top-diplomats-of-iran-and-saudi-arabia-meet-in-doha-amid-fight-with-houthis",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/montage-2up-20261205-c6ae7c.jpg",
+        "timestamp": 1796504640.0
     },
     {
         "id": "8ebe94d320",
@@ -5432,41 +5468,5 @@
         "clean_url": "https://www.bostonherald.com/2026/12/03/trump-saudi-nuclear-deal-senate-vote",
         "image": "http://www.bing.com/th?id=ONUT.wc2OYvP3OI3b4P0JhNEaiA&pid=News",
         "timestamp": 1796290920.0
-    },
-    {
-        "id": "e773018c45",
-        "title_fa": "خیز مجتبی برای قبضه قدرت مذهبی و امنیتی",
-        "title_en": "Iran MP eyes Western halal markets as way to counter economic pressure",
-        "summary": [
-            "جامعه مدرسین قم با صدور بیانیه‌ای تلاش کرد مقام مذهبی رهبر جدید را تثبیت کند و آن را دارای اولویت بداند.",
-            "تغییرات ساختاری در وزارت اطلاعات و چیدن مهره‌های سپاهی در بخش‌های کلیدی امنیتی، سرعت امنیتی‌تر شدن حکومت را نشان می‌دهد."
-        ],
-        "impact": "تیر خلاص به نهادهای انتخابی و یک‌پارچه شدن قدرت سیاسی، نظامی و مذهبی در دست بیت رهبری.",
-        "tag": "سیاسی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612031190",
-        "clean_url": "https://www.iranintl.com/en/202612031190",
-        "image": "http://www.bing.com/th?id=ONUT.adfvgVSLyTuSpDvcdzZpQQ&pid=News",
-        "timestamp": 1796290680.0
-    },
-    {
-        "id": "bf318d3c65",
-        "title_fa": "بالاترین سطح تنش دریایی میان آمریکا و ج.ا در تنگه هرمز",
-        "title_en": "US-Iran fighting around Hormuz said to reach highest intensity since summer",
-        "summary": [
-            "درگیری‌های نظامی بین نیروهای آمریکایی و واحدهای وابسته به ج.ا در منطقه تنگه هرمز به اوج خود از تابستان گذشته رسیده است.",
-            "این تشدید تنش نشان‌دهنده افزایش ریسک امنیتی در یکی از حیاتی‌ترین آبراه‌های انرژی جهان است."
-        ],
-        "impact": "افزایش ریسک در مسیرهای تجاری و احتمال جهش قیمت نفت در بازارهای جهانی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTFuV1drR01KY3FCX2tHam9tRFU3OVE1cWZPc054b1hNbnZuYWlvRHZHMVZwbTJIZGZWSW1mY2FWdWcxVmgtdlF0UUVLaE56bVZXZFJaSXoycHBxREotT0kyX0JmVVhqTFBFY3E2VTJUQzVSVl9zdUFjTWEycVRndTQtUXZPeDlIaHJ4OEtXYWhiREVuNVJxZWRxYW1QenVPVGQ0Yy0yc3FuUdIBrwFBVV95cUxOR2l1bDNNYzVjUS1UT0Q0NktiLUxVLUdOTjN3VmY0QkZyUl9nUGdlZmtlZTExUnJGdmRWdXphMW9yNHJlZDd2Y0N6X21xZVVYWWhWNVpaek9QdUFGMHZ0Q3NTNF9razlidVpNeFRBMjRBd0ZVblZSMUROR09kTjlRM3FDVjNoSDhWMjItX19lbHlWSFJiazJ1TjZyNzNmSElYakQ1dXBhTGVZLXloS0c0?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTFuV1drR01KY3FCX2tHam9tRFU3OVE1cWZPc054b1hNbnZuYWlvRHZHMVZwbTJIZGZWSW1mY2FWdWcxVmgtdlF0UUVLaE56bVZXZFJaSXoycHBxREotT0kyX0JmVVhqTFBFY3E2VTJUQzVSVl9zdUFjTWEycVRndTQtUXZPeDlIaHJ4OEtXYWhiREVuNVJxZWRxYW1QenVPVGQ0Yy0yc3FuUdIBrwFBVV95cUxOR2l1bDNNYzVjUS1UT0Q0NktiLUxVLUdOTjN3VmY0QkZyUl9nUGdlZmtlZTExUnJGdmRWdXphMW9yNHJlZDd2Y0N6X21xZVVYWWhWNVpaek9QdUFGMHZ0Q3NTNF9razlidVpNeFRBMjRBd0ZVblZSMUROR09kTjlRM3FDVjNoSDhWMjItX19lbHlWSFJiazJ1TjZyNzNmSElYakQ1dXBhTGVZLXloS0c0",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796290463.0
     }
 ]
