@@ -1,5 +1,23 @@
 [
     {
+        "id": "9587f1b23a",
+        "title_fa": "هشدار سایبری اسرائیل نسبت به حملات کوانتومی هوش مصنوعی",
+        "title_en": "Cyber directorate calls for faster adoption of post-quantum cryptography, fearing AI threat to current encryption methods",
+        "summary": [
+            "اداره ملی سایبری اسرائیل به سازمان‌ها و شرکت‌ها هشدار داده تا هرچه سریع‌تر سیستم‌های رمزنگاری خود را به نسل جدید مقاوم در برابر کوانتوم ارتقا دهند.",
+            "پیشرفت سریع هوش مصنوعی و فناوری کوانتومی، روش‌های فعلی حفظ اطلاعات محرمانه را به شدت تهدید می‌کند."
+        ],
+        "impact": "لزوم بازنگری فوری زیرساخت‌های امنیتی و داده‌ای شرکت‌ها برای مقابله با هک‌های پیش آینده.",
+        "tag": "سایبری",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/cyber-directorate-calls-for-faster-adoption-of-post-quantum-cryptography-fearing-ai-threat-to-current-encryption-methods/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/cyber-directorate-calls-for-faster-adoption-of-post-quantum-cryptography-fearing-ai-threat-to-current-encryption-methods",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/montage-2up-20261124-92e576-640x400.jpg",
+        "timestamp": 1796564700.0
+    },
+    {
         "id": "8467be4111",
         "title_fa": "هشدار ترکیه درباره کارشکنی اسرائیل در مذاکرات اتمی",
         "title_en": "Türkiye's Fidan warns Israel is complicating US-Iran nuclear talks",
@@ -5451,23 +5469,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WN2lESURMcl9tZ19zZE4tTHhIRjRCYWE3aUktdlNfODktRVdIU3RaTjBwdWN4Tk96WTVvUjNobklsb3ZjOFNtWlFnYnZwV1B4VHc",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796309828.0
-    },
-    {
-        "id": "6fc23c9361",
-        "title_fa": "فشار سنا بر تیم ترامپ بر سر رسوایی انویدیا",
-        "title_en": "Trump wants the Nvidia scandal to go away. Senate Republicans won’t let it.",
-        "summary": [
-            "کمیته بانکی سنا رای به احضار وزیر بازرگانی دولت ترامپ داد.",
-            "جمهوری‌خواهان سنا برخلاف میل ترامپ قصد کوتاه آمدن در این پرونده را ندارند."
-        ],
-        "impact": "تشدید تنش‌های سیاسی میان کنگره و کابینه جدید ایالات متحده",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/03/trump-nvidia-senate-republicans-national-security-01192341",
-        "clean_url": "https://www.politico.com/news/2026/12/03/trump-nvidia-senate-republicans-national-security-01192341",
-        "image": "http://www.bing.com/th?id=ONUT.zRNZymVpF1AwyUDcJIQFsQ&pid=News",
-        "timestamp": 1796309580.0
     }
 ]
