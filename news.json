@@ -36,6 +36,24 @@
         "timestamp": 1796573220.0
     },
     {
+        "id": "8b66350cbe",
+        "title_fa": "اصابت پهپاد به برج فیصله ریاض",
+        "title_en": "Drone strikes Riyadh's landmark Faisaliah tower",
+        "summary": [
+            "یک فروند پهپاد به برج تجاری فیصله در مرکز پایتخت عربستان برخورد کرده است.",
+            "شاهدان عینی از وقوع انفجار و ایجاد گوی آتشین در یکی از مناطق شلوغ تجاری ریاض خبر داده‌اند."
+        ],
+        "impact": "افزایش شدید تنش‌های امنیتی در منطقه و بالا رفتن ریسک سرمایه‌گذاری در کشورهای حوزه خلیج فارس.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/drone-strikes-riyadhs-landmark-faisaliah-tower/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/drone-strikes-riyadhs-landmark-faisaliah-tower",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/montage-2up-20261124-92e576-640x400.jpg",
+        "timestamp": 1796571360.0
+    },
+    {
         "id": "5a47365ef4",
         "title_fa": "برگزاری مراسم حنوکا در سفارت اسرائیل در قاهره",
         "title_en": "Israeli embassy in Egypt shares photos of Hanukkah event it hosted",
@@ -5453,23 +5471,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXVMNWtCekJJemlIMGNSbHI3NTE0U2xJcHhJN3VSTW5ybC0wQzE1dERDOXBFOEgwRkRYcDVGR0Z2MWtYODNHR0ZXYmVwTmEyemJMQXhwM2g5UkNHUDJVSWx6RnMyend1bW5kSjhXaWl0MTlmOUZvUER1cFkzclk1WDJMeEM",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796318340.0
-    },
-    {
-        "id": "8fdc03ec7f",
-        "title_fa": "تکمیل پیروزی دموکرات‌ها در مجلس نمایندگان با بازشماری آرا",
-        "title_en": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
-        "summary": [
-            "جیک جانسون با پیروزی در بازشماری آرا، دویست و شصتمین کرسی دموکرات‌ها را قطعی کرد.",
-            "این نتیجه مهر تاییدی بر روند موفقیت‌های انتخاباتی اخیر دموکرات‌ها در حوزه‌های کلیدی است."
-        ],
-        "impact": "تغییر جزئی در توازن قوا و تثبیت موقعیت دموکرات‌ها در مجلس.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": 0.3,
-        "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
-        "clean_url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
-        "image": "http://www.bing.com/th?id=ONUT.T5J7MGkLTS7HeQE_NfZosA&pid=News",
-        "timestamp": 1796317560.0
     }
 ]
