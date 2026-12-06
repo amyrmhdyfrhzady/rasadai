@@ -201,6 +201,24 @@
         "timestamp": 1796549040.0
     },
     {
+        "id": "808520ed98",
+        "title_fa": "پافشاری تهران بر بی‌سقف بودن غنی‌سازی اورانیوم",
+        "title_en": "Iran says international law sets no ceiling on uranium enrichment",
+        "summary": [
+            "نمایندگی ایران در وین ادعای دبیرکل سازمان ملل درباره وجود سقف قانونی برای غنی‌سازی را رد کرد.",
+            "تهران با استناد به معاهده ان‌پی‌تی مدعی شد هیچ محدودیتی برای درصد غنی‌سازی صلح‌آمیز وجود ندارد."
+        ],
+        "impact": "افزایش تنش‌های اتمی میان ایران و آژانس بین‌المللی انرژی اتمی.",
+        "tag": "هسته‌ای",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612061635",
+        "clean_url": "https://www.iranintl.com/en/202612061635",
+        "image": "http://www.bing.com/th?id=ONUT.kKDa9kqSlDqBxrv_leWpWQ&pid=News",
+        "timestamp": 1796546940.0
+    },
+    {
         "id": "80337c7ec2",
         "title_fa": "هشدار میانجی‌گران خلیج فارس به دموکرات‌ها درباره ایران",
         "title_en": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
@@ -5452,24 +5470,6 @@
         "url": "https://www.newsday.com/business/climate-talks-cop31-turkey-renewables-energy-e82723",
         "clean_url": "https://www.newsday.com/business/climate-talks-cop31-turkey-renewables-energy-e82723",
         "image": "http://www.bing.com/th?id=ONUT.46DW_8cJbAPvE7JFApnb-g&pid=News",
-        "timestamp": 1796313600.0
-    },
-    {
-        "id": "2199ab952e",
-        "title_fa": "آزمایش سلاح فضایی چین و خطر جنگ مداری",
-        "title_en": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
-        "summary": [
-            "آزمایش سلاح فضایی چین در مدار زمین، تهدیدی جدی برای ماهواره‌های حساس آمریکایی است.",
-            "کارشناسان هشدار می‌دهند درگیری احتمالی بر سر تایوان می‌تواند به سرعت به فضا کشیده شود."
-        ],
-        "impact": "رقابت نظامی پکن و واشنگتن حالا وارد فاز خطرناک خارج از جو زمین شده است.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/us/articles/china-space-weapon-test-raises-024125697.html",
-        "clean_url": "https://www.yahoo.com/news/us/articles/china-space-weapon-test-raises-024125697.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/01b73a16a8fe7bb2e9c0c83fc3c13875ce25a7fafc1853e4ebcbd070cfdb1cac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2F52a1cbdbc67b7509b5b8bc748efbb88f.jpg",
         "timestamp": 1796313600.0
     }
 ]
