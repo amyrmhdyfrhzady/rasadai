@@ -145,6 +145,24 @@
         "timestamp": 1796519940.0
     },
     {
+        "id": "8b7da9e466",
+        "title_fa": "ریزش دوباره صخره در هرتسلییا؛ هشدار مقام صهیونیست",
+        "title_en": "Part of Herzliya cliff collapses for second time in eight days",
+        "summary": [
+            "بخشی از صخره ساحلی در هرتسلییا برای دومین بار طی یک هفته فرو ریخت.",
+            "شهردار این منطقه این حادثه را یک هشدار جدی و ملموس توصیف کرد."
+        ],
+        "impact": "این حادثه خسارت جانی نداشت اما زنگ خطر را درباره ایمنی زیرساخت‌های ساحلی به صدا درآورد.",
+        "tag": "حوادث",
+        "urgency": 3,
+        "sentiment": -0.4,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/part-of-herzliya-cliff-collapses-for-second-time-in-eight-days/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/part-of-herzliya-cliff-collapses-for-second-time-in-eight-days",
+        "image": "https://static-cdn.toi-media.com/www/uploads/terms-images/writers/shalom-bw-medium.jpg",
+        "timestamp": 1796515260.0
+    },
+    {
         "id": "1f980266d8",
         "title_fa": "هدف‌گیری ارشد نظامی حماس در حمله شبانه ارتش اسـراییل",
         "title_en": "Commander of Hamas military wing targeted in overnight Gaza strike",
@@ -5450,23 +5468,5 @@
         "clean_url": "https://www.iranintl.com/en/202612033369",
         "image": "http://www.bing.com/th?id=ONUT.rOVe16GeJpQUHPLemVcPMw&pid=News",
         "timestamp": 1796291400.0
-    },
-    {
-        "id": "aa842f1bd4",
-        "title_fa": "تلاش آمریکا برای تسریع مجوزهای دفاعی شرکا",
-        "title_en": "US Hopes to Move Soon on Defense Licensing Mechanism for Partners",
-        "summary": [
-            "واشنگتن به دنبال ایجاد مکانیزم جدید برای تسهیل همکاری‌های دفاعی با کشورهای هم‌پیمان است.",
-            "این اقدام در راستای تقویت آمادگی نظامی در مناطق بحرانی صورت می‌گیرد."
-        ],
-        "impact": "گسترش تسلیحاتی و تسریع در انتقال تجهیزات نظامی به متحدان کلیدی",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.3,
-        "source": "U.S. News & World Report",
-        "url": "https://www.usnews.com/news/world/articles/2026-12-03/us-hopes-to-move-soon-on-defense-licensing-mechanism-for-partners",
-        "clean_url": "https://www.usnews.com/news/world/articles/2026-12-03/us-hopes-to-move-soon-on-defense-licensing-mechanism-for-partners",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796291160.0
     }
 ]
