@@ -18,6 +18,24 @@
         "timestamp": 1796629631.0
     },
     {
+        "id": "7fff596747",
+        "title_fa": "گزارش گالوپ نیوز از تیره‌تر شدن فضای عمومی در ایران",
+        "title_en": "Iran's Public Mood Darkens Amid War and Unrest",
+        "summary": [
+            "بر اساس گزارش موسسه گالوپ نیوز، فضای عمومی و حال‌وهوای جامعه ایران هم‌زمان با جنگ و ناآرامی‌ها تیره‌تر شده است.",
+            "تیتر این گزارش به تأثیر هم‌زمان تنش‌های جنگی و ناآرامی‌های داخلی بر نگرش عمومی اشاره دارد و جزئیات بیشتری در متن کوتاه ارسالی درج نشده است."
+        ],
+        "impact": "بر پایه گزارش گالوپ نیوز، استمرار شرایط جنگی و ناآرامی‌ها بر افکار عمومی و فضای اجتماعی کشور اثرگذار بوده است.",
+        "tag": "اجتماعی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "Gallup News",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2s0NmJqLWp3RFdqSHZ1SkhrcEFoR25UVVUzQVRsbmx3N0lOWmx4bDZXbXczUnczSjZLODhpNlVOdExJcV9yd0FtalNXZUJqZ3hDOWpEOW9BX3AzbFFBS002YzBHdENTLTgyLTZYZGYxeWlWNy16LXJfQ3FlX0ZVR0pKRXZWcnlk?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2s0NmJqLWp3RFdqSHZ1SkhrcEFoR25UVVUzQVRsbmx3N0lOWmx4bDZXbXczUnczSjZLODhpNlVOdExJcV9yd0FtalNXZUJqZ3hDOWpEOW9BX3AzbFFBS002YzBHdENTLTgyLTZYZGYxeWlWNy16LXJfQ3FlX0ZVR0pKRXZWcnlk",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796627115.0
+    },
+    {
         "id": "336e5ab831",
         "title_fa": "نگرانی اسرائیل از فعال شدن مسیر قاچاق مرزی مصر توسط ط-ر-ف‌های ای-را-نی",
         "title_en": "Israel fears Iran could weaponise Egyptian border smuggling",
@@ -5451,23 +5469,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55Xy1NRnFLem1hUFJTT3V4NEpHeWpyS0p3V1hHSXdjSHdodlExb0xtbUpsZjVyWkkzdDEyRkhrUjY1ZW9adEFBRnBnenVBLXhVT3pEZTFiaw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796350004.0
-    },
-    {
-        "id": "9522950283",
-        "title_fa": "خیز دموکرات‌ها برای مهار خطرات هوش مصنوعی",
-        "title_en": "Beyond Nvidia, Democrats set their sights on preventing AI's worst harms",
-        "summary": [
-            "پیشرفت سریع هوش مصنوعی و خطرات امنیتی آن lawmakers را نگران کرده است.",
-            "رسوایی ارتباط مدیرعامل انویدیا با جاسوس چینی انگیزه کنگره برای نظارت بیشتر را دوچندان کرد."
-        ],
-        "impact": "وضع قوانین سخت‌گیرانه جدید برای کنترل فناوری‌های پیشرفته و تراشه‌ها.",
-        "tag": "فناوری",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Newsday",
-        "url": "https://www.newsday.com/news/nation/ai-nvidia-regulation-congress-cyberattacks-trump-t84733",
-        "clean_url": "https://www.newsday.com/news/nation/ai-nvidia-regulation-congress-cyberattacks-trump-t84733",
-        "image": "http://www.bing.com/th?id=ONUT.aSNXVcEM6rKav2IO5q_3cQ&pid=News",
-        "timestamp": 1796349000.0
     }
 ]
