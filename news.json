@@ -524,6 +524,25 @@
         "timestamp": 1796572828.0
     },
     {
+        "id": "f547828df4",
+        "title_fa": "سرنگونی جنگنده آمریکایی بر اثر خطای انسانی در خلیج فارس",
+        "title_en": "UPDATES: US War on Iran, Day 284 — Trump Administration Split Over Next Move",
+        "summary": [
+            "ارتش آمریکا تایید کرد یک جنگنده اف-۱۶ این کشور در نزدیکی تنگه هرمز هدف آتش خودی قرار گرفته و سقوط کرده است.",
+            "ستاد فرماندهی مرکزی آمریکا دلیل این حادثه را خطای انسانی در تشخیص هدف در جریان درگیری با تهدیدات پهپادی و موشکی اعلام کرد.",
+            "سپاه پاسداران نیز همزمان مدعی سرنگونی یک فروند پهپاد شناسایی آمریکا در جنوب جزیره قشم شد."
+        ],
+        "impact": "تشدید تنش‌ها در آب‌های جنوبی و افزایش ریسک عملیاتی برای ناوگان نظامی آمریکا در منطقه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "EA WorldView",
+        "url": "https://eaworldview.com/2026/12/us-war-on-iran-trump-administration-split/",
+        "clean_url": "https://eaworldview.com/2026/12/us-war-on-iran-trump-administration-split",
+        "image": "http://www.bing.com/th?id=ONUT.TWCeSLx5I7lbsLpx__lBlg&pid=News",
+        "timestamp": 1796572800.0
+    },
+    {
         "id": "f5675283fe",
         "title_fa": "همکاری موشکی مسکو و تهران در سایه جنگ",
         "title_en": "Russian engines could someday put the US in Iran’s missile range",
@@ -5450,24 +5469,5 @@
         "clean_url": "https://www.iranintl.com/en/202612042118",
         "image": "http://www.bing.com/th?id=ONUT.sgg4KHyL24ZAmn7hLxeQFA&pid=News",
         "timestamp": 1796347740.0
-    },
-    {
-        "id": "5ddce32dd2",
-        "title_fa": "بحران دارو و یارگیری امنیتی در بیت رهبری",
-        "title_en": "Medicine shortages affect 1.6 million people in Iran as drug prices soar",
-        "summary": [
-            "کمبود دارو زندگی یک میلیون و ششصد هزار نفر را مختل کرده و قیمت‌ها سر به فلک کشیده است.",
-            "مهره‌چینی سپاه در ارکان امنیتی، قبضه قدرت توسط نظامیان را سرعت بخشیده است.",
-            "تلاش حوزه‌های علمیه قم برای اعطای مرجعیت به مجتبی خامنه‌ای، تلاش برای تلفیق قدرت سیاسی و مذهبی است."
-        ],
-        "impact": "فشار معیشتی بر بیماران همزمان با کودتای خزنده نظامیان در ساختار حاکمیت.",
-        "tag": "امنیتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612042426",
-        "clean_url": "https://www.iranintl.com/en/202612042426",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/02aee56dbb3db9b17bb3f30bad1b37fa7a354142-1280x853.jpg?w=480&h=320&q=90&fit=max&auto=format",
-        "timestamp": 1796346540.0
     }
 ]
