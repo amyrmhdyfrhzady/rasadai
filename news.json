@@ -216,6 +216,44 @@
         "timestamp": 1796610698.0
     },
     {
+        "id": "1d4c36feb7",
+        "title_fa": "خطر بیکاری یک میلیونی با تعطیلی کارخانه‌ها در بحران انرژی",
+        "title_en": "Iran’s energy crisis shuts factories and puts over a million jobs at risk",
+        "summary": [
+            "قطعی هم‌زمان برق و گاز در آستانه زمستان، صنایع مادر و واحدهای تولیدی را در آستانه تعطیلی کامل قرار داده است.",
+            "ناتوانی در تأمین انرژی اولیه، صادرات غیرنفتی و درآمد ناخالص داخلی را با آسیب جدی و جبران‌ناپذیر مواجه می‌کند.",
+            "خطر تعدیل و بیکاری بیش از یک میلیون نیروی کار، پتانسیل شکل‌گیری موج تازه‌ای از اعتراضات کارگری را بالا برده است."
+        ],
+        "impact": "فلج شدن تولید صنعتی کشور و تهدید مستقیم معیشت یک میلیون خانواده.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.85,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612070975",
+        "clean_url": "https://www.iranintl.com/en/202612070975",
+        "image": "http://www.bing.com/th?id=ONUT.kXlkN3kRMVzuNPOjajc7Hg&pid=News",
+        "timestamp": 1796604840.0
+    },
+    {
+        "id": "545661fd33",
+        "title_fa": "کوچک‌نمایی تحریم‌ها در خاستگاه دیپلماسی هم‌زمان با فروپاشی معیشت",
+        "title_en": "Iran dismisses US assertions of sanctions and naval blockade effectiveness",
+        "summary": [
+            "سخنگوی وزارت خارجه در حالی کارآمدی تحریم‌ها را توهم واشنگتن می‌خواند که دستمزد فعلی کارگران تنها کفاف ۸ روز زندگی در ماه را می‌دهد.",
+            "ادعای افزایش همبستگی ملی در برابر فشار حداکثری، سرپوشی روی عجز کامل دستگاه اجرایی در مهار تورم کمرشکن است.",
+            "تداوم این خط کلامی نشان می‌دهد مسئولان تصمیم دارند هزینه‌های سنگین انسداد دیپلماتیک را مستقیماً به سفره مردم منتقل کنند."
+        ],
+        "impact": "تعمیق شکاف میان شعارهای رسمی دیپلماتیک و واقعیت فروپاشی قدرت خرید جامعه.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612074530",
+        "clean_url": "https://www.iranintl.com/en/202612074530",
+        "image": "http://www.bing.com/th?id=ONUT.QSI6FvVSAOizsPAz4SGvJA&pid=News",
+        "timestamp": 1796603460.0
+    },
+    {
         "id": "e86d2e6389",
         "title_fa": "تغییر رویکرد سنای آمریکا؛ فرصتی برای بازنگری در روابط با تل‌آویو",
         "title_en": "Schumer: New Israeli government presents 'opportunity' for US to readjust ties with Israel",
@@ -5432,41 +5470,5 @@
         "clean_url": "https://www.mlive.com/environment/2026/12/trump-signs-bipartisan-bill-to-speed-up-permitting-for-energy-projects.html",
         "image": "http://www.bing.com/th?id=ONUT.xTFFs42XCgH8rWclVLvBSw&pid=News",
         "timestamp": 1796353140.0
-    },
-    {
-        "id": "49ded5b0cf",
-        "title_fa": "احتمال کلید خوردن استیضاح ترامپ بر سر رسوایی انویدیا",
-        "title_en": "‘Impeachment is on the way’: Ex-Trump insider makes dire prediction",
-        "summary": [
-            "تای کاب پیش‌بینی کرد جنجال امنیت ملی مربوط به مدیرعامل انویدیا به استیضاح منجر شود.",
-            "این پرونده جنجالی به یکی از چالش‌های جدی سیاسی برای دولت تبدیل شده است."
-        ],
-        "impact": "افزایش تنش‌های سیاسی در واشنگتن و چالش جدید برای حاکمیت.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.7,
-        "source": "mlive",
-        "url": "https://www.mlive.com/politics/2026/12/impeachment-is-on-the-way-ex-trump-insider-makes-dire-prediction.html",
-        "clean_url": "https://www.mlive.com/politics/2026/12/impeachment-is-on-the-way-ex-trump-insider-makes-dire-prediction.html",
-        "image": "http://www.bing.com/th?id=ONUT.gGBFbig7JjBpQZIur_us7w&pid=News",
-        "timestamp": 1796352960.0
-    },
-    {
-        "id": "d7ac050364",
-        "title_fa": "فدرال رزرو در مسیر افزایش نرخ بهره",
-        "title_en": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
-        "summary": [
-            "بازار کار قوی دست فدرال رزرو را برای تمرکز بر مهار تورم باز گذاشته است",
-            "احتمال افزایش مجدد نرخ بهره در نشست دسامبر قوت گرفت"
-        ],
-        "impact": "افزایش نرخ بهره می‌تواند منجر به تقویت دلار و فشار بر بازارهای نوظهور شود",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-        "clean_url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-        "image": "http://www.bing.com/th?id=ONUT.WqK9wPBx4FLD9bbrp46ISw&pid=News",
-        "timestamp": 1796352180.0
     }
 ]
