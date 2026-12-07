@@ -453,6 +453,24 @@
         "timestamp": 1796604840.0
     },
     {
+        "id": "aafe7de6b5",
+        "title_fa": "جهش صادرات نفت قزاقستان به آذربایجان",
+        "title_en": "PremiumKazakhstan's crude oil exports to Azerbaijan rise 9.4% in nine month",
+        "summary": [
+            "حجم صادرات نفت خام قزاقستان به خاک آذربایجان در مدت نه ماه نزدیک به ده درصد بیشتر شد.",
+            "این مسیر ترانزیتی جایگزین، اهمیت زیادی برای دور زدن مسیرهای سنتی دارد."
+        ],
+        "impact": "تغییر آرام در مسیرهای انرژی منطقه به نفع بازیگران غیرروس.",
+        "tag": "انرژی",
+        "urgency": 4,
+        "sentiment": 0.2,
+        "source": "Trend News Agency",
+        "url": "https://www.trend.az/casia/kazakhstan/4254785.html",
+        "clean_url": "https://www.trend.az/casia/kazakhstan/4254785.html",
+        "image": "https://www.trend.az/media/2026/09/24/kmg_kazakhstan_kazmunaygas_oil.jpg",
+        "timestamp": 1796603640.0
+    },
+    {
         "id": "545661fd33",
         "title_fa": "کوچک‌نمایی تحریم‌ها در خاستگاه دیپلماسی هم‌زمان با فروپاشی معیشت",
         "title_en": "Iran dismisses US assertions of sanctions and naval blockade effectiveness",
@@ -561,6 +579,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTVNTVpHNnh2cHpBMDBZYWZ0S3gzSm5aN19UTlR5aF9JeUEzQjZ1RVVBSktlNllmbXh3M3d2V3lTYlAzaU9zOFNrWS1QVHRiWUt3bWxnRGFhM3IzREtBM21YbkhJcXFyTXRTYVBKZ2Q2M3FVQnlKWWF6cHpmb1JTOXRLWlJIR2t0eG5oUDRDTk0ydF8tbUgxcHQxNEtud3RPWFHSAacBQVVfeXFMTkVjbnB6NzhWOTlNWmlTVXVlU0J5bWdpTjEzRjc0alY4X19qQTlxZzdkdjRjdkY2eE5RdmJrQjAyNGt5WERRQnVpUlZxQW1PbFVVMmJMSmpIdXFRNDg1YmFNMHk1RHM1djBjUThEQ1JyRzlZSEVzN3NZblFkbkcwV2RrTTBPRWZyWGZTN1ZVRTBiLTFuRGJsN2lYaE9aRXNoaDJBQ0JLQlk",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796600250.0
+    },
+    {
+        "id": "23ab2d213f",
+        "title_fa": "نوسانات سهام رسانه ترامپ در بورس",
+        "title_en": "Trump Media & Technology Group Corp.",
+        "summary": [
+            "صفحه تحلیل سهام شرکت رسانه‌ای ترامپ پر از خبرهای تازه و تحلیل‌های مالی است.",
+            "روند قیمت سهام این شرکت بازتاب‌دهنده وضعیت سیاسی و میزان محبوبیت دونالد ترامپ در بازار مالی آمریکا است."
+        ],
+        "impact": "تأثیر مستقیم تحولات سیاسی بر دارایی‌های مالی مرتبط با چهره‌های کلیدی واشنگتن.",
+        "tag": "اقتصاد",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "Wall Street Journal",
+        "url": "https://www.wsj.com/market-data/stock/djt",
+        "clean_url": "https://www.wsj.com/market-data/stock/djt",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796596560.0
     },
     {
         "id": "538d7ca472",
@@ -5435,41 +5471,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JMk9CYVhIX1FtM1BFYTRsalFBd3RsZmZSYkh6Y1JBVjNxOHNxWWw1VjlqT1Bvenc5eVZESExhV2JFZnl6R2l1OXpoRUE",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796363174.0
-    },
-    {
-        "id": "7d2060c731",
-        "title_fa": "توقف بازار کار آمریکا و کاهش غیرمنتظره مشاغل",
-        "title_en": "US hiring stalled last month as employers unexpectedly cut 6,000 jobs",
-        "summary": [
-            "کارفرمایان آمریکایی برخلاف پیش‌بینی‌ها دست به تعدیل نیرو زدند.",
-            "نرخ بیکاری به چهار درصد کاهش یافت اما بازار کار نشانه‌هایی از رکود بروز داد."
-        ],
-        "impact": "ایجاد تردید در سیاست‌های اقتصادی فدرال رزرو و تاثیر بر بازارهای جهانی.",
-        "tag": "ارز",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "The Mercury News",
-        "url": "https://www.mercurynews.com/2026/12/04/jobs-report-november/",
-        "clean_url": "https://www.mercurynews.com/2026/12/04/jobs-report-november",
-        "image": "http://www.bing.com/th?id=ONUT.tHzty-335qW_-HWd9NHvvQ&pid=News",
-        "timestamp": 1796362500.0
-    },
-    {
-        "id": "573c08950d",
-        "title_fa": "ثبت ۱۵۰ حمله به کشتی‌ها در تنگه هرمز",
-        "title_en": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-        "summary": [
-            "آمار دقیق الجزیره از ۱۵۰ حمله به نفت‌کش‌ها و شناورها در آب‌های منطقه و تنگه هرمز.",
-            "این حملات گستردگی درگیری‌های دریایی و ناامنی شدید شریان‌های حیاتی انرژی را نشان می‌دهد."
-        ],
-        "impact": "فلج شدن امنیت کشتیرانی تجاری و افزایش چشمگیر هزینه‌های بیمه و انتقال انرژی در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON3UtRnNXX2QydTIwb1FpVUNYTzdmaGtkdkVtVTMtNHpwUUdOTm40dVNVMnFJenlIWlRBTlBHZjBPaFA5aXhoZ1ZwUFY3TFp4WnozNjlaeEwwOGowenkzUGRjQkRSanhvNlA5ZWZYd2lGOHlJMkVOZ3ljc19kd1hmQnY0NWpaOWN6ZjZ0S3Bxai0tMTBzSlhydzRlQWVhZlRTdExLOUgwZk81cERrYW9UcGtLa9IBuAFBVV95cUxNUjFueVYtWEFsbWpRdW1Ca29CSHhXQ3VZLUwxbG9nRXVzSTh4TjV1TlJCOFB0OWgtN2ZvNTdrM0psZ0lTWjZkX185UVpDangyRjhEVUpKMnNCTkRLV2xUWlNheVFjakc4OEhKN0xaWnFKak9jQUFYTzFSQS1VcE91aWY1aUwydVdmNmJlVzYtYVhnWl9uSFpFNnZfRWRGVTRnRUwtdTNFRWtpUnl0Qy1DZG9QNTJZUnRT?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON3UtRnNXX2QydTIwb1FpVUNYTzdmaGtkdkVtVTMtNHpwUUdOTm40dVNVMnFJenlIWlRBTlBHZjBPaFA5aXhoZ1ZwUFY3TFp4WnozNjlaeEwwOGowenkzUGRjQkRSanhvNlA5ZWZYd2lGOHlJMkVOZ3ljc19kd1hmQnY0NWpaOWN6ZjZ0S3Bxai0tMTBzSlhydzRlQWVhZlRTdExLOUgwZk81cERrYW9UcGtLa9IBuAFBVV95cUxNUjFueVYtWEFsbWpRdW1Ca29CSHhXQ3VZLUwxbG9nRXVzSTh4TjV1TlJCOFB0OWgtN2ZvNTdrM0psZ0lTWjZkX185UVpDangyRjhEVUpKMnNCTkRLV2xUWlNheVFjakc4OEhKN0xaWnFKak9jQUFYTzFSQS1VcE91aWY1aUwydVdmNmJlVzYtYVhnWl9uSFpFNnZfRWRGVTRnRUwtdTNFRWtpUnl0Qy1DZG9QNTJZUnRT",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796362330.0
     }
 ]
