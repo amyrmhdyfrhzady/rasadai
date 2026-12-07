@@ -1,5 +1,23 @@
 [
     {
+        "id": "9380a1f16e",
+        "title_fa": "عقب‌نشینی موقت طلا در آستانه نشست فدرال رزرو",
+        "title_en": "$3,800: Gold briefly recaptures that level as the Fed week kicks off",
+        "summary": [
+            "بهای طلا پس از ثبت رکوردهای جدید دو هفته‌ای، تحت تأثیر شناسایی سود از سوی سرمایه‌گذاران و تقویت تقاضا برای دلار آمریکا کمی عقب نشست.",
+            "بازارها در انتظار تصمیمات کلیدی بانک مرکزی آمریکا هستند و نوسانات فعلی نشان‌دهنده احتیاط معامله‌گران است."
+        ],
+        "impact": "نوسان مقطعی قیمت طلا و دلار تحت تأثیر تصمیمات پیش روی فدرال رزرو.",
+        "tag": "ارز",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "FXStreet",
+        "url": "https://www.fxstreet.com/analysis/3-800-gold-briefly-recaptures-that-level-as-the-fed-week-kicks-off-202612070447",
+        "clean_url": "https://www.fxstreet.com/analysis/3-800-gold-briefly-recaptures-that-level-as-the-fed-week-kicks-off-202612070447",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796618820.0
+    },
+    {
         "id": "00b012e12c",
         "title_fa": "تلاش آیزنکوت برای تشکیل کابینه اضطراری در اسرائیل",
         "title_en": "Eisenkot moves to form an emergency government, but Netanyahu stays prime minister until the Knesset votes",
@@ -5452,24 +5470,5 @@
         "clean_url": "https://www.huffpost.com/entry/leon-panetta-pete-hegseth-donald-trump_n_6b126703e4b022c33b4a905f",
         "image": "http://www.bing.com/th?id=ONUT.mnFyfRy6DuxeNy3ICXfriQ&pid=News",
         "timestamp": 1796346120.0
-    },
-    {
-        "id": "b0bbe842f0",
-        "title_fa": "بسیج فرماندهان نظامی برای بودجه ۱.۵ تریلیون دلاری",
-        "title_en": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request",
-        "summary": [
-            "ترامپ با انتشار نامه ۸۰ ستاره، حمایت کامل فرماندهان ارشد را برای بودجه دفاعی جلب کرد",
-            "هشدار فرماندهان ارشد نسبت به تضعیف آمادگی نظامی در صورت تاخیر در تامین بودجه",
-            "تاکید بر ضرورت نوسازی ارتش در برابر تهدیدات امنیت ملی"
-        ],
-        "impact": "تلاش برای افزایش توان نظامی آمریکا و ارسال پیام قدرت به رقبا",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": 0.5,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
-        "clean_url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
-        "image": "http://www.bing.com/th?id=ONUT.kv6XosP1sYsgQr-qqBhz5g&pid=News",
-        "timestamp": 1796344860.0
     }
 ]
