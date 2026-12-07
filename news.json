@@ -527,6 +527,24 @@
         "timestamp": 1796612820.0
     },
     {
+        "id": "cf96a894bb",
+        "title_fa": "ادعای مقام اتمی ج.ا درباره محدودسازی فناوری هسته‌ای توسط آمریکا",
+        "title_en": "US seeks to restrict other states access to nuclear energy",
+        "summary": [
+            "رئیس سازمان انرژی اتمی ج.ا مدعی شد واشنگتن به دنبال مشروط کردن غنی‌سازی و فعالیت‌های هسته‌ای کشورها به توافق با ایالات متحده است.",
+            "این مقام اجرایی، رویکرد آژانس بین‌المللی انرژی اتمی و اظهارات مدیرکل آن را مغایر با رسالت تسهیل دسترسی برابر به فناوری هسته‌ای دانست."
+        ],
+        "impact": "تلاش برای مشروعیت‌زدایی از فشارهای بین‌المللی و توجیه بن‌بست در مذاکرات هسته‌ای.",
+        "tag": "هسته‌ای",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "Mehr News Agency",
+        "url": "https://en.mehrnews.com/news/249975/US-seeks-to-restrict-other-states-access-to-nuclear-energy",
+        "clean_url": "https://en.mehrnews.com/news/249975/US-seeks-to-restrict-other-states-access-to-nuclear-energy",
+        "image": "https://media.mehrnews.com/d/2026/11/27/3/6280301.jpg?ts=1795795035876",
+        "timestamp": 1796611500.0
+    },
+    {
         "id": "0d827432a5",
         "title_fa": "ایران، دغدغه اول امنیتی تمام طیف‌های سیاسی در اسرائیل",
         "title_en": "Poll: Iran ranks as top security priority across Israeli political camps",
@@ -5456,23 +5474,5 @@
         "clean_url": "https://www.mlive.com/politics/2026/12/losing-is-hard-elissa-slotkin-jabs-back-after-haley-stevens-criticism.html",
         "image": "http://www.bing.com/th?id=ONUT.J7_IP-UqCUILLacv_AMsjg&pid=News",
         "timestamp": 1796369700.0
-    },
-    {
-        "id": "e1dad8b4f7",
-        "title_fa": "مانور آخرالزمانی فرماندهان سپاه برای فرار از واقعیت میدان",
-        "title_en": "Sadr supporters rally in Baghdad amid calls for Iraq free of militias",
-        "summary": [
-            "فرماندهان سپاه برای توجیه فشارهای سنگین و شکست‌های منطقه‌ای، ادبیات جنگ را به سمت ادعاهای آخرالزمانی و نبرد خیر و شر کشانده‌اند.",
-            "توسل به شعارهای ایدئولوژیک ابزار حاکمیت برای روحیه‌دهی به نیروهای بدنه و انسجام‌بخشی به هواداران در شرایط بحرانی است."
-        ],
-        "impact": "تلاش برای آماده‌سازی روانی بدنه مذهبی و بسیج جهت مواجهه با سناریوهای حادتر درگیری.",
-        "tag": "جنگ روانی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612047565",
-        "clean_url": "https://www.iranintl.com/en/202612047565",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/483b8721b547ba8e7c0b403621319209f78976e7-1280x853.jpg?rect=196,74,1084,723&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1796369580.0
     }
 ]
