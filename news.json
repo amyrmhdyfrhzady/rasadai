@@ -725,6 +725,25 @@
         "timestamp": 1796546742.0
     },
     {
+        "id": "10ff85d8f1",
+        "title_fa": "حمله پهپادی حوثی‌های وابسته به ایران به برجی در ریاض",
+        "title_en": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+        "summary": [
+            "گروه حوثی وابسته به ا-ی-ر-ا-ن برج الفیصلیه در پایتخت عربستان را با پهپاد هدف قرار دادند.",
+            "این حمله یک روز پس از تهدید مستقیم تاسیسات آرامکو و این برج صورت گرفت.",
+            "پدافند عربستان مدعی خسارت جزئی شد و این اقدام را پاسخی به حملات ائتلاف به صنعا خواندند."
+        ],
+        "impact": "بالارفتن ریسک امنیتی در منطقه و افزایش احتمال واکنش نظامی ائتلاف به رهبری عربستان.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html",
+        "clean_url": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html",
+        "image": "https://image.cnbcfm.com/api/v1/image/108565248-1796575255135-gettyimages-693354332-AFP_PC2TE.jpeg?v=1796575308&w=1920&h=1080",
+        "timestamp": 1796546700.0
+    },
+    {
         "id": "99a4881040",
         "title_fa": "خداحافظی چاک شومر از سنا در سال ۲۰۲۸",
         "title_en": "Schumer brings out family to stage following retirement announcement",
@@ -5454,23 +5473,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/how-an-omani-smugglers-cove-became-front-line-in-irans-war-on-shipping/ar-AA2iPY7g",
         "image": "http://www.bing.com/th?id=ONUT.tugTsDi9VYIh4z9TIvjNag&pid=News",
         "timestamp": 1796340864.0
-    },
-    {
-        "id": "d53e193eaf",
-        "title_fa": "ماموریت اضطراری تهران برای نجات حزب‌الله",
-        "title_en": "Iran Launches 'urgent Rescue Mission' For Hezbollah Amid Lebanon Explosives Case",
-        "summary": [
-            "تهران پس از ضربه سنگین پرونده انفجارهای لبنان، تیم‌های ویژه برای نجات شبکه فرماندهی حزب‌الله اعزام کرده است.",
-            "این اقدام نشان‌دهنده عمق بحران و سراسیمگی در بدنه رهبری محور مقاومت پس از نفوذ امنیتی اخیر است."
-        ],
-        "impact": "تلاش مذبوحانه جمهوری اسلامی برای ترمیم بدنه فروپاشیده نیابتی خود در لبنان.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "i24NEWS",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQU53YWIzZmwzaWNNLWhOX2NrU3ZKMWhWT2xLaS11emtiV3o3Z2k4SG02UEF2ZWFlV0tVSGNTYVVTX3NreFZrRE5tZmJjdGJCc0xPUXJ5SFkzRFpWR1c4UnppUG5tVGdVbDZsZmxSYjk2dEdpT09xcHNjTVB1T1NncXdLeHYzcUVxdnBOSUE2NGFXMk1EdTctOVRiWXlzTzJaTTJDd3hBX2lYT3ZLcXAxdG51bDlzQ3JOMlkyRERhclFieVQ5YUV5VVNGeTQ2TGdqYnNORWxZZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQU53YWIzZmwzaWNNLWhOX2NrU3ZKMWhWT2xLaS11emtiV3o3Z2k4SG02UEF2ZWFlV0tVSGNTYVVTX3NreFZrRE5tZmJjdGJCc0xPUXJ5SFkzRFpWR1c4UnppUG5tVGdVbDZsZmxSYjk2dEdpT09xcHNjTVB1T1NncXdLeHYzcUVxdnBOSUE2NGFXMk1EdTctOVRiWXlzTzJaTTJDd3hBX2lYT3ZLcXAxdG51bDlzQ3JOMlkyRERhclFieVQ5YUV5VVNGeTQ2TGdqYnNORWxZZw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796339976.0
     }
 ]
