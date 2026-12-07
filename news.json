@@ -346,6 +346,24 @@
         "timestamp": 1796643233.0
     },
     {
+        "id": "95e2bc2721",
+        "title_fa": "عقب‌نشینی پارلمان اسرائیل از اصلاحات قضایی دولت",
+        "title_en": "Knesset panel advances legislation to repeal changes to Judicial Selection Committee",
+        "summary": [
+            "کمیته ویژه پارلمان اسرائیل لایحه لغو تغییرات جنجالی در کمیته انتخاب قضات را جلو برد.",
+            "این طرح قرار است همین هفته برای تصویب نهایی به صحن علنی فرستاده شود."
+        ],
+        "impact": "تغییرات ساختاری در سیستم قضایی دولت نتانیاهو متوقف می‌شود.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/knesset-panel-advances-legislation-to-repeal-changes-to-judicial-selection-committee/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/knesset-panel-advances-legislation-to-repeal-changes-to-judicial-selection-committee",
+        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/F261207CG21-e1796637253345.jpg",
+        "timestamp": 1796642160.0
+    },
+    {
         "id": "38c1414a9b",
         "title_fa": "ادعای ج.ا: تغییر نخست‌وزیر اسرائیل تاثیری بر سیاست ما ندارد",
         "title_en": "Iran: It makes no difference to us who becomes Israel’s leader",
@@ -5451,24 +5469,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-just-got-handed-a-warning-at-sea-a-us-aircraft-knocked-out-an-irgc-drone-boat-before-it-could-lay-any-mines-centcom-says/ar-AA2iSpKP",
         "image": "http://www.bing.com/th?id=ONUT.8MiSUCVpbKPKrh9emJqtPg&pid=News",
         "timestamp": 1796381286.0
-    },
-    {
-        "id": "e8b9c53a54",
-        "title_fa": "تورم ۹۱ درصدی و سقوط آزاد ریال در جبهه اقتصاد",
-        "title_en": "Iran's Inflation Hits 91% and Food Prices More Than Double",
-        "summary": [
-            "نرخ تورم سالانه در آبان ماه به ۹۱ درصد رسید و فشار بر معیشت خانواده‌ها به نقطه بحرانی نزدیک شد.",
-            "قیمت مواد غذایی جهش کم‌سابقه ۱۱۴ درصدی را ثبت کرد تا سفره مردم بیش از پیش کوچک شود.",
-            "نرخ دلار در بازار آزاد به نزدیکی ۳ میلیون تومان سقوط کرد و ارزش پول ملی فروپاشید."
-        ],
-        "impact": "اقتصاد ایران زیر بار هزینه‌های درگیری نظامی و تحریم‌ها عملاً زمین‌گیر شده است.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Latin Times",
-        "url": "https://www.latintimes.com/iran-inflation-food-prices-rial-slides-602162",
-        "clean_url": "https://www.latintimes.com/iran-inflation-food-prices-rial-slides-602162",
-        "image": "http://www.bing.com/th?id=ONUT.DdV63BZFVnZWbZAWAKNN4A&pid=News",
-        "timestamp": 1796380980.0
     }
 ]
