@@ -54,6 +54,25 @@
         "timestamp": 1796610698.0
     },
     {
+        "id": "fbbb7f963e",
+        "title_fa": "سقوط آزاد ریال و عبور دلار از مرز ۳ میلیون",
+        "title_en": "As oil revenue dries up, the Islamic Republic's grip is tested",
+        "summary": [
+            "نرخ دلار در بازار آزاد ایران برای دومین بار از مرز ۳ میلیون ریال گذشت و تتر نیز برای نخستین بار این سد را شکست.",
+            "وزیر خزانه‌داری آمریکا با انتشار نمودار سقوط ریال، مقام‌های ارشد و سپاه پاسداران را به دلیل فروپاشی اقتصادی به سخره گرفت.",
+            "فشار تورمی شدید و نابودی ارزش پول ملی، صدای نمایندگان تندرو را هم درآورده و زنگ خطر اعتراضات اجتماعی را به صدا درآورده است."
+        ],
+        "impact": "فشار حداکثری اقتصادی و فروپاشی ارزش ریال، توان مالی حکومت برای تامین هزینه‌های داخلی و نیابتی را به شدت فلج کرده است.",
+        "tag": "ارز",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "europesays",
+        "url": "https://www.europesays.com/3426153/",
+        "clean_url": "https://www.europesays.com/3426153",
+        "image": "https://www.europesays.com/wp-content/uploads/2026/12/1796604308.jpeg",
+        "timestamp": 1796601600.0
+    },
+    {
         "id": "0fe6ffafdd",
         "title_fa": "چالش سخت آیزنکوت برای ترمیم روابط تل‌آویو و واشنگتن",
         "title_en": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
@@ -5452,24 +5471,5 @@
         "clean_url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request",
         "image": "http://www.bing.com/th?id=ONUT.kv6XosP1sYsgQr-qqBhz5g&pid=News",
         "timestamp": 1796344860.0
-    },
-    {
-        "id": "6b58ad08ba",
-        "title_fa": "شکایت جرد کوشنر از نویسنده کتاب افشاگرانه",
-        "title_en": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties",
-        "summary": [
-            "کوشنر به اتهام نشر اکاذیب درباره روابطش با خاورمیانه از ناشر شکایت کرد",
-            "کتاب مدعی تبانی مخفیانه کوشنر با مقامات امارات و عربستان برای پیشبرد دستور کار شخصی است",
-            "ادامه رویه ترامپ و نزدیکانش در سرکوب رسانه‌های منتقد از طریق ابزارهای حقوقی"
-        ],
-        "impact": "تلاش برای کنترل روایت‌های رسانه‌ای پیرامون نفوذ خانواده ترامپ در منطقه",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.4,
-        "source": "NBC News",
-        "url": "https://www.nbcnews.com/politics/trump-administration/jared-kushner-sues-simon-schuster-journalist-book-middle-east-ties-rcna612769",
-        "clean_url": "https://www.nbcnews.com/politics/trump-administration/jared-kushner-sues-simon-schuster-journalist-book-middle-east-ties-rcna612769",
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-kushner-rs-ac13b3.jpg",
-        "timestamp": 1796344800.0
     }
 ]
