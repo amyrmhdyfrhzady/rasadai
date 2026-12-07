@@ -416,6 +416,24 @@
         "timestamp": 1796576643.0
     },
     {
+        "id": "fcebe6cb54",
+        "title_fa": "تشدید تنش‌ها در خلیج فارس و سقوط جنگنده آمریکایی",
+        "title_en": "Middle East conflict: Smoke rises from Riyadh tower as tanker hit by unknown projectile near Strait of Hormuz",
+        "summary": [
+            "سنتکام تایید کرد که یک جنگنده اف-۱۶ آمریکا به دلیل خطای محاسباتی در محیط پرالتهاب ناشی از تهدیدات پهپادی و موشکی سپاه پاسداران سقوط کرده است.",
+            "نیروهای آمریکایی یک نفتکش تجاری را در دریای عمان پس از بی‌توجهی به اخطارها و تلاش برای شکستن محاصره دریایی از کار انداختند."
+        ],
+        "impact": "افزایش ریسک دریانوردی در تنگه هرمز و بالارفتن احتمال درگیری‌های ناخواسته نظامی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Gulf News",
+        "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+        "clean_url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
+        "image": "https://media.assettype.com/gulfnews/import/2019/01/14/riyadhsaudi_resources1_16a3106ef7d_large.jpg?rect=0,0,750,563&w=480&auto=format,compress&fit=max",
+        "timestamp": 1796575920.0
+    },
+    {
         "id": "2f0e10da73",
         "title_fa": "صدور گواهینامه موتورسیکلت برای زنان با شرط حجاب اجباری",
         "title_en": "Iran says women can finally obtain motorcycle licenses, must wear hijabs while riding",
@@ -5451,23 +5469,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUGFRd1JsUW16V3ZFZDcxaTBSWFNFcC10RjFlNUFwRElTQktQSVczbS0wNktuVU9xbk1TQnY5WGpZejRzR0t2TmhTV09SUkVnS1lLWGpXRi1iSGtKbDJXUkV4THExY0NCNG1uNFI3NkVyVUxwV3lnYWFNdV95UlA4SmpTa0h2MnlzZVl5NGFJN1MtTjdpRlJQbDA4NmdxY3VGQWlMaTN3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796346303.0
-    },
-    {
-        "id": "b19542375f",
-        "title_fa": "سقوط آزاد اقتصاد ایران",
-        "title_en": "Iran’s Economy Is Collapsing",
-        "summary": [
-            "اقتصاد کشور زیر بار تحریم‌ها و سوءمدیریت کاملاً متلاشی شده است.",
-            "نشانه‌های فروپاشی سیستم مالی، معیشتی و ارزش پول ملی به نقطه بحرانی رسیده است."
-        ],
-        "impact": "فلج شدن کامل چرخ‌های اقتصادی و تشدید فقر عمومی.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.9,
-        "source": "الحرة",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ORjg4dER2cW9NcGlHUW1WeVpRY3hIX3FUWEJZYzFFZXhPeXZ6ajh6NnUyeW51YUgzV212Unk2aDNQQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ORjg4dER2cW9NcGlHUW1WeVpRY3hIX3FUWEJZYzFFZXhPeXZ6ajh6NnUyeW51YUgzV212Unk2aDNQQQ",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796346141.0
     }
 ]
