@@ -90,6 +90,24 @@
         "timestamp": 1796655343.0
     },
     {
+        "id": "317cf1c25e",
+        "title_fa": "انتقاد از سیاست خارجی جنگ‌طلبانه آمریکا",
+        "title_en": "Democrats Should Listen to What Ben Rhodes Is Saying",
+        "summary": [
+            "مشاور سابق اوباما طرحی برای پایان دادن به رویکرد جنگ‌طلبی ایالات متحده ارائه داده است.",
+            "سیاستمداران آمریکایی همواره با وعده صلح رای می‌آورند اما در عمل به سمت امپریالیسم متمایل می‌شوند."
+        ],
+        "impact": "تغییر رویکرد در سیاست خارجی آمریکا می‌تواند فشارهای منطقه‌ای را کاهش دهد.",
+        "tag": "سیاست",
+        "urgency": 4,
+        "sentiment": 0.1,
+        "source": "The Nation",
+        "url": "https://www.thenation.com/article/world/ben-rhodes-foreign-affairs-article-war/",
+        "clean_url": "https://www.thenation.com/article/world/ben-rhodes-foreign-affairs-article-war",
+        "image": "https://www.thenation.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.36.29-AM-768x484.jpg",
+        "timestamp": 1796654880.0
+    },
+    {
         "id": "7c93444601",
         "title_fa": "لجبازی هسته‌ای تهران؛ رد ادعای گوترش درباره سقف غنی‌سازی",
         "title_en": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
@@ -5453,23 +5471,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfVnJnRnk0UVd0b1dieC1pUS0zNndKSHA4aEVwbHNWUXlnaGpad3F4aDZuRkhYb21ZTXFGemxwOUl2NXBKaGd6THVBTQ",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796378662.0
-    },
-    {
-        "id": "b65ece09c6",
-        "title_fa": "وضعیت رکودی بازار کار ایالات متحده",
-        "title_en": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-        "summary": [
-            "کاهش استخدام‌ها در ماه نوامبر نشان‌دهنده رکود خفیف در اقتصاد آمریکا است.",
-            "افت نرخ بیکاری هم‌زمان با کاهش تقاضا برای نیروی کار ثبت شد."
-        ],
-        "impact": "ایجاد تردید در سیاست‌های اقتصادی فدرال رزرو برای تصمیم‌گیری درباره نرخ بهره.",
-        "tag": "ارز",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-        "clean_url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-        "image": "http://www.bing.com/th?id=ONUT.l1hZeVeVGnplVhxiY4kEzQ&pid=News",
-        "timestamp": 1796378280.0
     }
 ]
