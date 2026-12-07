@@ -1,5 +1,23 @@
 [
     {
+        "id": "38c1414a9b",
+        "title_fa": "ادعای ج.ا: تغییر نخست‌وزیر اسرائیل تاثیری بر سیاست ما ندارد",
+        "title_en": "Iran: It makes no difference to us who becomes Israel’s leader",
+        "summary": [
+            "مقامات ج.ا با این ادعا که تغییر در راس قدرت اسرائیل بی‌اثر است، در حال پنهان کردن هراس خود از تغییر معادلات امنیتی منطقه هستند.",
+            "این موضع‌گیری تلاشی برای حفظ پرستیژ در برابر نیروهای نیابتی است، در حالی که فشارها بر تهران به شدت افزایش یافته است."
+        ],
+        "impact": "این اظهارات صرفاً یک جنگ روانی برای عادی‌سازی وضعیت بحرانی فعلی در برابر تهدیدهای خارجی است.",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlRjemF1MDNybS1WVlVRREZldFN1dWN1OEVHREpPNHhrdjBBa1hYREVRWDJaRkJZbnFNZE8zT0V4Q3hYdmpTZkVNZ0pzcDZUbC0yb1NkR3ZVdE96QUNhck1heEhQcV9jRFBBLWlDY0ktdzczUXAtNEI5akZEbFJZd3JINmRMRHlHVDdiTWVKV1RleHV4LU9pVDQ4amc2Z0RPSjd0ck5lTzJ5QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlRjemF1MDNybS1WVlVRREZldFN1dWN1OEVHREpPNHhrdjBBa1hYREVRWDJaRkJZbnFNZE8zT0V4Q3hYdmpTZkVNZ0pzcDZUbC0yb1NkR3ZVdE96QUNhck1heEhQcV9jRFBBLWlDY0ktdzczUXAtNEI5akZEbFJZd3JINmRMRHlHVDdiTWVKV1RleHV4LU9pVDQ4amc2Z0RPSjd0ck5lTzJ5QQ",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796639061.0
+    },
+    {
         "id": "d020ecd4b8",
         "title_fa": "رجزخوانی دستگاه ف س اد ج م ه و ر ی ا س ل ا م ی علیه تحریم‌ها",
         "title_en": "Iran says US sanctions won’t raise diplomatic leverage",
@@ -322,6 +340,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796610698.0
+    },
+    {
+        "id": "0dccd527b2",
+        "title_fa": "بحران انرژی؛ صنایع ایران در آستانه فروپاشی زمستانی",
+        "title_en": "حزب یاشار: آیزنکوت از حمله مشترک اسرائیل و آمریکا به ایران حمایت می‌کند",
+        "summary": [
+            "ناترازی شدید برق و گاز، چرخ تولید را در ایران به طور کامل متوقف کرده است.",
+            "اولویت‌دهی رژیم به صادرات گاز به ترکیه در حالی که صنایع داخلی با کمبود مواجه‌اند، نشان‌دهنده اولویت ارزآوری برای بقای حاکمیت بر تولید ملی است.",
+            "پیشنهاد نماینده مجلس برای قطع برق و گاز خانوارها، زنگ خطر نارضایتی عمومی در زمستان را به صدا درآورده است."
+        ],
+        "impact": "توقف تولید صنعتی و کاهش شدید صادرات غیرنفتی، اقتصاد کشور را به سمت رکود تورمی عمیق‌تر سوق می‌دهد.",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "ایران اینترنشنال",
+        "url": "https://www.iranintl.com/202612073674",
+        "clean_url": "https://www.iranintl.com/202612073674",
+        "image": "http://www.bing.com/th?id=ONUT.MHBu8YfVF9nNoPmA4ha_Kw&pid=News",
+        "timestamp": 1796606940.0
     },
     {
         "id": "24e0d5f4b4",
@@ -5433,41 +5470,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQlAxbXE3UWh0aTA0SHRxeTUyZ2s5ZUM3eDF3Q29tWWtpc0hXdHRkM2xTSWdOVEJfeV9CbmNBOW1oUUNmNDVJZUs3QkdrTnQ1MGtkQlZnbTdEQ0VkeTlHSWNrdG1ySEpSOG9VRHVMeDlrLS1kdkg1MklkZFVfQTV4RXZvWWVYVHZMSlUwSU9qMExTWjNw",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796358837.0
-    },
-    {
-        "id": "cd39fc693b",
-        "title_fa": "چراغ سبز ترامپ به حملات اسـراییل علیه ایـران",
-        "title_en": "Trump tells NewsNation Israel strikes on Iran may make sense",
-        "summary": [
-            "دونالد ترامپ در گفتگو با نیوزنیشن تایید کرد که اقدام نظامی اسـراییل علیه تاسیسات ایـران کاملاً منطقی و توجیه‌پذیر است.",
-            "این موضع صریح، فشار روانی بر ساختار سیاسی و نظامی تهـران را به شدت بالا می‌برد."
-        ],
-        "impact": "افزایش احتمال تحرکات نظامی و تشدید هراس از درگیری تمام‌عیار در منطقه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVW1LcERjZW1tMGpkbTJDMWFTblh2T25UVWVVRHgyRUdsLUNhQTFWMG5Lc1hzM3I3WEJ0VzdMTEFhVzNReGtKWDZvRVZYdGF2NWhja01iRUN6aUFiVTk2QkhSU3puSzY3Wk4tdGRhY3VBQ1JOVU5Ea0pyWmNxalNrb25n0gGHAUFVX3lxTFBaZV9vVDg1YXJSODViX1AwNG5sM0JKcmJ6UGVBTS1tY0lpX2ZzV1NvemJXNlVVOXhKVy1EMDJFVldHdlowdXV2MkROZ1B0RzUxTDhYY0VuOVdHR0JCYlJHcWhhMnRqZEljNUFoNllzTUVaRXZncVZocHAxOUhHS29SNzZhNUJyZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVW1LcERjZW1tMGpkbTJDMWFTblh2T25UVWVVRHgyRUdsLUNhQTFWMG5Lc1hzM3I3WEJ0VzdMTEFhVzNReGtKWDZvRVZYdGF2NWhja01iRUN6aUFiVTk2QkhSU3puSzY3Wk4tdGRhY3VBQ1JOVU5Ea0pyWmNxalNrb25n0gGHAUFVX3lxTFBaZV9vVDg1YXJSODViX1AwNG5sM0JKcmJ6UGVBTS1tY0lpX2ZzV1NvemJXNlVVOXhKVy1EMDJFVldHdlowdXV2MkROZ1B0RzUxTDhYY0VuOVdHR0JCYlJHcWhhMnRqZEljNUFoNllzTUVaRXZncVZocHAxOUhHS29SNzZhNUJyZw",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796358298.0
-    },
-    {
-        "id": "bf46472ade",
-        "title_fa": "خط و نشان سـپـاه برای محاصره اقتصادی",
-        "title_en": "Deputy Political Director of the IRGC Navy: 'The economic siege of Iran is a coordinated effort, and Iran's response will also be multifaceted. The Islamic Republic of Iran has specific plans and measures in place to counter the siege, covering military, economic,",
-        "summary": [
-            "معاون سیاسی نیروی دریایی سـپـاه مدعی شد پاسخ تلافی‌جویانه به تحریم‌ها در حوزه‌های مختلف آماده است.",
-            "تهدیدات مقامات ارشد نظامی بیشتر مصرف داخلی دارد و گرهی از بحران‌های فلج‌کننده اقتصادی باز نمی‌کند."
-        ],
-        "impact": "افزایش تنش‌های لفظی و تلاش برای نمایش اقتدار در سایه تحریم‌های سنگین.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "CGTN",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwRzdfODJZdDZMSUlpdG1iOThoelpFX1FtQk1mQUU4WnRmMDgwcHJJQjBpejFFV1dmWXdZTlJqeXlSUWhwcnNiVDhrYXdrMHNESFpwaUJIUVRCM1hTSXV4SzEzYjRjVUhfRklrNU5B?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwRzdfODJZdDZMSUlpdG1iOThoelpFX1FtQk1mQUU4WnRmMDgwcHJJQjBpejFFV1dmWXdZTlJqeXlSUWhwcnNiVDhrYXdrMHNESFpwaUJIUVRCM1hTSXV4SzEzYjRjVUhfRklrNU5B",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796358152.0
     }
 ]
