@@ -109,6 +109,24 @@
         "timestamp": 1796711272.0
     },
     {
+        "id": "5545064796",
+        "title_fa": "انتشار گزارش جدید موسسه مطالعات جنگ درباره ایران",
+        "title_en": "Iran Update, December 7, 2026",
+        "summary": [
+            "موسسه مطالعات جنگ آخرین وضعیت تحولات امنیتی و نظامی مرتبط با ج.مهوری ا.سلامی را منتشر کرد.",
+            "این گزارش‌ها معمولاً نقشه راه تحرکات منطقه‌ای و وضعیت نیابتی‌ها را زیر ذره‌بین قرار می‌دهند."
+        ],
+        "impact": "رصد دقیق تحولات امنیتی توسط نهادهای پژوهشی غربی",
+        "tag": "امنیتی",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "Institute for the Study of War",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakpBNVhtRVd5RWw1VUpZR2ExbFdYQlBaRkpEcmdDRzVhZGEzWjNHa19RNWxweXYxUl9jaDFua0dQa0EyaFZaTHNkdng4QUZLTHJTMDd3bER6UFN6alhzSU01SGRjQlBzblV2UFJTbi1Pb293RktzLVZGNkpsOGFnVWRzb3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakpBNVhtRVd5RWw1VUpZR2ExbFdYQlBaRkpEcmdDRzVhZGEzWjNHa19RNWxweXYxUl9jaDFua0dQa0EyaFZaTHNkdng4QUZLTHJTMDd3bER6UFN6alhzSU01SGRjQlBzblV2UFJTbi1Pb293RktzLVZGNkpsOGFnVWRzb3c",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796708217.0
+    },
+    {
         "id": "ab3880e1c7",
         "title_fa": "عراقچی: جنگ با آمریکا هر لحظه ممکن است آغاز شود",
         "title_en": "Abbas Araghchi warns US-Iran war could resume anytime, says diplomacy remains possible",
@@ -5451,23 +5469,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2hHU2czOGRUamdRUjFwNks5M3E4M3pPNFFsSDU1Z3oyUFZ3R3VndXZ6QkRLaldGU0tMeEhvcS1WV000MUZkQ3lidzE0MndtZWV6Z0I2Zl9nazJqdnFqc2hEb0RkOTZyWkNvWF82OWczOUR1UnBJdHJZZWJhZWhfWlp4eFBXNHNP0gGIAUFVX3lxTE1XLWY0XzNCS044aWJ1UmpfZXpMQU13OUV1bGljb2lvQ1dTLWFJT0RRbkNVYjFTS0dwWnV3Mnl5WXRDaTFzWjdvTFRjOTg1azhicmZVWDN3bmRaVUtwTHJ1M1BLaUZiV0t3eUtrSUN4RkVlSV9FTTI4dTZmcFp6NWFsTzF1NnpvZ2M",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796434772.0
-    },
-    {
-        "id": "431361b148",
-        "title_fa": "ادعای وزیر خارجه ج.ا درباره ناکامی آمریکا در جنگ",
-        "title_en": "Iran war live: Araghchi says US achieved none of its goals in war with Iran",
-        "summary": [
-            "عباس عراقچی در مجمع دوحه مدعی شد ایالات متحده به هیچ‌کدام از اهداف خود از جمله تغییر رژیم و تسلیم بی‌قید و شرط دست نیافته است.",
-            "ستاد کل نیروهای مسلح ج.ا مدعی شد سقوط جنگنده آمریکایی در تنگه هرمز ناشی از شلیک خودی توسط یک فروند اف-۱۶ دیگر بوده است."
-        ],
-        "impact": "تلاش برای بزرگنمایی پیروزی‌های توهمی و فرافکنی درباره حوادث نظامی منطقه.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
-        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP26292530001121-1-1792607264.jpg?resize=1920%2C1440",
-        "timestamp": 1796432820.0
     }
 ]
