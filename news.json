@@ -1,5 +1,24 @@
 [
     {
+        "id": "2de119fc78",
+        "title_fa": "فشار حداکثری؛ فروپاشی اقتصادی ج.ا با تحریم نفتکش‌ها",
+        "title_en": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+        "summary": [
+            "اسکات بسنت، وزیر خزانه‌داری آمریکا، صراحتاً از شتاب گرفتن روند فروپاشی اقتصادی در ایران خبر داد.",
+            "تحریم‌های جدید واشینگتن مستقیماً شبکه حمل‌ونقل دریایی که نفت ایران را جابه‌جا می‌کند، هدف قرار داده است.",
+            "تلاش آمریکا برای مسدود کردن درآمدهای نفتی، حلقه محاصره مالی را برای تامین هزینه‌های نظامی تنگ‌تر کرده است."
+        ],
+        "impact": "تشدید بحران ارزی و ناتوانی در تامین بودجه‌های نظامی و نیابتی به دلیل قطع شریان‌های صادرات نفت.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Reuters",
+        "url": "https://www.msn.com/en-gb/news/world/bessent-says-irans-economy-is-collapsing-as-fresh-sanctions-target-oil-transport/ar-AA2j8CH6",
+        "clean_url": "https://www.msn.com/en-gb/news/world/bessent-says-irans-economy-is-collapsing-as-fresh-sanctions-target-oil-transport/ar-AA2j8CH6",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j6QvL.img?w=768&h=512&m=6",
+        "timestamp": 1796763242.0
+    },
+    {
         "id": "888c76dbb8",
         "title_fa": "ادعای سپاه درباره شکار ۹۱ پهپاد آمریکایی",
         "title_en": "Iran’s Revolutionary Guard says it shot down or captured 91 US drones",
@@ -5454,23 +5473,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPajlYRHdaSTU2bFp4TlZLeHVYUkNjV0Rta0tiZm8xRDFvS0VsdjdzNk1VV2kyNzJzTXkxb2VUQTBNR3BYTTJjMU5FX0V2MFlxbk5ISy1JaTRibjFpellRZmZ1MGhoZTFWdVFBcWZwa1hQSy1DSDM0T0ZyRUJFV1o3QW05Zk5ZTHAtUkp6R0NLVjE1ZEdkNW5JTGxXdEc1N3huVDVwOF9kYUJqREJvdUgyMWpyUFhpamlYa04teWNZTjd4X2FwMl9peGRuVl9xQTNKUjAzYVVzTWRtdHEwNlR4Z2VyNTdidG5XVDNYa0hoOGpMZU9kNkY0by12YTh3bUZSM09wX0RqOGtMVE01a0NzQzJUYk04UQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796487540.0
-    },
-    {
-        "id": "2498589cfa",
-        "title_fa": "محدودیت بانکی برای صرافی‌های ارز دیجیتال با سقوط ریال",
-        "title_en": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-        "summary": [
-            "بانک مرکزی برداشت‌های بانکی آنلاین در هشت صرافی رمزارزش را محدود کرد.",
-            "این تصمیم همزمان با سقوط ارزش ریال در برابر دلار گرفته شده است."
-        ],
-        "impact": "کنترل بیشتر بر جریان سرمایه و تلاش برای جلوگیری از خروج ارز از کشور",
-        "tag": "ارز",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-        "clean_url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-        "image": "https://www.coindesk.com/_next/image?url=https://cdn.sanity.io/images/s3y3vcno/production/35efd4d2f1355b77e45c3fa0354688b974aa2550-1920x1280.jpg?rect=0,100,1920,1080&w=1920&h=1080&auto=format&w=1200&q=75",
-        "timestamp": 1796487060.0
     }
 ]
