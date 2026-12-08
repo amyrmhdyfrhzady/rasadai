@@ -1,5 +1,24 @@
 [
     {
+        "id": "f26e255268",
+        "title_fa": "آیا سیاست خارجی آمریکا پس از ترامپ تغییر می‌کند؟",
+        "title_en": "The Right Way to Wield American Power",
+        "summary": [
+            "دموکرات‌ها پس از پیروزی در انتخابات میان‌دوره‌ای به دنبال تعریف جدیدی از جایگاه آمریکا در جهان هستند.",
+            "نسل جدید رهبران باید مراقب بازگشت به سیاست‌های قدیمی و مداخله‌جویانه خاورمیانه باشند.",
+            "جنگ‌های بی‌پایان و سیاست‌های اقتصادی نادرست پیش از این ضربات سختی به طبقه کارگر آمریکا زده است."
+        ],
+        "impact": "تغییر رویکرد واشنگتن می‌تواند معادلات منطقه‌ای و فشارهای بین‌المللی را دگرگون کند.",
+        "tag": "سیاست",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "Foreign Affairs",
+        "url": "https://www.foreignaffairs.com/united-states/right-way-wield-american-power",
+        "clean_url": "https://www.foreignaffairs.com/united-states/right-way-wield-american-power",
+        "image": "https://cdn-live.foreignaffairs.com/sites/default/files/styles/social_share/public/images/2026/12/04/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET.jpg?itok=NRoIylf7",
+        "timestamp": 1796720400.0
+    },
+    {
         "id": "a2cbc4fa7e",
         "title_fa": "توسعه موشک‌های ترکیبی ایران برای دور زدن پدافند هوایی غرب",
         "title_en": "Iran develops hybrid missiles to evade Western air defenses",
@@ -344,6 +363,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZi11TXJRZXoxa0pZVkgzQlRrV2tvM3VYNXVTTVFSaGxtSmlaR1BXNXcwNXE4aVZRZHdETHR0WjFLYzdIYnljN0xBWDlyWnNFX1BYSDl3",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796696470.0
+    },
+    {
+        "id": "8555a1afe6",
+        "title_fa": "هشدار مقام امنیتی اسرائیل درباره وقت‌کشی ج.ا",
+        "title_en": "Iran has defeated the United States, parliament speaker says",
+        "summary": [
+            "مقامات ارشد امنیتی سابق اسرائیل معتقدند حکومت ایران به دنبال وقت‌کشی و امید بستن به تغییرات در کاخ سفید است.",
+            "فشار حداکثری بر روی کاغذ کارآمد بوده، اما تضمینی برای تسلیم کردن رهبران تهران وجود ندارد.",
+            "پیش‌بینی می‌شود موج تازه‌ای از اعترا ضات مردمی در داخل کشور شکل بگیرد."
+        ],
+        "impact": "اسرائیل و متحدانش به دنبال تشدید فشارها پیش از هرگونه توافق دیپلماتیک هستند.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612086845",
+        "clean_url": "https://www.iranintl.com/en/202612086845",
+        "image": "http://www.bing.com/th?id=ONUT.q9V3V5Dq7cf1Ok00WBvKyw&pid=News",
+        "timestamp": 1796694600.0
     },
     {
         "id": "c8e5d3ccfe",
@@ -5432,42 +5470,5 @@
         "clean_url": "https://www.iranintl.com/en/202612055987",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/eb679b3e496287247dbfeda5b550d780a667dc10-1200x800.jpg?rect=0,85,1200,630&w=1200&h=630&q=66&fit=max&auto=format",
         "timestamp": 1796440260.0
-    },
-    {
-        "id": "269ea632e3",
-        "title_fa": "بازگشت محسن رضایی به شورای امنیت ملی و خط‌ونشان هرمز",
-        "title_en": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
-        "summary": [
-            "مجتبی خامنه‌ای پس از غیبت‌های طولانی، محسن رضایی را به عنوان نماینده خود در شورای عالی امنیت ملی برای تصمیم‌گیری‌های حساس جنگ و صلح منصوب کرد.",
-            "رضایی با حضور در یونیفرم سپاه، بسته بستن تنگه هرمز را تا زمان پذیرش شروط هفت‌گانه توسط واشنگتن روی میز گذاشت.",
-            "این جابه‌جایی نشان‌دهنده تسلط کامل جناح نظامی قدیمی بر شریان‌های تصمیم‌گیری ج.م.ه.و.ر.ی ا.س.ل.ا.م.ی در مواجهه با تهدیدات خارجی است."
-        ],
-        "impact": "تشدید ریسک درگیری نظامی در خلیج فارس و بالا رفتن احتمال جهش قیمت نفت.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "TIME",
-        "url": "https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/",
-        "clean_url": "https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran",
-        "image": "http://www.bing.com/th?id=ONUT.YdDK7RVn6NOA4lj3vptaBA&pid=News",
-        "timestamp": 1796439660.0
-    },
-    {
-        "id": "44a16f216b",
-        "title_fa": "دفاع تمام‌قد ترامپ از جنگ با ایران",
-        "title_en": "Trump strongly defends war with Iran even after midterms drubbing",
-        "summary": [
-            "ترامپ با وجود شکست در انتخابات میان‌دوره‌ای، همچنان رویکرد نظامی خود در قبال جـ.ـمـ.ـهـ.ـوری اسـ.ـلا‌مـ.ـی را توجیه می‌کند.",
-            "پافشاری بر سیاست فشار حداکثری نشان می‌دهد که محاسبات واشنگتن در برابر تهران تغییر نکرده است."
-        ],
-        "impact": "تداوم خط مشی تهاجمی ایالات متحده علیه تهران با وجود چالش‌های داخلی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tdjlYOEJ1Q2RQd3lSNzBfakk1TnJ0eUpxQnd0WXJuREFwNEEyQmlCbTlSY2EteDRocHpYUWlLc2kwUDF6WEx6S1N3Q09SWWMwdU5vTmVGMTEzdDRWSzJkczJnNnlBZDhZbnpLTllOVnJLS1pCM0dHWUlB?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tdjlYOEJ1Q2RQd3lSNzBfakk1TnJ0eUpxQnd0WXJuREFwNEEyQmlCbTlSY2EteDRocHpYUWlLc2kwUDF6WEx6S1N3Q09SWWMwdU5vTmVGMTEzdDRWSzJkczJnNnlBZDhZbnpLTllOVnJLS1pCM0dHWUlB",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796438280.0
     }
 ]
