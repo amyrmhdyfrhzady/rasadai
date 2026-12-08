@@ -274,6 +274,24 @@
         "timestamp": 1796704171.0
     },
     {
+        "id": "288bd05b7d",
+        "title_fa": "زیر ذره‌بین رفتن پروژه‌های تجاری خانواده ترامپ",
+        "title_en": "'Scorching scrutiny' coming for Trump family's 'obscene and abhorrent' foreign tower deal",
+        "summary": [
+            "دموکرات‌ها قصد دارند پروژه برج ترامپ در گرجستان را به دلیل ارتباط احتمالی با دور زدن تحریم‌های ج.ا بررسی کنند",
+            "سناتور بلومنتال این پروژه را به دلیل همسویی با منافع دشمنان آمریکا، به شدت محکوم کرد"
+        ],
+        "impact": "افزایش فشار سیاسی و حقوقی بر خانواده ترامپ در کنگره",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "Raw Story",
+        "url": "https://www.rawstory.com/trump-tower-2678657167/",
+        "clean_url": "https://www.rawstory.com/trump-tower-2678657167",
+        "image": "http://www.bing.com/th?id=ONUT.hFveVWOKu2KMCixlyqxEGA&pid=News",
+        "timestamp": 1796700840.0
+    },
+    {
         "id": "d2d28bed2d",
         "title_fa": "آزمون تابوی اتمی ج.ا در سایه جنگ و بحران جانشینی",
         "title_en": "War and Khamenei's death test Iran's nuclear taboo",
@@ -308,6 +326,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjJsdTU2QUlmeGxoS0ZTSGJudTR3VUZTUjdxOHhHWmRyLXYwZTNoX291RzhqZWxDRWRsYWh1VVF4YUp1bXJiMXNIRmpiMjQ2YkptN2g5ZVRHT1I2NHpOYjVUWjVVLXQtMWdZMEc5Z1ljeGFwTndhUVl1OWNnRFFOZGw4RDJRX2VWYXFRZWw3LUNhaFRUQURLdUlFQmxoM0Vxb09kSA",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796700415.0
+    },
+    {
+        "id": "2fdb32d8e6",
+        "title_fa": "عراقچی: جنگ هر لحظه ممکن است شعله‌ور شود",
+        "title_en": "Ten Months Into The War, Iranian FM Says He’s Never Spoken To Marco Rubio: ‘War Can Erupt At Any Moment.’",
+        "summary": [
+            "وزیر خارجه ج.ا تایید کرد که هیچ ارتباط مستقیمی با مارکو روبیو ندارد و کانال‌های دیپلماتیک با واسطه پیش می‌رود",
+            "عراقچی با اشاره به وضعیت شکننده در تنگه هرمز، نسبت به وقوع درگیری نظامی ناخواسته هشدار داد",
+            "اختلاف نظر در تیم ترامپ میان طرفداران اقدام نظامی و حامیان تحریم، فضای دیپلماتیک را غیرقابل پیش‌بینی کرده است"
+        ],
+        "impact": "افزایش ریسک درگیری نظامی در خلیج فارس به دلیل سوءتفاهم یا حادثه ناخواسته",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/iran-warns-accidental-hormuz-incident-could-reignite-war-3810615",
+        "clean_url": "https://www.ibtimes.com/iran-warns-accidental-hormuz-incident-could-reignite-war-3810615",
+        "image": "https://d.ibtimes.com/en/full/4650422/irans-foreign-minister-abbas-araghchi.jpg",
+        "timestamp": 1796700060.0
     },
     {
         "id": "e18af92b92",
@@ -345,6 +382,24 @@
         "clean_url": "https://www.iranintl.com/en/202612089101",
         "image": "http://www.bing.com/th?id=ONUT.hiu3jBqm8VGAGMGzpzsucw&pid=News",
         "timestamp": 1796698680.0
+    },
+    {
+        "id": "34964507b4",
+        "title_fa": "تهدید ترامپ به خروج نیروهای آمریکا از جهان",
+        "title_en": "Hegseth set to halt U.S. military support for Ukraine, pull some troops from Europe if government shuts down",
+        "summary": [
+            "ترامپ تهدید کرد در صورت تعطیلی دولت توسط دموکرات‌ها، کمک‌های خارجی را قطع و نیروهای نظامی را از اروپا، آفریقا و آسیا خارج می‌کند",
+            "وزیر دفاع، پیت هگست، دستورالعملی برای توقف حمایت‌های نظامی از اوکراین در صورت عدم تامین بودجه آماده کرده است"
+        ],
+        "impact": "تزلزل در امنیت متحدان ناتو و تغییر موازنه قدرت در مناطق استراتژیک",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.6,
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+        "clean_url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown",
+        "image": "http://www.bing.com/th?id=ONUT._cIJ3oj9XUcimmkfUNAyCQ&pid=News",
+        "timestamp": 1796698380.0
     },
     {
         "id": "7e80df9289",
@@ -472,6 +527,60 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZi11TXJRZXoxa0pZVkgzQlRrV2tvM3VYNXVTTVFSaGxtSmlaR1BXNXcwNXE4aVZRZHdETHR0WjFLYzdIYnljN0xBWDlyWnNFX1BYSDl3",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796696470.0
+    },
+    {
+        "id": "881956581f",
+        "title_fa": "بازنشستگی چاک شومر و آینده سیاسی آمریکا",
+        "title_en": "Schumer is retiring. Will he work with Trump or surrender to the far Left?",
+        "summary": [
+            "شومر اعلام کرد در پایان دوره فعلی از سنا خداحافظی می‌کند",
+            "دو سال پایانی حضور شومر می‌تواند به همکاری با ترامپ برای تصویب قوانین کلیدی یا تقابل با جریان‌های رادیکال چپ ختم شود"
+        ],
+        "impact": "تغییر آرایش قدرت در سنا و احتمال همکاری‌های غیرمنتظره دو حزبی",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/opinion/schumer-retiring-work-trump-surrender-far-left",
+        "clean_url": "https://www.foxnews.com/opinion/schumer-retiring-work-trump-surrender-far-left",
+        "image": "http://www.bing.com/th?id=ONUT.N85JjUEUAqbGKo_doHIDgQ&pid=News",
+        "timestamp": 1796695200.0
+    },
+    {
+        "id": "8b2708327c",
+        "title_fa": "تولید انبوه انرژی هسته‌ای در آمریکا",
+        "title_en": "Inside one company's plans to mass-produce nuclear power",
+        "summary": [
+            "شرکت‌های نوپا در آمریکا با کاهش مقررات دولتی، سرعت تولید رآکتورهای هسته‌ای را به شدت افزایش داده‌اند",
+            "دولت ترامپ با هدف‌گذاری دقیق، مسیر تجاری‌سازی انرژی هسته‌ای را برای رقابت‌های جهانی هموار کرده است"
+        ],
+        "impact": "تغییر در بازار انرژی و کاهش وابستگی به سوخت‌های فسیلی",
+        "tag": "اقتصادی",
+        "urgency": 4,
+        "sentiment": 0.5,
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+        "clean_url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+        "image": "http://www.bing.com/th?id=ONUT.dPQCHydCoxcDvy3j4phlJg&pid=News",
+        "timestamp": 1796695200.0
+    },
+    {
+        "id": "58264a0092",
+        "title_fa": "دیوان عالی آمریکا و چالش حذف رای‌دهندگان",
+        "title_en": "Supreme Court to consider legality of last-minute voter purges in case with 2028 impacts",
+        "summary": [
+            "دیوان عالی به بررسی قانونی بودن حذف رای‌دهندگان غیرشهروند در بازه ۹۰ روزه پیش از انتخابات می‌پردازد",
+            "این پرونده که از سوی ترامپ و جمهوری‌خواهان پیگیری می‌شود، می‌تواند استانداردهای انتخاباتی در سراسر آمریکا را تغییر دهد"
+        ],
+        "impact": "تغییر در قوانین ثبت‌نام رای‌دهندگان و تاثیر بر نتایج انتخابات آینده",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona",
+        "clean_url": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona",
+        "image": "http://www.bing.com/th?id=ONUT.paHafjW4u0LUJd7ttTE_qw&pid=News",
+        "timestamp": 1796695200.0
     },
     {
         "id": "8555a1afe6",
@@ -5362,114 +5471,5 @@
         "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/06/us-iran-indirect-nuclear-negotiations",
         "image": "https://s7d2.scene7.com/is/image/TWCNews/Iran_AP_26037413366112_NAT_020826?wid=1250&hei=703&$wide-bg$",
         "timestamp": 1796450040.0
-    },
-    {
-        "id": "d0e3bfe21d",
-        "title_fa": "سقوط جنگنده آمریکایی در خاورمیانه و ابهام در علت حادثه",
-        "title_en": "Cause of F-16 jet crash in Mideast under investigation, CENTCOM says",
-        "summary": [
-            "یک فروند جنگنده اف-۱۶ آمریکا در نزدیکی سواحل عمان سقوط کرد اما خلبان با موفقیت نجات پیدا کرد.",
-            "دونالد ترامپ احتمال اصابت موشک یا بروز نقص فنی را مطرح کرد اما تاکید کرد که علت دقیق هنوز مشخص نیست."
-        ],
-        "impact": "افزایش نگرانی‌ها درباره امنیت پروازی و تحرکات نظامی در منطقه خاورمیانه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.5,
-        "source": "KMBC",
-        "url": "https://www.kmbc.com/article/cause-of-f-16-crash-mideast-under-investigation/74619423",
-        "clean_url": "https://www.kmbc.com/article/cause-of-f-16-crash-mideast-under-investigation/74619423",
-        "image": "http://www.bing.com/th?id=ONUT.6yIxzFOmgguj72GRYcoJxg&pid=News",
-        "timestamp": 1796448540.0
-    },
-    {
-        "id": "bd2c0d9dc8",
-        "title_fa": "تشدید تنش‌ها: تهدید حوثی‌ها به حمله به ریاض و سقوط جنگنده آمریکایی",
-        "title_en": "Middle East War: US fighter jet crashes near Iran, Riyadh targeted for third straight night",
-        "summary": [
-            "حوثی‌های یمن با تهدید مستقیم برج الفیصلیه و مقر آرامکو، عملاً استراتژی جنگ نیابتی ج.ا را برای باج‌گیری از عربستان به فاز جدیدی بردند.",
-            "سقوط جنگنده آمریکایی در نزدیکی مرزهای ایران، پتانسیل درگیری مستقیم نظامی را به بالاترین سطح رسانده است.",
-            "نعیم قاسم با اعتراف به وضعیت دفاعی حزب‌الله، نشان داد که این گروه در لبنان به شدت تحت فشار است و بقای خود را در خطر می‌بیند."
-        ],
-        "impact": "افزایش ریسک امنیتی در خلیج فارس و احتمال جهش قیمت نفت به دلیل تهدید زیرساخت‌های حیاتی عربستان.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "Gulf News",
-        "url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
-        "clean_url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
-        "image": "https://media.assettype.com/gulfnews/2026-11-19/2nsfus2j/202611194017897.jpg?rect=45,0,369,277&w=640&auto=format,compress&fit=max",
-        "timestamp": 1796447220.0
-    },
-    {
-        "id": "57738e977a",
-        "title_fa": "بحران آنفولانزا و مدارس تعطیل در سایه تحریم‌ها",
-        "title_en": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-        "summary": [
-            "شیوع آنفولانزایB در ۲۷ استان ایران منجر به تعطیلی مدارس و مرگ دست‌کم ۱۰ نفر شده است.",
-            "ناتوانی سیستم بهداشتی در مهار ویروس، بحران سلامت را تشدید کرده است."
-        ],
-        "impact": "فلج شدن سیستم آموزشی و افزایش فشار روانی و اقتصادی بر خانواده‌ها در فصل سرما.",
-        "tag": "سلامت",
-        "urgency": 6,
-        "sentiment": -0.8,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites",
-        "clean_url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1409d300631-1796475347.jpg?resize=1920%2C1440",
-        "timestamp": 1796446200.0
-    },
-    {
-        "id": "073ff783f2",
-        "title_fa": "تاکید ترامپ بر موفقیت‌های نظامی در مجمع دفاعی",
-        "title_en": "Trump Highlights Military Successes During Defense Forum",
-        "summary": [
-            "ترامپ در مجمع دفاعی به دستاوردهای نظامی ایالات متحده اشاره کرد.",
-            "این سخنرانی نشان‌دهنده رویکرد تهاجمی و حفظ قدرت نظامی واشنگتن است."
-        ],
-        "impact": "تقویت بازدارندگی نظامی آمریکا در معادلات منطقه‌ای.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": 0.4,
-        "source": "U.S. Department of War (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796445873.0
-    },
-    {
-        "id": "f84bd4a16e",
-        "title_fa": "هزینه سنگین سیاسی افشای پرونده اپستین برای نانسی میس",
-        "title_en": "Nancy Mace reveals what killed her political career, says she would to do it again",
-        "summary": [
-            "نانسی میس تاکید کرد پیگیری شفاف‌سازی پرونده اپستین به قیمت از دست رفتن موقعیت سیاسی‌اش تمام شده اما از این اقدام پشیمان نیست.",
-            "او از مخالفت دولت ترامپ با لایحه انتشار اسناد اپستین ابراز ناامیدی کرد ولی افشای پرونده را حق تمامی قربانیان دانست."
-        ],
-        "impact": "افزایش فشارهای عمومی بر کنگره و کاخ سفید جهت امضای قانون شفاف‌سازی پرونده اپستین.",
-        "tag": "سیاست آمریکا",
-        "urgency": 3,
-        "sentiment": -0.2,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/nancy-mace-reveals-killed-political-career-says-would-do-again",
-        "clean_url": "https://www.foxnews.com/politics/nancy-mace-reveals-killed-political-career-says-would-do-again",
-        "image": "http://www.bing.com/th?id=ONUT.-hwkNAd2lKkBfo3Wt1bTYg&pid=News",
-        "timestamp": 1796443200.0
-    },
-    {
-        "id": "41c09c9bd6",
-        "title_fa": "تصاویر لورفته؛ استفاده س پ ا ه از استارلینک",
-        "title_en": "Starlink In Iran's Hands? Deleted Photo Shows Satellite Dish Beside Rifle",
-        "summary": [
-            "انتشار تصویری از پایانه استارلینک در خودروی نظامی س پ ا ه، ادعاهای قبلی درباره عدم دسترسی این نهاد به اینترنت ماهواره‌ای را با چالش جدی روبه‌رو کرد.",
-            "این تصویر که هم‌زمان با رونمایی از تیپ جدید نیروی قدس منتشر و به سرعت پاک شد، نشان می‌دهد نیروهای نظامی به تکنولوژی ارتباطی مدرن مجهز شده‌اند."
-        ],
-        "impact": "دسترسی نهادهای نظامی به اینترنت استارلینک، دور زدن تحریم‌های ارتباطی و کنترل شبکه را برای آن‌ها آسان‌تر می‌کند.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "NDTV",
-        "url": "https://www.ndtv.com/world-news/starlink-in-irans-hands-deleted-photo-shows-satellite-dish-beside-rifle-12421807",
-        "clean_url": "https://www.ndtv.com/world-news/starlink-in-irans-hands-deleted-photo-shows-satellite-dish-beside-rifle-12421807",
-        "image": "http://www.bing.com/th?id=ONUT.hjwq1dYchG_3_YuAyueneg&pid=News",
-        "timestamp": 1796441520.0
     }
 ]
