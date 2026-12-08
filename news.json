@@ -622,6 +622,24 @@
         "timestamp": 1796716429.0
     },
     {
+        "id": "5d593adc15",
+        "title_fa": "دست رد ترامپ به سینه نتانیاهو در آستانه درگیری با ایران",
+        "title_en": "Trump rejects Netanyahu's call as Iran war looms",
+        "summary": [
+            "دونالد ترامپ درخواست بنیامین نتانیاهو را در بحبوحه احتمال جنگ با ایران رد کرده است.",
+            "موقعیت سیاسی متزلزل نخست‌وزیر اسرائیل و احتمال استعفای او محاسبات واشنگتن را تحت تأثیر قرار داده است."
+        ],
+        "impact": "تغییر معادلات منطقه‌ای و شکاف احتمالی میان تل‌آویو و واشنگتن در مواجهه با تهران.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.6,
+        "source": "The Chosun Ilbo on MSN",
+        "url": "https://www.msn.com/en-xl/news/other/trump-rejects-netanyahu-s-call-as-iran-war-looms/ar-AA2j7Adj",
+        "clean_url": "https://www.msn.com/en-xl/news/other/trump-rejects-netanyahu-s-call-as-iran-war-looms/ar-AA2j7Adj",
+        "image": "http://www.bing.com/th?id=ONUT.VLIvRbvFlp7fTJrnPP9Wjw&pid=News",
+        "timestamp": 1796716080.0
+    },
+    {
         "id": "636414945e",
         "title_fa": "درگیری در تنگه هرمز؛ جنگ تهران و واشنگتن تمام نشده",
         "title_en": "Is the US-Iran war over? Iran is retaliating in Hormuz, expert says",
@@ -5454,23 +5472,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0I5dlppM2F5dkxCSi1BWkc2eE1INzFPTVk0a1NsdWhUNnktQk42aEgxU05VSUk2ZlZaU2NmVHdyZUo0dFdTUkRBZ2w3SWQyZUdpRFdmMWluRWR6eVBnMGFvVkRfOWx3dHBFSjNYVmI1NTFzV0k4WFIxRWNXRTFQSXZTd1o0Q3o4dXFCTWVMU2dYSzRodDJnUmdFMHltRmhpUlVjODdRdExadTNpblQ3eNIBtgFBVV95cUxPdVpvSGRUVEI0YnRQbXdJOGFMNHcyNmJlMjQwbGphRkdlbzdjQkhlcnRIaTdwTkRxNTJ2U3JoR2hNVzkybTNyLS01VE5LQ1hXYmFuWlBKeDBGUmhnZmJ1Y2pGUE9LSXk1QUdGOFhma0Z3bUdDcXlkRmQxc21KYzhxMUdzbTBLVFJ5TVFoS1p3dlI0NUl3Zjd1MmpiSzFnNW10LS0wNWZ2ZXdER3R4T2Z2X1pDYUdFdw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796484042.0
-    },
-    {
-        "id": "107520865c",
-        "title_fa": "تقابل حزب‌الله و دولت لبنان بر سر خلع سلاح",
-        "title_en": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-        "summary": [
-            "بر اساس گزارش روزنامه نیویورک تایمز، رهبر حزب‌الله رویارویی با دولت لبنان را نبردی برای بقای این گروه توصیف کرده است.",
-            "این رسانه می‌نویسد تشدید اعتراضات روزهای اخیر در بیروت، اختلافات موجود بر سر تلاش‌های دولت لبنان برای خلع سلاح این نیروی مورد حمایت ایران را آشکار کرده است."
-        ],
-        "impact": "طبق گزارش نیویورک تایمز، تداوم این اعتراضات تنش‌های سیاسی و امنیتی میان دولت لبنان و حزب‌الله را در بیروت علنی کرده است.",
-        "tag": "امنیتی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-        "clean_url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-        "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-hezbollah-leader-bqcf/05int-hezbollah-leader-bqcf-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
-        "timestamp": 1796483580.0
     }
 ]
