@@ -1,5 +1,41 @@
 [
     {
+        "id": "7e80df9289",
+        "title_fa": "موضع عراقچی درباره تحولات سیاسی اسرائیل و نتانیاهو",
+        "title_en": "Iran FM Araghchi Says Tehran Doesn't Care About Israel's Political Shift",
+        "summary": [
+            "بر اساس گزارش دکان کرونیکل، عباس عراقچی وزیر امور خارجه ایران در گفتگو با تاکر کارلسون اعلام کرد تهران به تغییر رهبری سیاسی در اسرائیل اهمیتی نمی‌دهد و سیاست داخلی این کشور را دنبال نمی‌کند.",
+            "عراقچی در این مصاحبه مدعی شد بقای سیاسی بنیامین نتانیاهو به ادامه درگیری‌ها وابسته است و او را مسئول کشتار در غزه، ایران و لبنان دانست."
+        ],
+        "impact": "تأکید وزیر خارجه ایران بر بی‌تأثیر بودن تغییرات سیاسی داخلی اسرائیل بر مواضع منطقه‌ای تهران.",
+        "tag": "دیپلماتیک",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com/west-asia/iran-fm-araghchi-says-tehran-doesnt-care-about-israels-political-shift-2011863",
+        "clean_url": "https://www.deccanchronicle.com/west-asia/iran-fm-araghchi-says-tehran-doesnt-care-about-israels-political-shift-2011863",
+        "image": "https://www.bing.com/th?id=ONUT.KGFwTe19nheoZ3eWkmEQNw",
+        "timestamp": 1796698012.0968344
+    },
+    {
+        "id": "c13a18ef8d",
+        "title_fa": "ادعای آمریکا درباره قطع کامل درآمد نفتی ایران",
+        "title_en": "US Claims Iran to Lose All Oil Revenue by December End",
+        "summary": [
+            "به گزارش دکان کرونیکل، اسکات بسنت وزیر خزانه‌داری آمریکا مدعی شد برای نخستین بار در ۴۷ سال گذشته، تمامی درآمدهای نفتی ایران تا پایان ماه جاری میلادی قطع می‌شود.",
+            "بسنت این ادعا را به رهبری دونالد ترامپ نسبت داد و جان رتکلیف رئیس سازمان سیا نیز در نشست دفاعی ریگان اعلام کرد ایران به دلیل محاصره دریایی آمریکا تا پایان دسامبر توان صادرات نفت نخواهد داشت."
+        ],
+        "impact": "افزایش فشارهای تحریمی و دریایی ایالات متحده بر صادرات نفت و منابع درآمدی ایران.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com/west-asia/us-claims-iran-to-lose-all-oil-revenue-by-december-end-2011858",
+        "clean_url": "https://www.deccanchronicle.com/west-asia/us-claims-iran-to-lose-all-oil-revenue-by-december-end-2011858",
+        "image": "https://www.bing.com/th?id=ONUT.jtqpBGmiE9iskzX17D9Jdw",
+        "timestamp": 1796698012.0967338
+    },
+    {
         "id": "97366272eb",
         "title_fa": "سفر وزیر خارجه ج--مهوری ا--سلامی به عراق برای رایزنی",
         "title_en": "Middle East latest: Iran's Foreign Minister to visit Iraq this week",
@@ -344,6 +380,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkpFUDIxUEljeW5nX2FiQ3pLaHlQZFlKeG8tamsxS3ctMVVtbGxxZ3JzeGYyOHJDeW1yZXdxTlNPbjZfRWNTeWlGT0hzZzZtN2I4ZDh5YjVyQ3pKcTJhVkZGb2xBM1dkRFVMTkk2TjNOVE1NNlJ1RWozUXNJNkRtZld3NzRPMlhzX0NBT05sVFNZU0RUWDhDTk5SR0ZUVXFWYXhR",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796668745.0
+    },
+    {
+        "id": "34b3a433d7",
+        "title_fa": "اعلام شروط ایران برای پایان جنگ در گفتگو با کارلسون",
+        "title_en": "What Araghchi Told Tucker Carlson: Iran’s Terms for Ending the War",
+        "summary": [
+            "به نوشته فلسطین کرونیکل، عباس عراقچی در مصاحبه با تاکر کارلسون شرایط مدنظر ایران برای پایان دادن به درگیری‌ها را مطرح کرد.",
+            "عراقچی در این گفتگو خواستار دستیابی به یک توافق پایدار، ارائه تضمین‌هایی علیه حملات مجدد و توقف جنگ اسرائیل علیه لبنان شد."
+        ],
+        "impact": "مشخص شدن چارچوب شروط اعلام‌شده از سوی ایران برای برقراری آتش‌بس و توافق منطقه‌ای.",
+        "tag": "دیپلماتیک",
+        "urgency": 6,
+        "sentiment": 0.0,
+        "source": "Palestine Chronicle",
+        "url": "https://www.palestinechronicle.com/what-araghchi-told-tucker-carlson-irans-terms-for-ending-the-war/",
+        "clean_url": "https://www.palestinechronicle.com/what-araghchi-told-tucker-carlson-irans-terms-for-ending-the-war",
+        "image": "http://www.bing.com/th?id=ONUT.RnJmwajwtwhzJ12NjqQBdw&pid=News",
+        "timestamp": 1796668020.0
     },
     {
         "id": "57394afe0e",
@@ -5415,61 +5469,5 @@
         "clean_url": "https://www.iranintl.com/en/202612044551",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/cc0b3f9975c3d628cd4c3790411c8287996c2e1c-1200x800.jpg?rect=113,43,1061,707&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1796400300.0
-    },
-    {
-        "id": "ecd6495763",
-        "title_fa": "نگرانی آمریکا از بازگشت نفوذ تـ.ـهـ.ـران به حیاط خلوت واشنگتن",
-        "title_en": "Irán vuelve a posar sus ojos sobre Nicaragua y hay inquietud en Estados Unidos",
-        "summary": [
-            "حکومت ایران بار دیگر نگاه خود را به سمت نیکاراگوئه دوخته و این همکاری‌های نزدیک، زنگ خطر را برای واشنگتن به صدا درآورده است.",
-            "رفتار تحقیرآمیز پروتکل‌های جـ.ـهـ.ـوری اسـ.ـلامـ.ـی با مقام ارشد زن نیکاراگوئه در سفرها، تناقض آشکار ادعاهای عقیدتی این حکومت را برجسته کرده است."
-        ],
-        "impact": "تلاش حکومت برای دور زدن تحریم‌ها از طریق متحدان آمریکای لاتین و افزایش تنش دیپلماتیک با واشنگتن.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Infobae",
-        "url": "https://www.infobae.com/nicaragua/2026/12/05/iran-vuelve-a-posar-sus-ojos-sobre-nicaragua-y-hay-inquietud-en-estados-unidos/",
-        "clean_url": "https://www.infobae.com/nicaragua/2026/12/05/iran-vuelve-a-posar-sus-ojos-sobre-nicaragua-y-hay-inquietud-en-estados-unidos",
-        "image": "http://www.bing.com/th?id=ONUT.sgH8I-hhL0oeIxkylESLIA&pid=News",
-        "timestamp": 1796400000.0
-    },
-    {
-        "id": "f114531f44",
-        "title_fa": "ادعای پزشکیان برای مذاکره با آمریکا؛ واقعیت یا تاکتیک؟",
-        "title_en": "Iranian president says Iran is ready for dialogue with US",
-        "summary": [
-            "اعلام آمادگی رئیس‌جمهور ج.ا برای مذاکره با آمریکا در حالی مطرح می‌شود که سیاست‌های کلان در دست نهادهای بالادستی است",
-            "این اظهارات بیشتر تلاشی برای کاهش فشارهای اقتصادی و خروج از انزوای بین‌المللی است تا تغییری در استراتژی تقابل",
-            "بدون تغییر در رفتارهای منطقه‌ای و برنامه هسته‌ای، واشنگتن تمایلی به بازگشت به میز مذاکره ندارد"
-        ],
-        "impact": "تلاش برای خرید زمان در برابر فشارهای اقتصادی و تحریم‌های بین‌المللی",
-        "tag": "دیپلماتیک",
-        "urgency": 6,
-        "sentiment": 0.1,
-        "source": "Al-Monitor",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1BYQ2l5Q2JabDlJYU9ZUmNTLVZtYW1GRzgyRUJSN2ZWRV94V2VsZkh1WTA2YktCVDRaUnRTeWJueGF2UHhidGJ4c1l1R0lOYjRXUG1BeXppWlJ3WHpNWXUwOFhlQXZpMGxreHU1T2JXNHVDZ0psOHE1MjRSb0FfUmZYeE5kVEZpNzJwYi1sWGFFbUVW?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN1BYQ2l5Q2JabDlJYU9ZUmNTLVZtYW1GRzgyRUJSN2ZWRV94V2VsZkh1WTA2YktCVDRaUnRTeWJueGF2UHhidGJ4c1l1R0lOYjRXUG1BeXppWlJ3WHpNWXUwOFhlQXZpMGxreHU1T2JXNHVDZ0psOHE1MjRSb0FfUmZYeE5kVEZpNzJwYi1sWGFFbUVW",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796398967.0
-    },
-    {
-        "id": "d345cfee21",
-        "title_fa": "تغییر مسیر تجارت چین و ج.ا به آسیای مرکزی",
-        "title_en": "China-Iran Trade Reroutes Through Central Asia As Border Congestion Mounts",
-        "summary": [
-            "ترافیک سنگین مرزی باعث شده تا مسیرهای سنتی تجارت با چین کارایی خود را از دست بدهند.",
-            "تلاش برای دور زدن محدودیت‌ها از طریق آسیای مرکزی، هزینه‌های لجستیکی را برای تهران افزایش داده است.",
-            "این تغییر مسیر نشان‌دهنده بن‌بست در مبادی ورودی اصلی و فشار بر زنجیره تامین است."
-        ],
-        "impact": "افزایش هزینه‌های واردات و کندی در تامین کالاهای اساسی به دلیل تغییر مسیرهای پرهزینه.",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Radio Free Europe/Radio Liberty",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnBBZ0Ywcm9tclBaZmRNWjNKcWRvU0Y0al9HZ0w1M0JrYU9NZnh4V2NPWjBpWno5V0Y1bWpDUE9RWm9xS3MwUTRCb3FubjZpVHlkbm05MmlNeUE1bmp4S29iNWxoVndVeVRuM0dZemsyT0Z2MGxFOVBfTUdJZXpaNDM0VGJLY0RiTUJRb2JWSGVvYWdhcHlwaXNzVdIBngFBVV95cUxPN1ZwNEhxQkIyX2RFUGkzZHYxajJ3cWYzaEFvWDY3TUR2UW9UeW01V1RxM29wc0xHTVVLM3Fad3hBSnBUNlc4ekNUc01qMy0tYVRGMjMzSFY0cnhDcDdWQzJ5Zld1X2wxY29VeWkzc2huQXNPb2hkbHNFR05kYlBIWWVZTXZBUWpKazFGM0ZjZDNXQkt6N2l5X0lXQjlpdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnBBZ0Ywcm9tclBaZmRNWjNKcWRvU0Y0al9HZ0w1M0JrYU9NZnh4V2NPWjBpWno5V0Y1bWpDUE9RWm9xS3MwUTRCb3FubjZpVHlkbm05MmlNeUE1bmp4S29iNWxoVndVeVRuM0dZemsyT0Z2MGxFOVBfTUdJZXpaNDM0VGJLY0RiTUJRb2JWSGVvYWdhcHlwaXNzVdIBngFBVV95cUxPN1ZwNEhxQkIyX2RFUGkzZHYxajJ3cWYzaEFvWDY3TUR2UW9UeW01V1RxM29wc0xHTVVLM3Fad3hBSnBUNlc4ekNUc01qMy0tYVRGMjMzSFY0cnhDcDdWQzJ5Zld1X2wxY29VeWkzc2huQXNPb2hkbHNFR05kYlBIWWVZTXZBUWpKazFGM0ZjZDNXQkt6N2l5X0lXQjlpdw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796398841.0
     }
 ]
