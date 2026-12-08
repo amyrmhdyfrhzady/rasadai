@@ -293,6 +293,25 @@
         "timestamp": 1796704171.0
     },
     {
+        "id": "9928733d6b",
+        "title_fa": "فلج‌شدن ادارات دولتی ایران به دلیل بحران گاز",
+        "title_en": "Iran's Oil Revenue is Drying up. Govt. Offices Will be Shut Down Today Due to a Shortage of Heating Gas.",
+        "summary": [
+            "فشار تحریم‌ها و سوءمدیریت باعث کمبود شدید گاز گرمایشی و تعطیلی ادارات شده است.",
+            "درآمد نفتی حکومت به شدت کاهش یافته و حقوق کارگران تنها پاسخگوی یک چهارم هزینه‌هاست.",
+            "مقام‌های دولتی از مردم خواسته‌اند مصرف خود را کاهش دهند تا از قطع سراسری جلوگیری شود."
+        ],
+        "impact": "فروپاشی تدریجی خدمات دولتی و ناتوانی حکومت در تامین انرژی پایه شهروندان",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/world/articles/irans-oil-revenue-drying-govt-122414963.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/irans-oil-revenue-drying-govt-122414963.html",
+        "image": "http://www.bing.com/th?id=ONUT.oIBgiNvvOLcBlI9fEN3vpA&pid=News",
+        "timestamp": 1796703840.0
+    },
+    {
         "id": "288bd05b7d",
         "title_fa": "زیر ذره‌بین رفتن پروژه‌های تجاری خانواده ترامپ",
         "title_en": "'Scorching scrutiny' coming for Trump family's 'obscene and abhorrent' foreign tower deal",
@@ -5452,24 +5471,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796451039.0
-    },
-    {
-        "id": "7f32b89d47",
-        "title_fa": "سرنگونی جنگنده آمریکایی نزدیک آب‌های ایران و ابهام در علت سقوط",
-        "title_en": "US F-16 Crashes Near Iran: Every American Aircraft Lost In War So Far",
-        "summary": [
-            "یک فروند جنگنده اف-۱۶ آمریکا در نزدیکی سواحل عمان سقوط کرد و خلبان آن نجات یافت.",
-            "ترامپ احتمال اصابت موشک یا نقص فنی را مطرح کرد، در حالی که رسانه‌های داخلی ایران مدعی هدف قرار گرفتن آن توسط پدافند شدند.",
-            "فرماندهی مرکزی آمریکا و وزارت دفاع در حال بررسی دقیق ابعاد این رویداد نظامی هستند."
-        ],
-        "impact": "افزایش تنش‌های نظامی در آب‌های منطقه و خودنمایی پدافندهای هوایی درگیر در جنگ.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Newsweek",
-        "url": "https://www.newsweek.com/us-f-16-crashes-near-iran-every-american-aircraft-lost-in-war-so-far-12796815",
-        "clean_url": "https://www.newsweek.com/us-f-16-crashes-near-iran-every-american-aircraft-lost-in-war-so-far-12796815",
-        "image": "http://www.bing.com/th?id=ONUT.ipB3kF4Gnnp0mZeNfPmgzQ&pid=News",
-        "timestamp": 1796450880.0
     }
 ]
