@@ -1,5 +1,23 @@
 [
     {
+        "id": "df92a19e9e",
+        "title_fa": "وضعیت کیفیت هوا و آلودگی در فردوس",
+        "title_en": "Ferdows Air Quality Index (AQI) and Iran Air Pollution",
+        "summary": [
+            "داده‌های موسسه IQAir وضعیت شاخص کیفیت هوای شهر فردوس را ثبت کرده‌اند.",
+            "آلودگی هوا همچنان به عنوان یک چالش زیست‌محیطی در شهرهای مختلف کشور دنبال می‌شود."
+        ],
+        "impact": "افزایش غلظت آلاینده‌ها سلامت عمومی شهروندان را در مناطق مختلف تهدید می‌کند.",
+        "tag": "محیط زیست",
+        "urgency": 3,
+        "sentiment": -0.4,
+        "source": "IQAir",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Md25UTEJXUjQ1MnpVVDdXb0J0MnBsd0lvWG5YM1dfVDJnZ1hjTGtCckItcWh4M2o3T1I4VTItZWwxMkxYbloxWXhoQ2tld2VjVUtOXzNybEo4emEwSnpxQTlta3VSanp0bm8tWkZLOVhmZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Md25UTEJXUjQ1MnpVVDdXb0J0MnBsd0lvWG5YM1dfVDJnZ1hjTGtCckItcWh4M2o3T1I4VTItZWwxMkxYbloxWXhoQ2tld2VjVUtOXzNybEo4emEwSnpxQTlta3VSanp0bm8tWkZLOVhmZw",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796737882.0
+    },
+    {
         "id": "a60ce3a32b",
         "title_fa": "سیگنال هسته‌ای تهران؛ ادعای لغو مانع فقهی ساخت بمب",
         "title_en": "'No fatwa': Iran FM says path to bomb no longer blocked",
@@ -5455,23 +5473,5 @@
         "clean_url": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic",
         "image": "http://www.bing.com/th?id=ONUT._my7KnDHuSraOu6e9CcbWA&pid=News",
         "timestamp": 1796456460.0
-    },
-    {
-        "id": "bbf1093cd0",
-        "title_fa": "نشست اکو در تهران و تمرکزی بر مسیرهای ترانزیتی",
-        "title_en": "Opportunity for ECO's corridor capacities",
-        "summary": [
-            "نشست سازمان همکاری اقتصادی اکو در تهران روی ظرفیت‌های ترانزیتی و کریدورهای منطقه‌ای تمرکز دارد.",
-            "کشورهای آسیای مرکزی برای دسترسی به آب‌های آزاد وابستگی زیادی به مسیرهای ترانزیتی ایران دارند."
-        ],
-        "impact": "تلاش برای فعال‌سازی مسیرهای تجاری منطقه‌ای با وجود تحریم‌ها و انزوای مالی.",
-        "tag": "اقتصادی",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "Tehran Times",
-        "url": "https://www.tehrantimes.com/news/532861/Opportunity-for-ECO-s-corridor-capacities",
-        "clean_url": "https://www.tehrantimes.com/news/532861/Opportunity-for-ECO-s-corridor-capacities",
-        "image": "https://media.mehrnews.com/d/2026/12/05/4/6290841.jpg?ts=1796493018878",
-        "timestamp": 1796455200.0
     }
 ]
