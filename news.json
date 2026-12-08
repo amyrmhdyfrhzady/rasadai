@@ -326,6 +326,24 @@
         "timestamp": 1796737882.0
     },
     {
+        "id": "bfdbee9d8d",
+        "title_fa": "محدودسازی مدل‌های هوش مصنوعی برای جلوگیری از ریسک‌های سایبری",
+        "title_en": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
+        "summary": [
+            "شرکت آنتروپیک استفاده از هوش مصنوعی کلاود را برای کارهای رمزنگاری و امنیت سایبری محدود کرد.",
+            "نگرانی‌های فزاینده درباره توانایی‌های خطرناک مدل‌های پیشرفته ریاضی و امنیتی افزایش یافته است."
+        ],
+        "impact": "افزایش نظارت و محدودیت‌های قانونی روی فناوری‌های هوش مصنوعی پیشرفته.",
+        "tag": "فناوری",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Pittsburgh Post-Gazette",
+        "url": "https://www.post-gazette.com/business/technology/anthropic-claude-ai-safety-concerns-4P4W3662LW5O5KXOAJ2G55COLI/",
+        "clean_url": "https://www.post-gazette.com/business/technology/anthropic-claude-ai-safety-concerns-4P4W3662LW5O5KXOAJ2G55COLI",
+        "image": "http://www.bing.com/th?id=ONUT.fD0vWi5NyR0I7qJTPbX8UA&pid=News",
+        "timestamp": 1796736360.0
+    },
+    {
         "id": "a60ce3a32b",
         "title_fa": "سیگنال هسته‌ای تهران؛ ادعای لغو مانع فقهی ساخت بمب",
         "title_en": "'No fatwa': Iran FM says path to bomb no longer blocked",
@@ -343,6 +361,42 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVEo5aGJhUlpPXzVPSmFIMmliWDVSUFdfU3JidjJGMmdXZ0NFWGFXYk5pQVZpOThFTUpvcHVpTF9oM1pYVUYtNXd2LUhoOFFLTTNiU3cxV3lNbXBkS0xjOE5UVTZQc2ZzcTNoNlotNnVXNVpnUWVuRkJid1A5TkZVdmJaWTA",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796736144.0
+    },
+    {
+        "id": "f3652022f1",
+        "title_fa": "بن بست در واشنگتن روی بودجه و مهار جنگ ترامپ",
+        "title_en": "Iran War Limits In Limbo As Government Shutdown Nears",
+        "summary": [
+            "تلاش دموکرات‌ها برای قطع بودجه جنگ ترامپ در لایحه جدید هزینه‌های دولتی با بن‌بست جدی روبه‌رو شده است.",
+            "مهلت فشرده برای جلوگیری از تعطیلی دولت در حالی رو به پایان است که اختلاف نظر شدیدی میان دو حزب جریان دارد."
+        ],
+        "impact": "افزایش ریسک تعطیلی نهادهای دولتی آمریکا به دلیل اختلافات حزبی بر سر هزینه‌های نظامی.",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/iran-war-limits-in-limbo-as-government-shutdown-nears_n_6b18601be4b011ad73a6bd3b",
+        "clean_url": "https://www.huffpost.com/entry/iran-war-limits-in-limbo-as-government-shutdown-nears_n_6b18601be4b011ad73a6bd3b",
+        "image": "http://www.bing.com/th?id=ONUT.sBN2hD6mOSxPc7K7V3vo8w&pid=News",
+        "timestamp": 1796735280.0
+    },
+    {
+        "id": "0feb484c59",
+        "title_fa": "گسترش پروژه‌های تجاری خانواده ترامپ همزمان با فشارهای تعرفه‌ای",
+        "title_en": "Trump Towers Popping Up Around the World Amid Tariff Talks—List of Projects",
+        "summary": [
+            "امپراتوری تجاری ترامپ همزمان با مذاکرات و تنش‌های تجاری در حال توسعه در کشورهای مختلف است.",
+            "استفاده از اهرم تعرفه برای پیشبرد منافع تجاری و اقتصادی در دستور کار دولت قرار دارد."
+        ],
+        "impact": "تداخل منافع تجاری شخصی با سیاست خارجی و چانه‌زنی‌های اقتصادی ایالات متحده.",
+        "tag": "اقتصادی",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/trump-towers-popping-up-around-the-world-amid-tariff-talks-list-of-projects-12805916",
+        "clean_url": "https://www.newsweek.com/trump-towers-popping-up-around-the-world-amid-tariff-talks-list-of-projects-12805916",
+        "image": "http://www.bing.com/th?id=ONUT.yu1LhuEkwRNp2aT10E5Yzw&pid=News",
+        "timestamp": 1796734680.0
     },
     {
         "id": "614963d7f4",
@@ -471,6 +525,23 @@
         "clean_url": "https://www.msn.com/en-us/news/other/what-is-trump-waiting-for-in-iran/ar-AA2j6EN8",
         "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26339322566604.jpg?resize=1200,683",
         "timestamp": 1796727660.0
+    },
+    {
+        "id": "59bd59e3a5",
+        "title_fa": "تحرکات سیاسی جدید رحم امانوئل برای انتخابات آینده",
+        "title_en": "Rahm Emanuel, exploring 2028 bid, announces book on presidential friendship",
+        "summary": [
+            "شهردار سابق شیکاگو با انتشار کتابی جدید گمانه‌زنی‌ها درباره خیزش برای رقابت‌های ریاست‌جمهوری را تقویت کرد."
+        ],
+        "impact": "آغاز یارکشی‌ها و رقابت‌های زودهنگام سیاسی در سپهر سیاست آمریکا.",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0.1,
+        "source": "The Washington Post",
+        "url": "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
+        "clean_url": "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship",
+        "image": "http://www.bing.com/th?id=ONUT.V8cYnY3o-bRM0X1VM12_vQ&pid=News",
+        "timestamp": 1796727540.0
     },
     {
         "id": "d00c063c93",
@@ -656,6 +727,24 @@
         "clean_url": "https://www.foreignaffairs.com/united-states/right-way-wield-american-power",
         "image": "https://cdn-live.foreignaffairs.com/sites/default/files/styles/social_share/public/images/2026/12/04/2026-12-03T213225Z_686211202_RC29PKAIL29Z_RTRMADP_3_USA-CONGRESS-BUDGET.jpg?itok=NRoIylf7",
         "timestamp": 1796720400.0
+    },
+    {
+        "id": "beea11fed9",
+        "title_fa": "انتقاد شدید از تمرکز ترامپ بر پروژه‌های لوکس در بحران اقتصادی",
+        "title_en": "JFK's Niece Slams Trump Over Kennedy Center Fixation: 'Americans Are Suffering'",
+        "summary": [
+            "خانواده کندی از اولویت‌های کاخ سفید در بحران شدید هزینه‌های زندگی و تورم انتقاد کردند.",
+            "رشد سرسام‌آور قیمت سوخت و انرژی در ایالت‌های مختلف فشار سنگینی بر معیشت مردم وارد کرده است."
+        ],
+        "impact": "تشدید نارضایتی عمومی از وضعیت اقتصادی و سیاست‌های داخلی دولت آمریکا.",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": -0.7,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/kerry-kennedy-slams-trump-kennedy-center-obsession-americans-are-suffering_n_6b17de9be4b011ad73a534f6",
+        "clean_url": "https://www.huffpost.com/entry/kerry-kennedy-slams-trump-kennedy-center-obsession-americans-are-suffering_n_6b17de9be4b011ad73a534f6",
+        "image": "http://www.bing.com/th?id=ONUT.5-DVtfQcLu7mfeum_4emeA&pid=News",
+        "timestamp": 1796719140.0
     },
     {
         "id": "a2cbc4fa7e",
@@ -948,6 +1037,41 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUS1wVS1ZNmY4anQybmRQNmtManc4RHNpTjgzYk1OYWFTZWlIS0lzRWNWZ19UbDNmOVJzaDhPSWpxSG5WM2QtTUZaNUFxR3JONjZTWDUzSjVCZkpKU0M5dEsyY2RhbFlTM3dUNjd4SVFnR0g3VXBGS0ZrRE5sbW9oSDhIZWJBb3J3SkVNOXBoWkN3eVhheWpwM1NpNGtMaDhram44MmxoYV9WYTVncHVLVFdteFBwUW8",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796711272.0
+    },
+    {
+        "id": "9b308f9994",
+        "title_fa": "چالش مالی سنگین در برنامه‌های بهداشتی جورجیا",
+        "title_en": "Keisha Lance Bottoms’ Georgia Medicaid Plans Face $7BN Reality Check",
+        "summary": [
+            "کاهش شدید ذخایر مالی ایالت جورجیا اجرای طرح‌های توسعه خدمات درمانی را با مانع مواجه کرده است.",
+            "موانع سیاسی و کسری بودجه مسیر دسترسی خانواده‌های کم‌درآمد به بیمه سلامت را دشوار ساخته است."
+        ],
+        "impact": "ایجاد چالش‌های بودجه‌ای جدی برای دولت‌های محلی در اجرای برنامه‌های رفاهی.",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/keisha-lance-bottoms-georgia-medicaid-expansion-12803441",
+        "clean_url": "https://www.newsweek.com/keisha-lance-bottoms-georgia-medicaid-expansion-12803441",
+        "image": "http://www.bing.com/th?id=ONUT.8Um51bL-GbUwWKEqhrjEfw&pid=News",
+        "timestamp": 1796710860.0
+    },
+    {
+        "id": "b91c8a134e",
+        "title_fa": "بازگشت وال استریت به مسیر صعودی پس از ریزش سهام فناوری",
+        "title_en": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+        "summary": [
+            "بازارهای مالی آمریکا و جهان پس از افت شدید سهام حوزه هوش مصنوعی و انویدیا ریکاوری شدند."
+        ],
+        "impact": "تثبیت نسبی بازارهای مالی پس از نوسانات شدید ناشی از حباب فناوری.",
+        "tag": "ارز",
+        "urgency": 4,
+        "sentiment": 0.3,
+        "source": "The Mercury News",
+        "url": "https://www.mercurynews.com/2026/12/08/wall-street-ai-stocks/",
+        "clean_url": "https://www.mercurynews.com/2026/12/08/wall-street-ai-stocks",
+        "image": "http://www.bing.com/th?id=ONUT.sDtYNszc3XcOiT5DPIG2QA&pid=News",
+        "timestamp": 1796709000.0
     },
     {
         "id": "5545064796",
@@ -5347,132 +5471,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/donald-trump-s-white-house-gets-sinister-new-security-upgrade/ar-AA2iVZeM",
         "image": "http://www.bing.com/th?id=ONUT.NiSgaexqyt9c_aov3i96jQ&pid=News",
         "timestamp": 1796497795.0
-    },
-    {
-        "id": "80fbb95929",
-        "title_fa": "اعتراف وزیر خارجه ج****ی به فشار سنگین تحریم‌ها",
-        "title_en": "Iran’s FM acknowledges costly impact of US sanctions but shows no sign of backing down",
-        "summary": [
-            "دستگاه دیپلماسی ج****ی ناچار به پذیرش هزینه بالای تحریم‌های واشنگتن شده است.",
-            "با وجود فشار اقتصادی، هیچ نشانه‌ای از عقب‌نشینی یا تغییر مسیر در مواضع این حکومت دیده نمی‌شود."
-        ],
-        "impact": "تداوم لجبازی حاکمیت و تحمیل هزینه بیشتر به سفره مردم در سایه تحریم‌ها",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFhyTXNsUGdHOHYtSFhpclNXLVBQN1hxR0hDeS1ybDUxbGwyUURsRFRXa0NZZ25mcl8xNGxsdUlnZTFocW1uZXdUVk5OOWpKcmtueDdfOTJXOVZKMTVQU2M5X2Vjd2ZMeEhXTF93ZEFvQ0ZnRXhrNW16Q1lmRXRVQWpJMS03OHJxLTl5ZmRDalVoX3hBVHplUWFGbjM4V2xDcktrVDU0SWlRZWdRUFRFNGh0a0kzZ3PSAbwBQVVfeXFMTlo0Z2ROSnl4aXM0bHNJTzNBMWk2LXFJUl9BWFJ6b2RyMFk1QWctejVfVWdtTlNTRXUyTnQzT3Q5VnZVMDlGMER4cE96c3JmQk9OaE1aWWxzSVhIMDFpWnNoSGt3ZDdoX09aWF9uQXZIQUE0c0pqSUozcThzVm5sOFU3YWpGRnAwWDEyT2JSVllyYnhFT0QwUVlDZnNRNWhoVXZFZndENmJER0hUV2l2dE5yaUE4MW9zVERXLUc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFhyTXNsUGdHOHYtSFhpclNXLVBQN1hxR0hDeS1ybDUxbGwyUURsRFRXa0NZZ25mcl8xNGxsdUlnZTFocW1uZXdUVk5OOWpKcmtueDdfOTJXOVZKMTVQU2M5X2Vjd2ZMeEhXTF93ZEFvQ0ZnRXhrNW16Q1lmRXRVQWpJMS03OHJxLTl5ZmRDalVoX3hBVHplUWFGbjM4V2xDcktrVDU0SWlRZWdRUFRFNGh0a0kzZ3PSAbwBQVVfeXFMTlo0Z2ROSnl4aXM0bHNJTzNBMWk2LXFJUl9BWFJ6b2RyMFk1QWctejVfVWdtTlNTRXUyTnQzT3Q5VnZVMDlGMER4cE96c3JmQk9OaE1aWWxzSVhIMDFpWnNoSGt3ZDdoX09aWF9uQXZIQUE0c0pqSUozcThzVm5sOFU3YWpGRnAwWDEyT2JSVllyYnhFT0QwUVlDZnNRNWhoVXZFZndENmJER0hUV2l2dE5yaUE4MW9zVERXLUc",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796493550.0
-    },
-    {
-        "id": "6ad2809d14",
-        "title_fa": "پاسخ کوبنده ائتلاف عربی به حملات موشکی و پهپادی حوثی‌ها",
-        "title_en": "Saudi-led coalition launches 'decisive military response' after thwarting Houthi attacks",
-        "summary": [
-            "پدافند عربستان تلاش نیروهای نیابتی تهران برای انهدام نیروگاه برق و اسکله بندر فرسان را خنثی کرد.",
-            "ائتلاف عربی اعلام کرد پاسخ تلافی‌جویانه و قاطعی به هدف قرار دادن زیرساخت‌های غیرنظامی خواهد داد.",
-            "تشدید حملات حوثی‌ها به تاسیسات حیاتی نشان‌دهنده تلاش برای بالا بردن هزینه امنیت انرژی در جبهه جنوبی است."
-        ],
-        "impact": "افزایش ناگهانی ریسک نظامی در دریای سرخ و احتمال حملات سنگین هوایی به مواضع حوثی‌ها در یمن.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.7,
-        "source": "TRT World",
-        "url": "https://www.trtworld.com/article/eb952a59c22d",
-        "clean_url": "https://www.trtworld.com/article/eb952a59c22d",
-        "image": "https://d341l694dl30ad.cloudfront.net/images/aa/2026/12/05/6b140de9c50a863289a520b1/original/93dc39da-1792-4cf2-ac95-d973f8b05eb9-1796476393515.jpg?width=1440&format=webp&quality=80",
-        "timestamp": 1796493120.0
-    },
-    {
-        "id": "b7ee87885d",
-        "title_fa": "تعطیلی ناگهانی زنجیره رستوران‌های معروف لس‌آنجلس",
-        "title_en": "Roscoe's House of Chicken 'n Waffles shutting down, chain announces",
-        "summary": [
-            "مجموعه غذایی معروف «راسکویز» در منطقه لس‌آنجلس خبر از تعطیلی شعبه‌های خود داد.",
-            "مسئولان این برند هنوز دلیل اصلی این تصمیم را اعلام نکرده‌اند اما از تلاش برای بازگشایی مجدد خبر دادند."
-        ],
-        "impact": "این تعطیلی ضربه سنگینی به کسب‌وکارهای محلی و محبوب در این منطقه وارد می‌کند.",
-        "tag": "اقتصادی",
-        "urgency": 3,
-        "sentiment": -0.5,
-        "source": "Los Angeles Times on MSN",
-        "url": "https://www.msn.com/en-us/news/other/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces/ar-AA2iWUJl",
-        "clean_url": "https://www.msn.com/en-us/news/other/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces/ar-AA2iWUJl",
-        "image": "http://www.bing.com/th?id=ONUT.CET8itcl8ooubuCIL3mf2Q&pid=News",
-        "timestamp": 1796491354.0
-    },
-    {
-        "id": "5722f37b03",
-        "title_fa": "واکنش عجیب وزیر خارجه ج.ه.ا به سقوط جنگنده آمریکایی",
-        "title_en": "Araghchi says 'hand of God' in US F-16 crash; says Washington failed to achieve war goals",
-        "summary": [
-            "عباس عراقچی سقوط جنگنده F-16 در خلیج فارس را به دست قدرت‌های ماورایی ربط داد.",
-            "ادعای شکست اهداف واشنگتن در حالی مطرح می‌شود که فشار حداکثری ادامه دارد."
-        ],
-        "impact": "تلاش برای بزرگنمایی آسیب‌های طرف مقابل در جنگ روانی و رسانه‌ای.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Central Chronicle",
-        "url": "https://www.centralchronicle.com/araghchi-says-hand-of-god-in-us-f-16-crash-says-washington-failed-to-achieve-war-goals/",
-        "clean_url": "https://www.centralchronicle.com/araghchi-says-hand-of-god-in-us-f-16-crash-says-washington-failed-to-achieve-war-goals",
-        "image": "https://www.centralchronicle.com/wp-content/uploads/2026/06/Iran.jpg",
-        "timestamp": 1796491200.0
-    },
-    {
-        "id": "946cd19801",
-        "title_fa": "واکنش احساسی خانواده‌های قربانیان فورت هود به اجرای حکم",
-        "title_en": "Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief",
-        "summary": [
-            "اجرای حکم اعدام نضال حسن، عامل حمله مرگبار سال ۲۰۰۹ در پایگاه فورت هود، ترکیبی از آرامش، خشم و اندوه را برای بازماندگان به همراه داشت.",
-            "خانواده‌های قربانیان پس از سال‌ها پیگیری، بالاخره شاهد به سرانجام رسیدن پرونده این جنایت نظامی بودند."
-        ],
-        "impact": "این رویداد پرونده یکی از خونین‌ترین حوادث داخل پایگاه‌های نظامی آمریکا را بست.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.8,
-        "source": "Associated Press News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/fort-hood-families-and-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/ar-AA2iW6BR",
-        "clean_url": "https://www.msn.com/en-us/news/other/fort-hood-families-and-survivors-meet-nidal-hasans-execution-with-anguish-and-relief/ar-AA2iW6BR",
-        "image": "http://www.bing.com/th?id=ONUT.KrozeqLQ7IyDzs9iVGaH2A&pid=News",
-        "timestamp": 1796489889.0
-    },
-    {
-        "id": "f95c813794",
-        "title_fa": "آغاز ساخت ناو هواپیمابر جدید نیروی دریایی آمریکا",
-        "title_en": "Newport News Shipbuilding lays keel for the Doris Miller, the newest aircraft carrier taking shape in dry dock",
-        "summary": [
-            "کارخانه کشتی‌سازی نیوپورت نیوز کیئل ناو جدید اتمی دوریس میلر را کار گذاشت.",
-            "این ناو پیشرفته‌ترین شناور در حال ساخت برای ارتقای توان دریایی آمریکا است."
-        ],
-        "impact": "تقویت مستمر بازدارندگی و حضور نظامی ایالات متحده در آب‌های بین‌المللی.",
-        "tag": "نظامی",
-        "urgency": 4,
-        "sentiment": 0.4,
-        "source": "Daily Press",
-        "url": "https://www.dailypress.com/2026/12/05/newport-news-shipbuilding-lays-keel-doris-miller/",
-        "clean_url": "https://www.dailypress.com/2026/12/05/newport-news-shipbuilding-lays-keel-doris-miller",
-        "image": "http://www.bing.com/th?id=ONUT.Oc5iVgmjw4R-a7qZjzSgDQ&pid=News",
-        "timestamp": 1796488320.0
-    },
-    {
-        "id": "eda10772f5",
-        "title_fa": "چالش هسته‌ای درون حاکمیت پس از سایه جنگ",
-        "title_en": "Araghchi Says War on Iran Has Sparked Internal Debate Over Nuclear Policy",
-        "summary": [
-            "فشار نظامی و بحران‌های اخیر، بحث‌های جدی میان مسئولان ارشد ج.ا درباره تغییر دکترین هسته‌ای به راه انداخته است.",
-            "شکاف در بدنه تصمیم‌گیری بر سر ادامه مسیر اتمی زیر ضربات سنگین افزایش یافته است."
-        ],
-        "impact": "افزایش احتمال تغییر رویکرد اتمی تهران زیر فشار سنگین خارجی",
-        "tag": "هسته‌ای",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Haaretz",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMnF4X0FFQnhmTE5YOTFtaWF4RUUyVURCVk9DS1dwWVByTTl2cWdZMEtZTUJ1bUc4LTAtbl82QlJsMmJYSks4ZGtZZkVZci1ZREpYYjQ1YUNST2ljMFJKMXNZUTlyakpWOElXUno0d2Z0MkY3WEI2UHBMRFlfUHJtNHMtTWI4bkJYU2NjRzJzeHR2ekZsVW5oMTVuTXBnb1JBbDlkc1dmdlNLWXVWNWRvZU4yYmctZFkxd2luSVdBNEltN0hLckNSZUk4SlU4Zk5wYkw3R2M4eWFoNFlINkpIdy1fTUcwcHB5cnNjYlVEQjR6N3E2MlRWMWlDcFl6VUxoZFlGRFd4RldSUWdCWFdRU2VweVJyQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMnF4X0FFQnhmTE5YOTFtaWF4RUUyVURCVk9DS1dwWVByTTl2cWdZMEtZTUJ1bUc4LTAtbl82QlJsMmJYSks4ZGtZZkVZci1ZREpYYjQ1YUNST2ljMFJKMXNZUTlyakpWOElXUno0d2Z0MkY3WEI2UHBMRFlfUHJtNHMtTWI4bkJYU2NjRzJzeHR2ekZsVW5oMTVuTXBnb1JBbDlkc1dmdlNLWXVWNWRvZU4yYmctZFkxd2luSVdBNEltN0hLckNSZUk4SlU4Zk5wYkw3R2M4eWFoNFlINkpIdy1fTUcwcHB5cnNjYlVEQjR6N3E2MlRWMWlDcFl6VUxoZFlGRFd4RldSUWdCWFdRU2VweVJyQQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796487540.0
     }
 ]
