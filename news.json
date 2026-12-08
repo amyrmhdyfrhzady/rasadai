@@ -1,5 +1,23 @@
 [
     {
+        "id": "d2d28bed2d",
+        "title_fa": "آزمون تابوی اتمی ج.ا در سایه جنگ و بحران جانشینی",
+        "title_en": "War and Khamenei's death test Iran's nuclear taboo",
+        "summary": [
+            "مرگ علی خ ا م ن ه ای و شرایط جنگی، ساختار قدرت را در بحرانی‌ترین نقطه تاریخ خود قرار داده است.",
+            "فشار همه‌جانبه نظامی و سیاسی، تصمیم‌گیرندگان تهران را ناچار به بازنگری در دکترین هسته‌ای کرده است."
+        ],
+        "impact": "افزایش احتمال عبور تهران از خط قرمزهای هسته‌ای در پی فروپاشی ساختار تصمیم‌گیری مرکزی.",
+        "tag": "هسته ای",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fS2VydFlrMm9DUGJyaWN0VWt4N3NlbUswemNvamU2Y0pxbUs0V3BWQ0dsdE9mb0VBbmlTNTFRQk5ZeG5tUmpqZXVJUkMybXJ2Nnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fS2VydFlrMm9DUGJyaWN0VWt4N3NlbUswemNvamU2Y0pxbUs0V3BWQ0dsdE9mb0VBbmlTNTFRQk5ZeG5tUmpqZXVJUkMybXJ2Nnc",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796700547.0
+    },
+    {
         "id": "7e80df9289",
         "title_fa": "موضع عراقچی درباره تحولات سیاسی اسرائیل و نتانیاهو",
         "title_en": "Iran FM Araghchi Says Tehran Doesn't Care About Israel's Political Shift",
@@ -71,6 +89,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796696896.0
+    },
+    {
+        "id": "9f342b7ede",
+        "title_fa": "تردید در واشنگتن؛ ارتش آمریکا عملیات بزرگ علیه ایران را متوقف کرد",
+        "title_en": "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory",
+        "summary": [
+            "مقام‌های نظامی آمریکا به دلیل نامشخص بودن استراتژی دونالد ترامپ و تعریف دقیق مفهوم پیروزی، ترمز عملیات را کشیدند.",
+            "نبود یک طرح جامع برای روز پس از درگیری، دست‌انداز بزرگی در مسیر تصمیم‌سازان کاخ سفید ایجاد کرده است."
+        ],
+        "impact": "توقف موقت برنامه‌های تهاجمی ارتش آمریکا تا زمان تدوین یک استراتژی روشن و کم‌خطاتر.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.2,
+        "source": "Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZi11TXJRZXoxa0pZVkgzQlRrV2tvM3VYNXVTTVFSaGxtSmlaR1BXNXcwNXE4aVZRZHdETHR0WjFLYzdIYnljN0xBWDlyWnNFX1BYSDl3?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZZi11TXJRZXoxa0pZVkgzQlRrV2tvM3VYNXVTTVFSaGxtSmlaR1BXNXcwNXE4aVZRZHdETHR0WjFLYzdIYnljN0xBWDlyWnNFX1BYSDl3",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796696470.0
     },
     {
         "id": "c8e5d3ccfe",
@@ -5430,43 +5466,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZzdKMnBXN2ppc2w4aGpPc01uZjBVY0cwRFl4MkoxOER3OGFjMTJEbFFWdUlzRGlVUTB0MUNEZWdYcUlEbG1zTW1BWEtjMFlXOE9vNjhVdlBETUdncUR2NWtYdGhuUENEa056QWtsLXJXSGg3WWhCVzQ2YnVnTXF3eHJqYXFLb2hfd1BhSVFkR1FiZUJEaGsyLUppQ0xNcF9iV1JpMDhpbHBoYjBvZjBBOG9sNWlCOWhf",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796405208.0
-    },
-    {
-        "id": "34b9163d07",
-        "title_fa": "فشار حداکثری ترامپ علیه ج.مهوری ا.سلامی جواب داد",
-        "title_en": "Trump Takes Aim At Obama With Blistering Truth Social Post",
-        "summary": [
-            "دونالد ترامپ با انتشار مطلبی در شبکه اجتماعی ترامپ سوشیال، سیاست تحریم و فشار حداکثری علیه ت.هران را کاملاً موفق ارزیابی کرد.",
-            "دیوید شوئن، وکیل مدافع سابق ترامپ، سقوط ارزش پول ملی ا.یران و رسیدن نرخ دلار به ۳ میلیون ریال را نتیجه مستقیم این تحریم‌ها دانست.",
-            "این موضع‌گیری نشان می‌دهد تیم ترامپ توافقات دولت‌های اوباما و بایدن با حاکمیت ا.یران را عامل اصلی تقویت سیستم فعلی می‌داند."
-        ],
-        "impact": "تأکید بر تداوم رویکرد سخت‌گیرانه و تحریم‌های فلج‌کننده اقتصادی علیه ت.هران در صورت بازگشت ترامپ به قدرت.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "conservativebrief",
-        "url": "https://conservativebrief.com/trump-rules-out-106262/",
-        "clean_url": "https://conservativebrief.com/trump-rules-out-106262",
-        "image": "https://conservativebrief.com/wp-content/uploads/2025/10/obama-trump.jpg",
-        "timestamp": 1796404080.0
-    },
-    {
-        "id": "be7e9b40df",
-        "title_fa": "شکست اکو؛ انزوای اقتصادی ج.ا.ا زیر سایه تحریم‌ها",
-        "title_en": "Iran economy minister says holding ECO summit itself was a major achievement",
-        "summary": [
-            "وزیر اقتصاد ج.ا.ا برگزاری نشست اکو را دستاورد می‌خواند، اما واقعیت این است که این سازمان پس از چهار دهه به اهداف تجاری خود نرسیده است.",
-            "برنامه‌های هسته‌ای و موشکی و حمایت از گروه‌های نیابتی، سد بزرگی در برابر تجارت منطقه‌ای ایجاد کرده است.",
-            "ترس کشورهای عضو از تحریم‌های ثانویه آمریکا، عملاً ج.ا.ا را از شبکه بانکی بین‌المللی و سرمایه‌گذاری‌های مشترک حذف کرده است."
-        ],
-        "impact": "تداوم انزوای بانکی و محدودیت شدید در تجارت منطقه‌ای به دلیل فشارهای بین‌المللی.",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612049410",
-        "clean_url": "https://www.iranintl.com/en/202612049410",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/cc0b3f9975c3d628cd4c3790411c8287996c2e1c-1200x800.jpg?rect=113,43,1061,707&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1796403480.0
     }
 ]
