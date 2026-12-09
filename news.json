@@ -332,6 +332,25 @@
         "timestamp": 1796808902.0
     },
     {
+        "id": "5e115d7c58",
+        "title_fa": "بازگشت مهره کلیدی دور زدن تحریم‌های نفتی به میدان",
+        "title_en": "The Architect of Iran's $220 Billion Shadow Oil Network Is Back in Business",
+        "summary": [
+            "مهدی شمس، دلال نفتی که پیش‌تر به اتهام اختلاس میلیاردی محکوم به اعدام شده بود، پس از آزادی در سال ۲۰۲۴ دوباره شبکه فروش نفت ج.ا را فعال کرده است.",
+            "این شبکه با استفاده از شرکت‌های پوششی در بریتانیا و امارات، میلیاردها دلار درآمد نفتی را برای تامین قطعات برنامه موشکی و پهپادی جابه‌جا می‌کند.",
+            "تخمین زده می‌شود این سیستم تراستی از سال ۲۰۱۸ تاکنون بیش از ۲۲۰ میلیارد دلار نفت را خارج از نظارت‌های بین‌المللی فروخته باشد."
+        ],
+        "impact": "تداوم جریان نقدینگی برای ماشین جنگی ج.ا از طریق شبکه‌های مخفی در قلب اروپا و خلیج فارس.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
+        "clean_url": "https://oilprice.com/Latest-Energy-News/World-News/The-Architect-of-Irans-220-Billion-Shadow-Oil-Network-Is-Back-in-Business.html",
+        "image": "http://www.bing.com/th?id=ONUT.tLEK4rqnjGgkeTH2uI8Bfw&pid=News",
+        "timestamp": 1796808600.0
+    },
+    {
         "id": "c634050272",
         "title_fa": "تعطیلی ادارات و کسب‌وکارها در ایران برای ذخیره سوخت",
         "title_en": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
@@ -5456,23 +5475,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTVNTVpHNnh2cHpBMDBZYWZ0S3gzSm5aN19UTlR5aF9JeUEzQjZ1RVVBSktlNllmbXh3M3d2V3lTYlAzaU9zOFNrWS1QVHRiWUt3bWxnRGFhM3IzREtBM21YbkhJcXFyTXRTYVBKZ2Q2M3FVQnlKWWF6cHpmb1JTOXRLWlJIR2t0eG5oUDRDTk0ydF8tbUgxcHQxNEtud3RPWFHSAacBQVVfeXFMTkVjbnB6NzhWOTlNWmlTVXVlU0J5bWdpTjEzRjc0alY4X19qQTlxZzdkdjRjdkY2eE5RdmJrQjAyNGt5WERRQnVpUlZxQW1PbFVVMmJMSmpIdXFRNDg1YmFNMHk1RHM1djBjUThEQ1JyRzlZSEVzN3NZblFkbkcwV2RrTTBPRWZyWGZTN1ZVRTBiLTFuRGJsN2lYaE9aRXNoaDJBQ0JLQlk",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796600250.0
-    },
-    {
-        "id": "23ab2d213f",
-        "title_fa": "نوسانات سهام رسانه ترامپ در بورس",
-        "title_en": "Trump Media & Technology Group Corp.",
-        "summary": [
-            "صفحه تحلیل سهام شرکت رسانه‌ای ترامپ پر از خبرهای تازه و تحلیل‌های مالی است.",
-            "روند قیمت سهام این شرکت بازتاب‌دهنده وضعیت سیاسی و میزان محبوبیت دونالد ترامپ در بازار مالی آمریکا است."
-        ],
-        "impact": "تأثیر مستقیم تحولات سیاسی بر دارایی‌های مالی مرتبط با چهره‌های کلیدی واشنگتن.",
-        "tag": "اقتصاد",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "Wall Street Journal",
-        "url": "https://www.wsj.com/market-data/stock/djt",
-        "clean_url": "https://www.wsj.com/market-data/stock/djt",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796596560.0
     }
 ]
