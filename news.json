@@ -1,5 +1,25 @@
 [
     {
+        "id": "3cd4bea274",
+        "title_fa": "تقابل روایت‌های رایس و اسلامی؛ بازار کشتیرانی در وضعیت جنگی",
+        "title_en": "Iran's Nuclear Program Is 'Dead.' The Ship Market Is Still Pricing a War.",
+        "summary": [
+            "به گزارش پلتفرم تحلیلی ای‌اینوست، کاندولیزا رایس، وزیر خارجه پیشین آمریکا، گفته برنامه هسته‌ای ایران برای مدت طولانی از میان رفته و دونالد ترامپ توانسته مانع دستیابی تهران به سلاح هسته‌ای شود.",
+            "بر همین اساس، محمد اسلامی، رئیس سازمان انرژی اتمی ایران، در پاسخ اعلام کرده این صنعت متوقف نشده، غنی‌سازی در خاک ایران و تحویل مواد هسته‌ای پذیرفتنی نیست و هیچ‌کس اختیار مذاکره برای کنار گذاشتن آن را ندارد.",
+            "تحلیل ای‌اینوست توضیح می‌دهد که سخن رایس به ساختمان‌ها و سال‌های مورد نیاز برای بازسازی اشاره دارد، اما موضع اسلامی بر دانش فنی، مواد موجود و تصمیم سیاسی متمرکز است.",
+            "با وجود اظهارات رایس، این گزارش اشاره می‌کند که بازار حمل‌ونقل دریایی همچنان ریسک جنگ را در قیمت‌گذاری‌های خود محاسبه می‌کند."
+        ],
+        "impact": "تداوم مواضع متضاد میان تهران و واشنگتن درباره برنامه هسته‌ای، ریسک و هزینه‌های بازار کشتیرانی را همچنان بالا نگه داشته است.",
+        "tag": "هسته‌ای و اقتصاد",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "ainvest",
+        "url": "https://www.ainvest.com/news/irans-nuclear-program-is-dead-the-ship-market-is-still-pricing-a-war-2612/",
+        "clean_url": "https://www.ainvest.com/news/irans-nuclear-program-is-dead-the-ship-market-is-still-pricing-a-war-2612",
+        "image": "https://cdn.ainvest.com/news/visual/visual_components/img_cc90101ee6077947-e298f42210d3.png?format=webp",
+        "timestamp": 1796810520.0
+    },
+    {
         "id": "7349a9b504",
         "title_fa": "سقوط بی‌سابقه اقتصاد؛ تورم ۸۸ درصدی و قطع کامل درآمد نفتی",
         "title_en": "Seven circles of blockade: Iran's economy will not survive another year of siege",
@@ -381,6 +401,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Oblg1Tkk1UWlNclFxam1yRXY4QXlXZEhkNlh0SFc5dGVNT0lSWWFYcHJHckpfQXhBTV84SC1nekFnNldQUDN2NmlDajVKVzI3VVc5U1Y1cFpDTDN3bE9CclA1NXF5bjBGbkE2Vg",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796784784.0
+    },
+    {
+        "id": "f940e61eba",
+        "title_fa": "رصد تحرکات اسرائیل از سوی ایران؛ گمانه‌زنی درباره دیدگاه آیزنکوت",
+        "title_en": "Iran closely watching Israel, elieves Eisenkot ‘less inclined’ to press Trump into launching attack: Report",
+        "summary": [
+            "بر اساس گزارش روزنامه هندوستان تایمز، ایران تحولات داخلی و مواضع چهره‌های سیاسی و نظامی اسرائیل را با دقت دنبال می‌کند.",
+            "این گزارش می‌گوید ارزیابی‌ها حاکی از آن است که گادی آیزنکوت تمایل کمتری برای فشار آوردن به دونالد ترامپ جهت آغاز حمله نظامی دارد."
+        ],
+        "impact": "ارزیابی مواضع چهره‌های تأثیرگذار اسرائیل بر تخمین تهران از احتمال فشار واشنگتن برای اقدام نظامی اثر می‌گذارد.",
+        "tag": "سیاسی و امنیتی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/iran-closely-watching-israel-elieves-eisenkot-less-inclined-to-press-trump-into-launching-attack-report-101796809040817.html",
+        "clean_url": "https://www.hindustantimes.com/world-news/iran-closely-watching-israel-elieves-eisenkot-less-inclined-to-press-trump-into-launching-attack-report-101796809040817.html",
+        "image": "http://www.bing.com/th?id=ONUT.pBIwJLVzumXXGCz2_TUh6Q&pid=News",
+        "timestamp": 1796783160.0
     },
     {
         "id": "867823321d",
@@ -5427,42 +5465,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1o5M2JSSjF2Z1pIV1hBTHh5YktfcGo0aTJuU2JCUnJ3ZlpUYXg1SnF2ZE03bEpQdHcwX0VmYlNORHFUVkFNOW1MQzYwMV9SOGRweVVFdzI1Vk1oWUlHVno2R0hCaHYtd0duMnVDWE4tTUZkcXNSQTcyc2Y2MUdXemNLWDI0UlhuVmxQaGk3d1dDdG5pT1h0Mm95Z3llNUU2bVJlQWdpeTZvMVlvU2RjVFk0WkXSAboBQVVfeXFMTUpMLUNNczV6SzRETWtqeGhqMlZVX0pRLUZFM25PSHR1eDJwTHc2SmttTUxHWFVLTXlfS0czNEZuem96SHhIMmh3T1NSTHcxVTZYYzN5b2VSSlhZXzFIaEI5ZGtWaDktaVhEUFJ4OWZzTnNnSzRQM3V4YjdMRUg4LW5WUV9kS2RkcEN5WlB3NzZ3MlI2emJMblhZT0pJYWNCMjltX01vVkZUX25rM2E5TXlURVJyZ29GVEFn",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796553675.0
-    },
-    {
-        "id": "e729260ab2",
-        "title_fa": "چرا مردم ایران تحولات سیاسی اسرائیل را دنبال می‌کنند؟",
-        "title_en": "The Blogs: Why Iranians Are Watching Israel’s Coalition Talks",
-        "summary": [
-            "مخاطبان ایرانی به دنبال نشانه‌هایی از تغییر در رویکرد تل‌آویو نسبت به ج.ا هستند.",
-            "تغییر دولت در اسرائیل مستقیماً بر محاسبات امنیتی و فشارهای منطقه‌ای علیه تهران اثر می‌گذارد.",
-            "بسیاری از ایرانیان معتقدند سیاست‌های سخت‌گیرانه اسرائیل می‌تواند موازنه قدرت را به نفع گذار از وضعیت موجود تغییر دهد."
-        ],
-        "impact": "تغییر در کابینه اسرائیل مستقیماً بر شدت عملیات‌های اطلاعاتی و نظامی علیه اهداف ج.ا اثرگذار است.",
-        "tag": "ژئوپلیتیک",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWEw1djFoLTBnQ0ttQlRJQnRXMVk1am9HRk9BRFVkclFkME1WVTU0ejlsZExSQ25KUkxTTkphXzFqVTdJdTg2RXNsR2d1R1BDcV9NSEVwalppeTh6ZTBxMkZncjd0clhBck1NT2REMGZEMUdhbWFvYnU5UHplaFJLWmpUM1NjazNISmc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWEw1djFoLTBnQ0ttQlRJQnRXMVk1am9HRk9BRFVkclFkME1WVTU0ejlsZExSQ25KUkxTTkphXzFqVTdJdTg2RXNsR2d1R1BDcV9NSEVwalppeTh6ZTBxMkZncjd0clhBck1NT2REMGZEMUdhbWFvYnU5UHplaFJLWmpUM1NjazNISmc",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796553060.0
-    },
-    {
-        "id": "5b92d03a79",
-        "title_fa": "بررسی جروزالم پست: قدرت واقعی در ایران دست کیست؟",
-        "title_en": "Who really rules Iran? Inside the IRGC's grip on power",
-        "summary": [
-            "روزنامه جروزالم پست در این گزارش تحلیلی به بررسی ساختار تصمیم‌گیری در ایران و میزان تسلط سپاه پاسداران بر ارکان قدرت پرداخته است.",
-            "این رسانه با طرح پرسش درباره حکمرانی واقعی در تهران، بر وزن و نفوذ نهادهای نظامی در مقایسه با ساختار سیاسی رسمی تمرکز دارد."
-        ],
-        "impact": "انتشار چنین گزارش‌هایی در رسانه‌های منطقه‌ای، توجه ناظران را به نقش تعیین‌کننده نهادهای نظامی در معادلات سیاسی و امنیتی ایران جلب می‌کند.",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": -0.3,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FeWNHRmE3d1pFX3dpNkhIUm9EMG5WRFBhNnNKYzQzTkxPeWFBTzBJZU96MzJVX3R2czJNeXZ3MDNNSmNKdXRxcVd4QWw1eFYwb1NqX2hreWg5SlhfNllxblZuRUswdEVHemc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FeWNHRmE3d1pFX3dpNkhIUm9EMG5WRFBhNnNKYzQzTkxPeWFBTzBJZU96MzJVX3R2czJNeXZ3MDNNSmNKdXRxcVd4QWw1eFYwb1NqX2hreWg5SlhfNllxblZuRUswdEVHemc",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796552218.0
     }
 ]
