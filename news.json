@@ -202,6 +202,26 @@
         "timestamp": 1796818560.0
     },
     {
+        "id": "5f3513050d",
+        "title_fa": "تعطیلی سراسری در ایران؛ پیامد بحران سوخت و آنفلوانزا",
+        "title_en": "Flu outbreak and fuel crisis trigger shutdown across Iran",
+        "summary": [
+            "به گزارش روزنامه دیلی تایمز، ایران روز چهارشنبه را به دلیل افزایش موارد ابتلا به آنفلوانزا و کمبود سوخت، تعطیل عمومی اعلام کرد.",
+            "فاطمه مهاجرانی، سخنگوی دولت ایران، اظهار داشت که این تعطیلی یک‌روزه با هدف صرفه‌جویی در مصرف سوخت و جلوگیری از قطعی گاز، به‌ویژه در استان‌های شمالی، انجام می‌شود.",
+            "بر اساس این گزارش، کلاس‌های مدارس به‌صورت آنلاین برگزار می‌شود اما شعب منتخب بانک‌ها، مراکز نظامی و واحدهای خدمات پلیسی به فعالیت خود ادامه می‌دهند.",
+            "دیلی تایمز این تصمیم را هم‌زمان با فشارهای ناشی از محاصره دریایی بنادر ایران توسط آمریکا از ماه آوریل و تشدید تحریم‌ها در اوت با نام «عملیات طرد اقتصادی» دانسته و افزوده است که کاخ سفید این تعطیلی را نشانه‌ای از اثرگذاری محاصره توصیف کرده است."
+        ],
+        "impact": "تعطیلی سراسری و آنلاین شدن مدارس، بخشی از فعالیت‌های روزمره را برای حفظ پایداری شبکه گاز در مناطق شمالی متوقف می‌کند.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "Daily Times",
+        "url": "https://dailytimes.com.pk/1593571/flu-outbreak-and-fuel-crisis-trigger-shutdown-across-iran/",
+        "clean_url": "https://dailytimes.com.pk/1593571/flu-outbreak-and-fuel-crisis-trigger-shutdown-across-iran",
+        "image": "http://www.bing.com/th?id=ONUT.j3r0TOdd07LvjXsEJdVAyA&pid=News",
+        "timestamp": 1796817660.0
+    },
+    {
         "id": "906b0e91ce",
         "title_fa": "دگرگونی توازن قوا در خاورمیانه و جایگاه اسرائیل",
         "title_en": "Israel and the Emerging Middle Eastern Balance of Power",
@@ -5454,23 +5474,5 @@
         "clean_url": "https://www.npr.org/2026/12/07/nx-s1-6067813/eisenkots-emergency-government-schumers-last-term-nvidia-and-trump-administration",
         "image": "http://www.bing.com/th?id=ONUT.JtlI7hMd01YIeb0GB026lA&pid=News",
         "timestamp": 1796612820.0
-    },
-    {
-        "id": "cf96a894bb",
-        "title_fa": "ادعای مقام اتمی ج.ا درباره محدودسازی فناوری هسته‌ای توسط آمریکا",
-        "title_en": "US seeks to restrict other states access to nuclear energy",
-        "summary": [
-            "رئیس سازمان انرژی اتمی ج.ا مدعی شد واشنگتن به دنبال مشروط کردن غنی‌سازی و فعالیت‌های هسته‌ای کشورها به توافق با ایالات متحده است.",
-            "این مقام اجرایی، رویکرد آژانس بین‌المللی انرژی اتمی و اظهارات مدیرکل آن را مغایر با رسالت تسهیل دسترسی برابر به فناوری هسته‌ای دانست."
-        ],
-        "impact": "تلاش برای مشروعیت‌زدایی از فشارهای بین‌المللی و توجیه بن‌بست در مذاکرات هسته‌ای.",
-        "tag": "هسته‌ای",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "Mehr News Agency",
-        "url": "https://en.mehrnews.com/news/249975/US-seeks-to-restrict-other-states-access-to-nuclear-energy",
-        "clean_url": "https://en.mehrnews.com/news/249975/US-seeks-to-restrict-other-states-access-to-nuclear-energy",
-        "image": "https://media.mehrnews.com/d/2026/11/27/3/6280301.jpg?ts=1795795035876",
-        "timestamp": 1796611500.0
     }
 ]
