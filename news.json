@@ -344,6 +344,24 @@
         "timestamp": 1796740260.0
     },
     {
+        "id": "c4d47201f3",
+        "title_fa": "پیامدهای مخرب خروج از توافق هسته‌ای",
+        "title_en": "Why There Was No Alternative to the JCPOA",
+        "summary": [
+            "خروج از توافق اتمی برجام، ایران را به سمت توسعه برنامه‌های هسته‌ای بدون نظارت بین‌المللی هدایت کرد.",
+            "تنش‌ها در آب‌های خلیج فارس و بسته‌شدن تنگه هرمز نتیجه مستقیم فروپاشی دیپلماسی است."
+        ],
+        "impact": "افزایش بی‌ثباتی در خاورمیانه و تشدید تنش‌های نظامی در آبراه حیاتی تنگه هرمز",
+        "tag": "هسته‌ای",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "The National Interest",
+        "url": "https://nationalinterest.org/blog/middle-east-watch/why-there-was-no-alternative-to-the-jcpoa",
+        "clean_url": "https://nationalinterest.org/blog/middle-east-watch/why-there-was-no-alternative-to-the-jcpoa",
+        "image": "https://nationalinterest.org/wp-content/uploads/2026/12/JCPOA-US-Iran-12082026-WC-scaled-e1796739717510.jpg",
+        "timestamp": 1796739720.0
+    },
+    {
         "id": "259064e658",
         "title_fa": "شکار سایه‌های مالی؛ لیست جدید تحریم‌های آمریکا علیه ج.ا",
         "title_en": "Dozens of individuals, entities added to US list of Iran-related sanctions",
@@ -5451,23 +5469,5 @@
         "clean_url": "https://www.iranintl.com/en/202612053478",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/f2a8bb7b60fe3db2e6192c14f600be2d8a508af5-1074x622.jpg?rect=175,5,816,612&w=576&h=432&q=90&fit=max&auto=format",
         "timestamp": 1796505060.0
-    },
-    {
-        "id": "f777550017",
-        "title_fa": "دیدار وزرای خارجه جـمـهوری اسـلامی و عربستان در دوحه همزمان با تنش یمن",
-        "title_en": "Top diplomats of Iran and Saudi Arabia meet in Doha amid fight with Houthis",
-        "summary": [
-            "عباس عراقچی و همسایه‌اش فیصل بن فرحان در دوحه درباره تحولات منطقه‌ای رایزنی کردند.",
-            "این دیدار در حالی انجام شد که درگیری‌ها میان انصارالله یمن و ارتش عربستان شدت گرفته است."
-        ],
-        "impact": "تلاش دیپلماتیک برای مدیریت تنش‌های منطقه‌ای و مهار درگیری‌های نیابتی.",
-        "tag": "دیپلماتیک",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/top-diplomats-of-iran-and-saudi-arabia-meet-in-doha-amid-fight-with-houthis/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/top-diplomats-of-iran-and-saudi-arabia-meet-in-doha-amid-fight-with-houthis",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/montage-2up-20261205-c6ae7c.jpg",
-        "timestamp": 1796504640.0
     }
 ]
