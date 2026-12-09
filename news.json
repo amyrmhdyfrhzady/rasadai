@@ -55,6 +55,24 @@
         "timestamp": 1796774228.0
     },
     {
+        "id": "3e141541a6",
+        "title_fa": "شکست طرح سنا برای توقف انتقال فناوری هسته‌ای به عربستان",
+        "title_en": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+        "summary": [
+            "تلاش سناتورها برای مسدود کردن توافق هسته‌ای ترامپ با ریاض راه به جایی نبرد.",
+            "این تصمیم دست دولت آمریکا را برای پیشبرد همکاری‌های اتمی در منطقه باز می‌گذارد."
+        ],
+        "impact": "هموار شدن مسیر همکاری‌های هسته‌ای واشنگتن و ریاض با وجود مخالفت‌های کنگره.",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTndRMFFOZHNIN2EtZ1JwaDJhVnlOV0t0ZkZOalFmV3JBTnVUTDRyUlhoSjhocjJCMGlIN1lEcXlkYzF0MnpFQnl0bG9hT2FINzYxN3U4UURzYmRTWkI1YzFkbks4YXdzNzYyVVVjMTZVVzZQVzVJaWhUMU9JRlZQVkMwNjhhcnRL",
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796774100.0
+    },
+    {
         "id": "af92ee96ef",
         "title_fa": "فشار حداکثری آمریکا؛ قطع کامل شریان‌های نفتی حـکـومـت",
         "title_en": "US imposes new Iran sanctions, warns of more intense economic pressure",
@@ -5447,24 +5465,5 @@
         "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
         "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14aa6264f0-1796516450_bad442-1796518274.jpg?resize=1200%2C630&quality=80",
         "timestamp": 1796515260.0
-    },
-    {
-        "id": "4b07278b97",
-        "title_fa": "سقوط آزاد پول ملی و عبور دلار از مرز ۳ میلیون ریال",
-        "title_en": "Iran war's impact on energy supply seven times that of Ukraine war, Turkish minister says",
-        "summary": [
-            "نرخ دلار در بازار آزاد تهران بار دیگر از کانال ۳ میلیون ریال عبور کرد و تتر نیز برای نخستین بار به این رقم رسید.",
-            "فشار سقوط ارزش ریال موجب انتقاد شدید حتی از سوی نمایندگان تندرو از تیم اقتصادی دولت شده است.",
-            "وزیر خزانه‌داری آمریکا با انتشار نموداری از سقوط ارزش ریال، مقام‌های ارشد و سپاه را به دلیل بحران اقتصادی مسخره کرد."
-        ],
-        "impact": "تشدید بحران ارزی و افزایش فشار تورمی بر معیشت مردم، خطر اعتراضات اجتماعی را پررنگ‌تر کرده است.",
-        "tag": "ارز",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612057707",
-        "clean_url": "https://www.iranintl.com/en/202612057707",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/7a310ed4d785fc7d4bf8f6fdea4bc8ee0ce31b4b-1200x800.jpg?w=480&h=320&q=90&fit=max&auto=format",
-        "timestamp": 1796513940.0
     }
 ]
