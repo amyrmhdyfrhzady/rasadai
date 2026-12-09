@@ -364,6 +364,78 @@
         "timestamp": 1796829210.0
     },
     {
+        "id": "76c974f038",
+        "title_fa": "تخلف مقام‌های ارشد دولت از قانون هَچ با فعالیت انتخاباتی",
+        "title_en": "Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says",
+        "summary": [
+            "دفتر بازرسی ویژه دولت تخلف قانونی هاوارد لوتلیک، اسکات بسنت و کریستی نوام را تایید کرد.",
+            "این مقامات متهم به دخالت و کمپین‌گری سیاسی در جریان رقابت‌ها هستند."
+        ],
+        "impact": "افزایش فشار رسانه‌ای و چالش‌های قانونی برای مهره‌های کلیدی کابینه.",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html",
+        "clean_url": "https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html",
+        "image": "http://www.bing.com/th?id=ONUT.PMVdr-1Y_xqBNaAP48eXDA&pid=News",
+        "timestamp": 1796828400.0
+    },
+    {
+        "id": "720a81308d",
+        "title_fa": "شکست تلاش دموکرات‌ها برای استیضاح ترامپ در مجلس",
+        "title_en": "House defeats Rep. Al Green’s last-ditch bid to impeach Trump over Iran war",
+        "summary": [
+            "طرح استیضاح مرتبط با سیاست‌های ایران با رای منفی نمایندگان رد شد.",
+            "این آخرین تلاش نماینده دموکرات پیش از پایان دوره کاری‌اش بود که با حمایت محدود هم‌حزبی‌ها مواجه شد."
+        ],
+        "impact": "بسته‌شدن پرونده‌های استیضاح در کنگره و تثبیت قدرت اجرایی.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/09/us-news/house-defeats-rep-al-greens-last-ditch-bid-to-impeach-trump-over-iran-war/",
+        "clean_url": "https://nypost.com/2026/12/09/us-news/house-defeats-rep-al-greens-last-ditch-bid-to-impeach-trump-over-iran-war",
+        "image": "http://www.bing.com/th?id=ONUT.z4sEHnFVvno6ANzUPVfKbA&pid=News",
+        "timestamp": 1796827800.0
+    },
+    {
+        "id": "2aa70683eb",
+        "title_fa": "انتقاد تند روبیو از زلنسکی و چشم‌انداز تاریک جنگ اوکراین",
+        "title_en": "Rubio calls Zelenskyy 'ungrateful' and offers a grim view of talks on the Russia-Ukraine war",
+        "summary": [
+            "وزیر خارجه دولت ترامپ، رئیس‌جمهور اوکراین را به دلیل ادعاهایش قدرنشناس خواند.",
+            "واشنگتن ارزیابی تیره‌ای از روند مذاکرات صلح و آینده جنگ ارائه داده است."
+        ],
+        "impact": "افزایش شکاف میان کی‌یف و تیم جدید سیاست خارجی ایالات متحده.",
+        "tag": "دیپلماسی",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "Associated Press News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine-war/ar-AA2jbnmv",
+        "clean_url": "https://www.msn.com/en-us/news/other/rubio-calls-zelenskyy-ungrateful-and-offers-a-grim-view-of-talks-on-the-russia-ukraine-war/ar-AA2jbnmv",
+        "image": "http://www.bing.com/th?id=ONUT.vdfy7_2fgt7JmSjxkk6eqw&pid=News",
+        "timestamp": 1796827325.0
+    },
+    {
+        "id": "5c8f805820",
+        "title_fa": "نامزد امنیت سایبری ترامپ در مسیر پاسخگویی به سنا",
+        "title_en": "Trump’s national cyber director nominee awaits tough questions",
+        "summary": [
+            "کرستین دیویس در حالی برای تصدی این پست مهم نامزد شده که چالش هوش مصنوعی و امنیت شبکه جدی است.",
+            "بخش سایبری دولت با کمبود نیرو و تهدیدهای فزاینده سایبری دست به گریبان است."
+        ],
+        "impact": "تعیین‌کننده سیاست‌های آتی امنیت سایبری و زیرساخت‌های حیاتی کشور.",
+        "tag": "امنیت",
+        "urgency": 6,
+        "sentiment": 0.0,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-national-cyber-director-nominee-224000077.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-national-cyber-director-nominee-224000077.html",
+        "image": "http://www.bing.com/th?id=ONUT.x3crTYJ8B1lrymbbRnkgHQ&pid=News",
+        "timestamp": 1796827200.0
+    },
+    {
         "id": "36306b101f",
         "title_fa": "تهدید دوباره ترامپ به حمله نظامی به ایران",
         "title_en": "Trump reiterates threat over Iran's Pickaxe Mountain, warns of possible further strike",
@@ -418,6 +490,24 @@
         "clean_url": "https://nationalsecurityjournal.org/what-makes-the-iran-war-so-dangerous-is-what-everyone-is-missing-trump-has-no-clear-way-out",
         "image": "https://nationalsecurityjournal.org/wp-content/uploads/2026/10/Donald-Trump-Speaking.jpg",
         "timestamp": 1796821260.0
+    },
+    {
+        "id": "de34ea69d1",
+        "title_fa": "بحران در کنگره بر سر لایحه بودجه و معامله ایران",
+        "title_en": "GOP frustration mounts as leaders try to strike last-minute funding deal",
+        "summary": [
+            "جمهوری‌خواهان در آخرین روزهای قدرت با اختلاف شدید بر سر بودجه و جلوگیری از تعطیلی دولت روبرو هستند.",
+            "تلاش سناتورها برای گنجاندن محدودیت‌های عملیات مرتبط با ایران در ازای بودجه پنتاگون با مخالفت مواجه شده است."
+        ],
+        "impact": "آشفتگی سیاسی در واشنگتن همزمان با تلاش برای بهره‌برداری نهایی از اهرم‌های قدرت.",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/09/politics/republican-strategy-government-shutdown",
+        "clean_url": "https://www.cnn.com/2026/12/09/politics/republican-strategy-government-shutdown",
+        "image": "http://www.bing.com/th?id=ONUT.9oqrJiI6TZJcSEPAVlZtvA&pid=News",
+        "timestamp": 1796820720.0
     },
     {
         "id": "af5e4328c5",
@@ -586,6 +676,24 @@
         "timestamp": 1796814878.0
     },
     {
+        "id": "a21b773638",
+        "title_fa": "افزایش نرخ بهره فدرال رزرو برخلاف خواست ترامپ",
+        "title_en": "Fed hikes interest rates, predicts more to come in 2027",
+        "summary": [
+            "بانک مرکزی آمریکا نرخ بهره را بالا برد و از تداوم افزایش آن در آینده خبر داد.",
+            "این تصمیم با واکنش تند ترامپ مواجه شد که سیاست بانک مرکزی را مانع رشد اقتصاد می‌داند."
+        ],
+        "impact": "افزایش هزینه استقراض و تشدید تنش میان کاخ سفید و بانک مرکزی.",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/09/business/fed-hikes-interest-rates-for-second-time-this-year/",
+        "clean_url": "https://nypost.com/2026/12/09/business/fed-hikes-interest-rates-for-second-time-this-year",
+        "image": "http://www.bing.com/th?id=ONUT.OY3QpaSGE1w5iS5W3P1vKQ&pid=News",
+        "timestamp": 1796814180.0
+    },
+    {
         "id": "c33970d031",
         "title_fa": "بن‌بست استراتژیک در تقابل با ایران؛ غیبت نقشه راه نهایی",
         "title_en": "There’s Still No Endgame for the War in Iran",
@@ -677,6 +785,24 @@
         "clean_url": "https://www.ainvest.com/news/irans-nuclear-program-is-dead-the-ship-market-is-still-pricing-a-war-2612",
         "image": "https://cdn.ainvest.com/news/visual/visual_components/img_cc90101ee6077947-e298f42210d3.png?format=webp",
         "timestamp": 1796810520.0
+    },
+    {
+        "id": "d4a4310e52",
+        "title_fa": "جنجال و فروپاشی عصبی مجری مشهور تلویزیون در حمایت از انویدیا",
+        "title_en": "Jim Cramer, Who Named His Dog After Nvidia, Has Full-On Nuclear Meltdown Over Jensen Huang",
+        "summary": [
+            "جیم کریمر در برنامه زنده به دلیل گواهی جنجالی مدیرعامل انویدیا کنترل خود را از دست داد.",
+            "حمایت پشت پرده ترامپ از این مدیر ارشد جنجال‌برانگیز شده و او را زیر ذره‌بین قانون‌گذاران برده است."
+        ],
+        "impact": "افزایش نوسانات روانی و سیاسی پیرامون شرکت‌های بزرگ فناوری آمریکا.",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/jim-cramer-meltsdown-jensen-huang-testimony_n_6b196535e4b0d91340af0fad",
+        "clean_url": "https://www.huffpost.com/entry/jim-cramer-meltsdown-jensen-huang-testimony_n_6b196535e4b0d91340af0fad",
+        "image": "http://www.bing.com/th?id=ONUT.o9pi1pFLiCFud9Pxfx8sPw&pid=News",
+        "timestamp": 1796810460.0
     },
     {
         "id": "7349a9b504",
@@ -861,6 +987,24 @@
         "clean_url": "https://www.iranintl.com/en/202612094577",
         "image": "http://www.bing.com/th?id=ONUT.e7wiF36-AjvPfFjxyOgZpw&pid=News",
         "timestamp": 1796805900.0
+    },
+    {
+        "id": "c0cbfacb41",
+        "title_fa": "اقدام قضایی دولت آمریکا برای تصاحب اراضی مرزی تگزاس",
+        "title_en": "Trump administration takes landowners to court over Big Bend wall",
+        "summary": [
+            "دولت قصد دارد زمین‌های کشاورزان و کهنه‌سربازان منطقه بیگ بند را برای نقشه‌برداری دیوار مرزی مصادره کند.",
+            "مالکان محلی با وجود سال‌ها مالکیت خانوادگی، با فشارهای حقوقی سنگینی برای واگذاری اراضی مواجه شده‌اند."
+        ],
+        "impact": "تشدید تنش‌های محلی و حقوقی بر سر پروژه ساخت دیوار مرزی.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "The Texas Tribune",
+        "url": "https://www.texastribune.org/2026/12/09/texas-big-bend-border-wall-lawsuits-landowners/",
+        "clean_url": "https://www.texastribune.org/2026/12/09/texas-big-bend-border-wall-lawsuits-landowners",
+        "image": "http://www.bing.com/th?id=ONUT.BD_PFJkkVj1EEIcQnxdy3w&pid=News",
+        "timestamp": 1796805720.0
     },
     {
         "id": "3e830ba9c1",
@@ -5328,150 +5472,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEVJTjJrajdPSFJBVUhkM0k1NFdJMjJOOGI0TEV3N3F0S3NwRkZPSEZrdmNkUXJTaWZfVHJMdV9NejlJT21MZzlOdHFqY3QzZzVTVVZuTzk4UHdyRDNOWm9sVkJ0bXJuQ2JERlptaC0zMURTeHQtZkJfS0owd19iLXdMSzh1N3I4WVRKaEVUaWFiWWxOX09OQTJDSVBpLXFsclduZm9pUUpoc0RpdWxERg",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796635140.0
-    },
-    {
-        "id": "d475dfb29a",
-        "title_fa": "سرمایه گذاری بایننس برای مقابله با خطرات کامپیوترهای کوانتومی",
-        "title_en": "Binance commits $10m to strengthen blockchain security against quantum computing threats",
-        "summary": [
-            "صرافی بایننس ۱۰ میلیون دلار برای تحقیق روی رمزنگاری اختصاص داد.",
-            "این اقدام برای ایمن‌سازی کیف پول‌های سرد در برابر تکنولوژی کوانتومی انجام می‌شود."
-        ],
-        "impact": "افزایش امنیت زیرساخت‌های رمزارز در برابر تهدیدات آینده فناوری.",
-        "tag": "ارز",
-        "urgency": 4,
-        "sentiment": 0.5,
-        "source": "Gulf Business",
-        "url": "https://www.msn.com/en-ae/money/news/binance-commits-10m-to-strengthen-blockchain-security-against-quantum-computing-threats/ar-AA2j0Gne",
-        "clean_url": "https://www.msn.com/en-ae/money/news/binance-commits-10m-to-strengthen-blockchain-security-against-quantum-computing-threats/ar-AA2j0Gne",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796633327.0
-    },
-    {
-        "id": "5b0214ed9f",
-        "title_fa": "بن‌بست راهبردی در تقابل واشنگتن و تهران",
-        "title_en": "The US-Iran conflict, a dilemma without easy answers",
-        "summary": [
-            "معادلات میان ایالات متحده و جمهوری ا... به نقطه حساسی رسیده که هیچ راه حل ساده‌ای برای خروج از آن وجود ندارد.",
-            "هزینه‌های ادامه تنش برای هر دو طرف افزایش یافته و مهار بحران هر روز سخت‌تر می‌شود."
-        ],
-        "impact": "سایه سنگین بی‌ثباتی بر اقتصاد و امنیت منطقه و تداوم ریسک‌های سیاسی.",
-        "tag": "ژئوپلیتیک",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "The Arab Weekly",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kd1FRaG9FbGZnTlFjeXBpcGRlWl90MHJONDQxT2lwZ1laYU0yMXBlTUNjMmhSN1lMb2Nqd1FYc2I3eG5qMDZOdkFkMEJqNFRWc183YjVGSWZSMHZ3WjFzd2RseGp0UXg3SHo5SDRiaEZZQkp3dkgtLW1wNA?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kd1FRaG9FbGZnTlFjeXBpcGRlWl90MHJONDQxT2lwZ1laYU0yMXBlTUNjMmhSN1lMb2Nqd1FYc2I3eG5qMDZOdkFkMEJqNFRWc183YjVGSWZSMHZ3WjFzd2RseGp0UXg3SHo5SDRiaEZZQkp3dkgtLW1wNA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796633113.0
-    },
-    {
-        "id": "72f31916a0",
-        "title_fa": "تلاش کردستان عراق برای حفظ مسیرهای تجاری با ایران",
-        "title_en": "Iraqi Kurdish official pledges continued border trade cooperation with Iran",
-        "summary": [
-            "مقامات کردستان عراق با وجود محدودیت‌های بغداد، بر ادامه همکاری‌های مرزی با ایران تأکید دارند.",
-            "تلاش برای تسهیل تردد کالا و تمدید ساعات کاری مرزها، پاسخی به تلاش ایران برای دور زدن بلوکه‌های دریایی آمریکا است."
-        ],
-        "impact": "تداوم جریان کالا در مرزهای زمینی برای کاهش فشار ناشی از تحریم‌های دریایی.",
-        "tag": "تجاری",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612078355",
-        "clean_url": "https://www.iranintl.com/en/202612078355",
-        "image": "http://www.bing.com/th?id=ONUT.LLT5d8-ZlTF8AkNjlsBa7w&pid=News",
-        "timestamp": 1796632380.0
-    },
-    {
-        "id": "2b2c1627f9",
-        "title_fa": "گزارش ای‌بی‌سی نیوز از مواضع ترامپ درباره تلفات جنگ ایران",
-        "title_en": "Trump appears to downplay Iran war deaths in social posts comparing them to previous conflicts - ABC News",
-        "summary": [
-            "به گزارش شبکه ای‌بی‌سی نیوز، دونالد ترامپ در پست‌هایی در شبکه‌های اجتماعی، تلفات جنگ ایران را در مقایسه با درگیری‌های پیشین کم‌اهمیت‌تر جلوه داده است.",
-            "بر پایه همین گزارش، او در پیام‌های خود میان شمار کشته‌شدگان این درگیری و جنگ‌های گذشته مقایسه انجام داده است."
-        ],
-        "impact": "انتشار این مواضع از سوی ای‌بی‌سی نیوز، بحث‌های رسانه‌ای و سیاسی درباره نگاه ترامپ به تلفات انسانی درگیری‌های نظامی را افزایش داده است.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTF4ZlFPdTA0ZzRpWmEwVmVhZHpIbUZFRlpqQWpyTkY1WlNmNUxNcFhTV2wxYVA5TnpKVWtFQmU5aVZ2emtKWmFiMlNIN0JXMl9nZ1NaaGc1dFZvNzE3ajJ2MGFVRDkxaEgyS082LVJIdFZwU1VWajJ4bW85cmN0RmhEQmpmQ1U2TTRnWUtJcUZUYnhMWl9VVGp1RjFMUHl40gGmAUFVX3lxTE01RXRQcXhxZ1JwM0poeUlueG1STkNBT1FFSDFlRXN1enM3TE1oWUoxdTNSZHpxdE5YVm9SUkl0T2JzcEtlNWZ3bW5NZ2ZFbjFhSGdBZEc2ODNCS25BeTNKY3dLTHRZV1lubDFZN1gwWElSMzd6N0hnbjdpbmM5TTBBaU14QzNzWFE3R2YyV0d3RGFZZ1dpT253Ry1UMDhhallXQVJQdkE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTF4ZlFPdTA0ZzRpWmEwVmVhZHpIbUZFRlpqQWpyTkY1WlNmNUxNcFhTV2wxYVA5TnpKVWtFQmU5aVZ2emtKWmFiMlNIN0JXMl9nZ1NaaGc1dFZvNzE3ajJ2MGFVRDkxaEgyS082LVJIdFZwU1VWajJ4bW85cmN0RmhEQmpmQ1U2TTRnWUtJcUZUYnhMWl9VVGp1RjFMUHl40gGmAUFVX3lxTE01RXRQcXhxZ1JwM0poeUlueG1STkNBT1FFSDFlRXN1enM3TE1oWUoxdTNSZHpxdE5YVm9SUkl0T2JzcEtlNWZ3bW5NZ2ZFbjFhSGdBZEc2ODNCS25BeTNKY3dLTHRZV1lubDFZN1gwWElSMzd6N0hnbjdpbmM5TTBBaU14QzNzWFE3R2YyV0d3RGFZZ1dpT253Ry1UMDhhallXQVJQdkE",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796630714.0
-    },
-    {
-        "id": "f9c7199297",
-        "title_fa": "اعتراف سیا به قدرت اصلی ســـــپـــــاه در ساختار حکومتی",
-        "title_en": "Iran's Islamic Revolutionary Guard Corps 'calling the shots' in country: CIA chief",
-        "summary": [
-            "رئیس سازمان سیا صریحاً اعلام کرد که تصمیم‌گیرنده واقعی و همه‌کاره در ساختار سیاسی ایـــر‌ان، نه دولت بلکه ســـــپـــــاه است.",
-            "این موضع‌گیری نشان می‌دهد دستگاه‌های اطلاعاتی غرب به خوبی از نقش مطلق نظامیان در تعیین سیاست‌های کلان داخلی و منطقه‌ای آگاه هستند."
-        ],
-        "impact": "تثبیت نگاه جامعه جهانی به حاکمیت نظامیان و بسته‌شدن راه هرگونه امید به اصلاحات ساختاری از درون.",
-        "tag": "امنیتی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTXQycXlOQVRTak9ORHhMZmx4YnduRTFaVjZBdUxpU21WcmhqaTg2ajlvWGJuaksxQ0x4R0tZZlhkdTE2QzdQTXhWMlVPSk94RkNfdnVCT1c0YllVVUx2UTFJTEJ0dnI3NThZTUxtWEFsM0tRNlAyN3Z3VWtvMzdtRjh1NndPb0xvN1FILWtQa0l1V2dHbS1zT1ZQaWd3WWdjZHRhQnZoVTNNUy1Ob0F3Q0R2cXRDS0Nv?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTXQycXlOQVRTak9ORHhMZmx4YnduRTFaVjZBdUxpU21WcmhqaTg2ajlvWGJuaksxQ0x4R0tZZlhkdTE2QzdQTXhWMlVPSk94RkNfdnVCT1c0YllVVUx2UTFJTEJ0dnI3NThZTUxtWEFsM0tRNlAyN3Z3VWtvMzdtRjh1NndPb0xvN1FILWtQa0l1V2dHbS1zT1ZQaWd3WWdjZHRhQnZoVTNNUy1Ob0F3Q0R2cXRDS0Nv",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796629631.0
-    },
-    {
-        "id": "697f6f3ed6",
-        "title_fa": "درخواست ایران از دولت، ارتش و حزب‌الله لبنان علیه اسرائیل",
-        "title_en": "Iran urges Lebanese government, army and Hezbollah to confront Israel jointly",
-        "summary": [
-            "به گزارش ایران اینترنشنال، ایران از دولت، ارتش و حزب‌الله لبنان خواسته است تا به‌طور مشترک با اسرائیل مقابله کنند.",
-            "این موضع‌گیری بر هماهنگی میان نهادهای رسمی امنیتی و نظامی لبنان با حزب‌الله در قبال تحولات مربوط به اسرائیل تمرکز دارد."
-        ],
-        "impact": "هم‌سویی احتمالی ارتش و دولت لبنان با حزب‌الله می‌تواند سطح تنش‌های نظامی و سیاسی در منطقه را تشدید کند.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84bEJ3Rl9uMW1ha0pKRGxlVVJhejJnTENrM3Jfa0thMnJBRFQ0cmJsU2UyVzVJck1YNW1nd21aWlpxME9FUUs3allwd3A?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84bEJ3Rl9uMW1ha0pKRGxlVVJhejJnTENrM3Jfa0thMnJBRFQ0cmJsU2UyVzVJck1YNW1nd21aWlpxME9FUUs3allwd3A",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796629154.0
-    },
-    {
-        "id": "7fff596747",
-        "title_fa": "گزارش گالوپ نیوز از تیره‌تر شدن فضای عمومی در ایران",
-        "title_en": "Iran's Public Mood Darkens Amid War and Unrest",
-        "summary": [
-            "بر اساس گزارش موسسه گالوپ نیوز، فضای عمومی و حال‌وهوای جامعه ایران هم‌زمان با جنگ و ناآرامی‌ها تیره‌تر شده است.",
-            "تیتر این گزارش به تأثیر هم‌زمان تنش‌های جنگی و ناآرامی‌های داخلی بر نگرش عمومی اشاره دارد و جزئیات بیشتری در متن کوتاه ارسالی درج نشده است."
-        ],
-        "impact": "بر پایه گزارش گالوپ نیوز، استمرار شرایط جنگی و ناآرامی‌ها بر افکار عمومی و فضای اجتماعی کشور اثرگذار بوده است.",
-        "tag": "اجتماعی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "Gallup News",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2s0NmJqLWp3RFdqSHZ1SkhrcEFoR25UVVUzQVRsbmx3N0lOWmx4bDZXbXczUnczSjZLODhpNlVOdExJcV9yd0FtalNXZUJqZ3hDOWpEOW9BX3AzbFFBS002YzBHdENTLTgyLTZYZGYxeWlWNy16LXJfQ3FlX0ZVR0pKRXZWcnlk?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2s0NmJqLWp3RFdqSHZ1SkhrcEFoR25UVVUzQVRsbmx3N0lOWmx4bDZXbXczUnczSjZLODhpNlVOdExJcV9yd0FtalNXZUJqZ3hDOWpEOW9BX3AzbFFBS002YzBHdENTLTgyLTZYZGYxeWlWNy16LXJfQ3FlX0ZVR0pKRXZWcnlk",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796627115.0
-    },
-    {
-        "id": "c252e74dd7",
-        "title_fa": "آب شدن بدهی دولت با سقوط ریال",
-        "title_en": "Is Iran's currency collapse helping the government?",
-        "summary": [
-            "بدهی بانک‌ها به دولت و شرکت‌های دولتی در یک سال گذشته حدود ۲۵ درصد جهش کرده است.",
-            "سقوط ارزش ریال باعث شده ارزش دلاری این بدهی‌ها نزدیک به ۴۳ درصد کاهش یابد.",
-            "تورم سنگین و رشد پایه پولی قدرت خرید مردم را نابود کرده اما دست دولت را در تسویه ارزی بدهی‌ها باز گذاشته است."
-        ],
-        "impact": "سقوط پول ملی به ابزاری برای آب کردن بدهی‌های حاکمیت تبدیل شده است.",
-        "tag": "ارز",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612073323",
-        "clean_url": "https://www.iranintl.com/en/202612073323",
-        "image": "http://www.bing.com/th?id=ONUT.kfwyZUm7-pg-aMccS2jZuA&pid=News",
-        "timestamp": 1796626380.0
     }
 ]
