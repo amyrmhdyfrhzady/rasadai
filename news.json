@@ -1,5 +1,41 @@
 [
     {
+        "id": "b319da0bee",
+        "title_fa": "تحریم‌های جدید آمریکا علیه شبکه حمل‌ونقل نفت جـ.م.ا",
+        "title_en": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+        "summary": [
+            "وزارت خزانه‌داری آمریکا بسته جدیدی از تحریم‌ها را علیه شبکه جهانی انتقال نفت جـ.م.ا اعمال کرد.",
+            "مقام‌های آمریکایی از تشدید فشارها در چارچوب عملیات اقتصادی برای قطع دسترسی به نظام مالی جهانی خبر دادند."
+        ],
+        "impact": "تنگنای شدیدتر اقتصادی و فشار مضاعف بر تبادلات نفتی جـ.م.ا",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Al Jazeera",
+        "url": "https://www.yahoo.com/news/politics/articles/us-sanctions-iran-oil-trade-104641375.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/us-sanctions-iran-oil-trade-104641375.html",
+        "image": "https://media.zenfs.com/en/al_jazeera_289/a899ef28ab2ccb310ac50c27453fc0a8.jpg",
+        "timestamp": 1796813206.0
+    },
+    {
+        "id": "a5b1f4a2cd",
+        "title_fa": "بن‌بست نظامی و شکست قدرت آتش در جنگ با جـ.م.ا",
+        "title_en": "OPINION | Bombing without an endgame: Why superior firepower cannot settle US-Iran War",
+        "summary": [
+            "نزدیک به ۹ ماه پس از آغاز عملیات نظامی آمریکا و اسرائیل، درگیری‌ها در بن‌بستی خطرناک گیر کرده است.",
+            "برتری نظامی نتوانسته به تغییر سیاسی یا نتیجه قطعی منجر شود و جنگ فرایسی فرساینده به خود گرفته است."
+        ],
+        "impact": "تداوم بحران و فرسایشی شدن درگیری‌ها بدون چشم‌انداز پیروزی قاطع سیاسی",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Week",
+        "url": "https://www.theweek.in/news/defence/2026/12/09/opinion-bombing-without-an-endgame-why-superior-firepower-cannot-settle-us-iran-war.html",
+        "clean_url": "https://www.theweek.in/news/defence/2026/12/09/opinion-bombing-without-an-endgame-why-superior-firepower-cannot-settle-us-iran-war.html",
+        "image": "https://img.theweek.in/content/dam/week/week/news/biz-tech/images/2026/3/14/war-us-HIMARS-afp-usarmy.jpg?w=1248&h=650",
+        "timestamp": 1796810700.0
+    },
+    {
         "id": "3cd4bea274",
         "title_fa": "تقابل روایت‌های رایس و اسلامی؛ بازار کشتیرانی در وضعیت جنگی",
         "title_en": "Iran's Nuclear Program Is 'Dead.' The Ship Market Is Still Pricing a War.",
@@ -5427,43 +5463,5 @@
         "clean_url": "https://www.iranintl.com/en/202612068018",
         "image": "http://www.bing.com/th?id=ONUT.3F721P4FG8YvZz-0vey5Qg&pid=News",
         "timestamp": 1796556060.0
-    },
-    {
-        "id": "00d9640347",
-        "title_fa": "انفجار و آتش‌سوزی در تنگه هرمز؛ تشدید بحران در آب‌های جنوبی",
-        "title_en": "US-Iran War Live Updates: Israel says head of Hamas' military killed in Gaza airstrike",
-        "summary": [
-            "ارتش از آتش گرفتن یک شناور پس از برخورد با مین دریایی در شرق تنگه هرمز خبر داد.",
-            "سپاه پاسداران مدعی آتش گرفتن پنج تانکر در این منطقه شد که نشانگر بالا گرفتن ریسک امنیت کشتیرانی است.",
-            "عباس عراقچی در مجمع دوحه مدعی شد که ایالات متحده به اهداف خود در جنگ نرسیده است."
-        ],
-        "impact": "بالارفتن ریسک امنیت انرژی و بیمه در یکی از حیاتی‌ترین آبراه های جهان",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Indian Express",
-        "url": "https://indianexpress.com/article/world/us-iran-war-live-updates-tehran-fm-defends-attacks-on-arab-trump-warns-strikes-f16-crash-hormuz-shipping-india-oil-prices-10993452/",
-        "clean_url": "https://indianexpress.com/article/world/us-iran-war-live-updates-tehran-fm-defends-attacks-on-arab-trump-warns-strikes-f16-crash-hormuz-shipping-india-oil-prices-10993452",
-        "image": "https://images.indianexpress.com/2026/12/US_de3c74.jpg?w=1024",
-        "timestamp": 1796553840.0
-    },
-    {
-        "id": "256e53f400",
-        "title_fa": "ادعای توقیف شناور بدون‌سرنشین آمریکا توسط ایران",
-        "title_en": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-        "summary": [
-            "تبلیغات رسمی ایران با ادعای مصادره پهپاد دریایی آمریکا، خط مانور قدرتنما و عملیات روانی علیه نیروهای آمریکایی در منطقه را تشدید کرده است.",
-            "روایت‌سازی درباره ارتباط این شناور با عملیات نجات خلبان F-16، تلاشی برای القای ضعف در زنجیره امنیتی و عملیاتی ارتش آمریکا است.",
-            "این مواضع نشانه‌ای از احتمال بالارفتن تنش‌های سخت و مواجهه‌های پهپادی در خطوط دریانوردی خلیج فارس است."
-        ],
-        "impact": "تشدید جنگ روانی دریایی و بالا رفتن ریسک تصادفات نظامی در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.7,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1o5M2JSSjF2Z1pIV1hBTHh5YktfcGo0aTJuU2JCUnJ3ZlpUYXg1SnF2ZE03bEpQdHcwX0VmYlNORHFUVkFNOW1MQzYwMV9SOGRweVVFdzI1Vk1oWUlHVno2R0hCaHYtd0duMnVDWE4tTUZkcXNSQTcyc2Y2MUdXemNLWDI0UlhuVmxQaGk3d1dDdG5pT1h0Mm95Z3llNUU2bVJlQWdpeTZvMVlvU2RjVFk0WkXSAboBQVVfeXFMTUpMLUNNczV6SzRETWtqeGhqMlZVX0pRLUZFM25PSHR1eDJwTHc2SmttTUxHWFVLTXlfS0czNEZuem96SHhIMmh3T1NSTHcxVTZYYzN5b2VSSlhZXzFIaEI5ZGtWaDktaVhEUFJ4OWZzTnNnSzRQM3V4YjdMRUg4LW5WUV9kS2RkcEN5WlB3NzZ3MlI2emJMblhZT0pJYWNCMjltX01vVkZUX25rM2E5TXlURVJyZ29GVEFn?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1o5M2JSSjF2Z1pIV1hBTHh5YktfcGo0aTJuU2JCUnJ3ZlpUYXg1SnF2ZE03bEpQdHcwX0VmYlNORHFUVkFNOW1MQzYwMV9SOGRweVVFdzI1Vk1oWUlHVno2R0hCaHYtd0duMnVDWE4tTUZkcXNSQTcyc2Y2MUdXemNLWDI0UlhuVmxQaGk3d1dDdG5pT1h0Mm95Z3llNUU2bVJlQWdpeTZvMVlvU2RjVFk0WkXSAboBQVVfeXFMTUpMLUNNczV6SzRETWtqeGhqMlZVX0pRLUZFM25PSHR1eDJwTHc2SmttTUxHWFVLTXlfS0czNEZuem96SHhIMmh3T1NSTHcxVTZYYzN5b2VSSlhZXzFIaEI5ZGtWaDktaVhEUFJ4OWZzTnNnSzRQM3V4YjdMRUg4LW5WUV9kS2RkcEN5WlB3NzZ3MlI2emJMblhZT0pJYWNCMjltX01vVkZUX25rM2E5TXlURVJyZ29GVEFn",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796553675.0
     }
 ]
