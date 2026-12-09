@@ -406,6 +406,25 @@
         "timestamp": 1796798908.0
     },
     {
+        "id": "f9472e70dc",
+        "title_fa": "تعطیلی سراسری در ج.ا به دلیل بحران شدید گاز",
+        "title_en": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
+        "summary": [
+            "دولت برای مدیریت ناترازی گاز و جلوگیری از فروپاشی شبکه انرژی، ادارات و مدارس را تعطیل کرد.",
+            "بهانه آنفولانزا پوششی برای پنهان کردن ناتوانی در تامین سوخت زمستانی و فشارهای اقتصادی است.",
+            "تداوم تحریم‌های آمریکا و سوءمدیریت منابع، کشور را در آستانه یک بحران زیرساختی قرار داده است."
+        ],
+        "impact": "فلج شدن سیستم اداری و آموزشی کشور به دلیل ناتوانی در تامین انرژی.",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/09/middleeast/iran-public-sector-shutdown-intl",
+        "clean_url": "https://www.cnn.com/2026/12/09/middleeast/iran-public-sector-shutdown-intl",
+        "image": "http://www.bing.com/th?id=ONUT.duNiijL7txtphSh0sp2voA&pid=News",
+        "timestamp": 1796797920.0
+    },
+    {
         "id": "23b3bbc80e",
         "title_fa": "آیا اسرائیل در آستانه دوران پس از نتانیاهو است؟",
         "title_en": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
@@ -5452,23 +5471,5 @@
         "clean_url": "https://www.kaaltv.com/news/lawmakers-release-negotiated-text-for-2026-farm-bill",
         "image": "http://www.bing.com/th?id=ONUT.d7vI7FDsCAoOSUbaZdNR5A&pid=News",
         "timestamp": 1796590500.0
-    },
-    {
-        "id": "85b0d09070",
-        "title_fa": "گادی آیزنکوت در مسیر نخست‌وزیری اسرائیل",
-        "title_en": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-        "summary": [
-            "تغییرات سیاسی در تل‌آویو می‌تواند رویکرد این کشور را در قبال پرونده هسته‌ای ایران و گروه‌های نیابتی وارد فاز تازه‌ای کند.",
-            "آیزنکوت به عنوان چهره‌ای نظامی و امنیتی شناخته می‌شود که دیدگاه‌های صریحی درباره مهار تهدیدات منطقه‌ای دارد."
-        ],
-        "impact": "روی کار آمدن احتمالی آیزنکوت، دکترین نظامی اسرائیل در برابر محور مقاومت را تهاجمی‌تر می‌کند.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "NPR",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEN3bzFlUWRXTVlDeXNTblV3TnJXcFBzNjdUeFdaaHNGTUtnWnRueHUzc1ZFazMtU3FrTWNrcnZleE50anowTU9SR3JmYzdfdFV4S3BjUWdVVE5zV0lzQVE1UFBZeVZsTnFPTHJPZU15bXhBNlk1WUpoOG1zX0k3NjZWVlFIdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaEN3bzFlUWRXTVlDeXNTblV3TnJXcFBzNjdUeFdaaHNGTUtnWnRueHUzc1ZFazMtU3FrTWNrcnZleE50anowTU9SR3JmYzdfdFV4S3BjUWdVVE5zV0lzQVE1UFBZeVZsTnFPTHJPZU15bXhBNlk1WUpoOG1zX0k3NjZWVlFIdw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796590017.0
     }
 ]
