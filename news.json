@@ -1,5 +1,23 @@
 [
     {
+        "id": "c634050272",
+        "title_fa": "تعطیلی ادارات و کسب‌وکارها در ایران برای ذخیره سوخت",
+        "title_en": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
+        "summary": [
+            "به گزارش روزنامه گاردین، ایران در پی فشار ناشی از جنگ بر منابع انرژی، ادارات دولتی و کسب‌وکارها را تعطیل کرده است.",
+            "بر اساس گزارش گاردین، این تصمیم با هدف صرفه‌جویی در مصرف سوخت و مدیریت فشارهای واردشده به شبکه تأمین انرژی اتخاذ شده است."
+        ],
+        "impact": "تعطیلی واحدهای اداری و تجاری می‌تواند روند ارائه خدمات عمومی و فعالیت‌های اقتصادی روزمره را با اختلال روبه‌رو کند.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEtqMlhheURWMnZSaVEtZ3lKNHloQmVDUjJYSnNKQjB6SXZPT0JsWDE0a1hLdldYTGtPRG40UGVtcjF4TXJvQlp4Z2o3bTk1MGNSUzVJUndZWmdnOEgzSTM3UUJxRlllLTVWNksyWWs2SUVfdHBIMmttZUk3X2pPQy1pVGZpNlZQaDVvdHdYSURtRms2YUtoN1dNVFB3bEk0TTkwUVY3U3hXWDdUM3RCZDNLLW9KTXZ3WUhMTzZuSTNlMlRzdFY4blFkMlB4TGJBdDM2Zi11U2lobFJw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEtqMlhheURWMnZSaVEtZ3lKNHloQmVDUjJYSnNKQjB6SXZPT0JsWDE0a1hLdldYTGtPRG40UGVtcjF4TXJvQlp4Z2o3bTk1MGNSUzVJUndZWmdnOEgzSTM3UUJxRlllLTVWNksyWWs2SUVfdHBIMmttZUk3X2pPQy1pVGZpNlZQaDVvdHdYSURtRms2YUtoN1dNVFB3bEk0TTkwUVY3U3hXWDdUM3RCZDNLLW9KTXZ3WUhMTzZuSTNlMlRzdFY4blFkMlB4TGJBdDM2Zi11U2lobFJw",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796806740.0
+    },
+    {
         "id": "96c9265365",
         "title_fa": "واکنش دوگانه ایرانیان به تغییر احتمالی در کابینه اسرائیل",
         "title_en": "How Iranians view the prospect of a new Israeli prime minister",
@@ -5445,23 +5463,5 @@
         "clean_url": "https://www.moneycontrol.com/world/iran-s-araghchi-defends-strikes-on-us-bases-in-gulf-warns-war-could-spiral-out-of-control-article-14097093.html",
         "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261008120555_Araghchi-4.jpg?impolicy=website&width=770&height=431",
         "timestamp": 1796550360.0
-    },
-    {
-        "id": "f5ee9eb3e0",
-        "title_fa": "خطای فنی در انتشار گزارش اسرائیل هیوم",
-        "title_en": "Eight questions for Eisenkot",
-        "summary": [
-            "لینک مرجع مربوط به گزارش روزنامه اسرائیل هیوم با خطای سرور مواجه شده است.",
-            "محتوای اصلی درباره پرسش‌ها از آیزنکوت در دسترس نیست."
-        ],
-        "impact": "این خبر به دلیل نقص فنی قابلیت تحلیل ژئوپلیتیک ندارد.",
-        "tag": "فنی",
-        "urgency": 1,
-        "sentiment": 0.0,
-        "source": "Israel Hayom",
-        "url": "https://www.israelhayom.com/opinions/eight-questions-for-eisenkot/",
-        "clean_url": "https://www.israelhayom.com/opinions/eight-questions-for-eisenkot",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796549100.0
     }
 ]
