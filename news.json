@@ -1,5 +1,24 @@
 [
     {
+        "id": "d002a55770",
+        "title_fa": "سردرگمی کاخ سفید در تعریف پایان بازی با ج.ا",
+        "title_en": "What Makes the Iran War So Dangerous Is What Everyone Is Missing: Trump Has No Clear Way Out",
+        "summary": [
+            "تیم ترامپ هنوز تعریف مشخصی از پیروزی یا نقطه پایان درگیری با ج.ا ندارد.",
+            "فرماندهی مرکزی آمریکا در حال تلاش برای تدوین سناریوهای خروج است، اما فقدان استراتژی شفاف، وضعیت را به یک بن‌بست خطرناک تبدیل کرده.",
+            "دیپلماسی در دوحه به بن‌بست خورده و هیچ چشم‌اندازی برای پایان تنش‌ها دیده نمی‌شود."
+        ],
+        "impact": "فقدان نقشه راه مشخص، ریسک درگیری‌های فرسایشی و غیرقابل پیش‌بینی را برای آمریکا افزایش می‌دهد.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "nationalsecurityjournal",
+        "url": "https://nationalsecurityjournal.org/what-makes-the-iran-war-so-dangerous-is-what-everyone-is-missing-trump-has-no-clear-way-out/",
+        "clean_url": "https://nationalsecurityjournal.org/what-makes-the-iran-war-so-dangerous-is-what-everyone-is-missing-trump-has-no-clear-way-out",
+        "image": "https://nationalsecurityjournal.org/wp-content/uploads/2026/10/Donald-Trump-Speaking.jpg",
+        "timestamp": 1796821260.0
+    },
+    {
         "id": "074bb78272",
         "title_fa": "تعطیلی سراسری در ایـران زیر فشار بحران انرژی و تحریم‌ها",
         "title_en": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate",
@@ -5449,23 +5468,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeEY2Ym5XR2V3UTBNWHJpMm1YU01kcmZfd0g1T2ZZV0xYaVJ5NTFBWkxCNVhLaEJ4amFfX2ZrRmNhUEhiOC1OTF9YWFEzNTFhNHZaX0dNd2lsQ3V2TGpYZjdCU2F1UUNaNFJlb3hPYi1ESU9oRGxlbWhiNVNLSkpKRHRKeEM0UmhMblBZSDJER0ZMQ19QU0M3UndmVjduOHlLeHZBU2tn",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796586840.0
-    },
-    {
-        "id": "a4cbfd5cc3",
-        "title_fa": "فشار لیکود برای شکست ائتلاف رقیب در اسرائیل",
-        "title_en": "Likud urges MKs in Eisenkot's bloc to vote against government as deadline looms",
-        "summary": [
-            "حزب لیکود به رهبری بنیامین نتانیاهو به دنبال فروپاشی ائتلاف رقیب در آخرین ساعات مهلت قانونی است.",
-            "شکاف‌های درونی و مخالفت‌ها با دولت در حال شکل‌گیری، فرصتی برای نتانیاهو فراهم کرده تا مانع تشکیل کابینه مخالفان شود."
-        ],
-        "impact": "این کشمکش سیاسی می‌تواند به سقوط تلاش‌های مخالفان و تمدید بحران سیاسی در تل‌آویو منجر شود.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/likud-urges-mks-in-eisenkots-bloc-to-vote-against-government-as-deadline-looms/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/likud-urges-mks-in-eisenkots-bloc-to-vote-against-government-as-deadline-looms",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/montage-2up-20261124-92e576-640x400.jpg",
-        "timestamp": 1796586000.0
     }
 ]
