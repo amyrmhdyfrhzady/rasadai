@@ -236,6 +236,24 @@
         "timestamp": 1796760300.0
     },
     {
+        "id": "3b290c5fe0",
+        "title_fa": "حواشی امنیتی انویدیا و فشار بر کاخ سفید",
+        "title_en": "Scott Jennings on Nvidia scandal: Have ‘a little patience here’",
+        "summary": [
+            "مدیرعامل انویدیا به دلیل ارتباط مشکوک و انتقال تراشه‌های پیشرفته به چین زیر ذره‌بین کنگره رفته است.",
+            "کاخ سفید فعلاً اصرار دارد که پرونده‌ای برای تحقیق از او باز نشده است."
+        ],
+        "impact": "تشدید نظارت‌های امنیتی بر شرکت‌های تکنولوژی آمریکایی و معاملات با چین.",
+        "tag": "تکنولوژی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/08/politics/video/scott-jennings-on-nvidia-scandal-have-a-little-patience-here",
+        "clean_url": "https://www.cnn.com/2026/12/08/politics/video/scott-jennings-on-nvidia-scandal-have-a-little-patience-here",
+        "image": "https://media.cnn.com/api/v1/images/stellar/prod/thumb-23226012-1947002-827-thumb.jpg?c=16x9&q=w_800,c_fill",
+        "timestamp": 1796759160.0
+    },
+    {
         "id": "888c76dbb8",
         "title_fa": "ادعای سپاه درباره شکار ۹۱ پهپاد آمریکایی",
         "title_en": "Iran’s Revolutionary Guard says it shot down or captured 91 US drones",
@@ -5443,23 +5461,5 @@
         "clean_url": "https://www.msn.com/en-au/news/other/inside-the-nobel-peace-prize-committee-as-chairman-ousted/ar-AA2iY80D",
         "image": "http://www.bing.com/th?id=ONUT.-vwjLn-sm5Yce7XZjGqJMA&pid=News",
         "timestamp": 1796524945.0
-    },
-    {
-        "id": "47a4d9f885",
-        "title_fa": "افشای فشار بر خانواده یک چهره سیاسی مخالف ج.ا",
-        "title_en": "Joe Kent says wife is being targeted for his views on Iran",
-        "summary": [
-            "جو کنت مدعی شد همسرش به خاطر مواضع ضدج.ا او تحت فشار و هدف آزار قرار گرفته است.",
-            "این اتفاق ابعاد جدیدی از تلاش‌های عوامل وابسته به حکومت برای ارعاب منتقدان در خارج از مرزها را نمایان می‌کند."
-        ],
-        "impact": "تشدید حساسیت نهادهای امنیتی غرب نسبت به تحرکات برون‌مرزی ج.ا علیه خانواده مخالفان.",
-        "tag": "امنیتی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "The Seattle Times",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTVvZ2VQTFc4NWdod1ZqVmd0VzQtSEFVMWRPUWJWSThWT2tqcDZXdlpfcWx2c2NkcUJNQkhkYm1HRXFEUE16ODRQZV9fWkVKd3VUX1lrbVJyZ281REhEVUNRZTA3UlYtbWZ6NE5US0JtZWhWUG9tblItb1hEellIVDB6aFhOcW5jYTlWMXFOaVRyLUk4QldxaXZZekZ2bmk4U1NrYkpEeUthZ1ZkX1F3?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTVvZ2VQTFc4NWdod1ZqVmd0VzQtSEFVMWRPUWJWSThWT2tqcDZXdlpfcWx2c2NkcUJNQkhkYm1HRXFEUE16ODRQZV9fWkVKd3VUX1lrbVJyZ281REhEVUNRZTA3UlYtbWZ6NE5US0JtZWhWUG9tblItb1hEellIVDB6aFhOcW5jYTlWMXFOaVRyLUk4QldxaXZZekZ2bmk4U1NrYkpEeUthZ1ZkX1F3",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796524635.0
     }
 ]
