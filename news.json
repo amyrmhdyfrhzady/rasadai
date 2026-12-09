@@ -18,6 +18,25 @@
         "timestamp": 1796843054.0
     },
     {
+        "id": "1b9b750a58",
+        "title_fa": "کوری اطلاعاتی آژانس اتمی درباره ذخایر غنی‌شده ایران",
+        "title_en": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
+        "summary": [
+            "رافائل گروسی اعلام کرده تسلط اطلاعاتی آژانس بر ذخایر اورانیوم غنی‌شده کاملاً از دست رفته و هر توافق کاغذی بدون بازرسی میدانی بی‌ارزش است.",
+            "هم‌زمان با رایزنی‌های پشت‌پرده قطر و پاکستان برای میانجی‌گری میان ترامپ و تهران، ابهام درباره بیش از ۴۴۰ کیلوگرم اورانیوم غنی‌شده بالا رفته است.",
+            "آژانس نسبت به تعهدات صرفاً کلامی هشدار داده و فشار بر واشنگتن برای اتخاذ مواضع قاطع‌تر در قبال برنامه هسته‌ای حاکمیت را افزایش داده است."
+        ],
+        "impact": "افزایش احتمال صدور قطعنامه توبیخی در شورای حکام و تشدید ریسک تقابل نظامی با تاسیسات هسته‌ای.",
+        "tag": "هسته‌ای",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
+        "clean_url": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
+        "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/68436236-bc18-42a1-9dbf-e18ec0d2b159/543691f4-d215-4053-a092-bcdd54d7ee12/1280x720/match/896/500/image.jpg?ve=1&amp;tl=1",
+        "timestamp": 1796841300.0
+    },
+    {
         "id": "aa87fba0f8",
         "title_fa": "تحریم‌های جدید ایالات متحده علیه جـ.ـهـ.ـوـ.ـرـ.ـی اـ.ـسـ.ـلاـ.ـمـ.ـی",
         "title_en": "FACTBOX – What to know about the US' latest Iran sanctions",
@@ -5453,23 +5472,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NbWxWa0FvUVFONHJXaWx1UzRIVTB2RHM5X1JiRnRCSUxfcUFBSlpwbG90M3dmRkE1dDRBamlJODNlWmxscVY4THdLTVA4b2x1ZUY3Wk5ma0VBc0JfZFpneUI2QVdIQTU2N1J3ano0M2dsV3ZnQ24zMFBqWQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796611239.0
-    },
-    {
-        "id": "f1ff7d22e1",
-        "title_fa": "آیزونکوت برای به زیر کشیدن نتانیاهو خیز برداشت",
-        "title_en": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
-        "summary": [
-            "گادی آیزونکوت از تشکیل دولت جدید برای کنار زدن بنیامین نتانیاهو خبر داد.",
-            "این تحول سیاسی می‌تواند معادلات قدرت در تل‌آویو و سیاست‌های منطقه‌ای این کشور را وارد فاز تازه‌ای کند."
-        ],
-        "impact": "تغییر احتمالی در ساختار قدرت اسرائیل و تاثیر مستقیم بر تصمیمات جنگی این رژیم.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": 0.1,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796610698.0
     }
 ]
