@@ -274,6 +274,25 @@
         "timestamp": 1796829210.0
     },
     {
+        "id": "36306b101f",
+        "title_fa": "تهدید دوباره ترامپ به حمله نظامی به ایران",
+        "title_en": "Trump reiterates threat over Iran's Pickaxe Mountain, warns of possible further strike",
+        "summary": [
+            "دونالد ترامپ با اشاره به تاسیسات اتمی، احتمال حملات نظامی تازه علیه جـمـهـوریت را روی میز نگه داشته است.",
+            "فشار حداکثری واشنگتن با تهدیدهای صریح نظامی وارد فاز تازه‌ای شده و گزینه ضربات بیشتر حذف نشده است.",
+            "وزیر خزانه‌داری آمریکا وضعیت اقتصادی ایران را بحرانی و شکننده توصیف کرده است."
+        ],
+        "impact": "بازارهای انرژی خود را برای تنش‌های ژئوپلیتیک و نوسانات شدید آماده می‌کنند.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "scanx",
+        "url": "https://scanx.trade/stock-market-news/global/trump-reiterates-threat-iran-s-pickaxe-mountain-warns-possible/58398657",
+        "clean_url": "https://scanx.trade/stock-market-news/global/trump-reiterates-threat-iran-s-pickaxe-mountain-warns-possible/58398657",
+        "image": "https://news-images.dhan.co/trump-reiterates-threat-iran-s-pickaxe-mountain-warns-possible.jpg",
+        "timestamp": 1796824260.0
+    },
+    {
         "id": "3ce49e0199",
         "title_fa": "حمله مشترک به اهداف ج.ا و تعطیلی میادین گازی اسرائیل",
         "title_en": "U.S., Israel Launch Attacks on Iran – Israel Shuts Down Gas Fields",
@@ -5455,23 +5474,5 @@
         "clean_url": "https://www.detroitnews.com/story/news/politics/2026/12/07/iran-war-needs-independent-probe-similar-to-911-commission-senate-democrats-say/93126669007",
         "image": "http://www.bing.com/th?id=ONUT.wnXkwykETwYlJPYz1p5oWQ&pid=News",
         "timestamp": 1796621340.0
-    },
-    {
-        "id": "f2a10f4f60",
-        "title_fa": "هدف قرار گرفتن نفتکش‌های حامل گاز ایـران در خلیج فارس",
-        "title_en": "US strikes Iranian LPG tankers as naval blockade tightens in Gulf",
-        "summary": [
-            "نیروهای آمریکایی دو فروند کشتی حامل گاز مایع را که تحریم شده بودند، پس از بی‌توجهی به اخطارها هدف قرار دادند.",
-            "این اقدام در راستای سخت‌تر شدن محاصره دریایی و قطع درآمدهای انرژی حکومت صورت گرفته است."
-        ],
-        "impact": "تشدید فشار نظامی و دریایی بر صادرات انرژی جـمهوری اسـلامی",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "scanx",
-        "url": "https://scanx.trade/stock-market-news/global/us-strikes-iranian-lpg-tankers-naval-blockade-tightens-gulf/58194898",
-        "clean_url": "https://scanx.trade/stock-market-news/global/us-strikes-iranian-lpg-tankers-naval-blockade-tightens-gulf/58194898",
-        "image": "https://news-images.dhan.co/us-strikes-iranian-lpg-tankers-naval-blockade-tightens-gulf.jpg",
-        "timestamp": 1796620500.0
     }
 ]
