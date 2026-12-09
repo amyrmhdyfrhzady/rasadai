@@ -1,5 +1,24 @@
 [
     {
+        "id": "96c9265365",
+        "title_fa": "واکنش دوگانه ایرانیان به تغییر احتمالی در کابینه اسرائیل",
+        "title_en": "How Iranians view the prospect of a new Israeli prime minister",
+        "summary": [
+            "بخش زیادی از جامعه ایران رفتن نتانیاهو را به دلیل کاهش تنش‌های نظامی محتمل می‌دانند.",
+            "برخی تحلیل‌گران معتقدند جانشینان احتمالی نیز سیاست سختی در قبال تهران دنبال می‌کنند.",
+            "تشکیل دولت اضطراری توسط آیزنکوت معادلات سیاسی تل‌آویو را وارد فاز تازه‌ای کرده است."
+        ],
+        "impact": "تغییرات سیاسی در تل‌آویو می‌تواند استراتژی منطقه‌ای جمهوری اسلامی را دچار چالش کند.",
+        "tag": "منطقه‌ای",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "Middle East Eye",
+        "url": "https://www.middleeasteye.net/news/how-iranians-view-prospect-new-israeli-prime-minister",
+        "clean_url": "https://www.middleeasteye.net/news/how-iranians-view-prospect-new-israeli-prime-minister",
+        "image": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/iran-tehran-billboard-us-israeli-politicians-20-nov-2026-reuters.jpg.jpg?itok=Be7cIxdS",
+        "timestamp": 1796806200.0
+    },
+    {
         "id": "3e830ba9c1",
         "title_fa": "روایت تسنیم از فشار آمریکا بر کشورها برای تشدید تحریم‌های ایران",
         "title_en": "US Pressuring Countries to Intensify Sanctions against Iran: FM",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://www.israelhayom.com/opinions/eight-questions-for-eisenkot",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796549100.0
-    },
-    {
-        "id": "e3aec88bec",
-        "title_fa": "بازیگری اسـراییل؛ مانع اصلی توافق هسته‌ای تهران و واشنگتن",
-        "title_en": "Israel’s involvement complicates efforts to resolve US-Iran nuclear dispute: Turkish foreign minister",
-        "summary": [
-            "آنکارا دخالت‌های تل‌آویو را عامل اصلی گره خوردن پرونده مذاکرات اتمی می‌داند.",
-            "دیپلماسی پنهان و آشکار میان آمریکا و ایران زیر سایه سنگین تنش‌های منطقه‌ای قرار گرفته است."
-        ],
-        "impact": "افزایش بن‌بست دیپلماتیک و تداوم سایه جنگ بر سر مذاکرات اتمی.",
-        "tag": "هسته‌ای",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "Middle East Monitor",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNblFaa1dKLUpURkFSSV8yNVFadlU4dVpqY0gzUnVQa2hJN09fRXRNZ293Z0ZwX0VldFJlSU5RMXBNY191bDc4THp6d1lNdGhuY2tBakpfUGNCVjlhX0VBS1NxdnNMMGxTdFZTRWhTd0dWQ3R0MUFLZGNRT1BDZVJMZ0FuOF9nVlg5QV8zeFc3Vml1cEx3N1VKenJKelZCdl9rcUI0VzgtaHpGNUgwX1drZE5GcHUtLXI2UGdSQnQyUVJYWnFBQVRDNnZsR1lzYU40bVExVnJnd3pnWkXSAeABQVVfeXFMUEV0VHkwUHI4R2ZRaTNrOVFlcjJocTJQbW9EVmc3LWx0MUJhREZtaFJhMl9ZaDRzelkxdDhyOVZ2M0ZieWh6T2pGV09uNXdIUkxfcVhic25BQ255U0NPNDJCeWVqTTFIMWZPeUJpM2tpOUR1X1lMbHBrUGZCOXVITlZkbEpoUzdZWnRBRXl2TmhGLWUwbC0teTFPVWstdUF3UDFRekRaMzdIeEdPdU1zT3NVN19wazkxeGxmdDVLRERiMWpHWElnNHRFazFXUG9fSTVEOTV6VXBWdVJfaUFFYjY?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNblFaa1dKLUpURkFSSV8yNVFadlU4dVpqY0gzUnVQa2hJN09fRXRNZ293Z0ZwX0VldFJlSU5RMXBNY191bDc4THp6d1lNdGhuY2tBakpfUGNCVjlhX0VBS1NxdnNMMGxTdFZTRWhTd0dWQ3R0MUFLZGNRT1BDZVJMZ0FuOF9nVlg5QV8zeFc3Vml1cEx3N1VKenJKelZCdl9rcUI0VzgtaHpGNUgwX1drZE5GcHUtLXI2UGdSQnQyUVJYWnFBQVRDNnZsR1lzYU40bVExVnJnd3pnWkXSAeABQVVfeXFMUEV0VHkwUHI4R2ZRaTNrOVFlcjJocTJQbW9EVmc3LWx0MUJhREZtaFJhMl9ZaDRzelkxdDhyOVZ2M0ZieWh6T2pGV09uNXdIUkxfcVhic25BQ255U0NPNDJCeWVqTTFIMWZPeUJpM2tpOUR1X1lMbHBrUGZCOXVITlZkbEpoUzdZWnRBRXl2TmhGLWUwbC0teTFPVWstdUF3UDFRekRaMzdIeEdPdU1zT3NVN19wazkxeGxmdDVLRERiMWpHWElnNHRFazFXUG9fSTVEOTV6VXBWdVJfaUFFYjY",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796549040.0
     }
 ]
