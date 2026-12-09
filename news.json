@@ -439,6 +439,24 @@
         "timestamp": 1796789465.2198868
     },
     {
+        "id": "990d5044d1",
+        "title_fa": "ادعای ارتش درباره افزایش انبار پهپادهای آرش",
+        "title_en": "Iran says Arash drone stockpile exceeds pre-war level",
+        "summary": [
+            "علی جهانشاهی مدعی شد تولید پهپادهای انتحاری آرش با برد دوهزار کیلومتر بعد از درگیری‌ها متوقف نشده است.",
+            "این ادعاها در شرایطی مطرح می‌شود که دونالد ترامپ گزینه حمله هوایی را روی میز بررسی دارد."
+        ],
+        "impact": "نمایش قدرت پهپادی در سایه تهدیدهای نظامی ترامپ",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/world/articles/iran-says-arash-drone-stockpile-115123881.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/iran-says-arash-drone-stockpile-115123881.html",
+        "image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News",
+        "timestamp": 1796788260.0
+    },
+    {
         "id": "d441a4598c",
         "title_fa": "آیا آیزنکت رویکرد اسرائیل در برابر تـهـران را تغییر می‌دهد؟",
         "title_en": "Will Eisenkot change Israel's approach to Iran? Tehran weighs the risks",
@@ -5445,23 +5463,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFM5N0x2Qm4zM3lLSGVnU2RwTTNLdG1ZSWNwNzRKdTZneEtWSk1pS2pQYWlxRVBrT200UlVpQS04TlhFTzRUNmJnUmZzQWJuZ0dONlBnaVJsbDN1WUw2azRXSXhuck5ERHdYWkhMczMxeGNvOXFLMG5QdVVMNkR5R1pjWWo2RUI3TDZYVWE1S0pFVlVXS0o2N2FoejJPZFZCSXFhVzBycjdreHJ4TmxKWU9EOV85RXNnVzRNanR0X2lqN2hYeno40gHMAUFVX3lxTE1wX3ZzYkxTTTJ5Rk5SWGdDcGk0Yk1pbW9ScXZmVEsteUxtNzFyYTItRi1fV0F1cHFJcVNJM3JUNnlwdUdLNlYyOVkyREdoRVFqcUZTR1pqVm5sYVc2MnpnQ1RWNW5lby1iTmh5S2lpOE9NUFRNSXpDaXBJaWFmaEdRemdhZ0tWX3E4MFFnNl9uOUNSTkRkcDB2NTlPS0R5QUIzWjI1Z1NMVmZhLTVxZDNBcTlxVXJWOHVUSDFWQjBFRWd3eVViMFVzaEtGNg",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796572828.0
-    },
-    {
-        "id": "494fc94ee3",
-        "title_fa": "فشار ترامپ به فدرال رزرو برای کاهش فوری نرخ بهره",
-        "title_en": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut",
-        "summary": [
-            "ترامپ سیاست‌های فدرال رزرو را عامل اصلی مرگ بازار مسکن و رکود صنایع آمریکا می‌داند.",
-            "رئیس‌جمهور آمریکا خواستار کاهش بزرگ نرخ بهره به جای اقدامات قطره‌چکانی شد تا بدهی‌ها کاهش یابد."
-        ],
-        "impact": "بازارهای مالی منتظر تصمیمات نشست آتی فدرال رزرو تحت فشار شدید سیاسی هستند.",
-        "tag": "ارز",
-        "urgency": 7,
-        "sentiment": -0.2,
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/policy/articles/trump-blames-fed-dead-housing-003338170.html",
-        "clean_url": "https://finance.yahoo.com/economy/policy/articles/trump-blames-fed-dead-housing-003338170.html",
-        "image": "http://www.bing.com/th?id=ONUT.x3xNGE1xm9advUBptcaEeQ&pid=News",
-        "timestamp": 1796572800.0
     }
 ]
