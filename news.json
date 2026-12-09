@@ -440,6 +440,24 @@
         "timestamp": 1796793463.0
     },
     {
+        "id": "d91d6cc18b",
+        "title_fa": "اعتراف مجتبی خامنه‌ای به بحران داخلی و ترس از تفرقه",
+        "title_en": "Iran’s supreme leader warns of US-Israeli attempts ‘to sow discord’ within nation",
+        "summary": [
+            "مجتبی خامنه‌ای در پیامی مکتوب از تلاش آمریکا و اسرائیل برای ایجاد شکاف داخلی ابراز نگرانی کرد.",
+            "تعطیلی یک‌روزه ادارات دولتی در تهران نشان‌دهنده عمق بحران تامین سوخت و ناتوانی حکومت در مدیریت شرایط است."
+        ],
+        "impact": "بحران انرژی و ترس حاکمیت از اعتراضات مردمی، سیستم اجرایی کشور را به سمت تعطیلی کشانده است.",
+        "tag": "بحران",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/irans-supreme-leader-warns-of-us-israeli-attempts-to-sow-discord-within-nation",
+        "clean_url": "https://www.timesofisrael.com/irans-supreme-leader-warns-of-us-israeli-attempts-to-sow-discord-within-nation",
+        "image": "http://www.bing.com/th?id=ONUT.kbDIkPkItCNQOJogTT-8mw&pid=News",
+        "timestamp": 1796793240.0
+    },
+    {
         "id": "caba79f44d",
         "title_fa": "گزارش صدای آمریکا از تداوم فشارهای مالی واشنگتن بر ایران",
         "title_en": "U.S. Continues to Tighten Financial Noose Around Iran - VOA",
@@ -5448,24 +5466,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42TGVWMjBzTThhT0FuMnVuOVB5R1p2NVAtUFF5a2FCbEk2YU82UWJJanpnOE9zSWJPeXVxVXF1SzJzSGpzbWE5UUptVmRaV0d5VERNN3A1SVhua1QzRUN0WWRNMDFSbk1qXzlVX1VRLWY",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796584667.0
-    },
-    {
-        "id": "8da5165647",
-        "title_fa": "نقشه پکن برای جهش تکنولوژیک و مقابله با کندی رشد اقتصادی",
-        "title_en": "China vows to push industrial upgrading as exports carry its economy",
-        "summary": [
-            "پکن تصمیم گرفته با سرمایه‌گذاری سنگین روی نوسازی صنعتی و انقلاب فناوری در سال آینده، رکود بازار داخلی را جبران کند.",
-            "کاهش تقاضای داخلی باعث شده اقتصاد چین بیش از هر زمان دیگری به صادرات تکیه کند؛ موضعی که خطر درگیری با تعرفه‌های غربی را بالا می‌برد.",
-            "چین با بومی‌سازی زنجیره تولید فناوری، سعی دارد اثر تحریم‌های تجاری آمریکا را کاملاً خنثی کند."
-        ],
-        "impact": "تشدید جنگ تجاری و رقابت صنعتی میان چین و قدرت‌های غربی در سال آینده.",
-        "tag": "اقتصاد جهانی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Miami Herald",
-        "url": "https://www.miamiherald.com/news/business/article318431393.html",
-        "clean_url": "https://www.miamiherald.com/news/business/article318431393.html",
-        "image": "http://www.bing.com/th?id=ONUT.PFcP7Hm4GJUzFOaeMsst8Q&pid=News",
-        "timestamp": 1796584260.0
     }
 ]
