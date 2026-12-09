@@ -1,5 +1,24 @@
 [
     {
+        "id": "7349a9b504",
+        "title_fa": "سقوط بی‌سابقه اقتصاد؛ تورم ۸۸ درصدی و قطع کامل درآمد نفتی",
+        "title_en": "Seven circles of blockade: Iran's economy will not survive another year of siege",
+        "summary": [
+            "تورم سالانه به مرز ۸۹ درصد رسیده و قیمت مواد غذایی در مناطق روستایی بیش از ۱۰۷ درصد گران‌تر شده است.",
+            "با افت نزدیک به ۳۰ درصدی صادرات غیرنفتی و واردات، درآمد نفتی ایران از چین نیز به صفر نزدیک می‌شود.",
+            "نهادهای امنیتی و نظامی با بهره‌برداری مالی از شرایط تحریم و محاصره، جلوی هرگونه اصلاح ساختاری را گرفته‌اند."
+        ],
+        "impact": "کاهش ۸ درصدی تولید ناخالص داخلی، قفل شدن تجارت خارجی و فروپاشی کامل قدرت خرید جامعه.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.95,
+        "source": "theins",
+        "url": "https://theins.press/en/economics/300425",
+        "clean_url": "https://theins.press/en/economics/300425",
+        "image": "https://theins.press/storage/share/300/300425/2d447a7c63e6.png",
+        "timestamp": 1796810040.0
+    },
+    {
         "id": "c634050272",
         "title_fa": "تعطیلی ادارات و کسب‌وکارها در ایران برای ذخیره سوخت",
         "title_en": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
@@ -362,6 +381,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUUpxQmVJMldzZ2Z3SDNzNkhRU1RVdG12WUs5UHpoRVhEYlB2V3ZXaG5nUFZPdGtKYzk2QWx6SkwtMmVEcGJoaHEzNUhnN1JrY2trRS1sYXN0SlJmU3VuMXNCQjFsZmU4UHFDVmdlWlAteGJudHozN2Z5V0w0ZlU",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796781671.0
+    },
+    {
+        "id": "9f16630dd4",
+        "title_fa": "فلج شدن شریان انرژی؛ تعطیلی ادارات و سردرگمی مردم",
+        "title_en": "Inside Iran’s gruelling fuel crisis: Closure of government offices to people sleeping in cars",
+        "summary": [
+            "کمبود شدید سوخت و بحران عمیق انرژی، ساعات کاری و ادارات دولتی را قفل کرده و زندگی روزمره مردم را به خط پایان کشانده است.",
+            "فشار هم‌زمان محاصره دریایی آمریکا، تحریم‌ها و سقوط بی‌سابقه‌ی ارزش ریال، تامین حداقل سوخت مورد نیاز کشور را غیرممکن کرده است."
+        ],
+        "impact": "از دست رفتن توان خدماتی زیرساخت‌ها و جهش ناگهانی نارضایتی‌های اجتماعی.",
+        "tag": "اقتصادی",
+        "urgency": 7,
+        "sentiment": -0.85,
+        "source": "Firstpost",
+        "url": "https://www.firstpost.com/explainers/inside-irans-gruelling-fuel-crisis-closure-of-government-offices-to-people-sleeping-in-cars-14065451.html",
+        "clean_url": "https://www.firstpost.com/explainers/inside-irans-gruelling-fuel-crisis-closure-of-government-offices-to-people-sleeping-in-cars-14065451.html",
+        "image": "http://www.bing.com/th?id=ONUT.3TTpCGnNvivez4FfoAbp9Q&pid=News",
+        "timestamp": 1796781300.0
     },
     {
         "id": "cfbeb83589",
@@ -5427,42 +5464,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQVgwT19IWWtQelZuS1g0WU9pVzl0SjBKb19jWEc1M29kcVBDM2NvNDR1NE5aekkwMUROWkUwSk80NlZYdWdvMEFYeW43WV9sM056WVcyZjZYRHI1Ulhaanl1Qmd1Tmg3R2J4c1hPdGZRN0RVMVVZZHhZNU1sU3FLcWhKUjN5ZU9rRV9Sb2UzeW5WYlgzMlktNnQwMTJ5WkNrWG8wdElBUDhYVk96dzdpSUxsdW96dmdVQkE",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796552037.0
-    },
-    {
-        "id": "526eb92ecb",
-        "title_fa": "دعوای رانت خودرو در دل بحران جنگ و تحریم",
-        "title_en": "Iran's lucrative car market remains a political priority even amid war",
-        "summary": [
-            "مقامات ارشد حکومتی با وجود بحران شدید ارزی و سایه جنگ، باز هم دور هم جمع شدند تا درباره واردات خودرو تصمیم بگیرند.",
-            "قالیباف و وزرای اقتصادی در حالی از جلوگیری از رانت صحبت می‌کنند که بازار خودرو همچنان در انحصار خودروسازان داخلی است."
-        ],
-        "impact": "تلاش مقامات برای حفظ بازار انحصاری خودرو هم‌زمان با بحران کمبود ارز.",
-        "tag": "اقتصادی",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612053903",
-        "clean_url": "https://www.iranintl.com/en/202612053903",
-        "image": "http://www.bing.com/th?id=ONUT.AseZK8PDXhyB6PuwuHvCrw&pid=News",
-        "timestamp": 1796551740.0
-    },
-    {
-        "id": "54ddc92c64",
-        "title_fa": "صدور گواهینامه موتورسیکلت برای زنان با شرط حجاب اجباری",
-        "title_en": "Iran grants women motorcycle licences, requires hijab",
-        "summary": [
-            "پلیس جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی از رفع موانع قانونی برای صدور گواهینامه موتورسیکلت زنان خبر داد.",
-            "این اقدام همچنان با پافشاری بر حجاب اجباری برای موتورسواران همراه است.",
-            "پیش‌تر زنان برای راندن موتور در یک خلأ قانونی و ریسک برخورد مواجه بودند."
-        ],
-        "impact": "عقب‌نشینی جزئی نهادهای امنیتی در برابر مطالبات زنان هم‌زمان با تشدید کنترل‌های اجتماعی.",
-        "tag": "اجتماعی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab",
-        "clean_url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab",
-        "image": "http://www.bing.com/th?id=ONUT.KR1tm861P5kb8TZxFpWkPw&pid=News",
-        "timestamp": 1796551200.0
     }
 ]
