@@ -1,5 +1,23 @@
 [
     {
+        "id": "9280ee6070",
+        "title_fa": "بازگشت دلال نفتی رژیم به بازار لندن پس از لغو حکم",
+        "title_en": "Iran’s sanctions-busting oil trader is off death row and back in business in London",
+        "summary": [
+            "دلال نفتی که پیش‌تر به اتهام دور زدن تحریم‌ها با حکم سنگین مواجه بود، آزاد شده است.",
+            "این بازگشت نشان‌دهنده حفره‌های امنیتی و نظارتی در سیستم مالی غرب برای کنترل شبکه فروش نفت ج.ا است."
+        ],
+        "impact": "تسهیل دوباره جریان پول برای شبکه غیرقانونی فروش نفت در اروپا.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796813968.0
+    },
+    {
         "id": "b319da0bee",
         "title_fa": "تحریم‌های جدید آمریکا علیه شبکه حمل‌ونقل نفت جـ.م.ا",
         "title_en": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
@@ -474,6 +492,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Oblg1Tkk1UWlNclFxam1yRXY4QXlXZEhkNlh0SFc5dGVNT0lSWWFYcHJHckpfQXhBTV84SC1nekFnNldQUDN2NmlDajVKVzI3VVc5U1Y1cFpDTDN3bE9CclA1NXF5bjBGbkE2Vg",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796784784.0
+    },
+    {
+        "id": "0fe7ef1c24",
+        "title_fa": "پایان ۴۷ سال درآمد نفتی ج.ا تا پایان دسامبر",
+        "title_en": "Iran’s Islamic Republic Has Collected Oil Money Since 1979. Treasury Secretary Bessent Says It Ends By The End Of December, A First In 47 Years",
+        "summary": [
+            "اسکات بسنت، وزیر خزانه‌داری آمریکا، اعلام کرد با سیاست‌های ترامپ، تمام درآمدهای نفتی تهران تا پایان ماه جاری قطع می‌شود.",
+            "این اقدام به معنای قطع شریان حیاتی مالی رژیم برای تامین هزینه‌های نظامی و نیابتی است.",
+            "تیم جدید کاخ سفید با هدف قرار دادن مستقیم درآمدهای نفتی، استراتژی فشار حداکثری را وارد فاز نهایی کرده است."
+        ],
+        "impact": "فلج شدن کامل توان مالی حکومت برای اداره کشور و فعالیت‌های منطقه‌ای.",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/12/09/irans-islamic-republic-has-collected-oil-money-since-1979-treasury-secretary-bessent-says-it-ends-by-the-end-of-december-a-first-in-47-years/",
+        "clean_url": "https://247wallst.com/investing/2026/12/09/irans-islamic-republic-has-collected-oil-money-since-1979-treasury-secretary-bessent-says-it-ends-by-the-end-of-december-a-first-in-47-years",
+        "image": "http://www.bing.com/th?id=ONUT.JYQWJocaTG_rvXbcZG_6dA&pid=News",
+        "timestamp": 1796784660.0
     },
     {
         "id": "4857662e32",
@@ -5427,42 +5464,5 @@
         "clean_url": "https://eaworldview.com/2026/12/us-war-on-iran-trump-administration-split",
         "image": "http://www.bing.com/th?id=ONUT.TWCeSLx5I7lbsLpx__lBlg&pid=News",
         "timestamp": 1796572800.0
-    },
-    {
-        "id": "f5675283fe",
-        "title_fa": "همکاری موشکی مسکو و تهران در سایه جنگ",
-        "title_en": "Russian engines could someday put the US in Iran’s missile range",
-        "summary": [
-            "گزارش‌ها حاکی از آن است که متخصصان فضایی روسیه به تهران در توسعه فناوری موتورهای موشکی دوربرد کمک می‌کنند.",
-            "این همکاری‌ها می‌تواند برنامه‌های موشکی قاره‌پیمای ج - م - ه - و - ر - ی ا - س - ل - ا - م - ی را تسریع کند، اما موانع فنی و چالش‌های مهندسی زیادی بر سر راه عملیاتی شدن آن وجود دارد.",
-            "ولادیمیر پوتین همزمان با تنش‌های اخیر در خلیج فارس، روابط نظامی خود را با تهران عمیق‌تر کرده است."
-        ],
-        "impact": "توسعه احتمالی موشک‌های دوربرد، معادلات امنیتی غرب در قبال تهران را پیچیده‌تر می‌کند.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Asia Times",
-        "url": "https://asiatimes.com/2026/12/russian-engines-could-someday-put-the-us-in-irans-missile-range/",
-        "clean_url": "https://asiatimes.com/2026/12/russian-engines-could-someday-put-the-us-in-irans-missile-range",
-        "image": "http://www.bing.com/th?id=ONUT.6cR16VpTL3qx9xNyWXSHDg&pid=News",
-        "timestamp": 1796572800.0
-    },
-    {
-        "id": "8b66350cbe",
-        "title_fa": "اصابت پهپاد به برج فیصله ریاض",
-        "title_en": "Drone strikes Riyadh's landmark Faisaliah tower",
-        "summary": [
-            "یک فروند پهپاد به برج تجاری فیصله در مرکز پایتخت عربستان برخورد کرده است.",
-            "شاهدان عینی از وقوع انفجار و ایجاد گوی آتشین در یکی از مناطق شلوغ تجاری ریاض خبر داده‌اند."
-        ],
-        "impact": "افزایش شدید تنش‌های امنیتی در منطقه و بالا رفتن ریسک سرمایه‌گذاری در کشورهای حوزه خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/drone-strikes-riyadhs-landmark-faisaliah-tower/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/drone-strikes-riyadhs-landmark-faisaliah-tower",
-        "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/montage-2up-20261124-92e576-640x400.jpg",
-        "timestamp": 1796571360.0
     }
 ]
