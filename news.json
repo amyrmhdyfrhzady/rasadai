@@ -363,6 +363,24 @@
         "timestamp": 1796765374.0
     },
     {
+        "id": "37d10b7344",
+        "title_fa": "تعطیلی سراسری در ایران به دلیل بحران شدید انرژی",
+        "title_en": "Iran announces shutdown amid energy woes, but why is an oil-rich country facing a fuel crisis? Explained",
+        "summary": [
+            "حکومت به خاطر کمبود شدید سوخت و فشار تحریم‌های دریایی آمریکا مجبور به اعلام تعطیلی عمومی شد.",
+            "مراکز دولتی، مدارس و دانشگاه‌ها به حالت تعطیل یا آنلاین درآمدند تا مصرف انرژی کاهش یابد."
+        ],
+        "impact": "فلج شدن فعالیت‌های روزمره و اقتصادی کشور زیر فشار کمبود گاز و برق.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "India TV News",
+        "url": "https://www.indiatvnews.com/news/world/iran-announces-shutdown-amid-energy-woes-but-why-an-oil-rich-country-is-facing-fuel-crisis-explained-2026-12-09-1061405",
+        "clean_url": "https://www.indiatvnews.com/news/world/iran-announces-shutdown-amid-energy-woes-but-why-an-oil-rich-country-is-facing-fuel-crisis-explained-2026-12-09-1061405",
+        "image": "http://www.bing.com/th?id=ONUT.neJsY7gqtFMesEljdG8fcA&pid=News",
+        "timestamp": 1796765040.0
+    },
+    {
         "id": "2de119fc78",
         "title_fa": "فشار حداکثری؛ فروپاشی اقتصادی ج.ا با تحریم نفتکش‌ها",
         "title_en": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
@@ -489,6 +507,24 @@
         "clean_url": "https://newscord.org/article/iran-nuclear-chief-says-supreme-leader-has-not-authorized-us-nuclear-talks--Story_20261208_Iranreaffirmsnuclearf84cb202",
         "image": "https://newscord.org/api/coverage-image/Story_20261208_Iranreaffirmsnuclearf84cb202?format=landscape",
         "timestamp": 1796751660.0
+    },
+    {
+        "id": "a06cf3abec",
+        "title_fa": "ضربه سنگین جنگ به بازار جهانی مواد غذایی و صادرات برنج",
+        "title_en": "Iran war fallout: 10 stories that shaped the global food sector this year",
+        "summary": [
+            "درگیری‌های نظامی و تنش‌ها زنجیره تأمین مواد غذایی در خاورمیانه را به شدت به هم ریخته است.",
+            "صادرکنندگان برنج هند اعلام کردند بحران و جنگ دسترسی به بازار بزرگ ایران و عراق را مختل کرده است."
+        ],
+        "impact": "افزایش قیمت و نابسامانی در بازار اقلام اساسی مثل برنج در سطح منطقه‌ای.",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "FoodNavigator",
+        "url": "https://www.foodnavigator.com/Article/2026/12/09/a-look-back-our-top-10-stories-on-the-iran-war-this-year/",
+        "clean_url": "https://www.foodnavigator.com/Article/2026/12/09/a-look-back-our-top-10-stories-on-the-iran-war-this-year",
+        "image": "https://www.foodnavigator.com/resizer/v2/KA7W3H3ADNCGFF2NESKBM2274Q.jpg?auth=7cb01074f9aad7e645459143780b9ac643d3d7a4d7e384a3aa3835beb53dfbf7&width=1200&height=630&smart=true",
+        "timestamp": 1796751300.0
     },
     {
         "id": "46506486b4",
@@ -5425,42 +5461,5 @@
         "clean_url": "https://www.iranintl.com/202612064059",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/9822c954c2b16a6aa2c33f5b3e3aa6dbbfc9afbc-1936x1089.jpg?rect=0,37,1936,1016&w=1200&h=630&q=66&fit=max&auto=format",
         "timestamp": 1796534160.0
-    },
-    {
-        "id": "30d02abd2e",
-        "title_fa": "آمادگی دستگاه دیپلماسی ج.ا برای مذاکره با ایالات متحده",
-        "title_en": "'All avenues are open': Iran ready for talks with US, Araghchi says at Doha Forum",
-        "summary": [
-            "عباس عراقچی در مجمع دوحه اعلام کرد که تمامی مسیرها برای گفت‌وگو با آمریکا باز است.",
-            "این موضع‌گیری نشان‌دهنده تلاش برای کاهش فشارهای خارجی از طریق مسیرهای دیپلماتیک است."
-        ],
-        "impact": "تغییر احتمالی در تاکتیک‌های تنش‌زدایی و گشایش کانال‌های ارتباطی پنهان یا آشکار.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Firstpost",
-        "url": "https://www.firstpost.com/world/all-avenues-are-open-iran-ready-for-talks-with-us-araghchi-says-at-doha-forum-14064803.html",
-        "clean_url": "https://www.firstpost.com/world/all-avenues-are-open-iran-ready-for-talks-with-us-araghchi-says-at-doha-forum-14064803.html",
-        "image": "https://images.firstpost.com/uploads/2026/12/Untitled-Design-2-2026-12-b8b14ebc27de108d5f6a708de5539710-1200x675.jpg?im=Resize,width=720,aspect=fit,type=normal",
-        "timestamp": 1796533740.0
-    },
-    {
-        "id": "f4f20076be",
-        "title_fa": "بازی دوگانه تهران: دیپلماسی در ظاهر، آماده‌باش نظامی در باطن",
-        "title_en": "Iran says diplomacy remains possible but warns US against prolonging war",
-        "summary": [
-            "عباس عراقچی در مجمع دوحه از آمادگی برای مذاکره با آمریکا و ارائه پیشنهاد جدید خبر داد، اما همزمان نسبت به خروج اوضاع از کنترل هشدار داد.",
-            "تهران با وجود اتهام‌زنی به واشنگتن درباره شکست توافق‌های قبلی، تلاش می‌کند زیر سایه فشار نظامی و تحریم‌ها تسلیم نشود.",
-            "بی‌اعتمادی عمیق میان دو کشور اصلی‌ترین مانع بر سر راه هرگونه توافق دیپلماتیک جدید است."
-        ],
-        "impact": "تنش‌های لفظی و تردیدهای دیپلماتیک، بازار ارز و سرمایه را در وضعیت بلاتکلیفی نگه داشته است.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "The Week",
-        "url": "https://www.theweek.in/news/middle-east/2026/12/06/iran-says-diplomacy-remains-possible-but-warns-us-against-prolonging-war.html",
-        "clean_url": "https://www.theweek.in/news/middle-east/2026/12/06/iran-says-diplomacy-remains-possible-but-warns-us-against-prolonging-war.html",
-        "image": "https://img.theweek.in/content/dam/week/en/archive/news/middle-east/images/2026/12/6/Abbas-Araghchi.jpg?w=1248&h=650",
-        "timestamp": 1796531280.0
     }
 ]
