@@ -92,6 +92,25 @@
         "timestamp": 1796817220.0
     },
     {
+        "id": "fc525cec45",
+        "title_fa": "فلج شدن جاده‌های لبنان توسط حامیان ح-ز-ب‌ا-ل-ل-ه",
+        "title_en": "Hezbollah Supporters Block Highways in Standoff With Lebanon's Government",
+        "summary": [
+            "تداوم بن‌بست سیاسی و امنیتی در لبنان وارد هفته دوم شد.",
+            "اقدام حامیان این گروه برای مسدودسازی مسیرها، کشور را به لبه پرتگاه بی‌ثباتی کشانده است.",
+            "این تنش‌ها نشان‌دهنده تضعیف حاکمیت دولت مرکزی در برابر بازوهای نیابتی است."
+        ],
+        "impact": "تشدید بحران داخلی لبنان و احتمال فروپاشی نظم عمومی در سایه قدرت‌نمایی شبه‌نظامیان.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+        "clean_url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+        "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+        "timestamp": 1796816700.0
+    },
+    {
         "id": "db60c3d58d",
         "title_fa": "فرافکنی خـامـنه‌ای: آمریکا و اسرائیل عامل تفرقه در ایران هستند",
         "title_en": "In written message, Khamenei says Israel, US trying to ‘sow discord’ among Iranians",
@@ -5453,23 +5472,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/schumer-s-move-pushes-aoc-into-2028-choice/ar-AA2j0mS2",
         "image": "http://www.bing.com/th?id=ONUT.pstBnTrBsaZgmF0rZSkX3A&pid=News",
         "timestamp": 1796590875.0
-    },
-    {
-        "id": "b180f5ca31",
-        "title_fa": "توافق بر سر لایحه کشاورزی ۲۰۲۶ و کاهش هزینه‌ها",
-        "title_en": "Lawmakers release negotiated text for 2026 Farm Bill",
-        "summary": [
-            "قانون‌گذاران آمریکایی متن توافق‌شده لایحه کشاورزی و امنیت ملی سال ۲۰۲۶ را منتشر کردند.",
-            "این طرح بیش از ۲۶۰ میلیون دلار صرفه‌جویی برای مالیات‌دهندگان مینه‌سوتا به همراه دارد."
-        ],
-        "impact": "تقویت زیرساخت‌های روستایی و تثبیت بازار برای کشاورزان آمریکایی.",
-        "tag": "اقتصادی",
-        "urgency": 3,
-        "sentiment": 0.5,
-        "source": "KAAL TV",
-        "url": "https://www.kaaltv.com/news/lawmakers-release-negotiated-text-for-2026-farm-bill/",
-        "clean_url": "https://www.kaaltv.com/news/lawmakers-release-negotiated-text-for-2026-farm-bill",
-        "image": "http://www.bing.com/th?id=ONUT.d7vI7FDsCAoOSUbaZdNR5A&pid=News",
-        "timestamp": 1796590500.0
     }
 ]
