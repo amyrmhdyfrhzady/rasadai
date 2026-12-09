@@ -1,5 +1,23 @@
 [
     {
+        "id": "80267e3577",
+        "title_fa": "انتقاد از تیم دیپلماسی ترامپ در پرونده هسته‌ای",
+        "title_en": "Trump's billionaire envoys accused of fumbling Iran talks despite deal reportedly being within reach",
+        "summary": [
+            "دیپلمات‌های ارشد دونالد ترامپ متهم به سوءمدیریت در مذاکرات با ج.ا شدند.",
+            "تهران پیش از حملات موشکی آمریکا و اسرائیل، امتیازات هسته‌ای برای حفظ دیپلماسی ارائه داده بود."
+        ],
+        "impact": "شکست تلاش‌های پشت پرده دیپلماتیک پیش از آغاز درگیری‌های نظامی.",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "International Business Times UK",
+        "url": "https://www.msn.com/en-gb/news/other/trumps-billionaire-envoys-accused-of-fumbling-iran-talks-despite-deal-reportedly-being-within-reach/ar-AA2jam0w",
+        "clean_url": "https://www.msn.com/en-gb/news/other/trumps-billionaire-envoys-accused-of-fumbling-iran-talks-despite-deal-reportedly-being-within-reach/ar-AA2jam0w",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaoFU.img?w=768&h=512&m=6&x=384&y=122&s=240&d=240",
+        "timestamp": 1796793855.0
+    },
+    {
         "id": "05f8aba7e0",
         "title_fa": "آماده‌باش اسرائیل همزمان با چالش بودجه‌ای آمریکا",
         "title_en": "Israel on alert over Iran as US budget crisis threatens defense preparedness",
@@ -234,6 +252,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFJtUDhOb0FwSndubnJsYlAtMXFTSUxLd1RwS1dBcHZpcXN4RjRZOVlLQmpvSER6Y1VJTlAzbnhQWmJ3MUtpUlptQm9YMXc0cVBTaWt3RERQSERCdjJxRGdaU2ROQTdyaUNiNmJfenJWb0MzVUpOcUZGYkxFeGE1OFBfbktYeVhidmdOMUE2aElOR25F",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796775235.0
+    },
+    {
+        "id": "c819fb4102",
+        "title_fa": "فشار حداکثری واشنگتن و سقوط آزاد اقتصاد ج.ا",
+        "title_en": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
+        "summary": [
+            "آمریکا تحریم‌های جدیدی را علیه اشخاص، شرکت‌ها و کشتی‌های وابسته به حکومت اعمال کرد.",
+            "مقام‌های آمریکایی از ورود اقتصاد ج.ا به فاز شتاب‌سقوط خبر دادند.",
+            "حملات موشکی عوامل نیابتی در ریاض منجر به زخمی شدن ۱۳ نفر شد."
+        ],
+        "impact": "تنگ‌تر شدن حلقه محاصره اقتصادی و افزایش تنش‌های منطقه‌ای.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh",
+        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261124__D8GC663__v4__HighRes__SaudiUrbanismRiyadh-1796275484.jpg?resize=1920%2C1440",
+        "timestamp": 1796774460.0
     },
     {
         "id": "b266d20ab8",
@@ -5425,41 +5462,5 @@
         "clean_url": "https://www.courant.com/2026/12/06/republican-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates-2",
         "image": "http://www.bing.com/th?id=ONUT.2h1N6_y6fN0iwZzLoTcSig&pid=News",
         "timestamp": 1796537820.0
-    },
-    {
-        "id": "67ece39d6b",
-        "title_fa": "کناره‌گیری چاک شومر از سنا در سال ۲۰۲۸",
-        "title_en": "Live updates: Schumer won’t seek 2028 reelection; Government funding deadline looms",
-        "summary": [
-            "چاک شومر اعلام کرد در انتخابات سال ۲۰۲۸ سنا شرکت نخواهد کرد.",
-            "این تصمیم تحت فشار هم‌حزبی‌ها برای تغییر نسل در بدنه رهبری حزب دمکرات گرفته شده است."
-        ],
-        "impact": "تغییرات ساختاری و جابجایی مهره‌های کلیدی در بدنه رهبری حزب دمکرات.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "The Hill",
-        "url": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/",
-        "clean_url": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms",
-        "image": "http://www.bing.com/th?id=ONUT.YmcBI3nTLDWE5ShaLO6nhQ&pid=News",
-        "timestamp": 1796537820.0
-    },
-    {
-        "id": "775c56dd00",
-        "title_fa": "چالش‌های اقتصادی پیش روی دولت ترامپ",
-        "title_en": "From Huang To The Yen, Trump’s Economy Is Slipping Away",
-        "summary": [
-            "نوسانات ارزی و سقوط ین ژاپن زنگ خطری برای برنامه‌های اقتصادی واشنگتن است.",
-            "فشارهای مالی و تحولات بازارهای جهانی سیاست‌های اقتصادی ترامپ را با موانع جدی روبه‌رو کرده است."
-        ],
-        "impact": "افزایش فشار بر بازارهای مالی و کاهش اثربخشی ابزارهای اقتصادی دولت آمریکا.",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Forbes",
-        "url": "https://www.forbes.com/sites/williampesek/2026/12/06/from-huang-to-the-yen-trumps-economy-is-slipping-away/",
-        "clean_url": "https://www.forbes.com/sites/williampesek/2026/12/06/from-huang-to-the-yen-trumps-economy-is-slipping-away",
-        "image": "http://www.bing.com/th?id=ONUT.fcLOLyDNusHbwPpmWceeZQ&pid=News",
-        "timestamp": 1796536500.0
     }
 ]
