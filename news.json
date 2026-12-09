@@ -495,6 +495,43 @@
         "timestamp": 1796789465.2198868
     },
     {
+        "id": "ca61d15d01",
+        "title_fa": "دیوان عالی آمریکا و چالش اخراج مهاجران به کشورهای ثالث",
+        "title_en": "SCOTUS weighs deporting people to ‘third countries’ and Fed is poised to hike interest rates: Morning Rundown",
+        "summary": [
+            "دیوان عالی پرونده جنجالی دولت ترامپ درباره اخراج مهاجران به کشورهای ثالث را بررسی می‌کند.",
+            "ده‌ها هزار مهاجر بدون داشتن سابقه کیفری به کشورهایی بدون پیشینه ارتباطی فرستاده شده‌اند.",
+            "مدافعان حقوق مهاجران این اقدام را غیرقانونی و ناقض حقوق انسانی می‌دانند."
+        ],
+        "impact": "تغییر اساسی در سیاست‌های مهاجرتی دولت و سرنوشت دهه‌ها هزار انسان در معرض خطر.",
+        "tag": "حقوقی",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/news/us-news/scotus-third-countries-deportations-fed-interest-rates-morning-rundown-rcna613636",
+        "clean_url": "https://www.nbcnews.com/news/us-news/scotus-third-countries-deportations-fed-interest-rates-morning-rundown-rcna613636",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-09/260924-third-country-deportation-vsb-1741-c297bf.jpg",
+        "timestamp": 1796788800.0
+    },
+    {
+        "id": "4233dc5392",
+        "title_fa": "انتخاب واژه «اسلوپ‌پاگندا» توسط آکسفورد و نقش محوری ترامپ",
+        "title_en": "Oxford Just Named ‘Slopaganda’ Its Word Of The Year. Here’s How Trump Fits Into The Conversation.",
+        "summary": [
+            "دانشگاه آکسفورد پروپاگاندای بی‌کیفیت تولید شده با هوش مصنوعی را به عنوان واژه سال برگزید.",
+            "دونالد ترامپ از کاربران اصلی تصاویر و ویدیوهای سوررئال و اغراق‌آمیز هوش مصنوعی برای قدرت‌نمایی است."
+        ],
+        "impact": "تغییر شکل جنگ روانی و پروپاگاندای سیاسی در شبکه‌های اجتماعی با استفاده از ابزار هوش مصنوعی.",
+        "tag": "رسانه",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/oxford-just-named-slopaganda-word-120017033.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/oxford-just-named-slopaganda-word-120017033.html",
+        "image": "http://www.bing.com/th?id=ONUT.xKOVleWf8eCty5Ohsg6Yhg&pid=News",
+        "timestamp": 1796788800.0
+    },
+    {
         "id": "990d5044d1",
         "title_fa": "ادعای ارتش درباره افزایش انبار پهپادهای آرش",
         "title_en": "Iran says Arash drone stockpile exceeds pre-war level",
@@ -529,6 +566,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQUd4ZWY5TTBHSUxZMFhDSmR3N2h6YzAxNkFkQ1lYOGoxSWRLZEpMRnUxRnBNS2lwUDNRYVpvaG83N0Vsem5IN3Q0czZ0a3hDOEJXMXYtLUdRd2tENDVnZlNvdGJsNUp5aVRxNVhR",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796786161.0
+    },
+    {
+        "id": "270d32745e",
+        "title_fa": "سایه تهدید تعطیلی دولت آمریکا بر سر واشنگتن",
+        "title_en": "Will the government shut down? What to know as funding deadline looms",
+        "summary": [
+            "احتمال تعطیلی مجدد دولت فدرال بالا رفته است.",
+            "استراتژی دونالد ترامپ برای مدیریت این بحران مالی هنوز در ابهام قرار دارد."
+        ],
+        "impact": "فلج شدن احتمالی نهادهای دولتی و ایجاد بی‌ثباتی در بازارهای مالی آمریکا.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "CNN on MSN",
+        "url": "https://www.msn.com/en-us/news/other/will-the-government-shut-down-what-to-know-as-funding-deadline-looms/ar-AA2jbx8T",
+        "clean_url": "https://www.msn.com/en-us/news/other/will-the-government-shut-down-what-to-know-as-funding-deadline-looms/ar-AA2jbx8T",
+        "image": "http://www.bing.com/th?id=ONUT.-nxUwo96khGk9KghVdv-rw&pid=News",
+        "timestamp": 1796785215.0
     },
     {
         "id": "f62f581031",
@@ -584,6 +639,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Oblg1Tkk1UWlNclFxam1yRXY4QXlXZEhkNlh0SFc5dGVNT0lSWWFYcHJHckpfQXhBTV84SC1nekFnNldQUDN2NmlDajVKVzI3VVc5U1Y1cFpDTDN3bE9CclA1NXF5bjBGbkE2Vg",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796784784.0
+    },
+    {
+        "id": "57a245a731",
+        "title_fa": "دخالت مستقیم ترامپ در تصمیم‌گیری فدرال رزرو برای کاهش نرخ بهره",
+        "title_en": "Trump sent email to Fed demanding lower interest rates",
+        "summary": [
+            "دونالد ترامپ با ارسال ایمیل و پیام‌های مستقیم به فدرال رزرو، خواستار کاهش فوری نرخ بهره شد.",
+            "او سیاست‌های فعلی بانک مرکزی را غیرمنصفانه و غیرقابل تحمل برای اقتصاد آمریکا خواند.",
+            "این فشارها در حالی اعمال می‌شود که فدرال رزرو به دلیل تورم ناشی از جنگ با ایران به دنبال افزایش نرخ بهره است."
+        ],
+        "impact": "افزایش تنش میان دولت و بانک مرکزی آمریکا و تشدید نگرانی‌ها درباره ثبات اقتصادی.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-sent-email-fed-demanding-105345533.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-sent-email-fed-demanding-105345533.html",
+        "image": "http://www.bing.com/th?id=ONUT.L4Q0v6PDAZEWIEYKpOMqEg&pid=News",
+        "timestamp": 1796784720.0
     },
     {
         "id": "0fe7ef1c24",
@@ -966,6 +1040,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbjNZZU56U3g3bkJkbHR4dXZpLWVRQzRWOEllck9NUkF6MVFGeEhTd2d6cW5aY1RidVZoaWxKSkFESUJYTmstelNNRWdKTVE0bEZINDZkTDlFRXB1ZHZ1QVFDVWJMcTIwUVBFRG91LXlJWGROZ1NucExkSFFCbEdDV3ZtUGFhZmJMWnlmdWhBNG82VzhlbFA0MUphdzhXczlzcFVHbFVpaEpwbXJWenpueW9xbXlKaTlmVi1McWtoaDJDOUMyMHRYV3o3OFF2RGQzSFZWRmxpSVR5RnRpa1RibmRESjJ6dG8wb1E",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796771984.0
+    },
+    {
+        "id": "3fe1612db6",
+        "title_fa": "مارکو روبیو در برابر پرسش‌های سخت درباره سیاست‌های جنجالی",
+        "title_en": "Rubio Is Set to Take Questions on His Political Future and Divisive Trump Policies",
+        "summary": [
+            "وزیر خارجه آمریکا برای پاسخگویی درباره آینده سیاسی و دستورکارهای دولت حاضر می‌شود.",
+            "این نشست خبری کمیاب، چالش‌های جدی برای تیم دیپلماسی واشنگتن به همراه دارد."
+        ],
+        "impact": "شفاف شدن رویکردهای سیاست خارجی دولت آمریکا در قبال پرونده‌های بحرانی.",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.0,
+        "source": "U.S. News & World Report",
+        "url": "https://www.usnews.com/news/politics/articles/2026-12-09/rubio-is-set-to-take-questions-on-his-political-future-and-divisive-trump-policies",
+        "clean_url": "https://www.usnews.com/news/politics/articles/2026-12-09/rubio-is-set-to-take-questions-on-his-political-future-and-divisive-trump-policies",
+        "image": "http://www.bing.com/th?id=ONUT.oSi7QeQGypNMD14B6MRh6A&pid=News",
+        "timestamp": 1796770440.0
     },
     {
         "id": "6a84434235",
@@ -5375,95 +5467,5 @@
         "clean_url": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
         "image": "http://www.bing.com/th?id=ONUT.PrHwT4jPk3BVGkewqi38gg&pid=News",
         "timestamp": 1796582760.0
-    },
-    {
-        "id": "d25570ccb1",
-        "title_fa": "روایت تلخ یک ورزشکار از شکنجه در سلول‌های امنیتی",
-        "title_en": "‘I'll never forget that sound’: Iran protester recalls torture",
-        "summary": [
-            "کیان اندروا، مربی بدن‌سازی ۳۲ ساله، جزئیات هولناکی از شکنجه‌های دوران بازداشت پس از اعتراضات دی‌ماه را فاش کرد.",
-            "او پس از تحمل آسیب‌های شدید جسمی، شکستگی دندان‌ها و ضربات چاقو و گلوله، موفق به فرار از بیمارستان و خروج از کشور شد."
-        ],
-        "impact": "این روایت‌ها ابعاد تاریک تری از سرکوب وحشیانه معترضان توسط عوامل حکومتی را آشکار می‌کند.",
-        "tag": "سرکوب",
-        "urgency": 7,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612072295",
-        "clean_url": "https://www.iranintl.com/en/202612072295",
-        "image": "http://www.bing.com/th?id=ONUT.lPfOl2ZtaUVcmpuP_eodEw&pid=News",
-        "timestamp": 1796581740.0
-    },
-    {
-        "id": "b786287391",
-        "title_fa": "ادعای شکار پهپاد آمریکایی در خلیج فارس",
-        "title_en": "Iran says it captured US drone intact in Strait of Hormuz",
-        "summary": [
-            "خبرگزاری آناتولی از ادعای تهران درباره تصاحب یک فروند پهپاد آمریکایی دست‌نخورده در تنگه هرمز خبر داده است.",
-            "این‌گونه ادعاها معمولاً با هدف جنگ روانی و مصرف داخلی مطرح می‌شود و هنوز از سوی مقام‌های نظامی ایالات متحده تایید نشده است."
-        ],
-        "impact": "افزایش تنش‌های لفظی و جنگ روانی میان تهران و واشنگتن در آب‌های جنوبی.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1hBZVJ1Rld4ZHVkQ2FhQzRxaGhzV0pfMGN5RVVhYUxFNFNmUTczMDhZcnJEY1hrVGwyNWNEaGJwQzVPS3B0bXRLMlNydk9RZE5HMVJoQkcwcFFacUtLc2U4S3F0UmF1WHVhaWFtMkNlbERCU3dGZk16bGtIdElrNGpTTER4YWNXT01ENTV0by1zZVI2am0tckpESQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1hBZVJ1Rld4ZHVkQ2FhQzRxaGhzV0pfMGN5RVVhYUxFNFNmUTczMDhZcnJEY1hrVGwyNWNEaGJwQzVPS3B0bXRLMlNydk9RZE5HMVJoQkcwcFFacUtLc2U4S3F0UmF1WHVhaWFtMkNlbERCU3dGZk16bGtIdElrNGpTTER4YWNXT01ENTV0by1zZVI2am0tckpESQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796579745.0
-    },
-    {
-        "id": "b2386645a7",
-        "title_fa": "ارزیابی سازمان سیا از رویکرد ترامپ در قبال ایران",
-        "title_en": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
-        "summary": [
-            "رئیس سازمان سیا از رویکرد صبر استراتژیک دونالد ترامپ در قبال جـ.ـمهوری اسـ.ـلامی سخن گفته است.",
-            "این موضع‌گیری نشان‌دهنده تداوم فشارهای هدفمند بدون عجله برای مهار تهران است."
-        ],
-        "impact": "سیگنال روشن به بازارهای مالی درباره تداوم و تشدید فشارهای اقتصادی در آینده نزدیک.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "PBS",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUpQRE4xMjJlNHNtR21HQ3R0b01KbU1LcVlGVEx0ZW1YV3lmS2wtUldIZ0RMaHk3ZTZFRGZZeVBGd202R2hsTm95V0Rsc1dXQTBaVlM0RlVadHRfWTVaNW5oNE5yYXh0RXdBNzAxYUNXN1FDc21zajZNT2drSXp4YTZqaFlVay1Qcm1Tbkh3bkY0Vmd5RVFKaXV5dFhraEdrTGlhUFJmcXNnZ0oxUjljMDcwcmVaMnJ3U0tUYkM0WWlzQldvRW5hcdIBzgFBVV95cUxPZ0JLbThkS2dCNWRPVm44TnlEZWJncGxWanJ0ZDFJNmcwaHdYNmdBZFp6b1VNOTBwVE1sejh6eW1hNTFtZ2gzNUdFUFV6eGRFeVBac0ZSelRTV3VabWZRX3g3N0U5X1RRbTNwcklWWUREUHJ3SGFKbUFrczZnTFMyMGhwWE9wblROVmQ2S1VZRzUxeUZuRzlGZTdKODBZTXdaQVRGdTU3Tjh5WDAwRHNESi1vaFNkckVVT1hTeExTOXdWQkxDRnRlNzFXaVd0UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUpQRE4xMjJlNHNtR21HQ3R0b01KbU1LcVlGVEx0ZW1YV3lmS2wtUldIZ0RMaHk3ZTZFRGZZeVBGd202R2hsTm95V0Rsc1dXQTBaVlM0RlVadHRfWTVaNW5oNE5yYXh0RXdBNzAxYUNXN1FDc21zajZNT2drSXp4YTZqaFlVay1Qcm1Tbkh3bkY0Vmd5RVFKaXV5dFhraEdrTGlhUFJmcXNnZ0oxUjljMDcwcmVaMnJ3U0tUYkM0WWlzQldvRW5hcdIBzgFBVV95cUxPZ0JLbThkS2dCNWRPVm44TnlEZWJncGxWanJ0ZDFJNmcwaHdYNmdBZFp6b1VNOTBwVE1sejh6eW1hNTFtZ2gzNUdFUFV6eGRFeVBac0ZSelRTV3VabWZRX3g3N0U5X1RRbTNwcklWWUREUHJ3SGFKbUFrczZnTFMyMGhwWE9wblROVmQ2S1VZRzUxeUZuRzlGZTdKODBZTXdaQVRGdTU3Tjh5WDAwRHNESi1vaFNkckVVT1hTeExTOXdWQkxDRnRlNzFXaVd0UQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796579544.0
-    },
-    {
-        "id": "f474f256b3",
-        "title_fa": "حکومت ضعیف‌شده ج.ا و ریسک اقدامات انتحاری",
-        "title_en": "Iran’s weakened regime may pose a greater threat",
-        "summary": [
-            "حاکمیت در ضعیف‌ترین موقعیت داخلی و منطقه‌ای خود قرار گرفته است.",
-            "فروپاشی ساختاری ممکن است تهران را به سمت اقدامات پرخطر نظامی و تنش‌آفرینی بیشتر سوق دهد."
-        ],
-        "impact": "افزایش ریسک درگیری‌های نظامی ناخواسته در منطقه به دلیل تلاش بقای حاکمیت.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GemstdjRQTWRPaW5JQkdQamt0SlFtNlZCMndwU1JyOFpPcjZ0ZEtYMndqSzlPS19SdExqaUcybkVJUDl1MGJxQzNpR1RuWkUyR0dJNV9PUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GemstdjRQTWRPaW5JQkdQamt0SlFtNlZCMndwU1JyOFpPcjZ0ZEtYMndqSzlPS19SdExqaUcybkVJUDl1MGJxQzNpR1RuWkUyR0dJNV9PUQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796576643.0
-    },
-    {
-        "id": "fcebe6cb54",
-        "title_fa": "تشدید تنش‌ها در خلیج فارس و سقوط جنگنده آمریکایی",
-        "title_en": "Middle East conflict: Smoke rises from Riyadh tower as tanker hit by unknown projectile near Strait of Hormuz",
-        "summary": [
-            "سنتکام تایید کرد که یک جنگنده اف-۱۶ آمریکا به دلیل خطای محاسباتی در محیط پرالتهاب ناشی از تهدیدات پهپادی و موشکی سپاه پاسداران سقوط کرده است.",
-            "نیروهای آمریکایی یک نفتکش تجاری را در دریای عمان پس از بی‌توجهی به اخطارها و تلاش برای شکستن محاصره دریایی از کار انداختند."
-        ],
-        "impact": "افزایش ریسک دریانوردی در تنگه هرمز و بالارفتن احتمال درگیری‌های ناخواسته نظامی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Gulf News",
-        "url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
-        "clean_url": "https://gulfnews.com/uae/middle-east-conflict-smoke-rises-from-riyadh-tower-as-tanker-hit-by-unknown-projectile-near-strait-of-hormuz-1.500772797",
-        "image": "https://media.assettype.com/gulfnews/import/2019/01/14/riyadhsaudi_resources1_16a3106ef7d_large.jpg?rect=0,0,750,563&w=480&auto=format,compress&fit=max",
-        "timestamp": 1796575920.0
     }
 ]
