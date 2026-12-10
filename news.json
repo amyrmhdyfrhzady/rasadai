@@ -673,6 +673,24 @@
         "timestamp": 1796827200.0
     },
     {
+        "id": "f4922fc493",
+        "title_fa": "ادعای اسکات بسنت درباره قطع کامل درآمدهای نفتی ایران تا دسامبر",
+        "title_en": "Scott Bessent says Iran is out of oil money: Here's your gas bill",
+        "summary": [
+            "طبق گزارش وب‌سایت د استریت، اسکات بسنت عنوان کرده که درآمدهای نفتی ایران تا ماه دسامبر به‌شدت کاهش یافته و متوقف خواهد شد.",
+            "این گزارش یادآور می‌شود که با توجه به نرخ‌های فعلی سوخت، هرگونه تنش یا واکنش در بازار انرژی می‌تواند هزینه‌های بنزین را دستخوش تغییر کند."
+        ],
+        "impact": "احتمال نوسان در بهای سوخت و بازارهای انرژی در پی تغییرات احتمالی صادرات نفت و تحریم‌ها.",
+        "tag": "تحریم نفتی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "TheStreet on MSN",
+        "url": "https://www.msn.com/en-us/news/other/scott-bessent-says-iran-is-out-of-oil-money-here-s-your-gas-bill/ar-AA2jdYUg",
+        "clean_url": "https://www.msn.com/en-us/news/other/scott-bessent-says-iran-is-out-of-oil-money-here-s-your-gas-bill/ar-AA2jdYUg",
+        "image": "http://www.bing.com/th?id=ONUT.-70AxRLCTP7I6HmUdcrJQQ&pid=News",
+        "timestamp": 1796824980.0
+    },
+    {
         "id": "36306b101f",
         "title_fa": "تهدید دوباره ترامپ به حمله نظامی به ایران",
         "title_en": "Trump reiterates threat over Iran's Pickaxe Mountain, warns of possible further strike",
@@ -5455,23 +5473,5 @@
         "clean_url": "https://www.iranintl.com/en/202612075887",
         "image": "http://www.bing.com/th?id=ONUT.Zd8HwNYFzHnPHkvtNUydxg&pid=News",
         "timestamp": 1796646960.0
-    },
-    {
-        "id": "c0ff9f743a",
-        "title_fa": "سیگنال تهران به ترامپ از تریبون تاکر کارلسون",
-        "title_en": "Iran Interview Exposes a Reality that Trump Refuses to Acknowledge",
-        "summary": [
-            "وزیر خارجه حکومت در گفتگو با تاکر کارلسون تلاش کرد چهره‌ای متفاوت از وضعیت کشور به نزدیکان سابق ترامپ نشان دهد.",
-            "بی‌اعتمادسازی عمیق نسبت به واشینگتن به عنوان مانع اصلی توافق مطرح شد."
-        ],
-        "impact": "تلاش دیپلماتیک برای تغییر روایت جنگ و یارگیری در فضای سیاسی آمریکا",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/iran-interview-exposes-reality-trump-203000984.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/iran-interview-exposes-reality-trump-203000984.html",
-        "image": "http://www.bing.com/th?id=ONUT.E4TdQwTMuCy_vXLXaDjUbw&pid=News",
-        "timestamp": 1796646600.0
     }
 ]
