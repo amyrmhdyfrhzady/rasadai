@@ -36,6 +36,24 @@
         "timestamp": 1796939618.0
     },
     {
+        "id": "a60e8005a9",
+        "title_fa": "ممنوعیت عبور کشتی‌های مرتبط با اسرائیل از تنگه هرمز",
+        "title_en": "Iran announces two-year Hormuz ban for ships visiting Israeli ports",
+        "summary": [
+            "مقام‌های دریایی خلیج فارس ورود شناورهای با مقصد یا سابقه پهلوگیری در بندرهای اسرائیل را از سال ۲۰۲۷ به مدت دو سال ممنوع کردند.",
+            "این اقدام تنش‌ها در آبراه حیاتی انرژی را وارد فاز جدیدی می‌کند، در حالی که نفتکش‌ها همچنان تحت پوشش نظارت نظامی آمریکا تردد می‌کنند."
+        ],
+        "impact": "افزایش ریسک امنیتی در مسیرهای کلیدی صادرات نفت و تشدید فشارهای منطقه‌ای.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612107460",
+        "clean_url": "https://www.iranintl.com/en/202612107460",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/6f5932013fa98ee93c19a423412182cbaae16968-800x527.jpg?rect=5,0,791,527&w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1796939160.0
+    },
+    {
         "id": "7c308cbbdb",
         "title_fa": "تهدید جـ.ـهـ.ـوری اسـ.ـلامـ.ـی برای بستن تنگه هرمز بر روی کشتی‌های مرتبط با اسـ.ـراییـ.ـل",
         "title_en": "Iran threatens: Ships that dock in Israel will be banned from Hormuz for two years",
@@ -5450,23 +5468,5 @@
         "clean_url": "https://www.upi.com/Top_News/US/2026/12/08/house-leaders-unveil-short-term-funding-bill/4221796771078",
         "image": "http://www.bing.com/th?id=ONUT.ZEGTTqN-d2RSYr90jE53Kw&pid=News",
         "timestamp": 1796725080.0
-    },
-    {
-        "id": "3dbd8a5c03",
-        "title_fa": "شکاف در کنگره آمریکا در آستانه مهلت بودجه دولت",
-        "title_en": "GOP civil war brewing as Senate, House clash while shutdown deadline looms",
-        "summary": [
-            "اختلاف نظر شدید بین سنا و مجلس نمایندگان خطر تعطیلی دولت آمریکا را افزایش داده است.",
-            "بسته مالی بزرگ سنا شامل بودجه نظامی و مسائل امنیتی با مقاومت نمایندگان روبرو شده است."
-        ],
-        "impact": "اگر توافقی حاصل نشود، دولت آمریکا با بحران تعطیلی و توقف خدمات کلیدی مواجه خواهد شد.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/gop-civil-war-brewing-over-senate-house-clash-while-shutdown-deadline-looms",
-        "clean_url": "https://www.foxnews.com/politics/gop-civil-war-brewing-over-senate-house-clash-while-shutdown-deadline-looms",
-        "image": "http://www.bing.com/th?id=ONUT.gnELqNmzqNJ56CN4WX-O_A&pid=News",
-        "timestamp": 1796724900.0
     }
 ]
