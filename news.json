@@ -363,6 +363,25 @@
         "timestamp": 1796895060.0
     },
     {
+        "id": "08332269c0",
+        "title_fa": "تعطیلی مدارس ایران برای مهار بحران انرژی و فشار حداکثری",
+        "title_en": "Iran closes some schools to save energy as Rubio defends US pressure",
+        "summary": [
+            "تعطیلی مراکز آموزشی در حداقل پنج استان کشور به دلیل کمبود شدید انرژی و سوخت.",
+            "فشار تحریم‌های اقتصادی و جنگ ۹ ماهه، زیرساخت‌های حیاتی حکومت را فلج کرده است.",
+            "روی آوردن دولت به تعطیلی سراسری و آموزش آنلاین برای جبران کسری گاز و برق."
+        ],
+        "impact": "فلج شدن سیستم آموزشی و اداری کشور همزمان با تشدید فشارهای اقتصادی واشنگتن.",
+        "tag": "بحران انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure",
+        "clean_url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure",
+        "image": "http://www.bing.com/th?id=ONUT.JJ9Qi2LvZU7QmtVnhbBKDA&pid=News",
+        "timestamp": 1796891580.0
+    },
+    {
         "id": "31c2bfbcbb",
         "title_fa": "ترامپ: تا رفع کامل تهدید هسته‌ای، مواجهه با ایران پایان نمی‌یابد",
         "title_en": "Trump: US Will Not Leave Iran War Until Nuclear Threat Is Addressed",
@@ -5452,24 +5471,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjJsdTU2QUlmeGxoS0ZTSGJudTR3VUZTUjdxOHhHWmRyLXYwZTNoX291RzhqZWxDRWRsYWh1VVF4YUp1bXJiMXNIRmpiMjQ2YkptN2g5ZVRHT1I2NHpOYjVUWjVVLXQtMWdZMEc5Z1ljeGFwTndhUVl1OWNnRFFOZGw4RDJRX2VWYXFRZWw3LUNhaFRUQURLdUlFQmxoM0Vxb09kSA",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796700415.0
-    },
-    {
-        "id": "2fdb32d8e6",
-        "title_fa": "عراقچی: جنگ هر لحظه ممکن است شعله‌ور شود",
-        "title_en": "Ten Months Into The War, Iranian FM Says He’s Never Spoken To Marco Rubio: ‘War Can Erupt At Any Moment.’",
-        "summary": [
-            "وزیر خارجه ج.ا تایید کرد که هیچ ارتباط مستقیمی با مارکو روبیو ندارد و کانال‌های دیپلماتیک با واسطه پیش می‌رود",
-            "عراقچی با اشاره به وضعیت شکننده در تنگه هرمز، نسبت به وقوع درگیری نظامی ناخواسته هشدار داد",
-            "اختلاف نظر در تیم ترامپ میان طرفداران اقدام نظامی و حامیان تحریم، فضای دیپلماتیک را غیرقابل پیش‌بینی کرده است"
-        ],
-        "impact": "افزایش ریسک درگیری نظامی در خلیج فارس به دلیل سوءتفاهم یا حادثه ناخواسته",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "International Business Times",
-        "url": "https://www.ibtimes.com/iran-warns-accidental-hormuz-incident-could-reignite-war-3810615",
-        "clean_url": "https://www.ibtimes.com/iran-warns-accidental-hormuz-incident-could-reignite-war-3810615",
-        "image": "https://d.ibtimes.com/en/full/4650422/irans-foreign-minister-abbas-araghchi.jpg",
-        "timestamp": 1796700060.0
     }
 ]
