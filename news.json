@@ -1,5 +1,24 @@
 [
     {
+        "id": "40cfc5bd35",
+        "title_fa": "سپاه مدعی توقیف سومین پهپاد زیرآبی آمریکا شد",
+        "title_en": "IRGC says it seized another US unmanned underwater vessel",
+        "summary": [
+            "نیروهای دریایی سپاه مدعی شدند یک فروند شناور هدایت‌پذیر زیرآبی آمریکایی به همراه تجهیزات صوتی پیشرفته را توقیف کرده‌اند.",
+            "ادعا شده که اطلاعات عملیاتی این شناور از جمله مناطق ماموریت آن در خلیج فارس تخلیه شده است.",
+            "ارتش آمریکا پیش‌تر چنین ادعاهایی را رد کرده و بر کنترل کامل بر تمامی تجهیزات بدون سرنشین خود تاکید کرده بود."
+        ],
+        "impact": "بالارفتن تنش‌های نظامی در آب‌های خلیج فارس و جنگ روانی پیرامون تجهیزات بدون سرنشین",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612106163",
+        "clean_url": "https://www.iranintl.com/en/202612106163",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/aa6d9483326adda8346685aa47030c730eb32872-1080x1026.png?rect=12,118,1057,793&w=320&h=240&q=90&fit=max&auto=format",
+        "timestamp": 1796922480.0
+    },
+    {
         "id": "0d440e209c",
         "title_fa": "آیزنکوت: مانع دستیابی ج.م.ا به سلاح هسته‌ای می‌شویم",
         "title_en": "Eisenkot vows to stop Iran from acquiring nuclear capabilities",
@@ -5455,23 +5474,5 @@
         "clean_url": "https://www.yahoo.com/news/world/articles/irans-oil-revenue-drying-govt-122414963.html",
         "image": "http://www.bing.com/th?id=ONUT.oIBgiNvvOLcBlI9fEN3vpA&pid=News",
         "timestamp": 1796703840.0
-    },
-    {
-        "id": "ba2ca20385",
-        "title_fa": "خیز اوکاسیو کورتز برای سنای آمریکا در سال ۲۰۲۸",
-        "title_en": "Live updates: Supreme Court hears arguments on citizen voting requirements in Arizona",
-        "summary": [
-            "نماینده برجسته دموکرات نامزدی خود را برای کرسی سنا اعلام کرد.",
-            "این تصمیم پس از اعلام عدم شرکت چاک شومر در انتخابات آینده گرفته شده است."
-        ],
-        "impact": "تغییرات ساختاری در بدنه رهبری حزب دموکرات و صف‌آرایی نسل جدید.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "NBC News",
-        "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-voting-congress-shutdown-live-updates-rcna613387",
-        "clean_url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-voting-congress-shutdown-live-updates-rcna613387",
-        "image": "http://www.bing.com/th?id=ONUT.Mz23FXIr_kYslMoknEw0bw&pid=News",
-        "timestamp": 1796703420.0
     }
 ]
