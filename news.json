@@ -345,6 +345,24 @@
         "timestamp": 1796853700.0
     },
     {
+        "id": "096fa5b37c",
+        "title_fa": "فلج شدن سیستم درمان ایران زیر بار تحریم‌ها",
+        "title_en": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+        "summary": [
+            "فشار تحریم‌های آمریکا و تنش‌های منطقه‌ای، نظام پزشکی کشور را که روزی در منطقه پیشتاز بود تا مرز بحران کشانده است.",
+            "موانع مالی و بانکی واردات دارو و تجهیزات پزشکی را به شدت مختل کرده و جان بیماران را به خطر انداخته است."
+        ],
+        "impact": "فروپاشی زیرساخت‌های حیاتی درمان و بحران کمبود تجهیزات پزشکی برای بیماران خاص.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+        "clean_url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+        "image": "http://www.bing.com/th?id=ONUT.NzAeq1jhI5DAQHChR2olfg&pid=News",
+        "timestamp": 1796850060.0
+    },
+    {
         "id": "b8c4a6c0bc",
         "title_fa": "گزارش جدید از دور زدن تحریم‌های نفتی توسط ج.ا",
         "title_en": "Iran Shipping Update – December 9, 2026",
@@ -5454,23 +5472,5 @@
         "clean_url": "https://www.msn.com/en-ca/news/other/iran-s-supreme-leader-is-granted-power-to-issue-fatwas-which-could-see-an-end-to-fatwa-ban-on-nukes/ar-AA2j4wrG",
         "image": "http://www.bing.com/th?id=ONUT.drXuHpqgHUac494VTAqBEg&pid=News",
         "timestamp": 1796665175.0
-    },
-    {
-        "id": "24141aea0e",
-        "title_fa": "راه‌اندازی اردوگاه جنگ شهری برای غیرنظامیان توسط سپاه در زنجان",
-        "title_en": "IRGC opens urban warfare training camp for civilians in Zanjan",
-        "summary": [
-            "سپاه پاسداران با راه‌اندازی اردوگاه‌های آموزشی در زنجان به دنبال آماده‌سازی مردم برای شرایط بحرانی است.",
-            "این اقدامات امنیتی نشان‌دهنده هراس حکومت از اعتراضات و بحران‌های داخلی است."
-        ],
-        "impact": "افزایش فضای امنیتی و تلاش برای بسیج نیروهای وفادار در استان‌ها.",
-        "tag": "امنیتی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612079700",
-        "clean_url": "https://www.iranintl.com/en/202612079700",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/5cf29b50e82ba67fc385d3facfc306c94f8bc9bc-1050x700.jpg?rect=63,60,956,637&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1796663700.0
     }
 ]
