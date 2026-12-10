@@ -548,6 +548,26 @@
         "timestamp": 1796886360.0
     },
     {
+        "id": "ba96ae5e22",
+        "title_fa": "فلج شدن کشور؛ تعطیلی عمومی در ایران به دلیل بحران انرژی",
+        "title_en": "Iran Shuts Down Public Institutions as Energy Crisis Deepens",
+        "summary": [
+            "تعطیلی سراسری ادارات، مدارس و دانشگاه‌ها به دلیل کمبود شدید انرژی و سوخت در کشور.",
+            "مقام‌های حکومتی بحران فعلی را ناشی از درگیری‌های نظامی با ایالات متحده و ضربات همه‌جانبه اقتصادی می‌دانند.",
+            "وزیر خزانه‌داری آمریکا اعلام کرد ترکیب اقدامات نظامی، محاصره دریایی و هجوم اقتصادی، حاکمیت جـمـهـوری اسـلامـی را به لبه پرتگاه رسانده است.",
+            "شیوع آنفولانزا هم‌زمان با بحران دارویی و کمبود واکسن، وضعیت عمومی را بحرانی‌تر کرده است."
+        ],
+        "impact": "فروپاشی تدریجی زیرساخت‌های حیاتی و فلج شدن اقتصاد روزمره زیر ضربات تحریم و جنگ.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html",
+        "clean_url": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html",
+        "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_h7kmubacdx.jpg",
+        "timestamp": 1796885940.0
+    },
+    {
         "id": "11e61c6a8e",
         "title_fa": "ارزیابی سنتکام: خیزش مردمی با حمایت اسرائیل شانس موفقیت پایینی دارد",
         "title_en": "CENTCOM warned Donald Trump admin. Israeli-backed uprising in Iran unlikely to succeed",
@@ -5455,23 +5475,5 @@
         "clean_url": "https://www.zeebiz.com/world/news-araghchi-warns-us-iran-war-could-erupt-again-diplomatic-deal-406625",
         "image": "https://cdn.zeebiz.com/sites/default/files/2026/12/08/419047-untitled-design-2026-12-08t101033645.jpg?im=FitAndFill=(848,477)&format=webp&quality=medium",
         "timestamp": 1796705580.0
-    },
-    {
-        "id": "dd1ff32557",
-        "title_fa": "ادعای سپاه درباره تصرف پهپاد آمریکایی",
-        "title_en": "Iran Releases Photo of Beached U.S. Corsair, Claims IRGC Hijacked F-16 Rescue Drone",
-        "summary": [
-            "رسانه‌های وابسته به نهادهای امنیتی تصاویری از یک شناور یا پهپاد آمریکایی منتشر کردند.",
-            "سپاه پاسداران مدعی شد کنترل یک پهپاد امدادی اف-۱۶ را به دست گرفته است."
-        ],
-        "impact": "افزایش تنش‌های نظامی در آب‌های خلیج فارس و خودنمایی‌های رسانه‌ای ارتش سایبری.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "The SOFX Report",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUVDRFYtMkpSRUFiNEJLUG1wTEZMcVUwNVVpTml1c0FzM1lPS0FnY3pXS1AyZ3RnRHRJNzRxTk9QZ3BtVVVVejFQd3RSckdlOFpXWDR2OFkwX0VwSS1CMVJRajNIdU9aOE1tYm80LUNkd2RpRFBVNDF2OUZJRnRsTmJjNE9rMEU3YjUxRURuSDA0Y3REdDl4Y1dCTGpQVFlrTzdKMmZ3?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUVDRFYtMkpSRUFiNEJLUG1wTEZMcVUwNVVpTml1c0FzM1lPS0FnY3pXS1AyZ3RnRHRJNzRxTk9QZ3BtVVVVejFQd3RSckdlOFpXWDR2OFkwX0VwSS1CMVJRajNIdU9aOE1tYm80LUNkd2RpRFBVNDF2OUZJRnRsTmJjNE9rMEU3YjUxRURuSDA0Y3REdDl4Y1dCTGpQVFlrTzdKMmZ3",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796704171.0
     }
 ]
