@@ -363,6 +363,25 @@
         "timestamp": 1796895060.0
     },
     {
+        "id": "82a103abe7",
+        "title_fa": "هدف اول نتانیاهو: سرنگونی حـکـومـت ایـران",
+        "title_en": "Netanyahu says top national priority is bringing down Iran's regime",
+        "summary": [
+            "نخست‌وزیر اسرائیل سقوط ساختار حاکم بر ایران را مهم‌ترین وظیفه ملی این کشور اعلام کرد.",
+            "او بر لزوم تداوم ضربات به زیرساخت‌های نظامی و اتمی تهران تأکید کرد.",
+            "این موضع‌گیری نشان‌دهنده عزم جدی تل‌آویو برای تغییر بنیادین در معادلات امنیتی منطقه است."
+        ],
+        "impact": "افزایش حداکثری تنش‌های نظامی و امنیتی در راستای تغییرات کلان منطقه‌ای.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612104497",
+        "clean_url": "https://www.iranintl.com/en/202612104497",
+        "image": "http://www.bing.com/th?id=ONUT.kGxSnIETfK5swTecXiawWA&pid=News",
+        "timestamp": 1796892900.0
+    },
+    {
         "id": "b75da11de0",
         "title_fa": "هشدار پنهان ارشد نظامی درباره جنگ با ج.ا",
         "title_en": "Top commander’s secret Iran war warning may be coming back to haunt Trump",
@@ -5453,24 +5472,5 @@
         "clean_url": "https://www.politico.com/news/2026/12/08/australian-election-albanese-labor-majority-right-wing-01195630",
         "image": "http://www.bing.com/th?id=ONUT.Nw2HaOlVXD44sDDDGhb_8g&pid=News",
         "timestamp": 1796702400.0
-    },
-    {
-        "id": "e180e0499b",
-        "title_fa": "تهدید سیا: درآمد نفتی ج.ا تا پایان آذر صفر می‌شود",
-        "title_en": "They Will 'Run Out of Rope:' CIA Chief Says Iran's Oil Revenue Could Hit Zero by Year-End",
-        "summary": [
-            "محاصره دریایی آمریکا محموله‌های نفت صادراتی ج.ا را به شدت محدود کرده است.",
-            "اقتصاد کشور با تورم وحشتناک و احتمال افت ۲۵ درصدی تولید روبراست.",
-            "واشنگتن با فشار حداکثری منتظر عقب‌نشینی تهران مانده است."
-        ],
-        "impact": "فلج شدن کامل شریان‌های ارزی حکومت و تشدید بحران معیشتی",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/run-rope-cia-chief-says-114505336.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/run-rope-cia-chief-says-114505336.html",
-        "image": "http://www.bing.com/th?id=ONUT.faz1oYTZzQT16yq1HlKL5g&pid=News",
-        "timestamp": 1796701500.0
     }
 ]
