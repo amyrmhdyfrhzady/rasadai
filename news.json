@@ -327,6 +327,24 @@
         "timestamp": 1796882970.0
     },
     {
+        "id": "5d720712a6",
+        "title_fa": "هشدار فرمانده ارشد ارتش آمریکا درباره جنگ با ایران",
+        "title_en": "‘Right now there is NO plan’: Top US commander’s warning before Iran war",
+        "summary": [
+            "فرمانده سنتکام سیزده روز پیش از درگیری نظامی با ایران، به مشاوران ارشد ترامپ هشدار داده بود که هیچ طرح دقیقی برای روزهای بعد از حملات وجود ندارد.",
+            "فرماندهان نظامی نگران بودند که این جنگ نسنجیده باعث روی کار آمدن یک حکومت تندروتر دیگر یا تبدیل شدن کشور به یک سرزمین ویران شود."
+        ],
+        "impact": "آشفتگی و نبود برنامه مشخص در بدنه نظامی آمریکا برای دوران پس از جنگ با ج.ا",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.7,
+        "source": "The Irish Times",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/12/10/right-now-there-is-no-plan-top-us-commanders-warning-before-iran-war/",
+        "clean_url": "https://www.irishtimes.com/world/middle-east/2026/12/10/right-now-there-is-no-plan-top-us-commanders-warning-before-iran-war",
+        "image": "https://www.irishtimes.com/resizer/v2/NT5OFNNATK3F2TYHUILJP4CK2M.jpg?smart=true&auth=fbcdc6834ac6a636be113e37b6273c7d63f75286b37a5550fdb6960fc9456373&width=1200&height=630",
+        "timestamp": 1796882940.0
+    },
+    {
         "id": "49b8f61316",
         "title_fa": "مهندسی مجدد اطلاعاتی ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی زیر سایه جنگ",
         "title_en": "The new power brokers: Inside Iran's intelligence and security shake-up",
@@ -5453,23 +5471,5 @@
         "clean_url": "https://www.deccanchronicle.com/west-asia/us-claims-iran-to-lose-all-oil-revenue-by-december-end-2011858",
         "image": "https://www.bing.com/th?id=ONUT.jtqpBGmiE9iskzX17D9Jdw",
         "timestamp": 1796698012.0967338
-    },
-    {
-        "id": "5d91cec95a",
-        "title_fa": "ارزیابی تل آویو درباره تهدیدات تهران",
-        "title_en": "Israel’s Eisenkot told Trump Iranian chemical threat not imminent: Report",
-        "summary": [
-            "آیزنکوت در دیدار با ترامپ اعلام کرد خطر شیمیایی فوری از سوی ایران وجود ندارد.",
-            "این گزارش نشان می‌دهد ارزیابی‌های امنیتی اسرائیل با برخی فضاسازی‌های رسانه‌ای فاصله دارد."
-        ],
-        "impact": "کاهش التهابات مقطعی در بازارهای مالی و فروکش کردن انتظارات جنگی فوری.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFgzSXE2VXRQaWRQMENBZ3FEUWNQYjhHVUtjN2hTS1J6Y3Nkd2NvcFJtNkQ2bW5DTkcxVGtWaThuRHRBQWRCVmIxdkFVQVJDa01PdnkxSEZkOVJYMlYydVR0SXBjcnljcV9mSXYwQldmemtOZl9FVElOeldxdmhyNmpwdHcybFJxR3RSdHVkb2hSR21KaTROQ3h3SDRRXzNveFZTX0xmNkJUSFUwaHFzaXpoM3hteGlR?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFgzSXE2VXRQaWRQMENBZ3FEUWNQYjhHVUtjN2hTS1J6Y3Nkd2NvcFJtNkQ2bW5DTkcxVGtWaThuRHRBQWRCVmIxdkFVQVJDa01PdnkxSEZkOVJYMlYydVR0SXBjcnljcV9mSXYwQldmemtOZl9FVElOeldxdmhyNmpwdHcybFJxR3RSdHVkb2hSR21KaTROQ3h3SDRRXzNveFZTX0xmNkJUSFUwaHFzaXpoM3hteGlR",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796697601.0
     }
 ]
