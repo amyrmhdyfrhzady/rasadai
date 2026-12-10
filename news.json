@@ -418,6 +418,25 @@
         "timestamp": 1796892360.0
     },
     {
+        "id": "76b15ee3ea",
+        "title_fa": "تکذیب پرتاب پهپاد و اعتراف به شکاف درون حاکمیت",
+        "title_en": "IRGC outlet rejects reports of drone launch from Iran toward Israel",
+        "summary": [
+            "خبرگزاری تسنیم وابسته به سپاه، ادعای کانال ۱۴ اسرائیل درباره رهگیری پهپاد پرتاب‌شده از ایران را رد کرد.",
+            "مشاور رسانه‌ای مسعود پزشکیان با اذعان به بحران اقتصادی، خواستار مذاکره مستقیم با واشنگتن و افزایش اختیارات دولت شد.",
+            "این اظهارات علنی، شکاف عمیق میان جناح‌های حکومتی درباره نحوه تعامل با غرب را عیان کرده است."
+        ],
+        "impact": "افزایش تنش‌های سیاسی داخلی هم‌زمان با تکذیب تحركات نظامی بیرونی.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612108185",
+        "clean_url": "https://www.iranintl.com/en/202612108185",
+        "image": "http://www.bing.com/th?id=ONUT.LcxDzoyzcdLALjGG2k4L6Q&pid=News",
+        "timestamp": 1796892120.0
+    },
+    {
         "id": "08332269c0",
         "title_fa": "تعطیلی مدارس ایران برای مهار بحران انرژی و فشار حداکثری",
         "title_en": "Iran closes some schools to save energy as Rubio defends US pressure",
@@ -5454,23 +5473,5 @@
         "clean_url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-voting-congress-shutdown-live-updates-rcna613387",
         "image": "http://www.bing.com/th?id=ONUT.Mz23FXIr_kYslMoknEw0bw&pid=News",
         "timestamp": 1796703420.0
-    },
-    {
-        "id": "78f0d8b813",
-        "title_fa": "انتخابات استرالیا؛ انتخاب بین کارگر و آشوب راست‌گرا",
-        "title_en": "Australian election will be Labor majority or ‘right-wing chaos’, PM Albanese says",
-        "summary": [
-            "نخست‌وزیر استرالیا با وجود شکست ایالتی، از رویکرد حزب کارگر دفاع کرد.",
-            "او رقابت پیش رو را دو قطبی میان ثبات و هرج‌ومرج توصیف کرد."
-        ],
-        "impact": "جهت‌گیری جدید در سپهر سیاسی و انتخاباتی استرالیا.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/08/australian-election-albanese-labor-majority-right-wing-01195630",
-        "clean_url": "https://www.politico.com/news/2026/12/08/australian-election-albanese-labor-majority-right-wing-01195630",
-        "image": "http://www.bing.com/th?id=ONUT.Nw2HaOlVXD44sDDDGhb_8g&pid=News",
-        "timestamp": 1796702400.0
     }
 ]
