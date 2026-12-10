@@ -291,6 +291,60 @@
         "timestamp": 1796908691.0
     },
     {
+        "id": "9261e995e4",
+        "title_fa": "خشم سناتورها از مدیریت جنگ با جمهوری اسلامی",
+        "title_en": "Senators Vent Frustration With the Iran War and Those Running It",
+        "summary": [
+            "فشار فزاینده بر پنتاگون برای پاسخگویی درباره نحوه مدیریت درگیری‌ها",
+            "نارضایتی دوحزبی از استراتژی‌های فعلی در قبال تنش‌های منطقه‌ای"
+        ],
+        "impact": "افزایش نظارت کنگره بر تصمیمات نظامی و کاهش اختیارات مطلق پنتاگون",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
+        "clean_url": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
+        "image": "http://www.bing.com/th?id=ONUT.iVqUQ5P5AxGDWhdgeaS2Vg&pid=News",
+        "timestamp": 1796902620.0
+    },
+    {
+        "id": "b42d58b70e",
+        "title_fa": "ابراز علاقه ترامپ به مجری رادیویی حامی خود",
+        "title_en": "Trump admits he’s very deeply attracted to MAGA radio host",
+        "summary": [
+            "تأکید ترامپ بر رفاقت چهل‌ساله با سید روزنبرگ",
+            "استفاده از تریبون‌های عمومی برای تحکیم روابط با چهره‌های رسانه‌ای"
+        ],
+        "impact": "تقویت شبکه نفوذ رسانه‌ای ترامپ در میان پایگاه رای‌دهندگان",
+        "tag": "سیاسی",
+        "urgency": 2,
+        "sentiment": 0.3,
+        "source": "HuffPost on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-admits-he-s-very-deeply-attracted-to-maga-radio-host/ar-AA2jicV9",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-admits-he-s-very-deeply-attracted-to-maga-radio-host/ar-AA2jicV9",
+        "image": "http://www.bing.com/th?id=ONUT.Y6X-CugzgcV_Inth3ippOQ&pid=News",
+        "timestamp": 1796901960.0
+    },
+    {
+        "id": "217758f35f",
+        "title_fa": "عقب‌نشینی دموکرات‌ها از شرط‌گذاری برای بودجه جنگ",
+        "title_en": "Shutdown Drama Dissipates As Democrats Relent On Defunding Iran War",
+        "summary": [
+            "جلوگیری از تعطیلی دولت با حذف محدودیت‌های بودجه‌ای برای درگیری‌ها",
+            "تلاش دموکرات‌ها برای حفظ ثبات سیاسی پیش از انتقال قدرت"
+        ],
+        "impact": "تداوم جریان مالی برای عملیات‌های نظامی بدون مانع قانونی",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/government-shutdown-senate-house-cr_n_6b1ae208e4b0043a1fe3e72e",
+        "clean_url": "https://www.huffpost.com/entry/government-shutdown-senate-house-cr_n_6b1ae208e4b0043a1fe3e72e",
+        "image": "http://www.bing.com/th?id=ONUT._GAC1QFODxpB89bYpBXTxw&pid=News",
+        "timestamp": 1796901780.0
+    },
+    {
         "id": "2d18de42dc",
         "title_fa": "تغییر احتمالی راهبرد اسرائیل؛ از نتانیاهو تا آیزنکوت در برابر ج.ا",
         "title_en": "From Netanyahu to Eisenkot: Will Israel’s Policy Toward Iran Change?",
@@ -549,6 +603,25 @@
         "timestamp": 1796889745.0
     },
     {
+        "id": "b9c95e7596",
+        "title_fa": "سقوط دستمزدها زیر سایه تورم و تنش در هرمز",
+        "title_en": "Real Wages Continue To Fall Under Trump",
+        "summary": [
+            "کاهش قدرت خرید کارگران آمریکایی به دلیل هزینه‌های بالای انرژی",
+            "انسداد تنگه هرمز توسط ج.ا و جهش قیمت سوخت در بازارهای جهانی",
+            "تداوم تورم بالاتر از هدف‌گذاری فدرال رزرو"
+        ],
+        "impact": "فشار اقتصادی مستقیم بر طبقه کارگر و کاهش محبوبیت حامیان جنگ",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/real-wages-fall-trump_n_6b1ab667e4b0d7b9bae0c519",
+        "clean_url": "https://www.huffpost.com/entry/real-wages-fall-trump_n_6b1ab667e4b0d7b9bae0c519",
+        "image": "http://www.bing.com/th?id=ONUT.5-DVtfQcLu7mfeum_4emeA&pid=News",
+        "timestamp": 1796889000.0
+    },
+    {
         "id": "eee6e076d9",
         "title_fa": "ادعای ستاد حقوق بشر ج.ا درباره تحریم‌های آمریکا",
         "title_en": "Iran’s Human Rights Headquarters: US Sanctions Violate Fundamental Rights of Iranian People",
@@ -621,6 +694,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zY2dwcjVHYWlUSlAzRGRfQjR0V0xWNzRZUkdfcnExdDJDTVp2TDlHNWxDV2NvcHBKenpPRkVpVHB1TVdycUw3OEFYQ29HVU1TcmFOUEQ1UjZvV0ZyaEw1dVpWaW40ZmlURWc",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796885540.0
+    },
+    {
+        "id": "e06e96d735",
+        "title_fa": "بازجویی سناتور از مقام ارتش درباره حمله بندر شعیبه",
+        "title_en": "‘You Dodged It Three Times!’ GOP Senator Pushes Top Army Official to Answer Dem’s Questions",
+        "summary": [
+            "متهم کردن مقام نظامی به طفره رفتن از پاسخگویی در جلسه سنا",
+            "افزایش حساسیت‌ها روی ضعف‌های امنیتی در پایگاه‌های منطقه‌ای"
+        ],
+        "impact": "تضعیف جایگاه فرماندهان نظامی در برابر پرسشگری نمایندگان",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Mediaite",
+        "url": "https://www.mediaite.com/media/tv/you-dodged-it-three-times-gop-senator-pushes-top-army-official-to-answer-dems-questions/",
+        "clean_url": "https://www.mediaite.com/media/tv/you-dodged-it-three-times-gop-senator-pushes-top-army-official-to-answer-dems-questions",
+        "image": "http://www.bing.com/th?id=ONUT.cWfNr1K5mUSmEJaJwQa0sA&pid=News",
+        "timestamp": 1796884080.0
     },
     {
         "id": "8c79d0cccf",
@@ -713,6 +804,24 @@
         "timestamp": 1796878440.0
     },
     {
+        "id": "7cae7527de",
+        "title_fa": "شکاف در اردوگاه جمهوری‌خواهان بر سر ونس",
+        "title_en": "Republicans hit Vance with troubling new 2028 warning signs: ‘Disloyal’ to Trump",
+        "summary": [
+            "انتقاد از ونس به دلیل عدم وفاداری کامل به ترامپ",
+            "تداوم محبوبیت ونس در بازارهای شرط‌بندی سیاسی برای ۲۰۲۸"
+        ],
+        "impact": "ایجاد چالش در اتحاد داخلی حزب جمهوری‌خواه برای انتخابات آینده",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "mlive",
+        "url": "https://www.mlive.com/politics/2026/12/republicans-hit-vance-with-troubling-new-2028-warning-signs-disloyal-to-trump.html",
+        "clean_url": "https://www.mlive.com/politics/2026/12/republicans-hit-vance-with-troubling-new-2028-warning-signs-disloyal-to-trump.html",
+        "image": "http://www.bing.com/th?id=ONUT.LBZzZmEruvRwVn7ojdm3BA&pid=News",
+        "timestamp": 1796878140.0
+    },
+    {
         "id": "bdd4d8a024",
         "title_fa": "عقب‌نشینی فیفا؛ اهدای جایزه جنجالی صلح تعلیق شد",
         "title_en": "آینده نامعلوم جایزه جنجالی اینفانتینو؛ جایزه صلح فیفا امسال اهدا نمی‌شود",
@@ -765,6 +874,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmc5YlhaRVNfSTVFQ2pCekYxMUN4YThMblAyTldQMVhaLXprOTFGTTV3Y0JPXzhqUjM3SXUxcWgzYWZBR2U0ai1xUUVXNnk4LTNuX2dzLWxvZWVxU2I3R1BjYjNSUzVlMlV5WjFLWXZXN3pmY2E3MTJsaENFMm15SS03VHp4ZFBoWk1TTnNQdloxWkVqSy1ZXw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796875360.0
+    },
+    {
+        "id": "9be40cb1db",
+        "title_fa": "روبیو و ترسیم نقشه راه سیاست خارجی ۲۰۲۷",
+        "title_en": "Rubio Chides Zelensky, Previews U.S. Priorities for 2027",
+        "summary": [
+            "تأکید بر تداوم کارزار فشار اقتصادی حداکثری علیه ج.ا",
+            "تمرکز بر کنترل صادرات تکنولوژی به چین و گذار دموکراتیک در ونزوئلا"
+        ],
+        "impact": "تثبیت رویکرد تهاجمی واشینگتن در حوزه‌های امنیتی و اقتصادی",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "RealClearPolitics",
+        "url": "https://www.realclearpolitics.com/foreign-policy-national-security/links/rubio-chides-zelensky-previews-us-priorities-for-2027-2026-12-10",
+        "clean_url": "https://www.realclearpolitics.com/foreign-policy-national-security/links/rubio-chides-zelensky-previews-us-priorities-for-2027-2026-12-10",
+        "image": "http://www.bing.com/th?id=ONUT.SbfzT_LtX2bWOtHlVAeDhQ&pid=News",
+        "timestamp": 1796875200.0
     },
     {
         "id": "0f438e8688",
@@ -876,6 +1003,24 @@
         "timestamp": 1796871083.0
     },
     {
+        "id": "1cf261e937",
+        "title_fa": "شکایت علیه کارتل کود برای کاهش قیمت مواد غذایی",
+        "title_en": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
+        "summary": [
+            "اقدام قضایی علیه تولیدکنندگان بزرگ کود به اتهام تبانی در قیمت‌ها",
+            "تلاش برای کاهش هزینه‌های تولید کشاورزان و قیمت نهایی سبد خانوار"
+        ],
+        "impact": "احتمال تغییر در ساختار قیمت‌گذاری نهاده‌های کشاورزی",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "Boston Herald",
+        "url": "https://www.bostonherald.com/2026/12/10/missouri-sues-fertilizer-producers-food-costs/",
+        "clean_url": "https://www.bostonherald.com/2026/12/10/missouri-sues-fertilizer-producers-food-costs",
+        "image": "http://www.bing.com/th?id=ONUT.x22Zil9hsx4IVXAuQW79rg&pid=News",
+        "timestamp": 1796869980.0
+    },
+    {
         "id": "53d8ea8d53",
         "title_fa": "هشدار فرمانده سنتکام درباره ضعف برنامه‌ریزی نظامی علیه ای-ران",
         "title_en": "CENTCOM chief warned of inadequate planning before Iran war - NYT",
@@ -911,6 +1056,24 @@
         "clean_url": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak",
         "image": "http://www.bing.com/th?id=ONUT.umOeNSoeaeBxSaAwuE1-sw&pid=News",
         "timestamp": 1796868900.0
+    },
+    {
+        "id": "2391e09b6a",
+        "title_fa": "جستجوی جریان چپ برای چهره‌ای میلیاردر در ۲۰۲۸",
+        "title_en": "Progressives are hunting for a 2028 champion. A billionaire may be on the list.",
+        "summary": [
+            "جلب توجه گروه‌های ترقی‌خواه به جی.بی پریتزکر",
+            "تلاش برای ایجاد ائتلاف‌های جدید در بدنه حزب دموکرات"
+        ],
+        "impact": "تغییر احتمالی در استراتژی انتخاباتی جناح چپ آمریکا",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0.1,
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/politics/2028-election/progressives-are-hunting-2028-champion-billionaire-presidential-race-rcna613622",
+        "clean_url": "https://www.nbcnews.com/politics/2028-election/progressives-are-hunting-2028-champion-billionaire-presidential-race-rcna613622",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-JB-Pritzker-2150-a1a4e2.jpg",
+        "timestamp": 1796868000.0
     },
     {
         "id": "4588c9ea3d",
@@ -5312,167 +5475,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796714225.0
-    },
-    {
-        "id": "14da6adcf3",
-        "title_fa": "تغییرات رهبری در اسرائیل و مهار جنگ با ج.ا",
-        "title_en": "COMMENTARY: New Israeli leadership may temper Iran war, not its path",
-        "summary": [
-            "تغییرات مدیریتی در تل‌آویو می‌تواند شدت درگیری‌های مستقیم با تهران را موقتاً تعدیل کند.",
-            "راهبرد اصلی و ریشه‌ای اسرائیل برای مقابله با برنامه‌های هسته‌ای و منطقه‌ای حاکمیت تغییر نخواهد کرد."
-        ],
-        "impact": "کاهش احتمال جنگ تمام‌عیار در کوتاه‌مدت، اما حفظ فشار همه‌جانبه بر سیستم.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796713998.0
-    },
-    {
-        "id": "f5d852fa3c",
-        "title_fa": "ادعای سپاه درباره تنگه هرمز و اهرم قدرت",
-        "title_en": "IRGC: Strait of Hormuz Has Become a Source of Iran’s Power",
-        "summary": [
-            "سپاه پاسداران تنگه هرمز را ابزار اصلی اعمال قدرت خود در منطقه می‌داند.",
-            "این ادعاها در راستای تلاش برای مشروعیت‌بخشی به اقدامات تنش‌زا در آب‌های خلیج فارس مطرح می‌شود."
-        ],
-        "impact": "افزایش ریسک امنیتی برای نفت‌کش‌ها و شناورهای تجاری در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "WANA News Agency",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamtiTDl5eHdUNVpSTy12Vk5wNWVzcVJDeWJncmF0c2JrdDhETngweUh2bTRJVktydll2d1J0TEZiVnl6MnB0a2N5U2tJWVczWFUyZHVuSGt5cWRiZ0pfRDZpSmk2N0ZJNU9zWXRlbF91Z3hwbkxEZktoY1Z3bkEySlpB?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamtiTDl5eHdUNVpSTy12Vk5wNWVzcVJDeWJncmF0c2JrdDhETngweUh2bTRJVktydll2d1J0TEZiVnl6MnB0a2N5U2tJWVczWFUyZHVuSGt5cWRiZ0pfRDZpSmk2N0ZJNU9zWXRlbF91Z3hwbkxEZktoY1Z3bkEySlpB",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796713534.0
-    },
-    {
-        "id": "be04296f20",
-        "title_fa": "سقوط مشروعیت ج.ا به ۳۴ درصد بنا بر نظرسنجی گالوپ",
-        "title_en": "Iran didn’t see this coming at all: Just 34 percent of Iranians now approve of their leaders, the lowest Gallup has ever recorded",
-        "summary": [
-            "نظرسنجی جدید موسسه گالوپ نشان می‌دهد تنها ۳۴ درصد از مردم عملکرد حاکمیت را قبول دارند که این پایین‌ترین میزان ثبت‌شده در تاریخ این نظرسنجی است.",
-            "فشار تحریم‌ها و بحران شدید اقتصادی ناشی از ناکارآمدی مدیران، شکاف میان ملت و ج.ا را به عمیق‌ترین حد خود رسانده است."
-        ],
-        "impact": "فروپاشی پایگاه اجتماعی حاکمیت و آماده شدن بستر اعتراضات سراسری جدید.",
-        "tag": "جامعه",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "National Security Journal on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-didn-t-see-this-coming-at-all-just-34-percent-of-iranians-now-approve-of-their-leaders-the-lowest-gallup-has-ever-recorded/ar-AA2j7zFz",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-didn-t-see-this-coming-at-all-just-34-percent-of-iranians-now-approve-of-their-leaders-the-lowest-gallup-has-ever-recorded/ar-AA2j7zFz",
-        "image": "http://www.bing.com/th?id=ONUT.zFmb-a7RPvZLBX8TO0mwfw&pid=News",
-        "timestamp": 1796711795.0
-    },
-    {
-        "id": "cc3d340b4c",
-        "title_fa": "تهدید ترامپ به قطع کمک‌ها به اوکراین",
-        "title_en": "Trump threatens to halt Ukraine aid, withdraw troops, in case of shutdown",
-        "summary": [
-            "دونالد ترامپ با نزدیک شدن به مهلت بودجه دولت، هشدار جدی صادر کرد.",
-            "این موضع‌گیری شامل تهدید به قطع کمک‌های اوکراین و خروج نیروهاست."
-        ],
-        "impact": "افزایش تنش‌های سیاسی در واشنگتن و تغییر معادلات جنگ اوکراین.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "The Washington Post on MSN",
-        "url": "https://www.msn.com/en-us/news/other/trump-threatens-to-halt-ukraine-aid-withdraw-troops-in-case-of-shutdown/ar-AA2j6mYN",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-threatens-to-halt-ukraine-aid-withdraw-troops-in-case-of-shutdown/ar-AA2j6mYN",
-        "image": "http://www.bing.com/th?id=ONUT.wYHM4zr-5_re3dpsdPKX5w&pid=News",
-        "timestamp": 1796711526.0
-    },
-    {
-        "id": "b486dc24ea",
-        "title_fa": "ادعای نماینده ایران در سازمان ملل درباره پرونده هسته‌ای",
-        "title_en": "Iran’s UN Ambassador Rejects Political Claims Against Tehran’s Nuclear Program as Legally Baseless",
-        "summary": [
-            "مقام‌های دیپلماتیک جمهوری اسلامی بار دیگر اتهام‌های پرونده هسته‌ای را رد کردند.",
-            "تلاش دستگاه دیپلماتیک برای بی‌اساس جلوه‌دادن فشارهای بین‌المللی ادامه دارد."
-        ],
-        "impact": "این موضع‌گیری‌ها تاثیری در کاهش فشار پرونده هسته‌ای در شورای حکام ندارد.",
-        "tag": "هسته‌ای",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "WANA News Agency",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUS1wVS1ZNmY4anQybmRQNmtManc4RHNpTjgzYk1OYWFTZWlIS0lzRWNWZ19UbDNmOVJzaDhPSWpxSG5WM2QtTUZaNUFxR3JONjZTWDUzSjVCZkpKU0M5dEsyY2RhbFlTM3dUNjd4SVFnR0g3VXBGS0ZrRE5sbW9oSDhIZWJBb3J3SkVNOXBoWkN3eVhheWpwM1NpNGtMaDhram44MmxoYV9WYTVncHVLVFdteFBwUW8?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUS1wVS1ZNmY4anQybmRQNmtManc4RHNpTjgzYk1OYWFTZWlIS0lzRWNWZ19UbDNmOVJzaDhPSWpxSG5WM2QtTUZaNUFxR3JONjZTWDUzSjVCZkpKU0M5dEsyY2RhbFlTM3dUNjd4SVFnR0g3VXBGS0ZrRE5sbW9oSDhIZWJBb3J3SkVNOXBoWkN3eVhheWpwM1NpNGtMaDhram44MmxoYV9WYTVncHVLVFdteFBwUW8",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796711272.0
-    },
-    {
-        "id": "9b308f9994",
-        "title_fa": "چالش مالی سنگین در برنامه‌های بهداشتی جورجیا",
-        "title_en": "Keisha Lance Bottoms’ Georgia Medicaid Plans Face $7BN Reality Check",
-        "summary": [
-            "کاهش شدید ذخایر مالی ایالت جورجیا اجرای طرح‌های توسعه خدمات درمانی را با مانع مواجه کرده است.",
-            "موانع سیاسی و کسری بودجه مسیر دسترسی خانواده‌های کم‌درآمد به بیمه سلامت را دشوار ساخته است."
-        ],
-        "impact": "ایجاد چالش‌های بودجه‌ای جدی برای دولت‌های محلی در اجرای برنامه‌های رفاهی.",
-        "tag": "اقتصادی",
-        "urgency": 5,
-        "sentiment": -0.5,
-        "source": "Newsweek",
-        "url": "https://www.newsweek.com/keisha-lance-bottoms-georgia-medicaid-expansion-12803441",
-        "clean_url": "https://www.newsweek.com/keisha-lance-bottoms-georgia-medicaid-expansion-12803441",
-        "image": "http://www.bing.com/th?id=ONUT.8Um51bL-GbUwWKEqhrjEfw&pid=News",
-        "timestamp": 1796710860.0
-    },
-    {
-        "id": "b91c8a134e",
-        "title_fa": "بازگشت وال استریت به مسیر صعودی پس از ریزش سهام فناوری",
-        "title_en": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
-        "summary": [
-            "بازارهای مالی آمریکا و جهان پس از افت شدید سهام حوزه هوش مصنوعی و انویدیا ریکاوری شدند."
-        ],
-        "impact": "تثبیت نسبی بازارهای مالی پس از نوسانات شدید ناشی از حباب فناوری.",
-        "tag": "ارز",
-        "urgency": 4,
-        "sentiment": 0.3,
-        "source": "The Mercury News",
-        "url": "https://www.mercurynews.com/2026/12/08/wall-street-ai-stocks/",
-        "clean_url": "https://www.mercurynews.com/2026/12/08/wall-street-ai-stocks",
-        "image": "http://www.bing.com/th?id=ONUT.sDtYNszc3XcOiT5DPIG2QA&pid=News",
-        "timestamp": 1796709000.0
-    },
-    {
-        "id": "5545064796",
-        "title_fa": "انتشار گزارش جدید موسسه مطالعات جنگ درباره ایران",
-        "title_en": "Iran Update, December 7, 2026",
-        "summary": [
-            "موسسه مطالعات جنگ آخرین وضعیت تحولات امنیتی و نظامی مرتبط با ج.مهوری ا.سلامی را منتشر کرد.",
-            "این گزارش‌ها معمولاً نقشه راه تحرکات منطقه‌ای و وضعیت نیابتی‌ها را زیر ذره‌بین قرار می‌دهند."
-        ],
-        "impact": "رصد دقیق تحولات امنیتی توسط نهادهای پژوهشی غربی",
-        "tag": "امنیتی",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "Institute for the Study of War",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakpBNVhtRVd5RWw1VUpZR2ExbFdYQlBaRkpEcmdDRzVhZGEzWjNHa19RNWxweXYxUl9jaDFua0dQa0EyaFZaTHNkdng4QUZLTHJTMDd3bER6UFN6alhzSU01SGRjQlBzblV2UFJTbi1Pb293RktzLVZGNkpsOGFnVWRzb3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakpBNVhtRVd5RWw1VUpZR2ExbFdYQlBaRkpEcmdDRzVhZGEzWjNHa19RNWxweXYxUl9jaDFua0dQa0EyaFZaTHNkdng4QUZLTHJTMDd3bER6UFN6alhzSU01SGRjQlBzblV2UFJTbi1Pb293RktzLVZGNkpsOGFnVWRzb3c",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796708217.0
-    },
-    {
-        "id": "919b088e85",
-        "title_fa": "اسلامی: آمریکا به دنبال انحصار کامل فناوری هسته‌ای است",
-        "title_en": "Eslami: US Seeks to Dominate Other Nations' Nuclear Industries",
-        "summary": [
-            "رئیس سازمان انرژی اتمی جمهوری اسلامی ادعا کرد که ایالات متحده قصد دارد با قراردادهای دوجانبه، فعالیت‌های هسته‌ای کشورها را کنترل کند.",
-            "او هدف اصلی فشارها علیه برنامه اتمی تهران را مهار و برچیدن این صنعت دانست و اتهامات نظامی‌گری را رد کرد.",
-            "این مقام حکومتی رویکرد مدیرکل آژانس بین‌المللی انرژی اتمی را مانع همکاری‌های علمی و فنی توصیف نمود."
-        ],
-        "impact": "تنش بیشتر میان تهران و آژانس اتمی و گره خوردن پرونده هسته‌ای به بن‌بست دیپلماتیک",
-        "tag": "هسته‌ای",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "ANA News Agency",
-        "url": "https://ana.ir/en/news/11411/eslami-us-seeks-to-dominate-other-nations-nuclear-industries",
-        "clean_url": "https://ana.ir/en/news/11411/eslami-us-seeks-to-dominate-other-nations-nuclear-industries",
-        "image": "https://ana.ir/media/12832660ZTp3ZWJwfGY6MTIyODM3OS5qcGd8ZnVpOjgxNDA5fGw6ZW58djox.webp",
-        "timestamp": 1796707620.0
     }
 ]
