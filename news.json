@@ -530,6 +530,24 @@
         "timestamp": 1796888337.0
     },
     {
+        "id": "9ef50d3e48",
+        "title_fa": "تعطیلی مدارس و ادارات در ۹ استان به دلیل بحران انرژی",
+        "title_en": "Iran suspends in-person classes in nine provinces over flu, energy concerns",
+        "summary": [
+            "آموزش حضوری در ۹ استان کشور به بهانه شیوع آنفولانزا و ناترازی شدید انرژی تا ۲۱ آذر تعطیل شد.",
+            "ادارات دولتی در آذربایجان شرقی و دانشگاه یزد نیز به دلیل کمبود سوخت و قطعی‌های زنجیره‌ای تعطیل یا غیرحضوری شدند."
+        ],
+        "impact": "فلج شدن سیستم آموزشی و اداری کشور در آستانه زمستان به دلیل ناتوانی حکومت در تامین انرژی.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612102205",
+        "clean_url": "https://www.iranintl.com/en/202612102205",
+        "image": "http://www.bing.com/th?id=ONUT.txuSZe-TrY6jL7bSm45dcw&pid=News",
+        "timestamp": 1796886360.0
+    },
+    {
         "id": "11e61c6a8e",
         "title_fa": "ارزیابی سنتکام: خیزش مردمی با حمایت اسرائیل شانس موفقیت پایینی دارد",
         "title_en": "CENTCOM warned Donald Trump admin. Israeli-backed uprising in Iran unlikely to succeed",
@@ -5455,23 +5473,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbUVDRFYtMkpSRUFiNEJLUG1wTEZMcVUwNVVpTml1c0FzM1lPS0FnY3pXS1AyZ3RnRHRJNzRxTk9QZ3BtVVVVejFQd3RSckdlOFpXWDR2OFkwX0VwSS1CMVJRajNIdU9aOE1tYm80LUNkd2RpRFBVNDF2OUZJRnRsTmJjNE9rMEU3YjUxRURuSDA0Y3REdDl4Y1dCTGpQVFlrTzdKMmZ3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796704171.0
-    },
-    {
-        "id": "ca7b1060fe",
-        "title_fa": "اصرار بر اتمی؛ اعتراف به بن‌بست در مذاکرات",
-        "title_en": "Iran says nuclear activities have never stopped and will continue",
-        "summary": [
-            "رئیس سازمان انرژی اتمی ج.ا اعتراف کرد که هیچ هیئتی اجازه عقب‌نشینی از خطوط قرمز را ندارد.",
-            "فعالیت‌های اتمی بدون وقفه ادامه دارد و این یعنی دهن‌کجی آشکار به دیپلماسی."
-        ],
-        "impact": "بسته‌تر شدن روزنه‌های توافق و نزدیک‌تر شدن پرونده هسته‌ای به نقطه بحران",
-        "tag": "هسته‌ای",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612086305",
-        "clean_url": "https://www.iranintl.com/en/202612086305",
-        "image": "http://www.bing.com/th?id=ONUT.kOYtAap5ruReY4GH8GodBA&pid=News",
-        "timestamp": 1796703840.0
     }
 ]
