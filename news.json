@@ -1,5 +1,41 @@
 [
     {
+        "id": "4de24cb3bf",
+        "title_fa": "دستور فرمانده ارشد برای آمادگی بیشتر پیش از جنگ",
+        "title_en": "Top Commander Pushed for More Planning in Secret Message Before War",
+        "summary": [
+            "پیام محرمانه این فرمانده ارشد نشان می‌دهد بخش‌هایی از بدنه نظامی از مدت‌ها قبل خود را برای درگیری آماده کرده بودند.",
+            "این افشاگری ابعاد جدیدی از پنهان‌کاری‌های نظامی را رو می‌کند."
+        ],
+        "impact": "افزایش گمانه‌زنی‌ها درباره میزان آمادگی واقعی نظامی پیش از شروع درگیری‌ها.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796857441.0
+    },
+    {
+        "id": "64be08109f",
+        "title_fa": "واکنش مقام‌های جـ.ـهوری اسـ.ـلامی به تهدید تحریم‌های جدید آمریکا",
+        "title_en": "Iran Says New Sanctions Threatened by ‘Desperate’ US Will Fail",
+        "summary": [
+            "تهران مدعی شد تحریم‌های جدید آمریکا اثری ندارد و ناشی از استیصال این کشور است.",
+            "مقام‌های ارشد همچنان تلاش می‌کنند فشار اقتصادی غرب را کم‌اهمیت جلوه دهند."
+        ],
+        "impact": "تداوم جنگ لفظی میان تهران و واشنگتن بر سر تحریم‌های اقتصادی.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "EnergyNow",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVFjMk5MTFBVM2Q5ZTJBOEc2eVFkRms5OEtsYVRRdURSR2V6T2JmVzhNZ3RadHNoQkFIWXlsVWF4bGdCRWExeGdXajhqNk1HdTNKRzFpY0tLVWI4YkJiLTlhaE1ncjZ1NUw5LU9RT2Rqek4zdDRNX3FvSS1ycXk4ejVqZ2N0enBWclVUVDJ1d3JwNVBV?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVFjMk5MTFBVM2Q5ZTJBOEc2eVFkRms5OEtsYVRRdURSR2V6T2JmVzhNZ3RadHNoQkFIWXlsVWF4bGdCRWExeGdXajhqNk1HdTNKRzFpY0tLVWI4YkJiLTlhaE1ncjZ1NUw5LU9RT2Rqek4zdDRNX3FvSS1ycXk4ejVqZ2N0enBWclVUVDJ1d3JwNVBV",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796855866.0
+    },
+    {
         "id": "18cc5cbde3",
         "title_fa": "تهدید ترامپ به حمله اتمی به تاسیسات پیکل‌ماونت",
         "title_en": "Trump teases US attack on Iran's Pickaxe Mountain nuclear site at White House Hanukkah party",
@@ -5436,41 +5472,5 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/yashar-herzogs-office-deny-katzs-claim-eisenkot-rushed-formation-of-government-to-block-iran-strike",
         "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/HWnPT1pWwAAsDpX.jpeg",
         "timestamp": 1796636640.0
-    },
-    {
-        "id": "acc5802eca",
-        "title_fa": "حمایت ایزنکوت از حمله مشترک آمریکا و ائـتلاف به ایران",
-        "title_en": "Eisenkot would support joint US-Israeli attack on Iran: party",
-        "summary": [
-            "گادی ایزنکوت، از چهره‌های ارشد سیاسی، از ایده عملیات مشترک نظامی با ایالات متحده علیه اهداف جـمهوری اسـلامی حمایت کرد.",
-            "این موضع‌گیری نشان‌دهنده تغییر سطح تهدیدات و تمایل بازیگران منطقه‌ای به کشاندن پای قدرت‌های بزرگ به درگیری مستقیم است."
-        ],
-        "impact": "افزایش ریسک امنیتی و تقویت سناریوی درگیری نظامی منطقه‌ای",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Arab News",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWFsSTRqTXdfYWJnOFkxbFpvY0xxMGhYUHhabndaY1B1eUpNOTcwMWRmcTJhLXAzaVFvdUpzeVNUbWVHWERMYmVaZklLQ011Q2NpZjdzZUdPazRaZ0NDcXhGQmdiX2wwbWtmQ01nSmV6bEJiTXdCY0lhZDhOM2w4NzVlNlpfNlpOZ19OUm5sRVA1bG1QaE5tcWZXVEM0OXUyRmNMektSQkc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWFsSTRqTXdfYWJnOFkxbFpvY0xxMGhYUHhabndaY1B1eUpNOTcwMWRmcTJhLXAzaVFvdUpzeVNUbWVHWERMYmVaZklLQ011Q2NpZjdzZUdPazRaZ0NDcXhGQmdiX2wwbWtmQ01nSmV6bEJiTXdCY0lhZDhOM2w4NzVlNlpfNlpOZ19OUm5sRVA1bG1QaE5tcWZXVEM0OXUyRmNMektSQkc",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796636430.0
-    },
-    {
-        "id": "aa0763d359",
-        "title_fa": "ترامپ احتمال مذاکره با تهران را زیر سوال برد",
-        "title_en": "Trump Casts Doubt on Iran Talks",
-        "summary": [
-            "دونالد ترامپ نسبت به موفقیت هرگونه مذاکره با جمهوری اسلامی ابراز تردید کرد.",
-            "این موضع نشان‌دهنده تداوم رویکرد فشار حداکثری و بی‌اعتمادی به گفتگوهای دیپلماتیک است."
-        ],
-        "impact": "افزایش ریسک‌های سیاسی و کاهش امید به توافق دیپلماتیک میان واشنگتن و تهران.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Arms Control Association",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBLWZTU0JwT1kyelY2NUgxMl8yOGFEVXRjLWEzVkZpdF9hTHQzRS0yWWlfSm5RdFotUVpCWlduWVBlelVfd0dheTU4YW5OWk0zSkFhNkN3SnpDS1dYcGE1VVJKNV9FV3lDZmE5OXBuVlpTcTdNdUtYbWoxaFN3UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBLWZTU0JwT1kyelY2NUgxMl8yOGFEVXRjLWEzVkZpdF9hTHQzRS0yWWlfSm5RdFotUVpCWlduWVBlelVfd0dheTU4YW5OWk0zSkFhNkN3SnpDS1dYcGE1VVJKNV9FV3lDZmE5OXBuVlpTcTdNdUtYbWoxaFN3UQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796635202.0
     }
 ]
