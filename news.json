@@ -345,6 +345,24 @@
         "timestamp": 1796882940.0
     },
     {
+        "id": "9b2cdb1168",
+        "title_fa": "تعطیلی سراسری ایران به دلیل بحران شدید گاز",
+        "title_en": "Blackouts in Iran cut off online classes, heating and home oxygen machines",
+        "summary": [
+            "دولت جـمهوری اسـلامی برای جلوگیری از قطع گاز در استان‌های شمالی، کشور را یک روز تعطیل کرد تا شبکه گاز پایدار بماند.",
+            "کاخ سفید با انتشار تصویری از دونالد ترامپ اعلام کرد که تحریم‌ها و فشار حداکثری، نفس‌های مالی حکومت را بریده و گزینه‌های تهران به پایان رسیده است."
+        ],
+        "impact": "فلج شدن آموزش آنلاین، سیستم‌های گرمایشی و مختل شدن زندگی روزمره مردم به دلیل ناتوانی در تأمین سوخت.",
+        "tag": "بحران انرژی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612102545",
+        "clean_url": "https://www.iranintl.com/en/202612102545",
+        "image": "http://www.bing.com/th?id=ONUT.y0mhLFyNun69v_fzatAySw&pid=News",
+        "timestamp": 1796880180.0
+    },
+    {
         "id": "49b8f61316",
         "title_fa": "مهندسی مجدد اطلاعاتی ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی زیر سایه جنگ",
         "title_en": "The new power brokers: Inside Iran's intelligence and security shake-up",
@@ -5453,23 +5471,5 @@
         "clean_url": "https://www.deccanchronicle.com/west-asia/iran-fm-araghchi-says-tehran-doesnt-care-about-israels-political-shift-2011863",
         "image": "https://www.bing.com/th?id=ONUT.KGFwTe19nheoZ3eWkmEQNw",
         "timestamp": 1796698012.0968344
-    },
-    {
-        "id": "c13a18ef8d",
-        "title_fa": "ادعای آمریکا درباره قطع کامل درآمد نفتی ایران",
-        "title_en": "US Claims Iran to Lose All Oil Revenue by December End",
-        "summary": [
-            "به گزارش دکان کرونیکل، اسکات بسنت وزیر خزانه‌داری آمریکا مدعی شد برای نخستین بار در ۴۷ سال گذشته، تمامی درآمدهای نفتی ایران تا پایان ماه جاری میلادی قطع می‌شود.",
-            "بسنت این ادعا را به رهبری دونالد ترامپ نسبت داد و جان رتکلیف رئیس سازمان سیا نیز در نشست دفاعی ریگان اعلام کرد ایران به دلیل محاصره دریایی آمریکا تا پایان دسامبر توان صادرات نفت نخواهد داشت."
-        ],
-        "impact": "افزایش فشارهای تحریمی و دریایی ایالات متحده بر صادرات نفت و منابع درآمدی ایران.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Deccan Chronicle",
-        "url": "https://www.deccanchronicle.com/west-asia/us-claims-iran-to-lose-all-oil-revenue-by-december-end-2011858",
-        "clean_url": "https://www.deccanchronicle.com/west-asia/us-claims-iran-to-lose-all-oil-revenue-by-december-end-2011858",
-        "image": "https://www.bing.com/th?id=ONUT.jtqpBGmiE9iskzX17D9Jdw",
-        "timestamp": 1796698012.0967338
     }
 ]
