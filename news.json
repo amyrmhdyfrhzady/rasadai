@@ -273,6 +273,25 @@
         "timestamp": 1796872860.0
     },
     {
+        "id": "9de6de81a4",
+        "title_fa": "پایان عصر نتانیاهو؛ آیزنکوت کابینه جدید اسرائیل را معرفی کرد",
+        "title_en": "آیزنکوت کابینه پیشنهادی خود را اعلام کرد؛ اختلافات بر سر توافق با احزاب مذهبی اسرائیل",
+        "summary": [
+            "گادی آیزنکوت ترکیب کابینه پیشنهادی ۲۵ نفره خود را برای کسب رای اعتماد به پارلمان ارائه داد.",
+            "حضور چهره‌های شاخصی مثل آویگدور لیبرمن در وزارت دفاع و یائیر لاپید در وزارت خارجه قطعی شده است.",
+            "توافق با احزاب مذهبی اعتراضاتی را میان حامیان ارشد و نیروهای ذخیره ارتش ایجاد کرده است."
+        ],
+        "impact": "رای اعتماد پارلمان به این کابینه می‌تواند به سال‌ها نخست‌وزیری بنیامین نتانیاهو نقطه پایان بگذارد.",
+        "tag": "اسرائیل",
+        "urgency": 7,
+        "sentiment": 0.2,
+        "source": "رادیو فردا",
+        "url": "https://www.radiofarda.com/a/israel-eisenkot-unveils-cabinet-amid-coalition-disputes/33917000.html",
+        "clean_url": "https://www.radiofarda.com/a/israel-eisenkot-unveils-cabinet-amid-coalition-disputes/33917000.html",
+        "image": "https://gdb.rferl.org/c4f0c6f3-854d-4538-bac0-71cf2602d76e_cx0_cy7_cw0_w1200_h630.jpg",
+        "timestamp": 1796871660.0
+    },
+    {
         "id": "c3890ea1d2",
         "title_fa": "ریزش محبوبیت ترامپ در پی درگیری با ایـران",
         "title_en": "Iran war pushed Trump’s approval underwater among Utahns",
@@ -5454,23 +5473,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnoxYzU2ZGdqcGdTbmNJSHFMeHIyNzZXSEJDbzJtcEZxLVNzdVFVM2I3M2RXbU1qTWxub01CVkVXNjFlUUhBNXpqb3dSV180LVM0SWpleTZJeFcyS0h2dkpoY1VxWEJSQV9UODJvVGtrNVV0aWhwTGp4bmVRckpYWWN4MEZpMlg2LWc1S3YwY1dLelU2Q1VfdFFXQ1E5bjdaWVI1SXVDTQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796693880.0
-    },
-    {
-        "id": "74cfb3393d",
-        "title_fa": "شرط کاخ سفید برای اقدام نظامی علیه تهران",
-        "title_en": "US rules out attack on Iran before formation of Israeli cabinet — news outlet",
-        "summary": [
-            "دونالد ترامپ هرگونه اقدام نظامی جدی علیه ایران را تا زمان تشکیل کابینه پایدار در اسرائیل متوقف کرده است.",
-            "واشنگتن هرگونه تصمیم‌گیری درباره تهران را به هماهنگی کامل با نخست‌وزیر جدید اسرائیل مشروط کرده است."
-        ],
-        "impact": "آرایش نظامی آمریکا در منطقه منتظر تثبیت دولت جدید در تل‌آویو مانده است.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.2,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2231077",
-        "clean_url": "https://tass.com/world/2231077",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1796690040.0
     }
 ]
