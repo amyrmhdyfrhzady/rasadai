@@ -37,6 +37,24 @@
         "timestamp": 1796950807.0
     },
     {
+        "id": "c89cd5040b",
+        "title_fa": "گزارش فایننشال تایمز درباره طرح مشترک علیه حکومت ایران",
+        "title_en": "Iran Regime Change Plot Collapsed, Financial Times Reports",
+        "summary": [
+            "به گزارش فایننشال تایمز، طرح مشترک منسوب به آمریکا و اسرائیل برای تغییر حکومت در ایران به دلیل عدم ورود نیروهای کُرد از مرز و محقق نشدن خیزش سراسری مورد انتظار متوقف شده است.",
+            "بر اساس این گزارش که بر پایه گفتگو با مقامات اطلاعاتی و منابع منطقه‌ای تنظیم شده، برنامه شامل هماهنگی حملات هوایی با پیشروی زمینی نیروهای مخالف جهت کنترل چندین شهر مرزی بوده است."
+        ],
+        "impact": "این گزارش عدم هم‌پوشانی میان برآوردهای اطلاعاتی طراحان خارجی و آمادگی نیروهای میدانی را برجسته می‌سازد.",
+        "tag": "امنیتی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "The Times of Islamabad",
+        "url": "https://timesofislamabad.com/11-12-2026/iran-regime-change-plot-collapsed-financial-times-reports/",
+        "clean_url": "https://timesofislamabad.com/11-12-2026/iran-regime-change-plot-collapsed-financial-times-reports",
+        "image": "https://timesofislamabad.com/wp-content/uploads/2026/12/1280px-Kurdish_YPG_Fighters_281594314174129.jpg",
+        "timestamp": 1796947200.0
+    },
+    {
         "id": "db63a2b3d7",
         "title_fa": "اسرائیل دست از تغییر رژیم در ایران برنمی‌دارد",
         "title_en": "Israel is not going to stop pursuing regime change in Iran",
@@ -5452,23 +5470,5 @@
         "clean_url": "https://finance.yahoo.com/energy/articles/concerns-over-middle-east-supply-201436827.html",
         "image": "http://www.bing.com/th?id=ONUT.j6YSDNEWHKa5AyJycfilDA&pid=News",
         "timestamp": 1796732040.0
-    },
-    {
-        "id": "91e0c35a0d",
-        "title_fa": "استفاده از مسیرهای قاچاق مواد مخدر برای تجهیز تروریسم در اسرائیل",
-        "title_en": "Iran is using Negev drug-smuggling routes to arm terror inside Israel, report warns",
-        "summary": [
-            "سپاه پاسداران از مسیرهای صعب‌العبور صحرای نقب برای انتقال غیرقانونی سلاح به داخل مرزهای اسرائیل بهره می‌برد.",
-            "قاچاقچیان محلی به عنوان بازوهای پنهان اطلاعاتی برای توزیع تسلیحات میان باندهای مسلح عمل می‌کنند."
-        ],
-        "impact": "باز شدن یک کریدور امنیتی جدید برای تسلیح گروه‌های نیابتی در داخل مرزهای اسرائیل",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FQ18yVHdyMW5Pcm1vTWtKdy1Mc2tFNi1ySTNteU5ZYm9QMzJCbDlNd3NOQUV4aDQtbkZGdlN1NjFKZjBYT01LUWc1VTNUaTlXVC1rSWU2bnNDNUUwTkFpNlRzdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FQ18yVHdyMW5Pcm1vTWtKdy1Mc2tFNi1ySTNteU5ZYm9QMzJCbDlNd3NOQUV4aDQtbkZGdlN1NjFKZjBYT01LUWc1VTNUaTlXVC1rSWU2bnNDNUUwTkFpNlRzdw",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796729825.0
     }
 ]
