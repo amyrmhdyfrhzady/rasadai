@@ -218,6 +218,25 @@
         "timestamp": 1796968909.0
     },
     {
+        "id": "a7b8aebfbf",
+        "title_fa": "تعطیلی گسترده در تهران به دلیل بحران گاز و بیماری",
+        "title_en": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+        "summary": [
+            "ناتوانی جـ.ـمهوری اسـ.ـلامی در تأمین انرژی مورد نیاز مردم، منجر به تعطیلی مدارس و دورکاری شده است.",
+            "بحران سوخت و گسترش بیماری‌های فصلی، زیرساخت‌های فرسوده کشور را با چالش جدی روبرو کرده است.",
+            "تداوم آموزش مجازی تا پایان آذرماه، نشان‌دهنده عمق ناتوانی دولت در مدیریت بحران‌های داخلی است."
+        ],
+        "impact": "فلج شدن سیستم آموزشی و اداری کشور بر اثر سوءمدیریت در حوزه انرژی.",
+        "tag": "بحران انرژی",
+        "urgency": 6,
+        "sentiment": -0.8,
+        "source": "The Jerusalem Post on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread/ar-AA2jlRne",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread/ar-AA2jlRne",
+        "image": "http://www.bing.com/th?id=ONUT.bxOVq4Dm5QTpCQrRAGE-eQ&pid=News",
+        "timestamp": 1796968123.0
+    },
+    {
         "id": "1ccb101841",
         "title_fa": "ریزش قیمت نفت با کاهش سایه جنگ از سر بازار",
         "title_en": "Shafaq News..Oil slides as Washington and Israel ease Iran war risk",
@@ -5452,23 +5471,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTndPYWRUUUcwTFViTlFSNjN5dUtGV3pSSi1IQjVvUFJ2MWpxWGY3dzdCalJ3TnczLVdnaWstMS1OV1pOQTB3bWl2djNDaWNkNVRQTG5lT2t6VDBkaGdtQm9EWmtCVW5nX1JxMlZaekpieFZjZ2xmT2k1bUY1cW5UVDZ1ck04enFRUnBRaDRuLWRXSlRFTEJPSGNLamlhZkx1X1pfStIBqgFBVV95cUxNWHB6NHJfaUZ0eVAwV01zeUpnWUF1ZUNZUUltT3V3ZGQ5Sm95VERPTXo3V2ZYZkQ0QnROcVkweUFQaHZVTUJWdzZlUjNUaV9RbUl6MGo1d1ZoWmx0ZUUzRElsbExCWU1kLXJZTVZuNzFSQWJYSWFfX1JRTHhvbWl0Z3o5Vk5kdHRSY2lZWm92eVFSS3M5aW9MaGJVbDNKNXZaQWE4bGZyQk1IZw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796745348.0
-    },
-    {
-        "id": "9cff41bbf8",
-        "title_fa": "تهدید آمریکا به پاسخ ویرانگر علیه شبکه نفتی ط-ر-ح",
-        "title_en": "US threatens Iran with 'devastating response' as it targets oil network",
-        "summary": [
-            "خزانه داری آمریکا روی فروپاشی اقتصادی برای عقب راندن ت-ه-ر-ا-ن حساب کرده است.",
-            "مقام های ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی به جای پاسخ منطقی، وزیر خزانه داری آمریکا را مسخره کردند."
-        ],
-        "impact": "تشدید فشار اقتصادی و نفتی واشنگتن روی شبکه مالی حاکمیت",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Euronews",
-        "url": "https://www.msn.com/en-in/news/other/us-threatens-iran-with-devastating-response-as-it-targets-oil-network/ar-AA2j7KhR",
-        "clean_url": "https://www.msn.com/en-in/news/other/us-threatens-iran-with-devastating-response-as-it-targets-oil-network/ar-AA2j7KhR",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j7Pjr.img?w=768&h=432&m=6",
-        "timestamp": 1796744823.0
     }
 ]
