@@ -253,6 +253,25 @@
         "timestamp": 1796990779.0
     },
     {
+        "id": "7d3f88c460",
+        "title_fa": "فشار حداکثری دریایی و فروپاشی درآمد نفتی حـکـومـت",
+        "title_en": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+        "summary": [
+            "مسدود شدن کامل صادرات نفت ایران تحت فشار محاصره دریایی آمریکا، سیستم مالی حـکـومـت را به نقطه بحرانی رسانده است.",
+            "مقام‌های ارشد آمریکایی تایید کردند که اقتصاد ایران زیر بار تحریم‌ها وارد مرحله رکود عمیق و فروپاشی شده است.",
+            "تهران برای فرار از این بن‌بست اقتصادی احتمالا به اقدامات نظامی بیشتر در تنگه هرمز روی می‌آورد."
+        ],
+        "impact": "قطع کامل درآمدهای نفتی، سیستم اقتصادی جمهوری اسلامی را در آستانه فروپاشی کامل قرار داده است.",
+        "tag": "نفت",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+        "clean_url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+        "image": "http://www.bing.com/th?id=ONUT.VLemVh_NCleVORYF60RDQQ&pid=News",
+        "timestamp": 1796986320.0
+    },
+    {
         "id": "0f0db14b85",
         "title_fa": "هشدار مقام سابق دولتی درباره فروپاشی اقتصاد ایران",
         "title_en": "Watch: Pahlavi's office calls for marches worldwide on January 8-9",
@@ -5452,24 +5471,5 @@
         "clean_url": "https://www.msn.com/en-gb/news/world/bessent-says-irans-economy-is-collapsing-as-fresh-sanctions-target-oil-transport/ar-AA2j8CH6",
         "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j6QvL.img?w=768&h=512&m=6",
         "timestamp": 1796763242.0
-    },
-    {
-        "id": "e148c2ab8b",
-        "title_fa": "تزلزل نفوذ ج.ا در عراق؛ بغداد به دنبال مهار شبه‌نظامیان",
-        "title_en": "Is Iran losing its grip on Iraq?",
-        "summary": [
-            "دولت عراق با هدف کاهش وابستگی، کنترل گذرگاه‌های مرزی و درآمدهای نفتی را از دست گروه‌های نیابتی خارج می‌کند",
-            "حضور فرمانده نیروی قدس در مذاکرات مربوط به استقرار ارتش عراق در مواضع کتائب حزب‌الله، نشان‌دهنده تلاش ج.ا برای حفظ نفوذ در لحظات بحرانی است",
-            "ج.ا با استفاده از اهرم‌های سیاسی در پارلمان و تهدیدهای علنی، سعی در جلوگیری از خروج کامل عراق از مدار نفوذ خود دارد"
-        ],
-        "impact": "کاهش تدریجی قدرت مانور ج.ا در حیاط خلوت خود و افزایش اصطکاک با دولت بغداد",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612099505",
-        "clean_url": "https://www.iranintl.com/en/202612099505",
-        "image": "http://www.bing.com/th?id=ONUT.K7p_7NnD7khh8GG7VkjurQ&pid=News",
-        "timestamp": 1796762160.0
     }
 ]
