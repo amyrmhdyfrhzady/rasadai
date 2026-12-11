@@ -1,5 +1,23 @@
 [
     {
+        "id": "77b48c547b",
+        "title_fa": "بن‌بست اتمی بین واشنگتن و تهران",
+        "title_en": "The uranium trap. Washington demands a key it cannot repay",
+        "summary": [
+            "آمریکا به دنبال گرفتن مهم‌ترین برگ برنده هسته‌ای از ج.ه. قبل از شروع هرگونه توافق است.",
+            "تهران زیر بار این خواسته نمی‌رود و همین مسئله دلیل اصلی شکست ماه‌ها تلاش دیپلماتیک و تنش‌های دریایی است."
+        ],
+        "impact": "افزایش ریسک درگیری و باقی ماندن پرونده هسته‌ای در وضعیت بحرانی",
+        "tag": "هسته‌ای",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Middle East Monitor",
+        "url": "https://www.middleeastmonitor.com/20261211-the-uranium-trap-washington-demands-a-key-it-cannot-repay/",
+        "clean_url": "https://www.middleeastmonitor.com/20261211-the-uranium-trap-washington-demands-a-key-it-cannot-repay",
+        "image": "https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2021/05/GettyImages-52511075.jpg?fit=920,613&ssl=1",
+        "timestamp": 1796979360.0
+    },
+    {
         "id": "4b0772bca3",
         "title_fa": "رای مجلس نمایندگان آمریکا به توقف درگیری نظامی با ایران",
         "title_en": "US House backs resolution seeking to end Iran war",
@@ -5451,23 +5469,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VZXdmc1RGOXhfc3l5Nk5OUkw4b0hUUE1JZWNqckhiS1djcEtuTlVtWHROQTBwWGVEMnpMMEF0YlFzbjJNbTBfTnZVREo",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796738152.0
-    },
-    {
-        "id": "df92a19e9e",
-        "title_fa": "وضعیت کیفیت هوا و آلودگی در فردوس",
-        "title_en": "Ferdows Air Quality Index (AQI) and Iran Air Pollution",
-        "summary": [
-            "داده‌های موسسه IQAir وضعیت شاخص کیفیت هوای شهر فردوس را ثبت کرده‌اند.",
-            "آلودگی هوا همچنان به عنوان یک چالش زیست‌محیطی در شهرهای مختلف کشور دنبال می‌شود."
-        ],
-        "impact": "افزایش غلظت آلاینده‌ها سلامت عمومی شهروندان را در مناطق مختلف تهدید می‌کند.",
-        "tag": "محیط زیست",
-        "urgency": 3,
-        "sentiment": -0.4,
-        "source": "IQAir",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Md25UTEJXUjQ1MnpVVDdXb0J0MnBsd0lvWG5YM1dfVDJnZ1hjTGtCckItcWh4M2o3T1I4VTItZWwxMkxYbloxWXhoQ2tld2VjVUtOXzNybEo4emEwSnpxQTlta3VSanp0bm8tWkZLOVhmZw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Md25UTEJXUjQ1MnpVVDdXb0J0MnBsd0lvWG5YM1dfVDJnZ1hjTGtCckItcWh4M2o3T1I4VTItZWwxMkxYbloxWXhoQ2tld2VjVUtOXzNybEo4emEwSnpxQTlta3VSanp0bm8tWkZLOVhmZw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796737882.0
     }
 ]
