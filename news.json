@@ -1,5 +1,24 @@
 [
     {
+        "id": "238341ca10",
+        "title_fa": "بحران زیست‌محیطی و نابودی کوه‌های ایران در سایه بی‌کفایتی",
+        "title_en": "170 commercial vessels redirected under Iran naval blockade, CENTCOM says",
+        "summary": [
+            "مدیریت ناکارآمد و نبود قوانین بازدارنده باعث تاراج کوه‌های ایران شده است.",
+            "تخریب گسترده زیست‌بوم‌ها و از دست رفتن تنوع زیستی، میراث طبیعی کشور را به مرز نابودی کشانده است.",
+            "مسئولان ج.ا.ا با اعتراف به وضعیت موجود، عملاً ناتوانی خود را در حفاظت از منابع ملی نشان می‌دهند."
+        ],
+        "impact": "تخریب غیرقابل بازگشت منابع طبیعی و تشدید بحران‌های اقلیمی در آینده نزدیک.",
+        "tag": "محیط‌زیست",
+        "urgency": 5,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612115232",
+        "clean_url": "https://www.iranintl.com/en/202612115232",
+        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
+        "timestamp": 1797009780.0
+    },
+    {
         "id": "07e9b123ad",
         "title_fa": "تعطیلی سراسری در ایران و تهدید مالی عربستان توسط نیابتی‌ها",
         "title_en": "Iran orders second nationwide shutdown in a week as Houthis threaten Saudi financial district",
@@ -269,6 +288,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01RkM3bUdDekNJRUF4VlpzUzk3Zm1aSUVsZVZqcFhrTHdET05DYVJLZ19Tem5MOXA3MlZBeTh5ZDdxR2o3MjY1YnF1bC12Rzk1N3k0MGh0cHpKTjlMMlBPeUx4MjBjUElMYzFxSzNuTWdsYmstSzlodzZB",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796983545.0
+    },
+    {
+        "id": "f8abd00cb2",
+        "title_fa": "رکورد اعدام‌ها در ایران و انفعال شرم‌آور سازمان ملل",
+        "title_en": "Iran's gallows keep filling as the UN's moral failure toward Israel and Iranians deepens",
+        "summary": [
+            "آمار اعدام‌ها در ایران از مرز ۷۷۰ نفر در سال جاری عبور کرده است.",
+            "سازمان ملل با تمرکز افراطی بر اسرائیل، چشم خود را بر ماشین کشتار ج.ا.ا بسته است.",
+            "این تضاد رفتاری، اعتبار نهادهای بین‌المللی را در حمایت از حقوق بشر زیر سوال برده است."
+        ],
+        "impact": "افزایش فشار روانی بر جامعه و تداوم سرکوب خونین برای بقای حاکمیت.",
+        "tag": "حقوق‌بشر",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "The Jerusalem Post on MSN",
+        "url": "https://www.msn.com/en-us/news/other/irans-gallows-keep-filling-as-the-uns-moral-failure-toward-israel-and-iranians-deepens/ar-AA2jmsgV",
+        "clean_url": "https://www.msn.com/en-us/news/other/irans-gallows-keep-filling-as-the-uns-moral-failure-toward-israel-and-iranians-deepens/ar-AA2jmsgV",
+        "image": "http://www.bing.com/th?id=ONUT.OmXk_hnsaZ_nZ6ia5sqVlQ&pid=News",
+        "timestamp": 1796982133.0
     },
     {
         "id": "77b48c547b",
@@ -5433,41 +5471,5 @@
         "clean_url": "https://www.cnn.com/2026/12/08/politics/video/scott-jennings-on-nvidia-scandal-have-a-little-patience-here",
         "image": "https://media.cnn.com/api/v1/images/stellar/prod/thumb-23226012-1947002-827-thumb.jpg?c=16x9&q=w_800,c_fill",
         "timestamp": 1796759160.0
-    },
-    {
-        "id": "888c76dbb8",
-        "title_fa": "ادعای سپاه درباره شکار ۹۱ پهپاد آمریکایی",
-        "title_en": "Iran’s Revolutionary Guard says it shot down or captured 91 US drones",
-        "summary": [
-            "سپاه پاسداران در یک ادعای تازه مدعی شد توانسته ۹۱ فروند پهپاد آمریکایی را ساقط یا توقیف کند.",
-            "این ادعاها بیشتر مصرف داخلی و پروپاگاندا دارد و معمولاً بدون ارائه اسناد قابل راستی‌آزمایی مطرح می‌شود."
-        ],
-        "impact": "تلاش برای بزرگ‌نمایی توان نظامی در برابر فشارهای فزاینده خارجی.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWEcxWVM4bmNxcGhfTkRHYkljVE1JcmtOUmJOQXo2VkR1bm85MTdLWUtwTWdBZ3JuakpRa2pCeHl3NEQ4OHB4YjRnSnNGRzVjUHNlbm92ZlcyV3JweXFfaEo1NFV5ZlZBUnJpRjVzMW4zUlR0R1FNTUhIdGNyTlZScVZQS0UzZUdpRTdFRm5UYjlsRGRaYXl0NTU5WE8zTkN2dE1XaFZITXRUbHZNTlRlMzVXMDJrX2Jl?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWEcxWVM4bmNxcGhfTkRHYkljVE1JcmtOUmJOQXo2VkR1bm85MTdLWUtwTWdBZ3JuakpRa2pCeHl3NEQ4OHB4YjRnSnNGRzVjUHNlbm92ZlcyV3JweXFfaEo1NFV5ZlZBUnJpRjVzMW4zUlR0R1FNTUhIdGNyTlZScVZQS0UzZUdpRTdFRm5UYjlsRGRaYXl0NTU5WE8zTkN2dE1XaFZITXRUbHZNTlRlMzVXMDJrX2Jl",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796758955.0
-    },
-    {
-        "id": "9b554f9dde",
-        "title_fa": "تحریم‌های اتحادیه اروپا علیه جـمـهوری اسـلامی به دلیل حملات سایبری",
-        "title_en": "EU votes Wednesday on sanctions against Iran over French fridge hacks",
-        "summary": [
-            "اتحادیه اروپا روز چهارشنبه درباره اعمال تحریم‌های جدید علیه جـمـهوری اسـلامی به جرم دخالت در حملات سایبری به یخچال‌های فرانسوی رای می‌دهد.",
-            "این اقدام نشان‌دهنده گسترش درگیری‌های سایبری به زیرساخت‌های غیرنظامی و پاسخ عملی اروپا به اقدامات مخرب سایبری است."
-        ],
-        "impact": "افزایش فشار تحریمی اروپا بر تهران به دلیل فعالیت‌های سایبری مخرب.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "CyberScoop",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUNGcU1QS1oycUZlUC1vSHV5WFZ5d0dKaG9SZDlOdjloMEhPVkdia1BMSl9PdW9UTVZnc1QxLUlBT1dYWVlGRm5TR2ljRHdOTE1UTGp4ME5pNHV5WXFTNVhuYzQ0RVJldFVjQUhPUU1BNjFwTTBRSER6X1VRRXNmQ2Rzb2tiNUkzU0RVVE1namZEbTdQNnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUNGcU1QS1oycUZlUC1vSHV5WFZ5d0dKaG9SZDlOdjloMEhPVkdia1BMSl9PdW9UTVZnc1QxLUlBT1dYWVlGRm5TR2ljRHdOTE1UTGp4ME5pNHV5WXFTNVhuYzQ0RVJldFVjQUhPUU1BNjFwTTBRSER6X1VRRXNmQ2Rzb2tiNUkzU0RVVE1namZEbTdQNnc",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796758448.0
     }
 ]
