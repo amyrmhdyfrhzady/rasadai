@@ -1,5 +1,24 @@
 [
     {
+        "id": "4b0772bca3",
+        "title_fa": "رای مجلس نمایندگان آمریکا به توقف درگیری نظامی با ایران",
+        "title_en": "US House backs resolution seeking to end Iran war",
+        "summary": [
+            "مجلس نمایندگان آمریکا با تصویب این قطعنامه، پیام واضحی مبنی بر عدم تمایل کنگره برای ورود به یک جنگ منطقه‌ای جدید فرستاد.",
+            "این مصوبه بیش از آنکه ابعاد نظامی را تغییر دهد، فشاری سیاسی بر کاخ سفید جهت محدود کردن اختیارات جنگی رئیس‌جمهور است.",
+            "تمرکز واشنگتن همچنان بر فشارهای فلج‌کننده اقتصادی باقی می‌ماند و صرفاً ریسک درگیری مستقیم نظامی کاهش می‌یابد."
+        ],
+        "impact": "کاهش احتمال درگیری مستقیم و همه‌جانبه نظامی میان واشنگتن و ایران در کوتاه‌مدت.",
+        "tag": "دیپلماسی",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1796975699.0
+    },
+    {
         "id": "21961496ed",
         "title_fa": "فشار دموکرات‌های مجلس آمریکا برای پایان جنگ با ایران",
         "title_en": "US: House Calls For End To Iran War As Democrats Press Israel’s New Government",
@@ -5450,23 +5469,5 @@
         "clean_url": "https://www.huffpost.com/entry/one-of-trumps-most-vicious-attack-dogs-is-leaving-the-white-house_n_6b18614be4b0c02cc4ee448b",
         "image": "http://www.bing.com/th?id=ONUT.gRTXPm5TypVxlvnWYEXIdA&pid=News",
         "timestamp": 1796737140.0
-    },
-    {
-        "id": "bfdbee9d8d",
-        "title_fa": "محدودسازی مدل‌های هوش مصنوعی برای جلوگیری از ریسک‌های سایبری",
-        "title_en": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development",
-        "summary": [
-            "شرکت آنتروپیک استفاده از هوش مصنوعی کلاود را برای کارهای رمزنگاری و امنیت سایبری محدود کرد.",
-            "نگرانی‌های فزاینده درباره توانایی‌های خطرناک مدل‌های پیشرفته ریاضی و امنیتی افزایش یافته است."
-        ],
-        "impact": "افزایش نظارت و محدودیت‌های قانونی روی فناوری‌های هوش مصنوعی پیشرفته.",
-        "tag": "فناوری",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Pittsburgh Post-Gazette",
-        "url": "https://www.post-gazette.com/business/technology/anthropic-claude-ai-safety-concerns-4P4W3662LW5O5KXOAJ2G55COLI/",
-        "clean_url": "https://www.post-gazette.com/business/technology/anthropic-claude-ai-safety-concerns-4P4W3662LW5O5KXOAJ2G55COLI",
-        "image": "http://www.bing.com/th?id=ONUT.fD0vWi5NyR0I7qJTPbX8UA&pid=News",
-        "timestamp": 1796736360.0
     }
 ]
