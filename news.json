@@ -1,5 +1,23 @@
 [
     {
+        "id": "07e9b123ad",
+        "title_fa": "تعطیلی سراسری در ایران و تهدید مالی عربستان توسط نیابتی‌ها",
+        "title_en": "Iran orders second nationwide shutdown in a week as Houthis threaten Saudi financial district",
+        "summary": [
+            "حکومت برای دومین بار در یک هفته اخیر مجبور به اعلام تعطیلی سراسری شد که نشان‌دهنده عمق بحران داخلی است.",
+            "هم‌زمان با این بحران‌ها، حوثی‌ها مراکز مالی عربستان را تهدید کرده‌اند تا فشار منطقه‌ای افزایش یابد."
+        ],
+        "impact": "فلج شدن فعالیت‌های اقتصادی داخلی و تشدید تنش‌های امنیتی در منطقه",
+        "tag": "بحران",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "CBS News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUs4VGd6T0RRY3lhWEdObGtjNmpGU2RpNXc3N1lKNE9BM0ctTnlWMWNGbTltcmVZUVZwU3YwOXRQcVpGenpjZnhRekpzMFdxNl9oZjN1TXR3UnVkclBPLUJpWUM2aHl1dkp4N2EtNkFjeUttWE9odjl5b0VOOHZyUXlvdVFWWHprbmc1SXVjbTRkaGN4NE9jVjNMaW1GTnZt?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRUs4VGd6T0RRY3lhWEdObGtjNmpGU2RpNXc3N1lKNE9BM0ctTnlWMWNGbTltcmVZUVZwU3YwOXRQcVpGenpjZnhRekpzMFdxNl9oZjN1TXR3UnVkclBPLUJpWUM2aHl1dkp4N2EtNkFjeUttWE9odjl5b0VOOHZyUXlvdVFWWHprbmc1SXVjbTRkaGN4NE9jVjNMaW1GTnZt",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797008997.0
+    },
+    {
         "id": "3a84aa55b8",
         "title_fa": "واکنش منطقه ای به تغییرات سیاسی در اسرائیل",
         "title_en": "UAE courts Israel’s new government, Iran cheers as region reacts to Netanyahu exit",
@@ -5452,23 +5470,5 @@
         "clean_url": "https://www.iranintl.com/en/202612093586",
         "image": "http://www.bing.com/th?id=ONUT.MwKjYtTY7auPxSQdD6BsHA&pid=News",
         "timestamp": 1796757840.0
-    },
-    {
-        "id": "0dcd22781e",
-        "title_fa": "مخالفت با مذاکرات اتمی با آمریکا در سایه تهدیدها",
-        "title_en": "Iran Nuclear Chief Says Supreme Leader Has Not Authorized US Nuclear Talks",
-        "summary": [
-            "رئیس سازمان انرژی اتمی اعلام کرد که هیچ مجوزی برای گفت‌وگو با آمریکا وجود ندارد.",
-            "مقام‌های ارشد اصرار دارند که برنامه اتمی و حق غنی‌سازی حفظ خواهد شد."
-        ],
-        "impact": "بسته شدن مسیر دیپلماسی و افزایش احتمال تنش‌های بیشتر در پرونده هسته‌ای.",
-        "tag": "هسته‌ای",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "newscord",
-        "url": "https://newscord.org/article/iran-nuclear-chief-says-supreme-leader-has-not-authorized-us-nuclear-talks--Story_20261208_Iranreaffirmsnuclearf84cb202",
-        "clean_url": "https://newscord.org/article/iran-nuclear-chief-says-supreme-leader-has-not-authorized-us-nuclear-talks--Story_20261208_Iranreaffirmsnuclearf84cb202",
-        "image": "https://newscord.org/api/coverage-image/Story_20261208_Iranreaffirmsnuclearf84cb202?format=landscape",
-        "timestamp": 1796751660.0
     }
 ]
