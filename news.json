@@ -618,6 +618,24 @@
         "timestamp": 1796939160.0
     },
     {
+        "id": "0913503ae8",
+        "title_fa": "تعطیلی عمومی در ایران به دلیل بحران سوخت و آنفولانزا",
+        "title_en": "Iran declares fresh public holiday to save energy",
+        "summary": [
+            "دولت جـمهوری اسـلامی روز شنبه را به دلیل کمبود شدید سوخت و شیوع آنفولانزا تعطیل اعلام کرد.",
+            "ناتوانی در تامین گاز طبیعی و تشدید کمبودها پس از تنش‌های نظامی، سیستم اداری کشور را فلج کرده است."
+        ],
+        "impact": "فلج شدن مراکز دولتی و افت شدید بهره‌وری اقتصادی به دلیل ناتوانی در مدیریت بحران انرژی.",
+        "tag": "بحران انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "The Straits Times",
+        "url": "https://www.straitstimes.com/world/middle-east/iran-declares-fresh-public-holiday-to-save-energy?ref=latest-headlines",
+        "clean_url": "https://www.straitstimes.com/world/middle-east/iran-declares-fresh-public-holiday-to-save-energy",
+        "image": "http://www.bing.com/th?id=ONUT.Da8D9ALwxuv9LCTMQOlc4w&pid=News",
+        "timestamp": 1796938260.0
+    },
+    {
         "id": "7c308cbbdb",
         "title_fa": "تهدید جـ.ـهـ.ـوری اسـ.ـلامـ.ـی برای بستن تنگه هرمز بر روی کشتی‌های مرتبط با اسـ.ـراییـ.ـل",
         "title_en": "Iran threatens: Ships that dock in Israel will be banned from Hormuz for two years",
@@ -5452,23 +5470,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPY0RlS21NN0thTnREQnRqdF9mUkt5Q1ZuaC13UktRMlRkakVRN1NDVHpsM2N2ZS1CVTB4cmJsUVUzUFRTc2VUMTloeEVlcGs5TllNYms5RVFvd1FxU3NtSFFyYkExUlF3Um1aWlFlQkFmZXROS3FOQVowN1JQbVZPTkN5dDRFSUp6bjA5X3JrQnZRbkVfVkpOWDliMmphblgwRTZMR2V6bkk0RnB1Zi1sZFI0UDVKRFRlTUNEa0ZNeFlHUHdmYUVFQ0p1N0FtRjVaY0Y5NE9SY3ViT0tyUU1VMDlBR1Q",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796742611.0
-    },
-    {
-        "id": "91ec99b8ff",
-        "title_fa": "خروج استیون چونگ از تیم رسانه‌ای کاخ سفید",
-        "title_en": "Steven Cheung, Trump's communications director, to leave White House",
-        "summary": [
-            "مدیر ارتباطات کاخ سفید و از وفاداران قدیمی ترامپ، از سمت خود کناره‌گیری کرد.",
-            "این تغییر در تیم رسانه‌ای می‌تواند نشان‌دهنده بازنگری در استراتژی‌های اطلاع‌رسانی دولت باشد."
-        ],
-        "impact": "تغییر در نحوه روایت‌گری و مدیریت اخبار دولت در ماه‌های آینده.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "USA TODAY on MSN",
-        "url": "https://www.msn.com/en-us/news/other/steven-cheung-trumps-communications-director-to-leave-white-house/ar-AA2j80Qt",
-        "clean_url": "https://www.msn.com/en-us/news/other/steven-cheung-trumps-communications-director-to-leave-white-house/ar-AA2j80Qt",
-        "image": "http://www.bing.com/th?id=ONUT.vGKeSGM-fr5ezDLJLvCMQA&pid=News",
-        "timestamp": 1796742375.0
     }
 ]
