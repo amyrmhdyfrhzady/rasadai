@@ -1,5 +1,41 @@
 [
     {
+        "id": "9ea956e847",
+        "title_fa": "تهران سقوط نـ.ـتـ.ـانـ.ـیـ.ـاهـ.ـو را پـ.ـیـ.ـش‌درآمـ.ـد نـ.ـابـ.ـودی اسـ.ـرائـ.ـیـ.ـل خـ.ـوانـ.ـد",
+        "title_en": "Iran calls Netanyahu's fall a prelude to Israel's collapse",
+        "summary": [
+            "مقام‌های جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی با تکیه بر لفاظی‌های همیشگی، سقوط نخست‌وزیر اسرائیل را مساوی با فروپاشی این کشور می‌دانند.",
+            "این اظهارات مصرف داخلی داشته و تلاشی برای سرپوش گذاشتن بر شکست‌های منطقه‌ای نیابتی‌هاست."
+        ],
+        "impact": "تشدید جنگ روانی و لفاظی‌های تهاجمی میان تهران و تل‌آویو.",
+        "tag": "نیابتی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612113131",
+        "clean_url": "https://www.iranintl.com/en/202612113131",
+        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
+        "timestamp": 1797012300.0
+    },
+    {
+        "id": "18b5d24134",
+        "title_fa": "مسدودسازی طرح محدودسازی بودجه جنگی جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی در سنا",
+        "title_en": "Republican senator blocks vote to restrict Iran war funding",
+        "summary": [
+            "یک سناتور جمهوری‌خواه مانع از رای‌گیری درباره طرحی شد که قصد داشت بودجه عملیات نظامی علیه تهران را محدود کند.",
+            "این اقدام نشان‌دهنده تداوم اختلاف‌نظرها در کنگره آمریکا درباره نحوه مهار تهدیدات منطقه‌ای است."
+        ],
+        "impact": "دست باز دولت آمریکا برای حفظ گزینه‌های نظامی و اعمال فشار راهبردی.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.2,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612111787",
+        "clean_url": "https://www.iranintl.com/en/202612111787",
+        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
+        "timestamp": 1797011640.0
+    },
+    {
         "id": "238341ca10",
         "title_fa": "بحران زیست‌محیطی و نابودی کوه‌های ایران در سایه بی‌کفایتی",
         "title_en": "170 commercial vessels redirected under Iran naval blockade, CENTCOM says",
@@ -5435,41 +5471,5 @@
         "clean_url": "https://www.iranintl.com/en/202612099505",
         "image": "http://www.bing.com/th?id=ONUT.K7p_7NnD7khh8GG7VkjurQ&pid=News",
         "timestamp": 1796762160.0
-    },
-    {
-        "id": "f894d045f0",
-        "title_fa": "آزمون سخت سنا برای توافق هسته‌ای ترامپ با عربستان",
-        "title_en": "Senate vote will test support for Trump's nuclear deal with Saudi Arabia",
-        "summary": [
-            "دموکرات‌ها در سنا تلاش می‌کنند با ارائه قطعنامه مخالفت، مانع پیشبرد توافق هسته‌ای پیشنهادی دونالد ترامپ با عربستان سعودی شوند.",
-            "این رای‌گیری حساس به دلیل احتمال جذب آرای دوحزبی، زنگ خطری جدی برای سیاست‌های منطقه‌ای دولت ترامپ به شمار می‌رود."
-        ],
-        "impact": "این چالش سنا می‌تواند معادلات امنیتی و دیپلماتیک واشنگتن در خاورمیانه را با بن‌بست جدی مواجه کند.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": 0.0,
-        "source": "The Press Democrat",
-        "url": "https://www.pressdemocrat.com/2026/12/08/senate-saudi-arabia-nuclear-deal-vote/",
-        "clean_url": "https://www.pressdemocrat.com/2026/12/08/senate-saudi-arabia-nuclear-deal-vote",
-        "image": "https://www.pressdemocrat.com/wp-content/uploads/2026/12/Trump_Saudi_Nuclear_34937_69e496-1.jpg",
-        "timestamp": 1796760300.0
-    },
-    {
-        "id": "3b290c5fe0",
-        "title_fa": "حواشی امنیتی انویدیا و فشار بر کاخ سفید",
-        "title_en": "Scott Jennings on Nvidia scandal: Have ‘a little patience here’",
-        "summary": [
-            "مدیرعامل انویدیا به دلیل ارتباط مشکوک و انتقال تراشه‌های پیشرفته به چین زیر ذره‌بین کنگره رفته است.",
-            "کاخ سفید فعلاً اصرار دارد که پرونده‌ای برای تحقیق از او باز نشده است."
-        ],
-        "impact": "تشدید نظارت‌های امنیتی بر شرکت‌های تکنولوژی آمریکایی و معاملات با چین.",
-        "tag": "تکنولوژی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/08/politics/video/scott-jennings-on-nvidia-scandal-have-a-little-patience-here",
-        "clean_url": "https://www.cnn.com/2026/12/08/politics/video/scott-jennings-on-nvidia-scandal-have-a-little-patience-here",
-        "image": "https://media.cnn.com/api/v1/images/stellar/prod/thumb-23226012-1947002-827-thumb.jpg?c=16x9&q=w_800,c_fill",
-        "timestamp": 1796759160.0
     }
 ]
