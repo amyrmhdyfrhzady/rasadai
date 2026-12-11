@@ -907,6 +907,24 @@
         "timestamp": 1796896800.0
     },
     {
+        "id": "74a63ba828",
+        "title_fa": "بحران دارو در ای-ران؛ بازگشت به بازار سیاه با فشار تحریم‌ها",
+        "title_en": "Iran Once Made 98% Of Its Own Medicines. Now Patients Are Resorting to The Black Market as U.S. Blockade Bites: Report.",
+        "summary": [
+            "فشار تحریم‌ها و تنش‌های نظامی زنجیره تأمین داروی کشور را مختل کرده است.",
+            "بیماران به دلیل قیمت‌های سرسام‌آور ناچار به تهیه دارو از بازار سیاه شده‌اند."
+        ],
+        "impact": "فلج شدن سیستم درمان و افزایش تلفات انسانی به دلیل نبود داروهای حیاتی",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/iran-medicine-shortages-sanctions-blockade-3810745",
+        "clean_url": "https://www.ibtimes.com/iran-medicine-shortages-sanctions-blockade-3810745",
+        "image": "https://d.ibtimes.com/en/full/4654309/tehran.jpg",
+        "timestamp": 1796896380.0
+    },
+    {
         "id": "39c2cdf606",
         "title_fa": "پیام مستقیم واشینگتن به مهره‌های کلیدی اسرائیل",
         "title_en": "All eyes on Jerusalem: The White House has sent Eisenkot a clear message",
@@ -5451,23 +5469,5 @@
         "clean_url": "https://www.ocregister.com/2026/12/08/congress-government-funding-republican-paths",
         "image": "http://www.bing.com/th?id=ONUT.9lVnTIUS2mD21x4AACrzzQ&pid=News",
         "timestamp": 1796728800.0
-    },
-    {
-        "id": "d42e70761a",
-        "title_fa": "سقوط اف-۱۶ آمریکا در تنگه هرمز؛ سنتکام مدعی آتش خودی شد",
-        "title_en": "What is Trump waiting for in Iran?",
-        "summary": [
-            "سقوط یک فروند جنگنده اف-۱۶ آمریکایی در نزدیکی تنگه هرمز، ریسک عملیاتی و حساسیت فوق‌العاده پدافندها در این مسیر حساس را آشکار کرد.",
-            "ارزیابی اولیه سنتکام علت حادثه را «آتش خودی» دانسته است؛ ادعایی که احتمالاً برای جلوگیری از تنش‌زایی فوری با تهران یا سرپوش بر خطای سیستم‌های پدافندی مطرح می‌شود."
-        ],
-        "impact": "تنگ‌تر شدن زنجیره کنترلی نیروهای آمریکایی در خلیج فارس و افزایش سطح آماده‌باش پدافندی در منطقه.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Washington Examiner",
-        "url": "https://www.msn.com/en-us/news/other/what-is-trump-waiting-for-in-iran/ar-AA2j6EN8",
-        "clean_url": "https://www.msn.com/en-us/news/other/what-is-trump-waiting-for-in-iran/ar-AA2j6EN8",
-        "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26339322566604.jpg?resize=1200,683",
-        "timestamp": 1796727660.0
     }
 ]
