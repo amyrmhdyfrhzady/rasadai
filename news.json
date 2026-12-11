@@ -1,5 +1,23 @@
 [
     {
+        "id": "9abaf3fef4",
+        "title_fa": "دعوت ترامپ از آیزنکوت به کاخ سفید",
+        "title_en": "Trump invites Israel’s Eisenkot to the White House as both sides seek to mend ties",
+        "summary": [
+            "دونالد ترامپ، آیزک آیزنکوت را به کاخ سفید دعوت کرد.",
+            "هدف این دیدار ترمیم و بازسازی روابط دوجانبه عنوان شده است."
+        ],
+        "impact": "تقویت هماهنگی‌های امنیتی و سیاسی میان ایالات متحده و اسرائیل",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.4,
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797015240.0
+    },
+    {
         "id": "9ea956e847",
         "title_fa": "تهران سقوط نـ.ـتـ.ـانـ.ـیـ.ـاهـ.ـو را پـ.ـیـ.ـش‌درآمـ.ـد نـ.ـابـ.ـودی اسـ.ـرائـ.ـیـ.ـل خـ.ـوانـ.ـد",
         "title_en": "Iran calls Netanyahu's fall a prelude to Israel's collapse",
@@ -5452,24 +5470,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-declares-public-shutdown-over-flu-outbreak-and-gas-shortages/ar-AA2jaDZp",
         "image": "http://www.bing.com/th?id=ONUT.QBkOOC63bUiI0W2JgBDNIw&pid=News",
         "timestamp": 1796764892.0
-    },
-    {
-        "id": "2de119fc78",
-        "title_fa": "فشار حداکثری؛ فروپاشی اقتصادی ج.ا با تحریم نفتکش‌ها",
-        "title_en": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-        "summary": [
-            "اسکات بسنت، وزیر خزانه‌داری آمریکا، صراحتاً از شتاب گرفتن روند فروپاشی اقتصادی در ایران خبر داد.",
-            "تحریم‌های جدید واشینگتن مستقیماً شبکه حمل‌ونقل دریایی که نفت ایران را جابه‌جا می‌کند، هدف قرار داده است.",
-            "تلاش آمریکا برای مسدود کردن درآمدهای نفتی، حلقه محاصره مالی را برای تامین هزینه‌های نظامی تنگ‌تر کرده است."
-        ],
-        "impact": "تشدید بحران ارزی و ناتوانی در تامین بودجه‌های نظامی و نیابتی به دلیل قطع شریان‌های صادرات نفت.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Reuters",
-        "url": "https://www.msn.com/en-gb/news/world/bessent-says-irans-economy-is-collapsing-as-fresh-sanctions-target-oil-transport/ar-AA2j8CH6",
-        "clean_url": "https://www.msn.com/en-gb/news/world/bessent-says-irans-economy-is-collapsing-as-fresh-sanctions-target-oil-transport/ar-AA2j8CH6",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j6QvL.img?w=768&h=512&m=6",
-        "timestamp": 1796763242.0
     }
 ]
