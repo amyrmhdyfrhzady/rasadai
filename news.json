@@ -200,6 +200,24 @@
         "timestamp": 1796950807.0
     },
     {
+        "id": "d719543915",
+        "title_fa": "اعتراضات حامیان حزب‌الله و تعویق نشست دولت لبنان",
+        "title_en": "Beirut roadblocks bring Lebanon's disarmament dispute into the streets, as war and hardship spread across the region",
+        "summary": [
+            "بستن خیابان‌های منتهی به ساختمان نخست‌وزیری توسط هواداران حزب‌الله، دولت را ناچار به تعویق جلسه کابینه کرد.",
+            "هم‌زمان با ازسرگیری مذاکرات نظامی با میانجیگری آمریکا برای عقب‌نشینی اسرائیل از جنوب لبنان، اعتراضات ضدحدولتی وارد روز دهم شد."
+        ],
+        "impact": "تشدید بحران سیاسی داخلی در لبنان هم‌زمان با فشارهای نظامی و مذاکرات مرزی.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "The Arab American News",
+        "url": "https://arabamericannews.com/2026/12/11/beirut-roadblocks-bring-lebanons-disarmament-dispute-into-the-streets-as-war-and-hardship-spread-across-the-region/",
+        "clean_url": "https://arabamericannews.com/2026/12/11/beirut-roadblocks-bring-lebanons-disarmament-dispute-into-the-streets-as-war-and-hardship-spread-across-the-region",
+        "image": "https://arabamericannews.com/wp-content/smush-webp/2026/12/Lebanons-current-conflict-The-unfinished-business-of-the-Taif-Agreement-750x470.jpg.webp",
+        "timestamp": 1796949840.0
+    },
+    {
         "id": "c89cd5040b",
         "title_fa": "گزارش فایننشال تایمز درباره طرح مشترک علیه حکومت ایران",
         "title_en": "Iran Regime Change Plot Collapsed, Financial Times Reports",
@@ -5450,23 +5468,5 @@
         "clean_url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
         "image": "http://www.bing.com/th?id=ONUT.gLmJ3HBVI3lQ_EKsUqRiVA&pid=News",
         "timestamp": 1796735940.0
-    },
-    {
-        "id": "f3652022f1",
-        "title_fa": "بن بست در واشنگتن روی بودجه و مهار جنگ ترامپ",
-        "title_en": "Iran War Limits In Limbo As Government Shutdown Nears",
-        "summary": [
-            "تلاش دموکرات‌ها برای قطع بودجه جنگ ترامپ در لایحه جدید هزینه‌های دولتی با بن‌بست جدی روبه‌رو شده است.",
-            "مهلت فشرده برای جلوگیری از تعطیلی دولت در حالی رو به پایان است که اختلاف نظر شدیدی میان دو حزب جریان دارد."
-        ],
-        "impact": "افزایش ریسک تعطیلی نهادهای دولتی آمریکا به دلیل اختلافات حزبی بر سر هزینه‌های نظامی.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "HuffPost",
-        "url": "https://www.huffpost.com/entry/iran-war-limits-in-limbo-as-government-shutdown-nears_n_6b18601be4b011ad73a6bd3b",
-        "clean_url": "https://www.huffpost.com/entry/iran-war-limits-in-limbo-as-government-shutdown-nears_n_6b18601be4b011ad73a6bd3b",
-        "image": "http://www.bing.com/th?id=ONUT.sBN2hD6mOSxPc7K7V3vo8w&pid=News",
-        "timestamp": 1796735280.0
     }
 ]
