@@ -455,6 +455,24 @@
         "timestamp": 1797064680.0
     },
     {
+        "id": "249b209372",
+        "title_fa": "تکذیب کمک دارویی آمریکا توسط تهران در اوج بحران آنفولانزا",
+        "title_en": "Iran calls Trump’s reported $300M medical aid offer a shameful lie as flu outbreak rages",
+        "summary": [
+            "تهران ادعای پیشنهاد ۳۰۰ میلیون دلاری واشنگتن برای تامین دارو را دروغی شرم‌آور خواند.",
+            "این تنش لفظی در حالی رخ می‌دهد که شیوع گسترده آنفولانزا سیستم بهداشتی جـ.هـ.اوری ایـ.سـ.لـ.امـ.ی را به شدت تحت فشار گذاشته است."
+        ],
+        "impact": "افزایش شکاف میان دو کشور و تشدید بحران دارویی برای مردم عادی به دلیل امتناع حاکمیت از پذیرش کمک‌ها.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "New York Post on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-calls-trump-s-reported-300m-medical-aid-offer-a-shameful-lie-as-flu-outbreak-rages/ar-AA2jqasx",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-calls-trump-s-reported-300m-medical-aid-offer-a-shameful-lie-as-flu-outbreak-rages/ar-AA2jqasx",
+        "image": "http://www.bing.com/th?id=ONUT.QW5E5yiofmp7RhsRq5SedA&pid=News",
+        "timestamp": 1797064275.0
+    },
+    {
         "id": "0fdee37f7f",
         "title_fa": "هدف‌گیری شبکه نفتی ایران از سوی خزانه‌داری آمریکا",
         "title_en": "Treasury Department Targets Iran’s Oil Network",
@@ -5440,23 +5458,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796813968.0
-    },
-    {
-        "id": "b319da0bee",
-        "title_fa": "تحریم‌های جدید آمریکا علیه شبکه حمل‌ونقل نفت جـ.م.ا",
-        "title_en": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
-        "summary": [
-            "وزارت خزانه‌داری آمریکا بسته جدیدی از تحریم‌ها را علیه شبکه جهانی انتقال نفت جـ.م.ا اعمال کرد.",
-            "مقام‌های آمریکایی از تشدید فشارها در چارچوب عملیات اقتصادی برای قطع دسترسی به نظام مالی جهانی خبر دادند."
-        ],
-        "impact": "تنگنای شدیدتر اقتصادی و فشار مضاعف بر تبادلات نفتی جـ.م.ا",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Al Jazeera",
-        "url": "https://www.yahoo.com/news/politics/articles/us-sanctions-iran-oil-trade-104641375.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/us-sanctions-iran-oil-trade-104641375.html",
-        "image": "https://media.zenfs.com/en/al_jazeera_289/a899ef28ab2ccb310ac50c27453fc0a8.jpg",
-        "timestamp": 1796813206.0
     }
 ]
