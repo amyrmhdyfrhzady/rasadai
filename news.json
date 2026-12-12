@@ -1,5 +1,24 @@
 [
     {
+        "id": "ba5e0d50f0",
+        "title_fa": "سقوط آزاد تجارت جـمـهـوری اسلامی و چین در چنگال تحریم‌ها",
+        "title_en": "Houthis say Saudi airstrikes killed 55 at Yemen detention facility",
+        "summary": [
+            "آمارهای گمرکی چین نشان می‌دهد صادرات غیرنفتی تـهـران به پکن در ده ماهه نخست سال ۲۰۲۶ نزدیک به ۷۰ درصد سقوط کرده است.",
+            "بلوکه شدن مسیرهای تجاری و تحریم‌های دریایی آمریکا، حجم مبادلات تجاری ایران با شرکای اصلی مانند چین و امارات را فلج کرده است.",
+            "قطع انتشار آمارهای رسمی تجاری توسط حکومت، تلاش برای پنهان کردن ابعاد بحران اقتصادی و اتمام منابع ارزی را نشان می‌دهد."
+        ],
+        "impact": "تخریب کامل شریان‌های تجاری و تشدید بحران ارزی ناشی از قطع درآمدهای خارجی",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612121017",
+        "clean_url": "https://www.iranintl.com/en/202612121017",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/3acd7afe62068bf5a779a93a4fedbde8891f2736-1280x720.jpg?rect=135,22,1042,695&w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797100740.0
+    },
+    {
         "id": "52756e5ee7",
         "title_fa": "بازداشت پنهانی سه شهروند لهستانی در اوین",
         "title_en": "Carbon monoxide poisoning kills 102 in Iran amid energy shortages",
@@ -5440,23 +5459,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ3hBQjlWbkhsdGZUZ1ZGVUlnSEJuWVlhc0NocGRmdXVETmlyQ0ZleHJXbWxNZFdsTmFTMUZtY0JidmJ6bDkxcVFWVnpBNVpOSGFxaXJOUmhfeW5zdzd6d0hxZ0gtRXlSOU9QWkJBZ2VBWnVIX1dTbXRYNDRYZzctWmhWeGFnemNtRXhhTk9UUWIyd2o5bXNMSm15MjFqZkZQSlQ5QlVabDdqMTZsTkhNNnFXTG96VkF4QUNnRjJTX0FIVm8",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796814878.0
-    },
-    {
-        "id": "a21b773638",
-        "title_fa": "افزایش نرخ بهره فدرال رزرو برخلاف خواست ترامپ",
-        "title_en": "Fed hikes interest rates, predicts more to come in 2027",
-        "summary": [
-            "بانک مرکزی آمریکا نرخ بهره را بالا برد و از تداوم افزایش آن در آینده خبر داد.",
-            "این تصمیم با واکنش تند ترامپ مواجه شد که سیاست بانک مرکزی را مانع رشد اقتصاد می‌داند."
-        ],
-        "impact": "افزایش هزینه استقراض و تشدید تنش میان کاخ سفید و بانک مرکزی.",
-        "tag": "اقتصادی",
-        "urgency": 8,
-        "sentiment": -0.5,
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/09/business/fed-hikes-interest-rates-for-second-time-this-year/",
-        "clean_url": "https://nypost.com/2026/12/09/business/fed-hikes-interest-rates-for-second-time-this-year",
-        "image": "http://www.bing.com/th?id=ONUT.OY3QpaSGE1w5iS5W3P1vKQ&pid=News",
-        "timestamp": 1796814180.0
     }
 ]
