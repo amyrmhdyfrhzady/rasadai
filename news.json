@@ -808,6 +808,24 @@
         "timestamp": 1796997600.0
     },
     {
+        "id": "d35a76eec3",
+        "title_fa": "تلاش فشرده سنا برای جلوگیری از تعطیلی دولت آمریکا",
+        "title_en": "Senators are on the clock as they try to avert a possible government shutdown",
+        "summary": [
+            "سنای آمریکا با رای‌گیری در روز جمعه، بررسی لایحه مصوب مجلس نمایندگان را کلید زد تا از تعطیلی دولت جلوگیری کند.",
+            "رهبران جمهوری‌خواه تلاش می‌کنند تا پیش از مهلت نهایی نیمه‌شب، تایید نهایی این طرح را بگیرند."
+        ],
+        "impact": "تصویب این لایحه مانع از فلج شدن نهادهای دولتی و بحران مالی موقت در واشنگتن می‌شود.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "Orange County Register",
+        "url": "https://www.ocregister.com/2026/12/11/congress-government-funding-countdown/",
+        "clean_url": "https://www.ocregister.com/2026/12/11/congress-government-funding-countdown",
+        "image": "http://www.bing.com/th?id=ONUT.AnXP-mrcLKrDp2L9nJdV_g&pid=News",
+        "timestamp": 1796996100.0
+    },
+    {
         "id": "5dc91afea4",
         "title_fa": "واکنش تند سناتور آمریکایی به حاشیه‌ها درباره رابطه ترامپ و نتانیاهو",
         "title_en": "John Fetterman Lashes Out At Reporter Over Trump’s ‘Breakup’ With Netanyahu",
@@ -5443,23 +5461,5 @@
         "clean_url": "https://www.yahoo.com/news/politics/articles/oxford-just-named-slopaganda-word-120017033.html",
         "image": "http://www.bing.com/th?id=ONUT.xKOVleWf8eCty5Ohsg6Yhg&pid=News",
         "timestamp": 1796788800.0
-    },
-    {
-        "id": "990d5044d1",
-        "title_fa": "ادعای ارتش درباره افزایش انبار پهپادهای آرش",
-        "title_en": "Iran says Arash drone stockpile exceeds pre-war level",
-        "summary": [
-            "علی جهانشاهی مدعی شد تولید پهپادهای انتحاری آرش با برد دوهزار کیلومتر بعد از درگیری‌ها متوقف نشده است.",
-            "این ادعاها در شرایطی مطرح می‌شود که دونالد ترامپ گزینه حمله هوایی را روی میز بررسی دارد."
-        ],
-        "impact": "نمایش قدرت پهپادی در سایه تهدیدهای نظامی ترامپ",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/world/articles/iran-says-arash-drone-stockpile-115123881.html",
-        "clean_url": "https://www.yahoo.com/news/world/articles/iran-says-arash-drone-stockpile-115123881.html",
-        "image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News",
-        "timestamp": 1796788260.0
     }
 ]
