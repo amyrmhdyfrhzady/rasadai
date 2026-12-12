@@ -687,6 +687,25 @@
         "timestamp": 1796986320.0
     },
     {
+        "id": "144e59e90c",
+        "title_fa": "فلج‌شدن جـ...ـمهوری اسـ...ـلامی با بحران سوخت و آنفولانزا",
+        "title_en": "Iran’s Energy, Public Health Crises Deepen Amid Mounting US Economic Pressure",
+        "summary": [
+            "فشار حداکثری آمریکا و قطع واردات، سیستم بهداشت و انرژی کشور را به آستانه فروپاشی کشانده است.",
+            "دولت ناچار شد برای روز شنبه تعطیلی سراسری اعلام کند تا شاید مصرف سوخت ۲۰ درصد کاهش یابد.",
+            "بحران واکسن و کمبود شدید سوخت، ناکارآمدی ساختاری حاکمیت را بیش از پیش عیان کرده است."
+        ],
+        "impact": "تعطیلی مکرر کشور و فلج شدن بخش‌های عمده‌ای از فعالیت‌های روزمره به دلیل ناکارآمدی مدیران.",
+        "tag": "بحران انرژی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Algemeiner",
+        "url": "https://www.algemeiner.com/2026/12/11/irans-energy-public-health-crises-deepen-amid-mounting-us-economic-pressure/",
+        "clean_url": "https://www.algemeiner.com/2026/12/11/irans-energy-public-health-crises-deepen-amid-mounting-us-economic-pressure",
+        "image": "https://www.algemeiner.com/wp-content/uploads/2026/09/2026-09-22T122001Z_2_LYNXMPEM8L0VR_RTROPTP_4_IRAN-CRISIS-1.jpg",
+        "timestamp": 1796985240.0
+    },
+    {
         "id": "0f0db14b85",
         "title_fa": "هشدار مقام سابق دولتی درباره فروپاشی اقتصاد ایران",
         "title_en": "Watch: Pahlavi's office calls for marches worldwide on January 8-9",
@@ -5449,23 +5468,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUUpxQmVJMldzZ2Z3SDNzNkhRU1RVdG12WUs5UHpoRVhEYlB2V3ZXaG5nUFZPdGtKYzk2QWx6SkwtMmVEcGJoaHEzNUhnN1JrY2trRS1sYXN0SlJmU3VuMXNCQjFsZmU4UHFDVmdlWlAteGJudHozN2Z5V0w0ZlU",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796781671.0
-    },
-    {
-        "id": "9f16630dd4",
-        "title_fa": "فلج شدن شریان انرژی؛ تعطیلی ادارات و سردرگمی مردم",
-        "title_en": "Inside Iran’s gruelling fuel crisis: Closure of government offices to people sleeping in cars",
-        "summary": [
-            "کمبود شدید سوخت و بحران عمیق انرژی، ساعات کاری و ادارات دولتی را قفل کرده و زندگی روزمره مردم را به خط پایان کشانده است.",
-            "فشار هم‌زمان محاصره دریایی آمریکا، تحریم‌ها و سقوط بی‌سابقه‌ی ارزش ریال، تامین حداقل سوخت مورد نیاز کشور را غیرممکن کرده است."
-        ],
-        "impact": "از دست رفتن توان خدماتی زیرساخت‌ها و جهش ناگهانی نارضایتی‌های اجتماعی.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.85,
-        "source": "Firstpost",
-        "url": "https://www.firstpost.com/explainers/inside-irans-gruelling-fuel-crisis-closure-of-government-offices-to-people-sleeping-in-cars-14065451.html",
-        "clean_url": "https://www.firstpost.com/explainers/inside-irans-gruelling-fuel-crisis-closure-of-government-offices-to-people-sleeping-in-cars-14065451.html",
-        "image": "http://www.bing.com/th?id=ONUT.3TTpCGnNvivez4FfoAbp9Q&pid=News",
-        "timestamp": 1796781300.0
     }
 ]
