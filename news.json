@@ -1,5 +1,24 @@
 [
     {
+        "id": "f9e463c62f",
+        "title_fa": "سقوط آزاد تجارت ایران و چین زیر سایه تحریم‌ها",
+        "title_en": "Eisenkot appoints veteran diplomat as Israel's new ambassador to US",
+        "summary": [
+            "افت هفتاد درصدی صادرات غیرنفتی ایران به چین طی ده ماه نخست سال ۲۰۲۶ میلادی.",
+            "نصف شدن حجم کل مرااد تجاری پکن و تهران و پنهان‌کاری آماری دولت در داخل کشور.",
+            "بلاک دریایی آمریکا شریان‌های اصلی تجارت خارجی با شرکای سنتی را مسدود کرده است."
+        ],
+        "impact": "فلج شدن مبادلات تجاری و تشدید بحران ارزی به دلیل افت شدید درآمدهای خارجی.",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612125029",
+        "clean_url": "https://www.iranintl.com/en/202612125029",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/d7acf4fea667a871549152ce190c3e5fd76444d3-3931x2621.jpg?rect=0,3,3931,2617&w=320&h=213&q=90&fit=max&auto=format",
+        "timestamp": 1797113940.0
+    },
+    {
         "id": "9372304780",
         "title_fa": "ادعای ستاد کل درباره سرنگونی پهپاد آمریکایی",
         "title_en": "Iran says air defenses destroyed 59th US MQ-9 drone",
@@ -5439,24 +5458,5 @@
         "clean_url": "https://www.washingtonpost.com/business/2026/12/09/home-sales-fall-lowest-level-16-years",
         "image": "http://www.bing.com/th?id=ONUT.dA6g8-IOQAoOWnh9XMMMnQ&pid=News",
         "timestamp": 1796824800.0
-    },
-    {
-        "id": "36306b101f",
-        "title_fa": "تهدید دوباره ترامپ به حمله نظامی به ایران",
-        "title_en": "Trump reiterates threat over Iran's Pickaxe Mountain, warns of possible further strike",
-        "summary": [
-            "دونالد ترامپ با اشاره به تاسیسات اتمی، احتمال حملات نظامی تازه علیه جـمـهـوریت را روی میز نگه داشته است.",
-            "فشار حداکثری واشنگتن با تهدیدهای صریح نظامی وارد فاز تازه‌ای شده و گزینه ضربات بیشتر حذف نشده است.",
-            "وزیر خزانه‌داری آمریکا وضعیت اقتصادی ایران را بحرانی و شکننده توصیف کرده است."
-        ],
-        "impact": "بازارهای انرژی خود را برای تنش‌های ژئوپلیتیک و نوسانات شدید آماده می‌کنند.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "scanx",
-        "url": "https://scanx.trade/stock-market-news/global/trump-reiterates-threat-iran-s-pickaxe-mountain-warns-possible/58398657",
-        "clean_url": "https://scanx.trade/stock-market-news/global/trump-reiterates-threat-iran-s-pickaxe-mountain-warns-possible/58398657",
-        "image": "https://news-images.dhan.co/trump-reiterates-threat-iran-s-pickaxe-mountain-warns-possible.jpg",
-        "timestamp": 1796824260.0
     }
 ]
