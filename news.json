@@ -1,5 +1,24 @@
 [
     {
+        "id": "52756e5ee7",
+        "title_fa": "بازداشت پنهانی سه شهروند لهستانی در اوین",
+        "title_en": "Carbon monoxide poisoning kills 102 in Iran amid energy shortages",
+        "summary": [
+            "سه شهروند لهستانی شامل دو زن و یک مرد توسط نیروهای امنیتی در کرمان بازداشت و به بند زندانیان سیاسی اوین منتقل شده‌اند.",
+            "حکومت ایران از طریق بازداشت اتباع خارجی به دنبال باج‌خواهی سیاسی از دولت‌های غربی است.",
+            "نهادهای قضایی و امنیتی جمهوری اسلامی هیچ اطلاع‌رسانی رسمی درباره این بازداشت‌ها انجام نداده‌اند."
+        ],
+        "impact": "افزایش تنش‌های دیپلماتیک میان تهران و لهستان به دلیل تداوم گروگان‌گیری سیاسی.",
+        "tag": "امنیتی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "iranintl",
+        "url": "https://www.iranintl.com/en/202612126081",
+        "clean_url": "https://www.iranintl.com/en/202612126081",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/6c84c385700ce15d4d40532d4d82d044934d1110-1200x808.jpg?rect=146,91,1054,703&w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797098880.0
+    },
+    {
         "id": "06b70f3d78",
         "title_fa": "انقاد شدید تئوریسین آمریکایی از جنایات اسرائیل در غزه",
         "title_en": "US scholar Mearsheimer calls Israel's actions in Gaza 'crime of all crimes'",
@@ -5439,23 +5458,5 @@
         "clean_url": "https://nypost.com/2026/12/09/business/fed-hikes-interest-rates-for-second-time-this-year",
         "image": "http://www.bing.com/th?id=ONUT.OY3QpaSGE1w5iS5W3P1vKQ&pid=News",
         "timestamp": 1796814180.0
-    },
-    {
-        "id": "4637414766",
-        "title_fa": "فشار حداکثری تـر‌امـپ و وحشت حاکمیت از سالگرد اعتـراضـات",
-        "title_en": "EXCLUSIVE: Iran's secret power brokers face ticking clock as uprising threat looms under Trump pressure",
-        "summary": [
-            "حکومت با ترس از شکل‌گیری دوباره اعتراضات سراسری، سرکوب‌ها را به شدت افزایش داده است.",
-            "تیم جـدیـد کاخ سفید به ریاست تـر‌امـپ با اجرای سیاست فشار حداکثری، مهلت تنگی برای مهره‌های کلیدی جـمهـوری اسـلامـی رقم زده است."
-        ],
-        "impact": "افزایش فشارهای بین‌المللی و اقتصادی، حاکمیت را در تقابل با موج جدید نارضایتی‌های مردمی در تنگنای جدی قرار داده است.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Fox News",
-        "url": "https://www.msn.com/en-us/news/other/exclusive-iran-s-secret-power-brokers-face-ticking-clock-as-uprising-threat-looms-under-trump-pressure/ar-AA2jbC8c",
-        "clean_url": "https://www.msn.com/en-us/news/other/exclusive-iran-s-secret-power-brokers-face-ticking-clock-as-uprising-threat-looms-under-trump-pressure/ar-AA2jbC8c",
-        "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/1200/675/irans-islamic-revolutionary-guard-corps.jpg?ve=1&tl=1",
-        "timestamp": 1796814052.0
     }
 ]
