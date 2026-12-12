@@ -1,5 +1,23 @@
 [
     {
+        "id": "df447f03ef",
+        "title_fa": "فشار تحریم‌های ترامپ و بحران مالی بی‌سابقه در ج.ا",
+        "title_en": "Iran is running out of money as Trump's sanctions squeeze the regime",
+        "summary": [
+            "بازگشت سیاست فشار حداکثری دست تهران را در تامین هزینه‌های داخلی و نیابتی خالی کرده است.",
+            "منابع ارزی ج.ا به شدت افت کرده و اقتصاد کشور روی لبه تیغ قرار گرفته است."
+        ],
+        "impact": "تشدید سقوط ارزش ریال و ناتوانی حکومت در پرداخت هزینه‌های جاری و نظامی.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6UkVOUS1uY21SMWwycTIyWUlYTkJYUHNlc2d1eW9ua0ZVNFVWczktT3gzT1RLYmpBTC1lcEtRNTA5M0RPbEtDR3FkMGlMd2hvLXNZS2RNbw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6UkVOUS1uY21SMWwycTIyWUlYTkJYUHNlc2d1eW9ua0ZVNFVWczktT3gzT1RLYmpBTC1lcEtRNTA5M0RPbEtDR3FkMGlMd2hvLXNZS2RNbw",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797044198.0
+    },
+    {
         "id": "34af9b09ad",
         "title_fa": "دستپاچگی تـهـران برابر تغییرات سیاسی در اسـراییـل",
         "title_en": "Iranian MP claims US and Israel paid electoral price for war with Iran",
@@ -5449,23 +5467,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RaVBFMmlpNDJWVTZPcGlLUEs1Q2I2bFVsTW52ejVGOTZ2cTUtY0I5MkplMnJHUzlGZHNYblJtMnVXUk94R3h3QmR1dTZyc3NLbHRDclhIdw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796779986.0
-    },
-    {
-        "id": "d3f9dcb4c3",
-        "title_fa": "انتظار بازار برای افزایش نرخ بهره و سیگنال‌های منفی",
-        "title_en": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
-        "summary": [
-            "فدرال رزرو آماده دومین افزایش نرخ بهره در چرخه فعلی است.",
-            "رشد بازار سهام به دلیل هوش مصنوعی ممکن است با این تصمیم متوقف شود."
-        ],
-        "impact": "احتمال ریزش شاخص‌های بورس در پی سیاست‌های انقباضی بانک مرکزی.",
-        "tag": "اقتصاد",
-        "urgency": 7,
-        "sentiment": -0.3,
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/policy/articles/fed-expected-raise-interest-rates-092602465.html",
-        "clean_url": "https://finance.yahoo.com/economy/policy/articles/fed-expected-raise-interest-rates-092602465.html",
-        "image": "http://www.bing.com/th?id=ONUT.Akb5nkA5hWuULNQXHhSvdA&pid=News",
-        "timestamp": 1796779560.0
     }
 ]
