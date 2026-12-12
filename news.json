@@ -1,5 +1,23 @@
 [
     {
+        "id": "a1cc326845",
+        "title_fa": "تغییر نظم انرژی جهان در سایه تنش با ج.ا",
+        "title_en": "Iran War Could Usher in a New Energy World Order",
+        "summary": [
+            "سرمایه‌گذاری‌های کلان روی خودروهای برقی و انرژی‌های پاک، واکنشی مستقیم به ناامنی‌های ناشی از درگیری با ج.ا است.",
+            "تداوم گذار به انرژی‌های نو به قیمت نفت بستگی دارد؛ اگر قیمت سوخت سقوط کند، این روند شتاب خود را از دست می‌دهد."
+        ],
+        "impact": "تنش‌های منطقه‌ای باعث شده جهان برای کاهش وابستگی به نفت ج.ا، سریع‌تر به سمت انرژی‌های جایگزین حرکت کند.",
+        "tag": "انرژی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+        "clean_url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+        "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12biz-energy-outlook--01-bwml/12biz-energy-outlook--01-bwml-articleLarge.jpg?quality=75&auto=avif&disable=upscale",
+        "timestamp": 1797069660.0
+    },
+    {
         "id": "1ac762ab95",
         "title_fa": "ترس تهران از محاسبات ترامپ و توان نظامی اسرائیل",
         "title_en": "‘Iran fears Israel & can’t underestimate power of Trump’",
@@ -5444,24 +5462,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-backed-houthis-hit-a-saudi-skyscraper-and-other-mideast-news/ar-AA2jb8T7",
         "image": "http://www.bing.com/th?id=ONUT.-qxT2vr-E_Hjn3ifEDeG3g&pid=News",
         "timestamp": 1796798813.0
-    },
-    {
-        "id": "f9472e70dc",
-        "title_fa": "تعطیلی سراسری در ج.ا به دلیل بحران شدید گاز",
-        "title_en": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
-        "summary": [
-            "دولت برای مدیریت ناترازی گاز و جلوگیری از فروپاشی شبکه انرژی، ادارات و مدارس را تعطیل کرد.",
-            "بهانه آنفولانزا پوششی برای پنهان کردن ناتوانی در تامین سوخت زمستانی و فشارهای اقتصادی است.",
-            "تداوم تحریم‌های آمریکا و سوءمدیریت منابع، کشور را در آستانه یک بحران زیرساختی قرار داده است."
-        ],
-        "impact": "فلج شدن سیستم اداری و آموزشی کشور به دلیل ناتوانی در تامین انرژی.",
-        "tag": "اقتصادی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/09/middleeast/iran-public-sector-shutdown-intl",
-        "clean_url": "https://www.cnn.com/2026/12/09/middleeast/iran-public-sector-shutdown-intl",
-        "image": "http://www.bing.com/th?id=ONUT.duNiijL7txtphSh0sp2voA&pid=News",
-        "timestamp": 1796797920.0
     }
 ]
