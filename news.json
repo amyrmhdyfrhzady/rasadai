@@ -503,6 +503,24 @@
         "timestamp": 1797012300.0
     },
     {
+        "id": "d771100d92",
+        "title_fa": "تصویب بودجه موقت سه ماهه در کنگره آمریکا",
+        "title_en": "Congress approves 3-month funding patch, ending shutdown threat",
+        "summary": [
+            "مضراب آخر کنگره برای جلوگیری از تعطیلی دولت به صدا درآمد و بودجه موقت سه ماهه تصویب شد.",
+            "نمایندگان در آخرین ساعات مهلت قانونی مانع از فلج شدن نهادهای دولتی شدند."
+        ],
+        "impact": "دولت آمریکا از بحران تعطیلی موقت نجات یافت.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "Politico",
+        "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039",
+        "clean_url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039",
+        "image": "http://www.bing.com/th?id=ONUT.dceCyNNHiDpRwgYFflCwuw&pid=News",
+        "timestamp": 1797011820.0
+    },
+    {
         "id": "18b5d24134",
         "title_fa": "مسدودسازی طرح محدودسازی بودجه جنگی جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی در سنا",
         "title_en": "Republican senator blocks vote to restrict Iran war funding",
@@ -5443,23 +5461,5 @@
         "clean_url": "https://www.yahoo.com/news/world/articles/iran-says-arash-drone-stockpile-115123881.html",
         "image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News",
         "timestamp": 1796788260.0
-    },
-    {
-        "id": "d441a4598c",
-        "title_fa": "آیا آیزنکت رویکرد اسرائیل در برابر تـهـران را تغییر می‌دهد؟",
-        "title_en": "Will Eisenkot change Israel's approach to Iran? Tehran weighs the risks",
-        "summary": [
-            "محافل امنیتی جـمهوری اسـلامی در حال ارزیابی تهدیدهای ناشی از تغییر احتمالی راهبرد نظامی اسرائیل هستند.",
-            "تهران سناریوهای مختلف درگیری و خطرات احتمالی واکنش‌های سخت تل‌آویو را زیر ذره‌بین برده است."
-        ],
-        "impact": "افزایش سطح هوشیاری و نگرانی مقامات ارشد نظامی از تغییر دکترین جنگی اسرائیل.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQUd4ZWY5TTBHSUxZMFhDSmR3N2h6YzAxNkFkQ1lYOGoxSWRLZEpMRnUxRnBNS2lwUDNRYVpvaG83N0Vsem5IN3Q0czZ0a3hDOEJXMXYtLUdRd2tENDVnZlNvdGJsNUp5aVRxNVhR?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MQUd4ZWY5TTBHSUxZMFhDSmR3N2h6YzAxNkFkQ1lYOGoxSWRLZEpMRnUxRnBNS2lwUDNRYVpvaG83N0Vsem5IN3Q0czZ0a3hDOEJXMXYtLUdRd2tENDVnZlNvdGJsNUp5aVRxNVhR",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796786161.0
     }
 ]
