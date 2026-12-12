@@ -367,6 +367,25 @@
         "timestamp": 1797076656.0
     },
     {
+        "id": "fa9fb26344",
+        "title_fa": "سقوط آزاد تجارت ج.ا با شرکای بزرگ زیر ضرب تحریم",
+        "title_en": "IRGC-linked media sounds alarm over Iran's deepening energy crisis",
+        "summary": [
+            "بلاکد دریایی آمریکا و جنگ، شریان تجارت خارجی با چین، امارات، ترکیه و هند را مختل کرده است.",
+            "آمار گمرک چین نشان می‌دهد صادرات غیرنفتی ج.ا به این کشور نزدیک به ۷۰ درصد کاهش یافته است.",
+            "پکن انتشار آمار تفکیکی واردات نفت و کالاهای تحریمی از ج.ا را متوقف کرده است."
+        ],
+        "impact": "فلج شدن مبادلات تجاری خارجی و تشدید بحران ارزی با قطع شدن دلارهای نفتی.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612128047",
+        "clean_url": "https://www.iranintl.com/en/202612128047",
+        "image": "http://www.bing.com/th?id=ONUT.vrx8fVMnIwk8D0KpIgOXHg&pid=News",
+        "timestamp": 1797075960.0
+    },
+    {
         "id": "df81dbc805",
         "title_fa": "تخلیه فشار سیاسی؛ ترامپ لایحه بودجه موقت را امضا کرد",
         "title_en": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
@@ -5438,25 +5457,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796818560.0
-    },
-    {
-        "id": "5f3513050d",
-        "title_fa": "تعطیلی سراسری در ایران؛ پیامد بحران سوخت و آنفلوانزا",
-        "title_en": "Flu outbreak and fuel crisis trigger shutdown across Iran",
-        "summary": [
-            "به گزارش روزنامه دیلی تایمز، ایران روز چهارشنبه را به دلیل افزایش موارد ابتلا به آنفلوانزا و کمبود سوخت، تعطیل عمومی اعلام کرد.",
-            "فاطمه مهاجرانی، سخنگوی دولت ایران، اظهار داشت که این تعطیلی یک‌روزه با هدف صرفه‌جویی در مصرف سوخت و جلوگیری از قطعی گاز، به‌ویژه در استان‌های شمالی، انجام می‌شود.",
-            "بر اساس این گزارش، کلاس‌های مدارس به‌صورت آنلاین برگزار می‌شود اما شعب منتخب بانک‌ها، مراکز نظامی و واحدهای خدمات پلیسی به فعالیت خود ادامه می‌دهند.",
-            "دیلی تایمز این تصمیم را هم‌زمان با فشارهای ناشی از محاصره دریایی بنادر ایران توسط آمریکا از ماه آوریل و تشدید تحریم‌ها در اوت با نام «عملیات طرد اقتصادی» دانسته و افزوده است که کاخ سفید این تعطیلی را نشانه‌ای از اثرگذاری محاصره توصیف کرده است."
-        ],
-        "impact": "تعطیلی سراسری و آنلاین شدن مدارس، بخشی از فعالیت‌های روزمره را برای حفظ پایداری شبکه گاز در مناطق شمالی متوقف می‌کند.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.7,
-        "source": "Daily Times",
-        "url": "https://dailytimes.com.pk/1593571/flu-outbreak-and-fuel-crisis-trigger-shutdown-across-iran/",
-        "clean_url": "https://dailytimes.com.pk/1593571/flu-outbreak-and-fuel-crisis-trigger-shutdown-across-iran",
-        "image": "http://www.bing.com/th?id=ONUT.j3r0TOdd07LvjXsEJdVAyA&pid=News",
-        "timestamp": 1796817660.0
     }
 ]
