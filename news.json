@@ -887,6 +887,25 @@
         "timestamp": 1797007377.0
     },
     {
+        "id": "87b98d294b",
+        "title_fa": "تخریب گسترده اکوسیستم‌های کوهستانی ایران به دلیل سوءمدیریت",
+        "title_en": "Hormuz shipping traffic remained 80% below pre-war levels last week",
+        "summary": [
+            "نبود قوانین حمایتی و مدیریت اصولی باعث شده کوه‌های ایران به حال خود رها شوند.",
+            "بهره‌برداری‌های بی‌رویه و زمین‌خواری، تنوع زیستی و منابع آبی کشور را در معرض نابودی قرار داده است.",
+            "کارشناسان محیط‌زیست نسبت به فقدان متولی مشخص برای کوه‌ها و تخریب زیستگاه‌های حیاتی هشدار می‌دهند."
+        ],
+        "impact": "تخریب کوه‌ها منجر به کاهش منابع آبی و تشدید بحران‌های زیست‌محیطی در آینده نزدیک می‌شود.",
+        "tag": "محیط‌زیست",
+        "urgency": 5,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612112484",
+        "clean_url": "https://www.iranintl.com/en/202612112484",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/cf3e87c45c177c6538b93b6a172c996c70991993-800x453.jpg?rect=0,17,800,420&w=1200&h=630&q=66&fit=max&auto=format",
+        "timestamp": 1797005760.0
+    },
+    {
         "id": "e012d08861",
         "title_fa": "هشدار مقام آمریکایی درباره احتمال حملات تازه به ای-ران",
         "title_en": "Further attacks on Iran remain possible, US envoy to Israel says",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://www.cnn.com/2026/12/09/middleeast/iran-public-sector-shutdown-intl",
         "image": "http://www.bing.com/th?id=ONUT.duNiijL7txtphSh0sp2voA&pid=News",
         "timestamp": 1796797920.0
-    },
-    {
-        "id": "23b3bbc80e",
-        "title_fa": "آیا اسرائیل در آستانه دوران پس از نتانیاهو است؟",
-        "title_en": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-        "summary": [
-            "تحولات سیاسی داخلی در اسرائیل می‌تواند به تغییرات اساسی در استراتژی منطقه‌ای این کشور منجر شود.",
-            "رفتار آینده تل‌آویو در قبال پرونده هسته‌ای و نیابتی‌ها پس از تغییر دولت دستخوش تحول خواهد شد."
-        ],
-        "impact": "تغییر احتمالی در دکترین نظامی و امنیتی اسرائیل علیه تهدیدات منطقه‌ای",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.1,
-        "source": "CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KUklpbGpjZXJLeXp6TElTcDBkai1YN19XRzQ2UkQ2ODltakxMSnRrMFRVNmVxNFljNjFTM1FOQVBJWnJvN1pSemF6RkxMU2NNOUpjNUJfRHVSQVlxbjJsOXoyVjA1NmdnZFZKTFY0em5IUzZEbnc2cnVn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KUklpbGpjZXJLeXp6TElTcDBkai1YN19XRzQ2UkQ2ODltakxMSnRrMFRVNmVxNFljNjFTM1FOQVBJWnJvN1pSemF6RkxMU2NNOUpjNUJfRHVSQVlxbjJsOXoyVjA1NmdnZFZKTFY0em5IUzZEbnc2cnVn",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796796001.0
     }
 ]
