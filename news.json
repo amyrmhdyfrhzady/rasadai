@@ -72,6 +72,25 @@
         "timestamp": 1797061059.0
     },
     {
+        "id": "adc0d43bb9",
+        "title_fa": "تغییر قدرت در اسرائیل، فشار بر کوبا و هشدار هوش مصنوعی",
+        "title_en": "Netanyahu exits, Cuba faces pressure, AI raises alarm",
+        "summary": [
+            "شکاف عمیق سیاسی در کنست اسرائیل با رأی شکننده پارلمان و کاهش حمایت غربی‌ها رو شد؛ ترامپ هم خروج نتانیاهو را اقدامی به‌موقع دانست.",
+            "پس از ونزوئلا، واشنگتن تمرکز خود را بر فشار بر دولت کوبا گذاشته تا پروژه تغییر رژیم در حیاط خلوت آمریکا تکمیل شود.",
+            "هشدار مایکروسافت درباره خروج کنترل هوش مصنوعی در کنار لو رفتن اطلاعات چهره‌های سیاسی، ضعف شدید زیرساخت‌های سایبری را فاش کرد."
+        ],
+        "impact": "تضعیف ثبات سیاسی تل‌آویو هم‌زمان با تصاعد بحران‌های سایبری و امنیتی در سطح بین‌المللی.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "Mint",
+        "url": "https://www.livemint.com/opinion/online-views/israel-govt-netanyahu-exit-trump-cuba-ai-models-pm-modi-data-breach-11797055049349.html",
+        "clean_url": "https://www.livemint.com/opinion/online-views/israel-govt-netanyahu-exit-trump-cuba-ai-models-pm-modi-data-breach-11797055049349.html",
+        "image": "https://www.livemint.com/lm-img/img/2026/12/12/600x338/ISRAEL-EISENKOT-10_1797058955153_1fMi_1797058965309_teBi_de7938bf-ee16-4b2f-808f-d1e03698d9a4_SAhd.jpg",
+        "timestamp": 1797060660.0
+    },
+    {
         "id": "8fd15ce550",
         "title_fa": "تهران در انتظار دوران پسا‌نتانیاهو",
         "title_en": "Tehran Looks to Post-Netanyahu Era",
@@ -108,6 +127,25 @@
         "clean_url": "https://www.iranintl.com/en/202612128759",
         "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
         "timestamp": 1797058980.0
+    },
+    {
+        "id": "00d452a458",
+        "title_fa": "خط و نشان هسته‌ای پوتین برای اروپا و سرایت جنگ اوکراین",
+        "title_en": "World War Three is much closer than you think",
+        "summary": [
+            "پوتین با رخ‌نمایی از برتری تسلیحات هسته‌ای تاکتیکی روسیه، اروپا را در برابر این قدرت تخریبی مطلقاً بی‌دفاع خواند.",
+            "پهپادهای اوکراینی با حمله به شناورهای روس در خلیج فنلاند و بندر بنغازی لیبی، جغرافیای نبرد را به خارج از مرزهای دو کشور کشاندند.",
+            "بی‌تفاوت گذشتن قدرت‌های جهانی از ریسک جنگ سوم، احتمال رویارویی اتمی را از هر زمان دیگری واقعی‌تر کرده است."
+        ],
+        "impact": "افزایش خطر خطای محاسباتی میان ناتو و روسیه که امنیت کل قاره اروپا را روی باروت قرار داده است.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "inews.co.uk",
+        "url": "https://inews.co.uk/opinion/world-war-three-much-closer-you-think-4972399?ico=more_from_this_author",
+        "clean_url": "https://inews.co.uk/opinion/world-war-three-much-closer-you-think-4972399",
+        "image": "https://inews.co.uk/wp-content/uploads/2026/12/SEI_323885161.jpg?crop=0px,169px,1920px,1085px&amp;resize=1200,675",
+        "timestamp": 1797058860.0
     },
     {
         "id": "3a2b096ddb",
@@ -5424,41 +5462,5 @@
         "clean_url": "https://www.iranintl.com/en/202612097572",
         "image": "http://www.bing.com/th?id=ONUT.wJYdeb8Y8RUuD-zYcIQVsw&pid=News",
         "timestamp": 1796794440.0
-    },
-    {
-        "id": "80267e3577",
-        "title_fa": "انتقاد از تیم دیپلماسی ترامپ در پرونده هسته‌ای",
-        "title_en": "Trump's billionaire envoys accused of fumbling Iran talks despite deal reportedly being within reach",
-        "summary": [
-            "دیپلمات‌های ارشد دونالد ترامپ متهم به سوءمدیریت در مذاکرات با ج.ا شدند.",
-            "تهران پیش از حملات موشکی آمریکا و اسرائیل، امتیازات هسته‌ای برای حفظ دیپلماسی ارائه داده بود."
-        ],
-        "impact": "شکست تلاش‌های پشت پرده دیپلماتیک پیش از آغاز درگیری‌های نظامی.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "International Business Times UK",
-        "url": "https://www.msn.com/en-gb/news/other/trumps-billionaire-envoys-accused-of-fumbling-iran-talks-despite-deal-reportedly-being-within-reach/ar-AA2jam0w",
-        "clean_url": "https://www.msn.com/en-gb/news/other/trumps-billionaire-envoys-accused-of-fumbling-iran-talks-despite-deal-reportedly-being-within-reach/ar-AA2jam0w",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jaoFU.img?w=768&h=512&m=6&x=384&y=122&s=240&d=240",
-        "timestamp": 1796793855.0
-    },
-    {
-        "id": "05f8aba7e0",
-        "title_fa": "آماده‌باش اسرائیل همزمان با چالش بودجه‌ای آمریکا",
-        "title_en": "Israel on alert over Iran as US budget crisis threatens defense preparedness",
-        "summary": [
-            "ارتش اسرائیل به دلیل تهدیدات متوجه از سوی ج.ه.ا در حالت آماده‌باش کامل قرار گرفته است.",
-            "بحران بودجه در ایالات متحده توانایی‌های دفاعی مشترک و آمادگی نظامی را با چالش جدی روبه‌رو کرده است."
-        ],
-        "impact": "تردید در تامین مالی تجهیزات دفاعی می‌تواند دژ آهنین اسرائیل را در برابر تهدیدات موشکی آسیب‌پذیر کند.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1TWR2anNweHRFb3hTSHBpNFk3ZGhMbW5LUDhzX3pucERkMTg4cTlycF9ybFZaR09EQm9BajIyOE10eFEzWFpFcTZ6SmZfbGRaM3paalp2T0dOZEt2cFFPRU9VZm9IWUstcG1KUmR3?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1TWR2anNweHRFb3hTSHBpNFk3ZGhMbW5LUDhzX3pucERkMTg4cTlycF9ybFZaR09EQm9BajIyOE10eFEzWFpFcTZ6SmZfbGRaM3paalp2T0dOZEt2cFFPRU9VZm9IWUstcG1KUmR3",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796793716.0
     }
 ]
