@@ -37,6 +37,24 @@
         "timestamp": 1797102970.0
     },
     {
+        "id": "1bfe15dfdf",
+        "title_fa": "سقوط آزاد تجارت ایران و چین زیر سایه تحریم‌ها",
+        "title_en": "Iran extends university classroom closures nationwide",
+        "summary": [
+            "آمارهای گمرک چین نشان می‌دهد صادرات غیرنفتی ایران به این کشور نزدیک به ۷۰ درصد کاهش یافته است.",
+            "موج تحریم‌ها و بحران‌های اقتصادی، حجم تجارت ماهانه دو کشور را به شدت پایین آورده و پکن انتشار آمار تفکیکی نفت را متوقف کرده است."
+        ],
+        "impact": "فلج شدن شریان‌های حیاتی تجارت خارجی و تشدید بحران ارزی در داخل کشور.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612124178",
+        "clean_url": "https://www.iranintl.com/en/202612124178",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/3acd7afe62068bf5a779a93a4fedbde8891f2736-1280x720.jpg?rect=135,22,1042,694&amp;w=320&amp;h=213&amp;q=90&amp;fit=max&amp;auto=format",
+        "timestamp": 1797102000.0
+    },
+    {
         "id": "ba5e0d50f0",
         "title_fa": "سقوط آزاد تجارت جـمـهـوری اسلامی و چین در چنگال تحریم‌ها",
         "title_en": "Houthis say Saudi airstrikes killed 55 at Yemen detention facility",
@@ -5439,23 +5457,5 @@
         "clean_url": "https://www.upi.com/Top_News/US/2026/12/09/trump-harp-demands-federal-reserve-interest-rate-cut/5791796828158",
         "image": "http://www.bing.com/th?id=ONUT.xP7CEbFV3-X8fOusecSEsg&pid=News",
         "timestamp": 1796820540.0
-    },
-    {
-        "id": "af5e4328c5",
-        "title_fa": "تغییر نسل در جبهه پایداری؛ آمدن تندروهای جوان",
-        "title_en": "Iran extends school closures as US touts impact of blockade",
-        "summary": [
-            "علی خزیریان جایگزین صادق محصولی در دبیرکلی جبهه پایداری شد.",
-            "این تغییر بیشتر تاکتیکی است و نسل اول همچنان پشت صحنه قدرت را در دست دارد."
-        ],
-        "impact": "بازآرایی مهره‌های جناح تندرو برای کنترل مجلس و دستگاه‌های تصمیم‌گیر.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612093376",
-        "clean_url": "https://www.iranintl.com/en/202612093376",
-        "image": "http://www.bing.com/th?id=ONUT.T6Zf-0zj_tGGMQQDi9G-kA&pid=News",
-        "timestamp": 1796819880.0
     }
 ]
