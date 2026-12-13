@@ -423,6 +423,25 @@
         "timestamp": 1797092940.0
     },
     {
+        "id": "1a145764d0",
+        "title_fa": "سفر عباس عراقچی به لیبی پس از ۱۵ سال",
+        "title_en": "Iran’s foreign minister makes first visit to Libya in 15 years",
+        "summary": [
+            "عراقچی با هدف بازسازی روابط سیاسی و اقتصادی وارد طرابلس شد.",
+            "حضور سپاه قدس در لیبی پس از سقوط قذافی، سایه سنگینی بر این سفر انداخته است.",
+            "تهران تلاش می‌کند جای پای خود را در شمال آفریقا محکم کند."
+        ],
+        "impact": "تلاش ج.ا برای نفوذ در شمال آفریقا و دور زدن فشارهای بین‌المللی از طریق بازارهای جدید.",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612137110",
+        "clean_url": "https://www.iranintl.com/en/202612137110",
+        "image": "http://www.bing.com/th?id=ONUT.JyPVHu9BBxYKTLco9e1yvQ&pid=News",
+        "timestamp": 1797092460.0
+    },
+    {
         "id": "863eb47bba",
         "title_fa": "پس‌زدن مقام مذهبی ارشد توسط رهبر جـ.م",
         "title_en": "Iran’s Khamenei said to reject calls to act as top Shi’ite Muslim authority",
@@ -5439,23 +5458,5 @@
         "clean_url": "https://nypost.com/2026/12/09/us-news/house-defeats-rep-al-greens-last-ditch-bid-to-impeach-trump-over-iran-war",
         "image": "http://www.bing.com/th?id=ONUT.z4sEHnFVvno6ANzUPVfKbA&pid=News",
         "timestamp": 1796827800.0
-    },
-    {
-        "id": "df7c102927",
-        "title_fa": "شکست دوباره طرح استیضاح ترامپ در مجلس نمایندگان",
-        "title_en": "House tables Democratic lawmaker’s final effort to impeach Trump",
-        "summary": [
-            "نماینده دموکرات تگزاس برای نهمین بار تلاش کرد تا طرح استیضاح دونالد ترامپ را به جریان بیندازد.",
-            "مجلس نمایندگان آمریکا این تلاش را به کلی رد و مسکوت گذاشت."
-        ],
-        "impact": "ناکامی کامل مخالفان ترامپ در پیشبرد روند استیضاح در کنگره.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/politics/2026/12/09/house-tables-democratic-lawmakers-final-effort-impeach-trump/",
-        "clean_url": "https://www.washingtonpost.com/politics/2026/12/09/house-tables-democratic-lawmakers-final-effort-impeach-trump",
-        "image": "http://www.bing.com/th?id=ONUT.IhVG-WYcIz4f0eZyxpP08w&pid=News",
-        "timestamp": 1796827620.0
     }
 ]
