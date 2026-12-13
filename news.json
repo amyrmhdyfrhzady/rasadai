@@ -1,5 +1,24 @@
 [
     {
+        "id": "645de523bb",
+        "title_fa": "استقرار پدافند آمریکا در فجیره برای مهار تهدیدات ج.ا",
+        "title_en": "US weighs extending air defenses to Fujairah after Iran attacks",
+        "summary": [
+            "آمریکا پس از حملات ج.ا به کشتی‌های تجاری، بررسی استقرار سامانه دفاع هوایی در بندر فجیره امارات را آغاز کرده است.",
+            "ترافیک نفتکش‌ها در این منطقه حیاتی به شدت کاهش یافته و انتقال نفت به مناطق امن‌تر مانند عمان و هند پیشنهاد شده است.",
+            "جریان صادرات نفت از تنگه هرمز سقوط شدیدی را تجربه کرده و به کمتر از نصف میزان قبل از جنگ رسیده است."
+        ],
+        "impact": "افزایش هزینه‌های حمل‌ونقل انرژی و تحکیم حضور نظامی آمریکا در حاشیه خلیج فارس.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612139584",
+        "clean_url": "https://www.iranintl.com/en/202612139584",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/deb2fd95e5a0d73dfdd5fde0788011950b4ca9c4-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797128460.0
+    },
+    {
         "id": "83fcab66dd",
         "title_fa": "خشم تهران از مواضع گروسی درباره تاسیسات اتمی",
         "title_en": "Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'",
@@ -5438,24 +5457,5 @@
         "clean_url": "https://www.usatoday.com/story/sports/college/2026/12/09/protect-college-sports-act-house-rules-committee-vote/93160578007",
         "image": "http://www.bing.com/th?id=ONUT.F0-s0cAbzUUN-1QeGyjFxw&pid=News",
         "timestamp": 1796833800.0
-    },
-    {
-        "id": "4993396718",
-        "title_fa": "فروپاشی اقتصادی ج.ا در انتظار؛ سقوط ۲۵ درصدی تولید ناخالص",
-        "title_en": "Donald Trump Took a Sledgehammer to Iran's Economy, and Now His Treasury Chief Expects It to Shrink by 25% in a Year",
-        "summary": [
-            "اسکات بسنت، وزیر خزانه‌داری ترامپ، وضعیت فعلی اقتصاد ایران را رکود مطلق توصیف کرد.",
-            "برنامه فشار حداکثری جدید، ۱۰۰ روز سرنوشت‌ساز و پرفشار را برای حاکمیت رقم می‌زند.",
-            "تحریم‌های جدید علیه شبکه قاچاق نفت، شریان‌های حیاتی درآمدی رژیم را هدف گرفته است."
-        ],
-        "impact": "تنگ‌تر شدن حلقه محاصره مالی و کاهش شدید توان تامین مالی گروه‌های نیابتی.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "nationalsecurityjournal",
-        "url": "https://www.msn.com/en-us/news/other/donald-trump-took-a-sledgehammer-to-iran-s-economy-and-now-his-treasury-chief-expects-it-to-shrink-by-25-in-a-year/ar-AA2jcDiP",
-        "clean_url": "https://www.msn.com/en-us/news/other/donald-trump-took-a-sledgehammer-to-iran-s-economy-and-now-his-treasury-chief-expects-it-to-shrink-by-25-in-a-year/ar-AA2jcDiP",
-        "image": "https://nationalsecurityjournal.org/wp-content/uploads/2025/04/Donald-Trump-April-2025.jpg",
-        "timestamp": 1796832256.0
     }
 ]
