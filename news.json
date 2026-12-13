@@ -1,5 +1,23 @@
 [
     {
+        "id": "e1de955102",
+        "title_fa": "دیدار دیپلماتیک در طرابلس هم‌زمان با ارزیابی بحران معیشتی در ایران",
+        "title_en": "Iran's foreign minister meets Libyan counterpart in Tripoli",
+        "summary": [
+            "بر اساس گزارش ایران اینترنشنال، عباس عراقچی در طرابلس با سرپرست وزارت خارجه لیبی، الطاهر الباعور، به منظور گسترش مناسبات دوجانبه دیدار کرد.",
+            "همین منبع با بررسی روندهای اقتصادی گزارش داده است که افت شدید ارزش ریال در برابر دلار طی سال‌های گذشته، قدرت خرید خودروهای پایه داخلی را برای کارگران به شدت کاهش داده است."
+        ],
+        "impact": "پیگیری رایزنی‌های منطقه‌ای هم‌زمان با پیامدهای ناشی از تورم و کاهش قدرت خرید در بازار داخلی.",
+        "tag": "دیپلماسی و اقتصاد",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612135856",
+        "clean_url": "https://www.iranintl.com/en/202612135856",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/daf552d8224c0ede5ba50652315ee041d686ddc9-2560x1706.jpg?rect=0,1,2560,1704&w=320&h=213&q=90&fit=max&auto=format",
+        "timestamp": 1797159300.0
+    },
+    {
         "id": "3e2d55bf61",
         "title_fa": "پرسش میدل‌ایست مانیتور درباره استانداردهای هسته‌ای واشنگتن در خاورمیانه",
         "title_en": "Is Washington applying different nuclear standards in the Middle East?",
@@ -108,6 +126,24 @@
         "clean_url": "https://www.iranintl.com/en/202612131649",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/f93d0f59aadf82292deb3ee3810985831430e1da-1280x853.jpg?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1797156480.0
+    },
+    {
+        "id": "f891ca5037",
+        "title_fa": "تجمع موافقان و مخالفان دولت جدید آیزنکوت در اسرائیل",
+        "title_en": "Israelis hold rallies for and against Eisenkot’s new government",
+        "summary": [
+            "به گزارش شبکه الجزیره، شهرهای مختلف اسرائیل شاهد برگزاری تظاهرات هم‌زمان از سوی موافقان و مخالفان تشکیل دولت جدید به رهبری گادی آیزنکوت بوده است.",
+            "این تجمعات نشان‌دهنده تداوم شکاف و دوقطبی شدید در فضای سیاسی اسرائیل درباره ترکیب و رویکردهای هیئت حاکمه است."
+        ],
+        "impact": "افزایش چالش‌های داخلی پیش‌روی ساختار سیاسی اسرائیل برای تثبیت قدرت و اجماع عمومی.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWVCcTVaVXdyNlhaazYydnh1M1lIZXFINUhROHFOVDRGX3Y1clFScHBwYUdFUW1GVWkydXFDSEd2YkRSVTE2Zy1GYlhwS2tCUXV0dWQzYVdGeFFkVE9JYVFJUHVtOTZOOHhlbHpLZHNlcHoxZGQ3Vi1TUG1TeXJxQWstWUtqbHlKT3JoS1VwbVdrdUZCQjZBb1pwWkRvWWVpX2djWHNCbVdjSXF2VEI00gG0AUFVX3lxTE5VZWZnY1ZFYTBFcXl5cEhGMm9DdUlzNExNNkpWd3c0Z3pFcHc5dEZxT3pwY2ZpVk9xR0FxZ09USTVuRnF3emRGTnBXOVdseVBqVEtrQkNJSS1iamNySndxUUpTWjlXUG5kbTVRMm1TNUtnNUhmNnFGajJhV2x2dEhQS0hmVktUSldVN1F5a0lNazN4bHNsRVRmWU5FeW91dzhYNWZla0dwV1VpWGJrU3o1YU5WMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWVCcTVaVXdyNlhaazYydnh1M1lIZXFINUhROHFOVDRGX3Y1clFScHBwYUdFUW1GVWkydXFDSEd2YkRSVTE2Zy1GYlhwS2tCUXV0dWQzYVdGeFFkVE9JYVFJUHVtOTZOOHhlbHpLZHNlcHoxZGQ3Vi1TUG1TeXJxQWstWUtqbHlKT3JoS1VwbVdrdUZCQjZBb1pwWkRvWWVpX2djWHNCbVdjSXF2VEI00gG0AUFVX3lxTE5VZWZnY1ZFYTBFcXl5cEhGMm9DdUlzNExNNkpWd3c0Z3pFcHc5dEZxT3pwY2ZpVk9xR0FxZ09USTVuRnF3emRGTnBXOVdseVBqVEtrQkNJSS1iamNySndxUUpTWjlXUG5kbTVRMm1TNUtnNUhmNnFGajJhV2x2dEhQS0hmVktUSldVN1F5a0lNazN4bHNsRVRmWU5FeW91dzhYNWZla0dwV1VpWGJrU3o1YU5WMA",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797156319.0
     },
     {
         "id": "c24ea0349f",
@@ -5417,41 +5453,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRkJQdm03bV93MVBGTk5ZTWstTXQ1YndtbkVGMWV0MUl0aU5GcmNjSm9FSzhES0pwcWVHcUNlLVBKQTdwY1E2Y09PX3Y4ck1jYngzd254Y19ENVpFbXp1N004R0V2QkJqWklsa2g2NEo4eFNfbTBid2p0ZWVQZ2Z2SHRTbGFRemY2cWRrZ0dram9XV1lfdGpJam1oLXZsVjgxNVNYS3ZtRnhqQ0t3LVZTRVBfLVM",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796871600.0
-    },
-    {
-        "id": "d6737b9cb7",
-        "title_fa": "هشدار فرمانده سنتکام درباره احتمال ظهور نسخه افراطی‌تر حکومتی",
-        "title_en": "Israel predicted Iran’s regime would fall, CENTCOM chief warned of a more extreme reg",
-        "summary": [
-            "فرمانده سنتکام با ارزیابی شرایط داخلی، هشدار داده که فروپاشی احتمالی جـ.ـهـ.ـو‌ری اسـ.ـلا‌مـ.ـی لزوماً به استقرار آرامش منجر نمی‌شود.",
-            "نگرانی مقامات نظامی آمریکا روی کار آمدن ساختاری حتی تندتر و افراطی‌تر از وضعیت فعلی است."
-        ],
-        "impact": "تغییر موازنه تهدیدات امنیتی در منطقه و آمادگی نظامی آمریکا برای سناریوهای پس از ریزش حاکمیت.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZnVuSGFGdkp5eG1CcFhqVDUyTC1JTkFkMGd2OEVQcENqSXFPYzd1b1NZYTFSWEZYR0lIVGhoR05Mb09qVXFUa3p1VDlpLV9qM1VhdjhrYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jZnVuSGFGdkp5eG1CcFhqVDUyTC1JTkFkMGd2OEVQcENqSXFPYzd1b1NZYTFSWEZYR0lIVGhoR05Mb09qVXFUa3p1VDlpLV9qM1VhdjhrYw",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796871083.0
-    },
-    {
-        "id": "1cf261e937",
-        "title_fa": "شکایت علیه کارتل کود برای کاهش قیمت مواد غذایی",
-        "title_en": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
-        "summary": [
-            "اقدام قضایی علیه تولیدکنندگان بزرگ کود به اتهام تبانی در قیمت‌ها",
-            "تلاش برای کاهش هزینه‌های تولید کشاورزان و قیمت نهایی سبد خانوار"
-        ],
-        "impact": "احتمال تغییر در ساختار قیمت‌گذاری نهاده‌های کشاورزی",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Boston Herald",
-        "url": "https://www.bostonherald.com/2026/12/10/missouri-sues-fertilizer-producers-food-costs/",
-        "clean_url": "https://www.bostonherald.com/2026/12/10/missouri-sues-fertilizer-producers-food-costs",
-        "image": "http://www.bing.com/th?id=ONUT.x22Zil9hsx4IVXAuQW79rg&pid=News",
-        "timestamp": 1796869980.0
     }
 ]
