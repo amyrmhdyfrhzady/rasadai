@@ -54,6 +54,24 @@
         "timestamp": 1797164148.0
     },
     {
+        "id": "df64511558",
+        "title_fa": "مسکو از ارتقای تسلیحات جنگی و پهپادهای هوش مصنوعی خبر داد",
+        "title_en": "Russia upgrading weapons used on battlefield — Putin",
+        "summary": [
+            "پوتین اعلام کرد ارتش روسیه در حال بروزرسانی موشک‌های کروز و پهپادهای انتحاری در میدان نبرد است.",
+            "توسعه تسلیحات جدید مجهز به هوش مصنوعی نشان‌دهنده تغییر تاکتیک مسکو در جنگ فرسایشی است."
+        ],
+        "impact": "افزایش فشار نظامی و پیچیدگی عملیاتی در جبهه جنگ با به‌کارگیری تجهیزات پیشرفته.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.2,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/defense/2234257",
+        "clean_url": "https://tass.com/defense/2234257",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797161160.0
+    },
+    {
         "id": "0b6e6ed11f",
         "title_fa": "جهش نجومی قیمت خودرو و سقوط قدرت خرید با افت ارزش ریال",
         "title_en": "Watch: Iranians rally against the Islamic Republic across Europe",
@@ -5437,23 +5455,5 @@
         "clean_url": "https://www.huffpost.com/entry/real-wages-fall-trump_n_6b1ab667e4b0d7b9bae0c519",
         "image": "http://www.bing.com/th?id=ONUT.5-DVtfQcLu7mfeum_4emeA&pid=News",
         "timestamp": 1796889000.0
-    },
-    {
-        "id": "eee6e076d9",
-        "title_fa": "ادعای ستاد حقوق بشر ج.ا درباره تحریم‌های آمریکا",
-        "title_en": "Iran’s Human Rights Headquarters: US Sanctions Violate Fundamental Rights of Iranian People",
-        "summary": [
-            "مقام‌های حکومتی بار دیگر تحریم‌های واشنگتن را عامل فشار بر معیشت مردم معرفی کردند.",
-            "تهران تلاش می‌کند با ابزار حقوق بشری، فشار حداکثری اقتصادی را مشروعیت‌زدایی کند."
-        ],
-        "impact": "تلاش تبلیغاتی دستگاه‌های حکومتی برای بی‌اثر جلوه دادن یا مقصر نمایی تحریم‌ها.",
-        "tag": "تحریم",
-        "urgency": 4,
-        "sentiment": -0.5,
-        "source": "WANA News Agency",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGNCNVNPWDRNdDRzSFJ4b0g3QnBvcWV6SERDS2ZvZ1h2OG1Xel9JRmRSWU92S3ktdUE2emxXWi1iQjRlU3RvZ3lEMjRTai1FRXpqdmpMRk5lNzBTYmRMUzlaeWxQdVVmYUJkR1Y2QVl3TnhEZDZuNWEtc3Zael9kRXdpVUpGcXhtbkNlYzRGeVlfeDctemZsWG1BTjdLNUZZby1ndWI5VEUtR0wwd2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGNCNVNPWDRNdDRzSFJ4b0g3QnBvcWV6SERDS2ZvZ1h2OG1Xel9JRmRSWU92S3ktdUE2emxXWi1iQjRlU3RvZ3lEMjRTai1FRXpqdmpMRk5lNzBTYmRMUzlaeWxQdVVmYUJkR1Y2QVl3TnhEZDZuNWEtc3Zael9kRXdpVUpGcXhtbkNlYzRGeVlfeDctemZsWG1BTjdLNUZZby1ndWI5VEUtR0wwd2c",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796888337.0
     }
 ]
