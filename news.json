@@ -1,5 +1,23 @@
 [
     {
+        "id": "c24ea0349f",
+        "title_fa": "گزارش ایران اینترنشنال: برابری قیمت یک خودرو با صد خودروی یک دهه قبل",
+        "title_en": "One budget car in Iran now costs what nearly 100 did a decade ago",
+        "summary": [
+            "بر اساس گزارش ایران اینترنشنال، قیمت یک خودروی اقتصادی در ایران اکنون تقریباً معادل بهای صد خودرو در ده سال گذشته است.",
+            "این آمار بیانگر تورم انباشته در بازار خودرو و کاهش چشمگیر قدرت خرید مصرف‌کنندگان طی یک دهه اخیر است."
+        ],
+        "impact": "دشواری فزاینده خانوارها برای خرید خودروهای ارزان‌قیمت و تداوم فشار اقتصادی بر طبقه متوسط.",
+        "tag": "اقتصاد",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VcXpPMElzQ1dYam9RZlNQQ1UyV3NRQUo5QVdmSk9RSHFsa1VueHZja0toRjVnY0FiSzgybkROWnVfdTZsejdic0hJdk84aUNVWmc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VcXpPMElzQ1dYam9RZlNQQ1UyV3NRQUo5QVdmSk9RSHFsa1VueHZja0toRjVnY0FiSzgybkROWnVfdTZsejdic0hJdk84aUNVWmc",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797155919.0
+    },
+    {
         "id": "100dcb8990",
         "title_fa": "بررسی نقش بندر گوادر در تجارت ایران زیر فشار تحریم‌ها",
         "title_en": "Could Pakistan’s Gwadar port offer Iran trade lifeline as US sanctions bite?",
@@ -5436,23 +5454,5 @@
         "clean_url": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796860800.0
-    },
-    {
-        "id": "a81fb74854",
-        "title_fa": "تغییرات احتمالی در کابینه اسرائیل و سرنوشت گروه‌های نیابتی",
-        "title_en": "Iraqi PM agrees to let Iran-backed militia remain in stronghold for now",
-        "summary": [
-            "تحولات سیاسی در اسرائیل و احتمال تغییر در بدنه قدرت، بحث‌ها درباره نحوه برخورد با گروه‌های نیابتی در عراق را داغ کرده است.",
-            "برخی تحلیل‌گران معتقدند تغییر در رهبری اسرائیل ممکن است تاکتیک‌های نظامی را تغییر دهد، اما استراتژی مهار تهران همچنان ثابت می‌ماند."
-        ],
-        "impact": "تداوم تنش‌های منطقه‌ای و بلاتکلیفی در وضعیت استقرار شبه‌نظامیان در عراق.",
-        "tag": "نیابتی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612099118",
-        "clean_url": "https://www.iranintl.com/en/202612099118",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/6995ccb1344545afddc513b03d3096e9eca65d61-5410x3607.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1796860200.0
     }
 ]
