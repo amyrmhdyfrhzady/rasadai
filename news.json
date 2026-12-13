@@ -1,5 +1,24 @@
 [
     {
+        "id": "ca2bdbd866",
+        "title_fa": "تعطیلی مجازی دانشگاه‌ها؛ اعتراف به فروپاشی زیرساخت انرژی",
+        "title_en": "Iran's universities may remain online until semester ends over energy shortages",
+        "summary": [
+            "تداوم آموزش مجازی تا پایان ترم، نشان‌دهنده ناتوانی ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی در تامین برق و گاز مورد نیاز مراکز آموزشی است.",
+            "وزیر علوم با وعده باز نگه داشتن خوابگاه‌ها، سعی در کنترل خشم دانشجویان دارد تا از تکرار اعتراضات در محیط دانشگاه جلوگیری کند.",
+            "وضعیت وخیم اقتصادی و تورم افسارگسیخته، قدرت خرید مردم را به قدری کاهش داده که قیمت یک خودروی معمولی با صد خودرو در ده سال پیش برابری می‌کند."
+        ],
+        "impact": "فلج شدن سیستم آموزشی کشور و تشدید نارضایتی عمومی به دلیل ناکارآمدی در مدیریت منابع انرژی.",
+        "tag": "اقتصادی",
+        "urgency": 6,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612131649",
+        "clean_url": "https://www.iranintl.com/en/202612131649",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/f93d0f59aadf82292deb3ee3810985831430e1da-1280x853.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797156480.0
+    },
+    {
         "id": "c24ea0349f",
         "title_fa": "گزارش ایران اینترنشنال: برابری قیمت یک خودرو با صد خودروی یک دهه قبل",
         "title_en": "One budget car in Iran now costs what nearly 100 did a decade ago",
@@ -5436,23 +5455,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdG16aEVWTnlmWFNBbVJIN3J6cFFZZ1NLcXpVRGV6eElXT0kyU0d6WWljWkxocHRhWGZ6SVRubHlkaVR6TVQxMWpaQnZLUHRFNHVOX2xnUHZqVm9EMGhCbFQ2VVZ4WkF0LXg3NGJ3bi1ha25mSGN2WTBBbjhMM2t6YTRGcXJwTUtHMEdQb0VKYzc",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796861113.0
-    },
-    {
-        "id": "b6ab3bf9d3",
-        "title_fa": "واکاوی شکست طرح‌های براندازی حکومت ایران",
-        "title_en": "How the plan to topple Iran's regime fell apart",
-        "summary": [
-            "گزارش مالی تایمز به بررسی موانع و دلایل عدم موفقیت برنامه‌های تغییر حکومت در ایران پرداخته است.",
-            "ساختار امنیتی جمهوری اسلامی و پیچیدگی‌های منطقه‌ای از عوامل اصلی ناکامی این سناریوها ارزیابی شده است."
-        ],
-        "impact": "تغییر تمرکز رسانه‌های غربی از سناریوهای براندازی سریع به تحلیل واقع‌بینانه‌تر ساختار قدرت.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Financial Times",
-        "url": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
-        "clean_url": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796860800.0
     }
 ]
