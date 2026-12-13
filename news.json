@@ -311,6 +311,24 @@
         "timestamp": 1797101845.0
     },
     {
+        "id": "bfaf09b506",
+        "title_fa": "پیروزی جمهوری‌خواهان در انتخابات میان‌دوره‌ای لوئیزیانا",
+        "title_en": "Republicans win two House runoffs in Louisiana",
+        "summary": [
+            "نامزدهای حزب جمهوری‌خواه توانستند کرسی‌های کلیدی مجلس نمایندگان در ایالت لوئیزیانا را از آن خود کنند.",
+            "این پیروزی مانع از گسترش اکثریت دموکرات‌ها در مجلس شد و موقعیت حزب را تثبیت کرد."
+        ],
+        "impact": "توازن قوا در کنگره آمریکا به نفع جمهوری‌خواهان حفظ شد.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+        "clean_url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-gabe-firment-mn-1250-b5bbc5.jpg",
+        "timestamp": 1797101580.0
+    },
+    {
         "id": "ba5e0d50f0",
         "title_fa": "سقوط آزاد تجارت جـمـهـوری اسلامی و چین در چنگال تحریم‌ها",
         "title_en": "Houthis say Saudi airstrikes killed 55 at Yemen detention facility",
@@ -984,6 +1002,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDRjeWpLRTBCVVN5T1BLREczZ2VkTmtRWlFsYmRjbHN2ZExoaGdpUUhHd3cta0hsRkRfV05BU0V1cWxyZm9Oc1lwaDJFUmVTNjA4dFB5MThQWjF3MjJDMkdXVVl4LVVhVjlTcG5uUE41REo1cG9jdTZHNzNBSEpmZmxxSlIwZlFGaG4wcGxTUUtpamd3aFRSTTZkb0hXUzIx",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797069103.0
+    },
+    {
+        "id": "ec3f72ed16",
+        "title_fa": "برنامه‌ریزی ترامپ برای دیدارهای کلیدی در اجلاس جی ۲۰",
+        "title_en": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam",
+        "summary": [
+            "دونالد ترامپ قرار است در حاشیه نشست جی ۲۰ با رهبر چین شام کاری داشته باشد.",
+            "امضای توافق تجاری با ویتنام و رایزنی با رجب طیب اردوغان از دیگر برنامه‌های مهم وی است."
+        ],
+        "impact": "این دیدارها می‌تواند جهت‌گیری جدیدی در سیاست تجاری و دیپلماتیک آمریکا ایجاد کند.",
+        "tag": "دیپلماتیک",
+        "urgency": 6,
+        "sentiment": 0.4,
+        "source": "Associated Press News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/at-g20-trump-is-expected-to-dine-with-xi-meet-with-erdogan-and-sign-a-trade-deal-with-vietnam/ar-AA2jq5ta",
+        "clean_url": "https://www.msn.com/en-us/news/other/at-g20-trump-is-expected-to-dine-with-xi-meet-with-erdogan-and-sign-a-trade-deal-with-vietnam/ar-AA2jq5ta",
+        "image": "http://www.bing.com/th?id=ONUT.a9I_FhHZwmR70oYasjCrhA&pid=News",
+        "timestamp": 1797067780.0
     },
     {
         "id": "2ddd49050e",
@@ -5420,41 +5456,5 @@
         "clean_url": "https://www.iranintl.com/en/202612106580",
         "image": "http://www.bing.com/th?id=ONUT.9-9O3yuU0sO-gUJM_poXGQ&pid=News",
         "timestamp": 1796838720.0
-    },
-    {
-        "id": "14245e4b43",
-        "title_fa": "اختلاف درون‌حزبی جمهوری‌خواهان سنا بر سر جلوگیری از تعطیلی دولت",
-        "title_en": "GOP infighting breaks out over shutdown strategy",
-        "summary": [
-            "به گزارش سی‌ان‌ان، جان تون، رهبر اکثریت سنای آمریکا، گامی رویه‌ای برای بررسی طرح مجلس نمایندگان جهت جلوگیری از تعطیلی دولت برداشت.",
-            "این گزارش می‌افزاید اقدام تون هم‌زمان با بروز اختلافات در میان جمهوری‌خواهان رخ داده و او احتمالاً از برنامه قبلی خود برای یک توافق کلان عقب‌نشینی کرده است."
-        ],
-        "impact": "عقب‌نشینی رهبر اکثریت سنا مسیر تصویب طرح موقت بودجه را هموار کرده و خطر تعطیلی دولت فدرال را کاهش می‌دهد.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "CNN on MSN",
-        "url": "https://www.msn.com/en-us/news/other/gop-infighting-breaks-out-over-shutdown-strategy/ar-AA2jea1z",
-        "clean_url": "https://www.msn.com/en-us/news/other/gop-infighting-breaks-out-over-shutdown-strategy/ar-AA2jea1z",
-        "image": "http://www.bing.com/th?id=ONUT.hUnVW6H7PnvYHlvtMbd9JA&pid=News",
-        "timestamp": 1796838370.0
-    },
-    {
-        "id": "e3c6db2059",
-        "title_fa": "سفر غیرمنتظره رئیس اف‌بی‌آی به مسکو و رایزنی امنیتی",
-        "title_en": "Blanche says FBI Director Patel discussed cybersecurity issues during surprise Russia trip",
-        "summary": [
-            "به گزارش پولیتیکو، تاد بلانش، دادستان کل آمریکا، تایید کرد کش پتل، رئیس اف‌بی‌آی، در سفری غیرمنتظره به مسکو با مقامات روسی دیدار کرده است.",
-            "بلانش روز چهارشنبه در پاسخ به پرسش خبرنگاران اعلام کرد محور گفت‌وگوهای پتل با طرف روسی مسائل امنیت سایبری بوده است."
-        ],
-        "impact": "برقراری تماس مستقیم امنیتی میان واشینگتن و مسکو در سطح رئیس اف‌بی‌آی نشانه گشوده شدن کانالی جدید در پرونده‌های سایبری است.",
-        "tag": "امنیتی",
-        "urgency": 6,
-        "sentiment": 0.1,
-        "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/09/blanche-fbi-patel-cybersecurity-russia-01203767",
-        "clean_url": "https://www.politico.com/news/2026/12/09/blanche-fbi-patel-cybersecurity-russia-01203767",
-        "image": "http://www.bing.com/th?id=ONUT.ci6TVkVrD9YUGU8zOaCiQg&pid=News",
-        "timestamp": 1796837760.0
     }
 ]
