@@ -801,6 +801,24 @@
         "timestamp": 1797128100.0
     },
     {
+        "id": "266609c5cc",
+        "title_fa": "پایان فرار ببر خطرناک در جنوب هند پس از ۹ روز",
+        "title_en": "Tiger that escaped from zoo in southern India recaptured after nine-day search",
+        "summary": [
+            "ببری که از باغ‌وحشی در ایالت تامیل نادو فرار کرده بود، پس از ۹ روز جستجوی گسترده زنده به دام افتاد.",
+            "این حیوان پیش‌تر به دلیل ناتوانی در شکار و فرسودگی دندان‌ها از طبیعت به باغ‌وحش منتقل شده بود."
+        ],
+        "impact": "رفع نگرانی عمومی و امنیتی اهالی منطقه پس از یک عملیات جستجوی طولانی.",
+        "tag": "بین‌الملل",
+        "urgency": 2,
+        "sentiment": 0.2,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/society/2234247",
+        "clean_url": "https://tass.com/society/2234247",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797127980.0
+    },
+    {
         "id": "05d63228ca",
         "title_fa": "شکاف درون‌حزبی؛ مرزبندی تام کاتن با ترامپ و ون‌س برای ۲۰۲۸",
         "title_en": "GOP Sen. Tom Cotton breaks from Trump — and Vance — on key issues as he mulls 2028 bid",
@@ -5436,23 +5454,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zY2dwcjVHYWlUSlAzRGRfQjR0V0xWNzRZUkdfcnExdDJDTVp2TDlHNWxDV2NvcHBKenpPRkVpVHB1TVdycUw3OEFYQ29HVU1TcmFOUEQ1UjZvV0ZyaEw1dVpWaW40ZmlURWc",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796885540.0
-    },
-    {
-        "id": "e06e96d735",
-        "title_fa": "بازجویی سناتور از مقام ارتش درباره حمله بندر شعیبه",
-        "title_en": "‘You Dodged It Three Times!’ GOP Senator Pushes Top Army Official to Answer Dem’s Questions",
-        "summary": [
-            "متهم کردن مقام نظامی به طفره رفتن از پاسخگویی در جلسه سنا",
-            "افزایش حساسیت‌ها روی ضعف‌های امنیتی در پایگاه‌های منطقه‌ای"
-        ],
-        "impact": "تضعیف جایگاه فرماندهان نظامی در برابر پرسشگری نمایندگان",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "Mediaite",
-        "url": "https://www.mediaite.com/media/tv/you-dodged-it-three-times-gop-senator-pushes-top-army-official-to-answer-dems-questions/",
-        "clean_url": "https://www.mediaite.com/media/tv/you-dodged-it-three-times-gop-senator-pushes-top-army-official-to-answer-dems-questions",
-        "image": "http://www.bing.com/th?id=ONUT.cWfNr1K5mUSmEJaJwQa0sA&pid=News",
-        "timestamp": 1796884080.0
     }
 ]
