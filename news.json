@@ -255,6 +255,25 @@
         "timestamp": 1797134580.0
     },
     {
+        "id": "d0ef2e2385",
+        "title_fa": "فشار ترامپ به زلنسکی برای پایان جنگ اوکراین",
+        "title_en": "Zelensky losing people, country, he `got to make a deal,' Trump insists",
+        "summary": [
+            "ترامپ صراحتاً به زلنسکی هشدار داد که برای جلوگیری از نابودی کشورش باید تن به توافق بدهد.",
+            "ترامپ معتقد است پوتین برای توافق اشتیاق بیشتری دارد و اوکراین در موقعیت ضعیف‌تری است.",
+            "این موضع‌گیری نشان‌دهنده تغییر استراتژی آمریکا به سمت کاهش هزینه‌های نظامی در اروپا است."
+        ],
+        "impact": "تغییر موازنه قدرت در جنگ اوکراین و فشار بر کی‌یف برای امتیازدهی به روسیه.",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2234175",
+        "clean_url": "https://tass.com/world/2234175",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797134280.0
+    },
+    {
         "id": "f97cbd5563",
         "title_fa": "بحران عمیق انرژی در زمستان ایران زیر سایه تحریم‌ها",
         "title_en": "Iran faces deepening winter energy crisis amid US sanctions and war",
@@ -329,6 +348,24 @@
         "timestamp": 1797128100.0
     },
     {
+        "id": "f407690b18",
+        "title_fa": "بحران انرژی؛ قطع گاز بزرگترین مرکز خرید ایران",
+        "title_en": "Gas supply cut to Iran's largest shopping mall amid shortages",
+        "summary": [
+            "قطع گاز بزرگترین مال ایران نشانه عمیق‌تر شدن ناترازی انرژی و سوءمدیریت در شبکه توزیع است.",
+            "این اتفاق زنگ خطری برای صنایع و مراکز تجاری در فصل سرماست که با کمبود شدید گاز مواجه‌اند."
+        ],
+        "impact": "تشدید نارضایتی‌های عمومی و فلج شدن بخش‌های تجاری به دلیل بحران زیرساختی.",
+        "tag": "اقتصاد",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Khaleej Times on MSN",
+        "url": "https://www.msn.com/en-ae/news/other/gas-supply-cut-to-iran-s-largest-shopping-mall-amid-shortages/ar-AA2jrJic",
+        "clean_url": "https://www.msn.com/en-ae/news/other/gas-supply-cut-to-iran-s-largest-shopping-mall-amid-shortages/ar-AA2jrJic",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797127129.0
+    },
+    {
         "id": "ce92b2ed6c",
         "title_fa": "نگاه استراتژیک واشنگتن به ایران در مهار پکن و مسکو",
         "title_en": "US Views Iran as Strategic Asset in Competition with China and Russia",
@@ -363,6 +400,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1hHSzBlNUNnQ3VoNWhpTUhpWmR0NUtPSllKSGFCT1d3RjV5akxSNzhpSW9xUlVsMldpSGdqbzh4aGNQclpxVlRZcnFkVDAwU1l0R3pkRkJld3hGTVczZnJXdDNUanplRDJTWjZta3JjN2RLZzdTTGNXRWdUT1dZX00xZkdmT1RpVlFybnhneEtNd3FoUS0tNVd0dHA0Vm1QazMwYmYyUVdKSHUxdm9sTW15WmxuQkZJQm9zdHpyNGZ5djA1Rm9Fb3piRGtweGt3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797126540.0
+    },
+    {
+        "id": "df881989ca",
+        "title_fa": "ادعای جنجالی س-پ-ا-ه درباره انفجار نفتکش‌ها در هرمز",
+        "title_en": "Three tankers under US air cover hit mines in Strait of Hormuz — IRGC",
+        "summary": [
+            "س-پ-ا-ه با انتشار بیانیه‌ای مدعی برخورد سه نفتکش با مین دریایی تحت پوشش هوایی آمریکا شد.",
+            "این ادعا تلاشی برای قدرت‌نمایی و زیر سوال بردن توان بازدارندگی آمریکا در خلیج فارس است.",
+            "اشاره به سرنگونی پهپاد MQ-9 نشان‌دهنده تلاش برای بازسازی تصویر تهاجمی پس از شکست‌های اخیر است."
+        ],
+        "impact": "افزایش تنش‌های نظامی و احتمال ناامنی در مسیرهای حیاتی انتقال انرژی جهان.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2234233",
+        "clean_url": "https://tass.com/world/2234233",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797126300.0
     },
     {
         "id": "cfcb2ea6ea",
@@ -5400,60 +5456,5 @@
         "clean_url": "https://www.iranintl.com/en/202612107040",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/66f2343e14d8cc6284c32266382f620843557eb9-5348x3558.jpg?rect=2,0,5345,3558&w=320&h=213&q=90&fit=max&auto=format",
         "timestamp": 1796862300.0
-    },
-    {
-        "id": "08e1038ae6",
-        "title_fa": "رسوایی قاچاق تراشه‌های انویدیا به چین و جنجال در سنا",
-        "title_en": "Lucas: Chipping away at the Nvidia scandal",
-        "summary": [
-            "جلسه استماع سنا درباره دور زدن تحریم‌ها و دستیابی پکن به تراشه‌های انویدیا به حاشیه کشیده شد.",
-            "ضعف نظارت بر صادرات فناوری‌های کلیدی هوش مصنوعی به چین، چالش امنیتی بزرگی برای واشنگتن ساخته است."
-        ],
-        "impact": "تشدید کنترل‌های صادراتی و فشارهای قانونی بر غول‌های فناوری آمریکا.",
-        "tag": "فناوری",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Boston Herald",
-        "url": "https://www.bostonherald.com/2026/12/10/lucas-chipping-away-at-the-nvidia-scandal/",
-        "clean_url": "https://www.bostonherald.com/2026/12/10/lucas-chipping-away-at-the-nvidia-scandal",
-        "image": "http://www.bing.com/th?id=ONUT.chU0uY_KHa2qbU4w7KCh8Q&pid=News",
-        "timestamp": 1796862180.0
-    },
-    {
-        "id": "ec616f2ca0",
-        "title_fa": "بحران گازی و تعطیلی سراسری؛ کاخ سفید فشار حداکثری ترامپ را عامل بن‌بست تهران دانست",
-        "title_en": "Iran ready for renewed fighting and heavier strikes, army spokesman says",
-        "summary": [
-            "تعطیلی ناگهانی کشور به عنوان راه‌حل اضطراری برای جلوگیری از قطعی گاز در استان‌های شمالی، عمق ناترازی زیرساختی را برملا کرد.",
-            "کاخ سفید با انتشار تصویر دونالد ترامپ و استناد به اجرای عملیات «انزوای اقتصادی»، فلج شدن شریان‌های مالی و سوختی تهران را مانور داد.",
-            "واشنگتن صراحتاً اعلام کرد گزینه‌های ج.ا در برابر تحریم‌ها و بحران خفه‌کننده انرژی به پایان رسیده است."
-        ],
-        "impact": "تعطیلی صنایع و مدارس همراه با افت شدید تولید ناخالص داخلی و فروپاشی توان انرژی کشور.",
-        "tag": "انرژی",
-        "urgency": 7,
-        "sentiment": -0.85,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612109741",
-        "clean_url": "https://www.iranintl.com/en/202612109741",
-        "image": "http://www.bing.com/th?id=ONUT.CZHvQGkQ7O-kyV2TM0_ZTQ&pid=News",
-        "timestamp": 1796862120.0
-    },
-    {
-        "id": "180b16683d",
-        "title_fa": "آیا دموکرات‌ها به دنبال پایان دادن به جنگ با ایران هستند؟",
-        "title_en": "US Democrats vowed to end the Iran war. Is now their time?",
-        "summary": [
-            "حزب دموکرات ایالات متحده بارها وعده داده بود که سیاست‌های جنگ‌طلبانه در قبال جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی را متوقف کند.",
-            "با اوضاع فعلی منطقه، فشارها بر دولت آمریکا برای تغییر استراتژی و انتخاب مسیر دیپلماسی افزایش یافته است."
-        ],
-        "impact": "تغییر احتمالی در رویکرد واشنگتن می‌تواند معادلات منطقه‌ای را وارد فاز تازه‌ای کند.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "WTVB",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdG16aEVWTnlmWFNBbVJIN3J6cFFZZ1NLcXpVRGV6eElXT0kyU0d6WWljWkxocHRhWGZ6SVRubHlkaVR6TVQxMWpaQnZLUHRFNHVOX2xnUHZqVm9EMGhCbFQ2VVZ4WkF0LXg3NGJ3bi1ha25mSGN2WTBBbjhMM2t6YTRGcXJwTUtHMEdQb0VKYzc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdG16aEVWTnlmWFNBbVJIN3J6cFFZZ1NLcXpVRGV6eElXT0kyU0d6WWljWkxocHRhWGZ6SVRubHlkaVR6TVQxMWpaQnZLUHRFNHVOX2xnUHZqVm9EMGhCbFQ2VVZ4WkF0LXg3NGJ3bi1ha25mSGN2WTBBbjhMM2t6YTRGcXJwTUtHMEdQb0VKYzc",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796861113.0
     }
 ]
