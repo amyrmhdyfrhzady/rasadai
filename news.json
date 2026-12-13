@@ -400,6 +400,25 @@
         "timestamp": 1797113940.0
     },
     {
+        "id": "a8af23beaf",
+        "title_fa": "سود بادآورده شرکت نفتی BP از تنش‌های خاورمیانه",
+        "title_en": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+        "summary": [
+            "شرکت BP در حال بازنگری استراتژی خود برای مدیریت درآمدهای کلان ناشی از جنگ در خاورمیانه است.",
+            "تمرکز اصلی این شرکت بازگشت به هسته اصلی کسب‌وکار یعنی نفت و گاز برای افزایش ارزش سهام است.",
+            "مدیرعامل جدید در تلاش است تا با ساده‌سازی ساختار مالی، از سودهای حاصل از بی‌ثباتی منطقه بهره‌برداری کند."
+        ],
+        "impact": "تغییر استراتژی غول‌های انرژی جهان در واکنش به ناامنی‌های منطقه.",
+        "tag": "انرژی",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+        "clean_url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+        "image": "https://image.cnbcfm.com/api/v1/image/108568978-1796985941108-gettyimages-2305304118-golba-dailylif261108_npmDl.jpeg?v=1796986037&w=1920&h=1080",
+        "timestamp": 1797112800.0
+    },
+    {
         "id": "9372304780",
         "title_fa": "ادعای ستاد کل درباره سرنگونی پهپاد آمریکایی",
         "title_en": "Iran says air defenses destroyed 59th US MQ-9 drone",
@@ -435,6 +454,43 @@
         "clean_url": "https://www.iranintl.com/en/202612129483",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/0354391ae041a75723de837e4ef8c6e5ecaf2067-579x683.jpg?rect=0,10,579,386&w=640&h=427&q=90&fit=max&auto=format",
         "timestamp": 1797110820.0
+    },
+    {
+        "id": "ca8f1dbacd",
+        "title_fa": "پشت پرده لایحه بودجه دولت ترامپ",
+        "title_en": "What's hidden in the government funding bill Trump just signed",
+        "summary": [
+            "ترامپ با امضای لایحه بودجه، از تعطیلی دولت جلوگیری کرد اما بندهای پنهانی در آن گنجانده شده است.",
+            "این لایحه شامل مفاد غیرشفافی است که می‌تواند اولویت‌های اجرایی دولت جدید را در ماه‌های آینده تغییر دهد."
+        ],
+        "impact": "تغییر جهت‌گیری‌های مالی دولت آمریکا در قبال مسائل داخلی و خارجی.",
+        "tag": "سیاست",
+        "urgency": 5,
+        "sentiment": 0.0,
+        "source": "Newsweek on MSN",
+        "url": "https://www.msn.com/en-us/news/other/what-s-hidden-in-the-government-funding-bill-trump-just-signed/ar-AA2jqRjJ",
+        "clean_url": "https://www.msn.com/en-us/news/other/what-s-hidden-in-the-government-funding-bill-trump-just-signed/ar-AA2jqRjJ",
+        "image": "http://www.bing.com/th?id=ONUT.-ik2P3VUJkb_wwY3fmGxww&pid=News",
+        "timestamp": 1797109785.0
+    },
+    {
+        "id": "f524117332",
+        "title_fa": "هشدار کارشناسان: تورم ایران در آستانه سه رقمی شدن",
+        "title_en": "Iran’s inflation could hit triple digits before year-end, economist warns",
+        "summary": [
+            "مرتضی افقه، اقتصاددان، سیاست‌های غلط حاکمیتی را عامل اصلی بحران تورم می‌داند نه فقط تحریم‌ها.",
+            "شرایط اقتصادی فعلی با دوران اشغال ایران در جنگ جهانی دوم مقایسه شده که نشان‌دهنده عمق فاجعه است.",
+            "تداوم روند فعلی و سوءمدیریت، کشور را به سمت فروپاشی قدرت خرید مردم سوق می‌دهد."
+        ],
+        "impact": "سقوط آزاد ارزش پول ملی و ورود به ابرتورم در ماه‌های پیش رو.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612135474",
+        "clean_url": "https://www.iranintl.com/en/202612135474",
+        "image": "http://www.bing.com/th?id=ONUT.XoWmxOKB4tedW2y8og3SYA&pid=News",
+        "timestamp": 1797109740.0
     },
     {
         "id": "32b09cab5f",
@@ -5400,60 +5456,5 @@
         "clean_url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
         "image": "http://www.bing.com/th?id=ONUT.NzAeq1jhI5DAQHChR2olfg&pid=News",
         "timestamp": 1796850060.0
-    },
-    {
-        "id": "b8c4a6c0bc",
-        "title_fa": "گزارش جدید از دور زدن تحریم‌های نفتی توسط ج.ا",
-        "title_en": "Iran Shipping Update – December 9, 2026",
-        "summary": [
-            "شبکه حمل‌ونقل دریایی ج.ا همچنان با استفاده از نفتکش‌های فرسوده و تغییر نام کشتی‌ها به دنبال فروش نفت است.",
-            "فشارها برای شناسایی و مسدودسازی مسیرهای درآمدی ج.ا از طریق رصد دقیق نفتکش‌ها افزایش یافته است."
-        ],
-        "impact": "افزایش ریسک برای خریداران نفت و شرکت‌های بیمه طرف قرارداد با ج.ا",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "United Against Nuclear Iran | UANI",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeE1jYTN5RGE0LUY5Qk1qN08yZkpnaVppQTdPTGFnQkgyeVhfNEdGZFpDNl8wQllQYmt6TnVkanVhX0xzVXdfbmlQNDhfV2FDdHpfTll0QnItWC1WNk1MbGY5TThJelNBWTdRLUFMREhrVkRKaDA1VXQyNGNRM2xlOURtM1JEdGZaSzg1X0I2Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeE1jYTN5RGE0LUY5Qk1qN08yZkpnaVppQTdPTGFnQkgyeVhfNEdGZFpDNl8wQllQYmt6TnVkanVhX0xzVXdfbmlQNDhfV2FDdHpfTll0QnItWC1WNk1MbGY5TThJelNBWTdRLUFMREhrVkRKaDA1VXQyNGNRM2xlOURtM1JEdGZaSzg1X0I2Zw",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796849545.0
-    },
-    {
-        "id": "ec7e000f5f",
-        "title_fa": "سایه سنگین جنگ جهانی سوم بر سر جهان",
-        "title_en": "Is World War III Closer Than We Think?",
-        "summary": [
-            "افزایش تنش‌های نظامی بین قدرت‌های بزرگ، زنگ خطر درگیری فراگیر را به صدا درآورده است.",
-            "گسترش بحران‌های منطقه‌ای احتمال وقوع یک جنگ بزرگ بین‌المللی را تقویت کرده است."
-        ],
-        "impact": "بال رفتن سطح آماده‌باش نظامی در کشورهای کلیدی جهان.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JM1hMdE8yVGxJdnNVTXlVeWlMVTF0ZVppLVF5S09MaHMzaHhiVGlBNFFvaFhUWkFFZWJmaU9RUkh4Uk5RcHI0dXhNa0FJNjR5OXRSaUN3NWVKaWswVHpGb3FmNkU3YTFjbjZBOEh4LVhaSEtpR2xLMFdFWC10elU?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JM1hMdE8yVGxJdnNVTXlVeWlMVTF0ZVppLVF5S09MaHMzaHhiVGlBNFFvaFhUWkFFZWJmaU9RUkh4Uk5RcHI0dXhNa0FJNjR5OXRSaUN3NWVKaWswVHpGb3FmNkU3YTFjbjZBOEh4LVhaSEtpR2xLMFdFWC10elU",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796848972.0
-    },
-    {
-        "id": "e70c5b976e",
-        "title_fa": "تغییر احتمالی در کابینه اسرائیل و سرنوشت تقابل با ج.ا",
-        "title_en": "IRGC commander dies following unspecified incident in southeastern Iran",
-        "summary": [
-            "تلاش آیزنکوت برای تشکیل دولت جدید، معادلات امنیتی منطقه را وارد فاز تازه‌ای می‌کند.",
-            "تحلیل‌گران داخلی ج.ا امیدوارند تغییر نتانیاهو از تنش‌های نظامی بکاهد، اما این خوش‌بینی ممکن است فریبنده باشد.",
-            "استراتژی جایگزین آیزنکوت، هماهنگی حداکثری با واشنگتن برای مهار ج.ا به جای ماجراجویی‌های فردی نتانیاهو است."
-        ],
-        "impact": "تغییر دولت در اسرائیل می‌تواند نحوه فشار بر ج.ا را از تقابل مستقیم به فشارهای هماهنگ بین‌المللی تغییر دهد.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612095250",
-        "clean_url": "https://www.iranintl.com/en/202612095250",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/f004da2de1f438618c58513aee9e35c7ea44041d-1280x853.jpg?rect=117,74,1072,714&w=320&h=213&q=90&fit=max&auto=format",
-        "timestamp": 1796848920.0
     }
 ]
