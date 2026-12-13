@@ -1,5 +1,23 @@
 [
     {
+        "id": "3e2d55bf61",
+        "title_fa": "پرسش میدل‌ایست مانیتور درباره استانداردهای هسته‌ای واشنگتن در خاورمیانه",
+        "title_en": "Is Washington applying different nuclear standards in the Middle East?",
+        "summary": [
+            "به گزارش میدل‌ایست مانیتور، مجلس سنای آمریکا با رای ۵۰ در برابر ۴۹، طرحی برای توقف یک همکاری هسته‌ای غیرنظامی را رد کرد.",
+            "این رسانه با اشاره به نتیجه نزدیک رای‌گیری، این پرسش را مطرح کرده است که آیا آمریکا استانداردهای متفاوتی را برای همکاری‌های هسته‌ای در خاورمیانه اعمال می‌کند."
+        ],
+        "impact": "بر اساس گزارش میدل‌ایست مانیتور، اختلاف تنها یک رای در سنا، شکاف دیدگاه‌ها در واشنگتن درباره چارچوب همکاری‌های هسته‌ای غیرنظامی در منطقه را بازتاب می‌دهد.",
+        "tag": "هسته‌ای",
+        "urgency": 5,
+        "sentiment": 0.0,
+        "source": "Middle East Monitor",
+        "url": "https://www.middleeastmonitor.com/20261213-is-washington-applying-different-nuclear-standards-in-the-middle-east/",
+        "clean_url": "https://www.middleeastmonitor.com/20261213-is-washington-applying-different-nuclear-standards-in-the-middle-east",
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797159060.0
+    },
+    {
         "id": "19d15db3ee",
         "title_fa": "اسرائیل: براندازی حکوم*ت ایران در راس اولویت‌هاست",
         "title_en": "Iranian-born deputy FM says ending Islamic Republic is Israel's top priority",
@@ -5435,24 +5453,5 @@
         "clean_url": "https://www.nbcnews.com/politics/2028-election/progressives-are-hunting-2028-champion-billionaire-presidential-race-rcna613622",
         "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-JB-Pritzker-2150-a1a4e2.jpg",
         "timestamp": 1796868000.0
-    },
-    {
-        "id": "4588c9ea3d",
-        "title_fa": "تغییرات سیاسی در اسرائیل و ارزیابی رویکرد در برابر تـهـران",
-        "title_en": "US has won battles but not the war with Iran, veterans of CIA and Pentagon say",
-        "summary": [
-            "تلاش‌های سیاسی برای کنار زدن نتانیاهو و تشکیل دولت جدید در اسرائیل وارد مرحله حساسی شده است.",
-            "برخی کارشناسان داخلی در ایران معتقدند دولت جایگزین ممکن است کمتر به سمت تنش‌های نظامی مستقیم حرکت کند.",
-            "گروهی دیگر از تحلیلگران هشدار می‌دهند رهبر جدید اسرائیل ممکن است با همکاری نزدیک‌تر با واشنگتن، خطرات دیگری را ایجاد کند."
-        ],
-        "impact": "تحولات سیاسی تل‌آویو می‌تواند معادلات امنیتی و میزان تنش‌های منطقه‌ای را تغییر دهد.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612091481",
-        "clean_url": "https://www.iranintl.com/en/202612091481",
-        "image": "http://www.bing.com/th?id=ONUT.cuQkIyPtqZLJ5bBsvOtBnA&pid=News",
-        "timestamp": 1796867340.0
     }
 ]
