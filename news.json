@@ -346,6 +346,23 @@
         "timestamp": 1797125940.0
     },
     {
+        "id": "366c1863d4",
+        "title_fa": "دفاع نخست‌وزیر از تأمین مالی برنامه‌های اقتصادی پیشنهادی",
+        "title_en": "The Prime Minister defends his proposals are affordable",
+        "summary": [
+            "طبق گزارش آی‌تی‌وی، نخست‌وزیر از منطق مالی طرح‌های اجرایی خود دفاع کرده و آن‌ها را از نظر اقتصادی قابل تحقق دانسته است."
+        ],
+        "impact": "تلاش برای تثبیت اعتماد عمومی به مدیریت بودجه و طرح‌های دولت.",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0.1,
+        "source": "ITV",
+        "url": "https://www.itv.com/watch/news/the-prime-minister-defends-his-proposals-are-affordable-watch-sundays-early-news/trx9rjq",
+        "clean_url": "https://www.itv.com/watch/news/the-prime-minister-defends-his-proposals-are-affordable-watch-sundays-early-news/trx9rjq",
+        "image": "http://www.bing.com/th?id=ONUT.OQwRUs4yfLQf4gV2fox9aw&pid=News",
+        "timestamp": 1797125400.0
+    },
+    {
         "id": "3636c345d0",
         "title_fa": "ادعای سپاه درباره توقیف پهپاد زیرآبی آمریکا",
         "title_en": "IRGC Says It Seized Third US Underwater Drone, Claims Retrieved Data: how 13 outlets framed it",
@@ -434,6 +451,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmZnajQwMnNiNkdrckczZGExdDgwUEpfQVlpeVlEbGtXRk1uZ1V2TUMtSmVoejJRVWd2SVZHdHRqYVhFUFVwaFZudnJiR1UyQ194N2VBOU9IRnNiQVhpUFd4dE5EOHhRNmJTeXJpbzdrdTlWSDBpak44SVEzek5GMkhxQzl0M19CRzg5VkxJM0tLMmExMWJGaFhsb2pTczc4eVpZVVpMRmNHdXhCRVZ0SERYamt0MENKNHRPWEFvNm5TcHdpbjJaMjlxZw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797120409.0
+    },
+    {
+        "id": "66aec050f0",
+        "title_fa": "واکنش‌ها به قتل خشونت‌آمیز جی کای لیانگ در نیویورک",
+        "title_en": "Readers sound off on social-emotional learning, Pope Leo and permitting reform",
+        "summary": [
+            "به گزارش نیویورک دیلی نیوز، جان باختن جی کای لیانگ در پی خشونت خیابانی، مباحثاتی را پیرامون مسئولیت حقوقی نوجوانان ایجاد کرده است.",
+            "این گزارش بر اهمیت پیشگیری از تشدید نزاع‌های اتفاقی به خشونت‌های مرگبار میان جوانان تأکید دارد."
+        ],
+        "impact": "افزایش توجه افکار عمومی به ضرورت اصلاح ساختارهای اجتماعی و مهار جرایم نوجوانان.",
+        "tag": "اجتماعی",
+        "urgency": 3,
+        "sentiment": -0.6,
+        "source": "New York Daily News",
+        "url": "https://www.nydailynews.com/2026/12/13/readers-sound-off-on-social-emotional-learning-pope-leo-and-permitting-reform/",
+        "clean_url": "https://www.nydailynews.com/2026/12/13/readers-sound-off-on-social-emotional-learning-pope-leo-and-permitting-reform",
+        "image": "http://www.bing.com/th?id=ONUT.4k1Kt8LJLvw_ZPEmlmSL3Q&pid=News",
+        "timestamp": 1797120000.0
     },
     {
         "id": "7d2e94ebf0",
@@ -5419,42 +5454,5 @@
         "clean_url": "https://www.jns.org/news/u-s-news/us-has-relationships-with-countries-not-individuals-rubio-says-ahead-of-likely-new-israeli-government",
         "image": "https://static.jns.org/dims4/default/7a88ce7/2147483647/strip/true/crop/3000x1688+0+0/resize/1440x810!/format/webp/quality/90/?url=https://k2-prod-jns-prod.s3.us-east-1.amazonaws.com/brightspot/4f/2a/d8506df946168372164ba85fa856/55699973429-fa3a46aaf3-o.jpg",
         "timestamp": 1796859300.0
-    },
-    {
-        "id": "9f3e29a80e",
-        "title_fa": "دفاع مارکو روبیو از فشار حداکثری بر نفت ایران",
-        "title_en": "Iran can get none of their energy to market: Marco Rubio defends Trump's Iran strategy, pushes for $1.5 trillion Pentagon funding",
-        "summary": [
-            "مارکو روبیو سیاست‌های دولت تـر‌امـپ علیه کـسـور را کاملاً موفق ارزیابی کرد.",
-            "محاصره دریایی و تحریم‌های شدید توانسته فروش انرژی تـکـرو‌ان را به صفر نزدیک کند.",
-            "درخواست بودجه ۱.۵ تریلیون دلاری برای پنتاگون برای مقابله با تهدیدات منطقه مطرح شد."
-        ],
-        "impact": "فلج‌شدن کامل صادرات نفت و انرژی و تشدید تنگنای مالی برای بـ‌اسـو‌دجـ‌مـ‌هـ‌ور‌ی.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Benzinga on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-can-get-none-of-their-energy-to-market-marco-rubio-defends-trump-s-iran-strategy-pushes-for-1-5-trillion-pentagon-funding/ar-AA2jfOih",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-can-get-none-of-their-energy-to-market-marco-rubio-defends-trump-s-iran-strategy-pushes-for-1-5-trillion-pentagon-funding/ar-AA2jfOih",
-        "image": "http://www.bing.com/th?id=ONUT.T9WVwr9WA1LuSDcRCwc42g&pid=News",
-        "timestamp": 1796859094.0
-    },
-    {
-        "id": "4de24cb3bf",
-        "title_fa": "دستور فرمانده ارشد برای آمادگی بیشتر پیش از جنگ",
-        "title_en": "Top Commander Pushed for More Planning in Secret Message Before War",
-        "summary": [
-            "پیام محرمانه این فرمانده ارشد نشان می‌دهد بخش‌هایی از بدنه نظامی از مدت‌ها قبل خود را برای درگیری آماده کرده بودند.",
-            "این افشاگری ابعاد جدیدی از پنهان‌کاری‌های نظامی را رو می‌کند."
-        ],
-        "impact": "افزایش گمانه‌زنی‌ها درباره میزان آمادگی واقعی نظامی پیش از شروع درگیری‌ها.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796857441.0
     }
 ]
