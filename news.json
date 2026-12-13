@@ -181,6 +181,24 @@
         "timestamp": 1797120409.0
     },
     {
+        "id": "4f83bb6b5b",
+        "title_fa": "بازسازی پدافند ج م ا و قطع صادرات نفت به چین",
+        "title_en": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
+        "summary": [
+            "علیرضا الهامی مدعی شد سامانه‌های پدافندی نابودشده توسط آمریکا و اسرائیل کاملاً بازسازی شده‌اند.",
+            "اسکات بسنت، وزیر خزانه‌داری آمریکا، اعلام کرد محاصره دریایی بنادر، صادرات نفت ج م ا به چین را عملاً متوقف کرده است."
+        ],
+        "impact": "فشار سنگین اقتصادی واشنگتن همزمان با تلاش‌های نظامی تهران برای ترمیم خطوط دفاعی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=730,410&quality=80",
+        "timestamp": 1797120000.0
+    },
+    {
         "id": "f4d2160233",
         "title_fa": "نگاهی فراتر از اتم؛ آیا تهران به دنبال سلاح شیمیایی است؟",
         "title_en": "Iran’s Nuclear Clock Can Be Measured. What About Its Chemical Clock?",
@@ -5436,23 +5454,5 @@
         "clean_url": "https://www.iranintl.com/en/202612105918",
         "image": "http://www.bing.com/th?id=ONUT.XbB9v7x0V1toC9VDT9qdKw&pid=News",
         "timestamp": 1796844240.0
-    },
-    {
-        "id": "54d43823d9",
-        "title_fa": "بستن خیابان‌های بیروت توسط حامیان حزب‌الله و هشدار تشدید فشارها بر ج.ا",
-        "title_en": "Hezbollah supporters block Beirut roads; Bessent warns Iran of more pressure TV7 Israel News 9 Dec.",
-        "summary": [
-            "طرفداران حزب‌الله با مسدود کردن مسیرهای کلیدی بیروت دست به آشوب زدند.",
-            "مقام مالی ارشد آمریکا نسبت به افزایش فشارهای خفه‌کننده بر ج.ا هشدار جدی داد."
-        ],
-        "impact": "فلج شدن تردد در پایتخت لبنان همزمان با تنگ‌تر شدن حلقه تحریم‌های مالی.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.7,
-        "source": "TV7 Israel News",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xZ01DbGdLNE93WG8xY2loSEM5WlF4ZkUyNkVTdGM4QXdnWWhpcDFVM2p1NC1DRWI1LWxIc2pZM2tOSUNqZ19HVExrUUktYnNxZG9nc0MwUHRMeGZ3Nko4dmZQczQ5RmZhckd6LVZxYVVwX2VwTUFn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xZ01DbGdLNE93WG8xY2loSEM5WlF4ZkUyNkVTdGM4QXdnWWhpcDFVM2p1NC1DRWI1LWxIc2pZM2tOSUNqZ19HVExrUUktYnNxZG9nc0MwUHRMeGZ3Nko4dmZQczQ5RmZhckd6LVZxYVVwX2VwTUFn",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796843054.0
     }
 ]
