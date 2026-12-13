@@ -402,6 +402,42 @@
         "timestamp": 1797132360.0
     },
     {
+        "id": "e5bbf26b5e",
+        "title_fa": "خط و نشان جدید مسکو؛ ارتقای موشک‌های سنگین سارمات",
+        "title_en": "Russia to further upgrade Sarmat missile system — Putin",
+        "summary": [
+            "رئیس‌جمهور روسیه از تداوم بهینه‌سازی و آزمایش‌های جدید روی سامانه موشکی خطرناک سارمات خبر داد.",
+            "مسکو با وجود فشارهای بین‌المللی، توسعه تسلیحات استراتژیک خود را متوقف نمی‌کند."
+        ],
+        "impact": "افزایش زنگ خطر برای کشورهای غربی و ناتو با توسعه تجهیزات اتمی روسیه",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.3,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/defense/2234253",
+        "clean_url": "https://tass.com/defense/2234253",
+        "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261213/1496139.jpg",
+        "timestamp": 1797131400.0
+    },
+    {
+        "id": "9a82e429d4",
+        "title_fa": "پوتین: ارتش روسیه روز به روز قوی‌تر می‌شود",
+        "title_en": "Russia's armed forces constantly improving — Putin",
+        "summary": [
+            "ولادیمیر پوتین ادعا کرد توان رزمی و تجهیزاتی نیروهای مسلح این کشور روند صعودی دارد.",
+            "مسکو بر افزایش اثربخشی میدانی نظامیان خود تمرکز کرده است."
+        ],
+        "impact": "تقویت روحیه‌ نیروهای نظامی روسیه همزمان با استمرار درگیری‌ها در جبهه شرق اروپا",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/politics/2234225",
+        "clean_url": "https://tass.com/politics/2234225",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797130860.0
+    },
+    {
         "id": "9683a8437b",
         "title_fa": "افزایش قربانیان انفجار صربستان به ۱۳ نفر",
         "title_en": "Death toll from blast near Belgrade rises to 13 — Serbian Interior Ministry",
@@ -5417,42 +5453,5 @@
         "clean_url": "https://www.bostonherald.com/2026/12/10/missouri-sues-fertilizer-producers-food-costs",
         "image": "http://www.bing.com/th?id=ONUT.x22Zil9hsx4IVXAuQW79rg&pid=News",
         "timestamp": 1796869980.0
-    },
-    {
-        "id": "53d8ea8d53",
-        "title_fa": "هشدار فرمانده سنتکام درباره ضعف برنامه‌ریزی نظامی علیه ای-ران",
-        "title_en": "CENTCOM chief warned of inadequate planning before Iran war - NYT",
-        "summary": [
-            "روزنامه نیویورک تایمز از هشدار صریح فرمانده سنتکام درباره نقص و ناکافی بودن طرح‌ریزی‌های نظامی خبر داد.",
-            "این موضع‌گیری نشان‌دهنده چالش‌های جدی در بدنه نظامی ایالات متحده برای مواجهه احتمالی با تنش‌های منطقه است."
-        ],
-        "impact": "افزایش احتیاط در محاسبات نظامی واشنگتن و بازنگری در سناریوهای درگیری.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aMlZEYW5nX3VKNF9aTmJlclg2UXh6VnptRktUU3JtTVFZakRTMkZvdW90cWtEb2Y3OEIzRzlSWFctd3BRNW9xbTdRX2NyMk9RNEE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aMlZEYW5nX3VKNF9aTmJlclg2UXh6VnptRktUU3JtTVFZakRTMkZvdW90cWtEb2Y3OEIzRzlSWFctd3BRNW9xbTdRX2NyMk9RNEE",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796869177.0
-    },
-    {
-        "id": "1698b074f2",
-        "title_fa": "تعطیلی عمومی در ایـران؛ بحران آنفولانزا و بی‌پروایی در تامین انرژی",
-        "title_en": "Why Iran’s Government Shut Down for a Day",
-        "summary": [
-            "دولت جـمهوری اسـلامی با بهانه شیوع آنفولانزا و کمبود گاز، ادارات و مدارس را تعطیل کرد.",
-            "فشار تحریم‌ها و محاصره اقتصادی، زیرساخت‌های کشور را در آستانه زمستان زمین‌گیر کرده است.",
-            "بیمارستان‌ها مملو از بیماران است و ناتوانی حاکمیت در مدیریت بحران نمایان شده است."
-        ],
-        "impact": "فلج شدن موقت بخش بزرگی از اقتصاد و خدمات شهری به دلیل ناکارآمدی و بحران انرژی.",
-        "tag": "بحران انرژی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "TIME",
-        "url": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/",
-        "clean_url": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak",
-        "image": "http://www.bing.com/th?id=ONUT.umOeNSoeaeBxSaAwuE1-sw&pid=News",
-        "timestamp": 1796868900.0
     }
 ]
