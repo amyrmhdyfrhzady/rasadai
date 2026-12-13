@@ -472,6 +472,25 @@
         "timestamp": 1797151883.0
     },
     {
+        "id": "c9b0050a0c",
+        "title_fa": "انفجار در کارخانه مهمات‌سازی صربستان؛ وضعیت همچنان ناپایدار",
+        "title_en": "Fire at munitions plant near Belgrade contained, detonations continue — acting president",
+        "summary": [
+            "آتش‌سوزی در کارخانه تولید مواد منفجره «پرووا ایسکرا» مهار شده اما انفجارهای پراکنده همچنان ادامه دارد.",
+            "مقامات صربستان به دلیل تداوم انفجارهای ثانویه، ورود کارشناسان به محل حادثه را تا ۲۴ ساعت آینده ممنوع کردند.",
+            "تیم‌های امدادی برای بررسی آلودگی‌های احتمالی، فردا نمونه‌برداری از هوای منطقه را آغاز می‌کنند."
+        ],
+        "impact": "توقف تولید در یکی از مراکز کلیدی تامین مواد منفجره صربستان و ایجاد بحران ایمنی در منطقه.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "TASS",
+        "url": "https://tass.com/emergencies/2234303",
+        "clean_url": "https://tass.com/emergencies/2234303",
+        "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261213/1496167.jpg",
+        "timestamp": 1797151860.0
+    },
+    {
         "id": "575ae1877c",
         "title_fa": "گزارش آناتولی از آتش‌سوزی سه نفتکش در تنگه هرمز",
         "title_en": "Iran says 3 oil tankers caught fire after hitting naval mines in Strait of Hormuz",
@@ -543,6 +562,25 @@
         "clean_url": "https://www.iranintl.com/en/202612110878",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/c35d1da94f1a653a797e2e33231a17d465dde361-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1797150780.0
+    },
+    {
+        "id": "a8ae3125d7",
+        "title_fa": "آیزنکوت در برابر نتانیاهو؛ تغییر استراتژی یا جابجایی مهره‌ها؟",
+        "title_en": "Will Eisenkot be different from Netanyahu?",
+        "summary": [
+            "پرسش اصلی این است که آیا آیزنکوت با سابقه نظامی سنگین، مسیر متفاوتی از نتانیاهو در قبال پرونده هسته‌ای ج.ا.ا در پیش می‌گیرد یا خیر.",
+            "دولت اقلیت و شکننده آیزنکوت، ثبات سیاسی اسرائیل و توانایی آن برای پیشبرد سیاست‌های منطقه‌ای را با ابهام روبرو کرده است.",
+            "رویکرد آیزنکوت نسبت به واشنگتن و مسئله فلسطین، تعیین‌کننده تداوم یا تغییر در تقابل با نیروهای نیابتی در منطقه خواهد بود."
+        ],
+        "impact": "تغییر احتمالی در اولویت‌های امنیتی اسرائیل و نحوه مواجهه با تهدیدات منطقه‌ای.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": 0.0,
+        "source": "Pakistan Today",
+        "url": "https://www.pakistantoday.com.pk/2026/12/13/will-eisenkot-be-different-from-netanyahu",
+        "clean_url": "https://www.pakistantoday.com.pk/2026/12/13/will-eisenkot-be-different-from-netanyahu",
+        "image": "https://www.pakistantoday.com.pk/uploads/Gamma-1797182505995-54u10k.jpg",
+        "timestamp": 1797150300.0
     },
     {
         "id": "1cff95ce2d",
@@ -5414,42 +5452,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObGR3Ri1CTkxsbktSV1hRZkpzcWtFZEt1ZWFwWWMyejFOWkF1bExzVnJ3bENodXN0U2tRT3haVFN5cE4taDZHOEI2THdGMVQ2c09zc1pnTzJvMjVPRlFFSXJpNXdraGphak96dGVGemthNGJTWmNRS1FFT1dZcnFncEs3SVNNLXoxVUlCM1U5Q3lLR3BkVnVQc3VMMnNiZERrLWJ6eTZTbGJ5eVdzS0Fz0gG0AUFVX3lxTE42RUlJQnE1MFJTc0Z1YkloYWh4ZUlfNk9MLW5OdV84N2tvSFZOQi1ZQXUwREQ1OFk1RnkwUkpDU1pxUzIzTnR3WWIyOVZiZ0haUTNQNUludWQ3NE5JVFNWN1Jfei16MzJpM1RqOXN6cWJOUEZ5a2JNNzNHOERYUmNRc0FGdVRFbEFsYzI0djRQNlFRdjliQVRjc0k4OEZ4dWhndEtGTzVYQTRiS3JZV0JmSU81bQ",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796900411.0
-    },
-    {
-        "id": "c80d22a604",
-        "title_fa": "اسناد محرمانه: پنتاگون بدون هدف مشخصی به دنبال درگیری با ای... بود",
-        "title_en": "Secret email reveals Pentagon was planning Iran war without clear objectives: Report",
-        "summary": [
-            "ایمیل‌های افشاشده نشان می‌دهد فرمانده ارشد نظامی آمریکا در خاورمیانه تا دو هفته پیش از شروع جنگ، هنوز از دولت ترامپ می‌خواسته هدف مشخص این مداخله را روشن کند.",
-            "این سند پرده از آشفتگی تصمیم‌گیری در بالاترین سطوح نظامی واشنگتن برمی‌دارد و نشان می‌دهد فشارهای سیاسی بر ماشین جنگی آمریکا سایه انداخته بود."
-        ],
-        "impact": "آشکار شدن ابعاد پنهان و شتاب‌زده تصمیمات نظامی در قبال ت...س...",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "The Daily Caller on MSN",
-        "url": "https://www.msn.com/en-us/news/other/secret-email-reveals-pentagon-was-planning-iran-war-without-clear-objectives-report/ar-AA2jiOzw",
-        "clean_url": "https://www.msn.com/en-us/news/other/secret-email-reveals-pentagon-was-planning-iran-war-without-clear-objectives-report/ar-AA2jiOzw",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796900156.0
-    },
-    {
-        "id": "a2fd335716",
-        "title_fa": "بحران دارو در ایران؛ نظام سلامت در آستانه فروپاشی کامل",
-        "title_en": "Sanctions, drug shortages push Iran’s healthcare system to the brink",
-        "summary": [
-            "کمبود شدید داروهای خاص و حیاتی، جان هزاران بیمار ایرانی را به دلیل سیاست‌های غلط و تحریم‌ها به خطر انداخته است.",
-            "فساد در شبکه توزیع و رانت‌خواری در تخصیص ارز، بحران درمان را از یک مشکل اقتصادی به یک فاجعه انسانی تبدیل کرده است.",
-            "ناتوانی ج*هوری اس*لامی در تامین نیازهای اولیه پزشکی، پتانسیل اعتراضات گسترده مردمی را به شدت افزایش داده است."
-        ],
-        "impact": "فلج شدن بخش درمان و افزایش بی‌سابقه نارضایتی‌های معیشتی و اجتماعی.",
-        "tag": "اجتماعی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "The Arab Weekly",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYVRjN24ycEZqYldyYkdmLUJDS0FOZnhOUVdkTzNNYzVERFZKREduVEFKenI5QmU2bTVfTUlVb0tUZ3FNbDl6cnQwNnF2cVZmelhnQ0Q5YWpWbmlTbndCVGlHVlBtR2puQXItZjY4Wkx6cUNfd1dqLV80QWwzVjVEYUIySWdNOVIzdGk4Y2l3?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYVRjN24ycEZqYldyYkdmLUJDS0FOZnhOUVdkTzNNYzVERFZKREduVEFKenI5QmU2bTVfTUlVb0tUZ3FNbDl6cnQwNnF2cVZmelhnQ0Q5YWpWbmlTbndCVGlHVlBtR2puQXItZjY4Wkx6cUNfd1dqLV80QWwzVjVEYUIySWdNOVIzdGk4Y2l3",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796899618.0
     }
 ]
