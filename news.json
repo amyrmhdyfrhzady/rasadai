@@ -1,5 +1,24 @@
 [
     {
+        "id": "0d4d4a1127",
+        "title_fa": "ادعای حمله سپاه به پایگاه آمریکا و هشدار ترامپ",
+        "title_en": "US-Iran War Live Updates: IRGC claims attack on US base in Kuwait, Trump warns of new Iran strikes",
+        "summary": [
+            "سپاه پاسداران از حمله به یک پایگاه نظامی آمریکا در کویت خبر داده است.",
+            "دونالد ترامپ نسبت به انجام حملات جدید و شدیدتر علیه مواضع ج.مهوری ا.سلامی هشدار داد.",
+            "این تنش نظامی مستقیم، بازارهای جهانی نفت و قیمت انرژی را به شدت تحت تاثیر قرار داده است."
+        ],
+        "impact": "افزایش آنی قیمت نفت در بازارهای جهانی و بالا رفتن ریسک درگیری تمام‌عیار نظامی در منطقه.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-trump-eisenkot-weighs-strikes-hormuz-tension-shipping-indian-oil-prices-today-11004456/",
+        "clean_url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-trump-eisenkot-weighs-strikes-hormuz-tension-shipping-indian-oil-prices-today-11004456",
+        "image": "https://images.indianexpress.com/2026/12/US_4faf01.jpg?w=1024",
+        "timestamp": 1797220140.0
+    },
+    {
         "id": "051f34da5a",
         "title_fa": "دو حمله تاییدشده در تنگه هرمز میان تقابل ایران و آمریکا",
         "title_en": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
@@ -5438,24 +5457,5 @@
         "clean_url": "https://apnews.com/article/israel-elections-netanyahu-palestinians-gaza-iran-c0ac5ea49fc019dc99c759b87634c9e4",
         "image": "https://dims.apnews.com/dims4/default/c9b36c4/2147483647/strip/true/crop/5786x3857+0+0/resize/599x399!/quality/90/?url=https://assets.apnews.com/47/ba/f6d634af14377966c1331173be74/8b073608bd71405fb8ee6fd83f06dadd",
         "timestamp": 1796936400.0
-    },
-    {
-        "id": "26ef3682ce",
-        "title_fa": "برکناری ناتانیاهو و تشکیل دولت جدید اسرائیل توسط آیزنکات",
-        "title_en": "Netanyahu ousted as rival Gadi Eisenkot forms new Israeli government",
-        "summary": [
-            "گادی آیزنکات، رئیس سابق ستاد کل ارتش، به عنوان نخست‌وزیر جدید اسرائیل سوگند خورد و به دوران طولانی حکومت بنیامین نتانیاهو پایان داد.",
-            "ائتلاف جدید شامل طیف‌های مختلف از احزاب یهودی ارتدکس و عرب تا جناح‌های راست و چپ است.",
-            "آیزنکات وضعیت کنونی اسرائیل را بحرانی توصیف کرد که نیازمند رهبری تازه است."
-        ],
-        "impact": "تغییر کلیدی در ساختار سیاسی اسرائیل و احتمال بازنگری در راهبردهای منطقه‌ای.",
-        "tag": "سیاسی",
-        "urgency": 8,
-        "sentiment": 0.2,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live",
-        "clean_url": "https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live",
-        "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26344590479885.jpg?c=16x9&q=w_1280,c_fill",
-        "timestamp": 1796934840.0
     }
 ]
