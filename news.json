@@ -1,5 +1,23 @@
 [
     {
+        "id": "83ef756e2e",
+        "title_fa": "چراغ سبز ترامپ به اسرائیل برای حمله به ج م",
+        "title_en": "Donald Trump says choice to strike Iran is Israel's to make",
+        "summary": [
+            "ترامپ تصمیم نهایی درباره اقدام نظامی علیه تاسیسات اتمی را کاملاً به عهده دولت اسرائیل گذاشته است.",
+            "این موضع‌گیری نشان می‌دهد واشنگتن قصد دارد دست تل‌آویو را برای ضربه سنگین به اهداف حاکمیتی باز بگذارد."
+        ],
+        "impact": "افزایش ریسک درگیری مستقیم و آماده‌باش کامل ارتش در مرزها.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797210106.0
+    },
+    {
         "id": "bb305c44ee",
         "title_fa": "فلج شدن ناوگان ترانزیت ایران در مرزها",
         "title_en": "Over 26,000 trucks held up at Iran's borders",
@@ -18,6 +36,24 @@
         "clean_url": "https://www.iranintl.com/en/202612146044",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/ff21e505e098790a77dfed16cdca122c159afe08-600x400.png?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1797207180.0
+    },
+    {
+        "id": "3ff4fc07f2",
+        "title_fa": "فشار خانواده‌های نظامیان آمریکایی برای پاسخ به حمله پهپادی ج م",
+        "title_en": "Gold Star family demands answers on Iranian attack that hit strategic U.S. position",
+        "summary": [
+            "خانواده‌های کشته‌شدگان ارتش آمریکا خواهان شفاف‌سازی فوری درباره ناکامی پدافند در برابر حمله نیابتی هستند.",
+            "این مطالبه جدی، دولت بایدن را تحت فشار گذاشته تا هزینه پنهان‌کاری در برابر تعرضات منطقه‌ای را بپردازد."
+        ],
+        "impact": "بالارفتن احتمال واکنش تلافی‌جویانه آمریکا به پایگاه‌های نیابتی.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "CBS News",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVBZTlVldzNQZXlGa1hEYmRWWllMTzlGWTRGaE9Nc2habWo4aWNhclZJUUZXeU1hLU5PY2RHM0ZLMGxmT2FxdHdIc2hqS0FFY0d1bktfcllmNXhhS2ZMSkdFUnRTNkhMYklqSms4dHlINEtCSmdYYlI2THdQbmR3cDBSZFFMUW1JbE9aQ1hwUGJneEN2VFlEV0Z1ZHlVbGtfR1dtZ2ZPQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVBZTlVldzNQZXlGa1hEYmRWWllMTzlGWTRGaE9Nc2habWo4aWNhclZJUUZXeU1hLU5PY2RHM0ZLMGxmT2FxdHdIc2hqS0FFY0d1bktfcllmNXhhS2ZMSkdFUnRTNkhMYklqSms4dHlINEtCSmdYYlI2THdQbmR3cDBSZFFMUW1JbE9aQ1hwUGJneEN2VFlEV0Z1ZHlVbGtfR1dtZ2ZPQQ",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797205969.0
     },
     {
         "id": "54ab2883e0",
@@ -5418,41 +5454,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbW5RLWt6Unk4SkNYOXIySEZqOF8tTUs3NWNZWTRWaUEzVW5MVmNqSTJqTnY5UTZZc09EY0RlLTc3UWcyTWlFcnlLdFdQSG9WSm1RcUFwNENpcGIxQkxmZU53VkFRM3o3aWtQZDRsQ0NHR0ZsejFVdHhyR09Jb1gweU1BLVFCSE1yVnBYQmV3VDRxcEJHVGMzNXh4QTlQbmQzaUJRaVBxM2FRQ3dCX0Rz",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796923310.0
-    },
-    {
-        "id": "54c2cfa0bf",
-        "title_fa": "چالش‌های توافق صلح میان ایالات متحده و جـ.ـهـ.ـوری اسـ.ـلامـ.ـی",
-        "title_en": "What Issues Do The US And Iran Need to Resolve for Any Peace Deal?",
-        "summary": [
-            "بررسی موانع بزرگ و گره‌های کور سیاسی که هرگونه مسیر دیپلماسی و توافق بین واشنگتن و تهران را مسدود کرده است."
-        ],
-        "impact": "بلاتکلیفی وضعیت سیاست خارجی و ادامه بن‌بست در روابط بین‌الملل.",
-        "tag": "دیپلماسی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXM1MjUyU1dYUko1cVY3eVNralFFLWdTSEdNZkFadnBrMlY0dFc4LUlSek4wZk1HVTU3ZEZjRXRCOFJSWEFPbnQtRGF0SHB4LU52MXJxRUdhZnVmeXhuUU1fVmVSVWs3YVlTa0hYN2lza0JiSTRzX3ZjR2VBTTNzaVZXZGhnclZyT0M0UFhmdE5KZVpVM09VelA5eUY?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXM1MjUyU1dYUko1cVY3eVNralFFLWdTSEdNZkFadnBrMlY0dFc4LUlSek4wZk1HVTU3ZEZjRXRCOFJSWEFPbnQtRGF0SHB4LU52MXJxRUdhZnVmeXhuUU1fVmVSVWs3YVlTa0hYN2lza0JiSTRzX3ZjR2VBTTNzaVZXZGhnclZyT0M0UFhmdE5KZVpVM09VelA5eUY",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796922972.0
-    },
-    {
-        "id": "40cfc5bd35",
-        "title_fa": "سپاه مدعی توقیف سومین پهپاد زیرآبی آمریکا شد",
-        "title_en": "IRGC says it seized another US unmanned underwater vessel",
-        "summary": [
-            "نیروهای دریایی سپاه مدعی شدند یک فروند شناور هدایت‌پذیر زیرآبی آمریکایی به همراه تجهیزات صوتی پیشرفته را توقیف کرده‌اند.",
-            "ادعا شده که اطلاعات عملیاتی این شناور از جمله مناطق ماموریت آن در خلیج فارس تخلیه شده است.",
-            "ارتش آمریکا پیش‌تر چنین ادعاهایی را رد کرده و بر کنترل کامل بر تمامی تجهیزات بدون سرنشین خود تاکید کرده بود."
-        ],
-        "impact": "بالارفتن تنش‌های نظامی در آب‌های خلیج فارس و جنگ روانی پیرامون تجهیزات بدون سرنشین",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612106163",
-        "clean_url": "https://www.iranintl.com/en/202612106163",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/aa6d9483326adda8346685aa47030c730eb32872-1080x1026.png?rect=12,118,1057,793&w=320&h=240&q=90&fit=max&auto=format",
-        "timestamp": 1796922480.0
     }
 ]
