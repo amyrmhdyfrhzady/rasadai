@@ -1,5 +1,24 @@
 [
     {
+        "id": "ae7a780002",
+        "title_fa": "ممنوعیت ورود قانون‌گذاران آذربایجانی به ایران به دلیل رابطه با اسرائیل",
+        "title_en": "Iran bans Azerbaijani lawmakers and journalists over ties with Israel",
+        "summary": [
+            "ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی در واکنش به نزدیکی باکو و تل‌آویو، لیست سیاه برای نمایندگان و خبرنگاران آذربایجانی ایجاد کرد.",
+            "این اقدام نشان‌دهنده هراس امنیتی از نفوذ اسرائیل در مرزهای شمالی ایران است.",
+            "تنش‌های دیپلماتیک بین تهران و باکو با این تصمیم وارد فاز جدیدی از تقابل علنی شده است."
+        ],
+        "impact": "افزایش انزوای دیپلماتیک ایران در قفقاز و تشدید تنش‌های مرزی با همسایه شمالی.",
+        "tag": "دیپلماتیک",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JM1ZaUi1CVjA3ekhOeHhLRWpPLVc2X3gtNXFmUVNreFJobkQ4cGc1cHNLaU1SQlF4aHhsZDliUUdMc29aaXowMkUzRkVWSkN0N0JsTWZn?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JM1ZaUi1CVjA3ekhOeHhLRWpPLVc2X3gtNXFmUVNreFJobkQ4cGc1cHNLaU1SQlF4aHhsZDliUUdMc29aaXowMkUzRkVWSkN0N0JsTWZn",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797244280.0
+    },
+    {
         "id": "167913e9cd",
         "title_fa": "تحلیل العربیه از سناریوی نخست‌وزیری آیزنکوت و تقابل ایران و آمریکا",
         "title_en": "How Israel’s new PM Gadi Eisenkot could reshape Iran-US conflict",
@@ -5439,23 +5458,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSi1HYmY2LVU1OG52cVcxSGozNUlXLXdqMkVzMlFjTGl4VTQzY0ZvTTNnYUdEY2l1SFo4NnYxTFJVX0xTeGpicXFEM045RW1pU2NxbzJyRDRtWWIzbmpWVWlOVU5LZ1h1VGN5cG81eEE5MVpuelBwakx5R0k3Zy1vR09JUjVaOFptM3Y0Yg",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796966437.0
-    },
-    {
-        "id": "6bf3633ffa",
-        "title_fa": "فلج‌شدن کامل کشور؛ تداوم تعطیلی‌ها به دلیل بحران سوخت",
-        "title_en": "Iran's Fuel Shortages Deepen. Authorities Announced Another Nationwide Shutdown.",
-        "summary": [
-            "دولت به خاطر کمبود شدید انرژی و شیوع آنفولانزا، دستور تعطیلی سراسری داد.",
-            "موج گرانی‌ها و تورم سرسام‌آور باعث شده تا دستمزد کارگران تنها یک‌چهارم هزینه‌های زندگی را پوشش دهد."
-        ],
-        "impact": "فروپاشی تدریجی زیرساخت‌های اقتصادی و ناتوانی حکومت در تامین انرژی پایه",
-        "tag": "اقتصادی",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/world/articles/irans-fuel-shortages-deepen-authorities-124203120.html",
-        "clean_url": "https://www.yahoo.com/news/world/articles/irans-fuel-shortages-deepen-authorities-124203120.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/11a60fc24416e5430843da25a6c1c655d267148036813b2042989782e4552bdb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2Fda1e0ce16bbcbbf3d50f75079ceb1ee6.jpg",
-        "timestamp": 1796964120.0
     }
 ]
