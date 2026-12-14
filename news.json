@@ -1,5 +1,24 @@
 [
     {
+        "id": "79e0bb31fa",
+        "title_fa": "تغییر نخست‌وزیر در اسرائیل و تلاش برای ترمیم روابط با واشنگتن",
+        "title_en": "As Israel seeks to repair ties with US, it is pressed to act, and quickly",
+        "summary": [
+            "گادی آیزنکوت با کنار زدن بنیامین نتانیاهو به عنوان نخست‌وزیر جدید اسرائیل سوگند یاد کرد.",
+            "واشنگتن برای بازگرداندن حمایت‌های دوجانبه، خواهان تغییرات عملی و سریع در سیاست‌های مربوط به غزه و کرانه باختری است.",
+            "آیزنکوت در نخستین اظهارات خود از شرکای غربی خواست تا عملکرد دولت جدید را بر اساس اقدامات آن قضاوت کنند."
+        ],
+        "impact": "آغاز چرخشی تازه در دیپلماسی تل‌آویو برای کاهش تنش با متحدان غربی و ترمیم شکاف‌های منطقه‌ای.",
+        "tag": "دیپلماسی",
+        "urgency": 7,
+        "sentiment": 0.4,
+        "source": "The Christian Science Monitor",
+        "url": "https://www.csmonitor.com/USA/Foreign-Policy/2026/1214/israel-trump-democrats-gaza-palestinians-settlers",
+        "clean_url": "https://www.csmonitor.com/USA/Foreign-Policy/2026/1214/israel-trump-democrats-gaza-palestinians-settlers",
+        "image": "https://images.csmonitor.com/csm/2026/12/1214_OISRAELUSREAX_lede.jpg?alias=standard_1200x800nc",
+        "timestamp": 1797287880.0
+    },
+    {
         "id": "cbe8f04683",
         "title_fa": "هشدار درباره فروپاشی اقتصاد ایــــران بر اثر بحران‌های مداوم",
         "title_en": "Khamenei's refusal of clerical rank raises questions over religious funds",
@@ -5449,23 +5468,5 @@
         "clean_url": "https://www.iranintl.com/en/202612111654",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/5f462cd1b6b6fff78539c4211a35bbeb822c0a7c-960x794.jpg?rect=0,185,960,600&w=576&h=360&q=90&fit=max&auto=format",
         "timestamp": 1797030480.0
-    },
-    {
-        "id": "bd6519b301",
-        "title_fa": "ادعای جنجالی روزنامه صهیونیستی درباره نگاه مردم ای-ران به ن-تانیاهو",
-        "title_en": "Iranians trust Netanyahu",
-        "summary": [
-            "روزنامه اسرائیل هیوم مدعی شد افکار عمومی در د-اخ-ل ای-ران به سیاست‌های ن-تانیاهو اعتماد دارد.",
-            "این ادعا در راستای جنگ روانی رسانه‌های خارج از کشور برای تأثیرگذاری بر معادلات سیاسی داخلی مطرح شده است."
-        ],
-        "impact": "تلاش برای ایجاد شکاف بین جامعه و ح-اکم-یت از طریق پروپاگاندا رسانه‌ای",
-        "tag": "جنگ روانی",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "Israel Hayom",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeEdubGx4ZU9UZGZsUG9ZZUM1NXNUSGpaWlNVRlJiWkxIN3lZX0hCQzFyRTdtdW92WENudGo5bHZocXFRb1FjZm1fX0NMNTFDV3A4ZVpESklOT2VtNzV1U3Ytb2xUMFJVeDVxd2VsSkg3UDFtbUEzNVlvdGw0dHJLTGVWOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeEdubGx4ZU9UZGZsUG9ZZUM1NXNUSGpaWlNVRlJiWkxIN3lZX0hCQzFyRTdtdW92WENudGo5bHZocXFRb1FjZm1fX0NMNTFDV3A4ZVpESklOT2VtNzV1U3Ytb2xUMFJVeDVxd2VsSkg3UDFtbUEzNVlvdGw0dHJLTGVWOA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797028132.0
     }
 ]
