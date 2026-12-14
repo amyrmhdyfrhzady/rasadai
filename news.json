@@ -1,5 +1,24 @@
 [
     {
+        "id": "1a5cadb6ca",
+        "title_fa": "تلاش جریان اصلاح‌طلب برای تغییر ساختار مرجعیت شیعه",
+        "title_en": "Iranian reformists seek to establish a religious leadership council",
+        "summary": [
+            "رسانه‌های وابسته به سپاه پاسداران مدعی شدند چهره‌های نزدیک به محمد خاتمی به دنبال ایجاد شورای رهبری دینی هستند.",
+            "این طرح با هدف جایگزینی مدل سنتی مرجعیت فردی با مرجعیت جمعی پس از فوت مراجع ارشد مطرح شده است.",
+            "خبرگزاری فارس از برگزاری نشستی در آرامگاه روح‌الله خمینی برای بررسی این ابتکار خبر داد."
+        ],
+        "impact": "این تحولات نشان‌دهنده تلاش برای مهندسی مجدد ساختار سنتی قدرت مذهبی در ایران است.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612148123",
+        "clean_url": "https://www.iranintl.com/en/202612148123",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/67ac6cd811850a420c6e1e640a2ef6d82d484b18-1080x672.png?rect=3,0,1075,672&w=576&h=360&q=90&fit=max&auto=format",
+        "timestamp": 1797280740.0
+    },
+    {
         "id": "90f66af0b9",
         "title_fa": "ناکامی کنگره در محدودسازی بودجه جنگ با ج.ا",
         "title_en": "Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA",
@@ -5446,22 +5465,5 @@
         "clean_url": "https://www.iranintl.com/en/202612113459",
         "image": "https://i.ytimg.com/vi/BnIUY_sox_I/hqdefault.jpg",
         "timestamp": 1797014520.0
-    },
-    {
-        "id": "bbbc7cb75c",
-        "title_fa": "کناره‌گیری لتیشا جیمز از رقابت سنای نیویورک",
-        "title_en": "Letitia James passes on 2028 Senate run, avoiding primary clash with AOC",
-        "summary": [
-            "دادستان کل نیویورک اعلام کرد نامزد کرسی سنای این ایالت نخواهد شد تا مسیر برای دیگر رقبا هموارتر شود."
-        ],
-        "impact": "تغییر معادلات درون‌حزبی دموکرات‌ها برای انتخابات سنا.",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc",
-        "clean_url": "https://www.foxnews.com/politics/letitia-james-passes-2028-senate-run-avoiding-primary-clash-aoc",
-        "image": "http://www.bing.com/th?id=ONUT.6cKT3IVSfXy30aS8WSZOCg&pid=News",
-        "timestamp": 1797013380.0
     }
 ]
