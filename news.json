@@ -456,6 +456,42 @@
         "timestamp": 1797260695.0
     },
     {
+        "id": "6cece1a368",
+        "title_fa": "هک گسترده سازمان‌های دولتی آمریکا با سوءاستفاده از مایکروسافت",
+        "title_en": "Cyber attackers exploit Microsoft flaw to hack federal agencies: report",
+        "summary": [
+            "نفوذ سایبری به ناسا و وزارت انرژی، آسیب‌پذیری زیرساخت‌های حساس دولتی را برملا کرد",
+            "مهاجمان با بهره‌گیری از یک حفره امنیتی در مایکروسافت، به داده‌های دولتی دسترسی پیدا کردند"
+        ],
+        "impact": "تهدید امنیت ملی و احتمال افشای اطلاعات طبقه‌بندی شده دولتی",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "Newsweek on MSN",
+        "url": "https://www.msn.com/en-us/news/other/cyber-attackers-exploit-microsoft-flaw-to-hack-federal-agencies-report/ar-AA2jx0fk",
+        "clean_url": "https://www.msn.com/en-us/news/other/cyber-attackers-exploit-microsoft-flaw-to-hack-federal-agencies-report/ar-AA2jx0fk",
+        "image": "http://www.bing.com/th?id=ONUT.DpVXCcyoJkxXmAVl_gb9xQ&pid=News",
+        "timestamp": 1797260446.0
+    },
+    {
+        "id": "f63aec992f",
+        "title_fa": "مارکو روبیو: ایران برای بقا کشور را تعطیل کرد",
+        "title_en": "Iran in crisis: Marco Rubio says ‘Iran literally had to shut down the country’ and ‘they’re paying a price’",
+        "summary": [
+            "تعطیلی چهار روزه ادارات و دانشگاه‌ها نشان‌دهنده ناتوانی حاکمیت در مدیریت بحران انرژی و سوخت است",
+            "فشار حداکثری و بحران‌های داخلی، رژیم را به سمت فلج کردن ساختارهای اداری کشانده است"
+        ],
+        "impact": "نمایان شدن عمق بحران سوخت و ناتوانی اقتصادی حاکمیت در تامین نیازهای اولیه",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-in-crisis-marco-rubio-says-iran-literally-had-to-shut-down-the-country-and-they-re-paying-a-price/ar-AA2jy8Pa",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-in-crisis-marco-rubio-says-iran-literally-had-to-shut-down-the-country-and-they-re-paying-a-price/ar-AA2jy8Pa",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797259619.0
+    },
+    {
         "id": "e11ccfded3",
         "title_fa": "تلاش کنگره برای قفل کردن دست ترامپ در جنگ با ج.ا",
         "title_en": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
@@ -529,6 +565,42 @@
         "timestamp": 1797255060.0
     },
     {
+        "id": "f54965761f",
+        "title_fa": "نیویورک قیمت‌گذاری تبعیض‌آمیز مبتنی بر داده را ممنوع کرد",
+        "title_en": "New York City bans companies from using sneaky surveillance pricing — based on customers’ data",
+        "summary": [
+            "قانون جدید نیویورک، استفاده شرکت‌ها از داده‌های شخصی برای تعیین قیمت‌های متفاوت را غیرقانونی کرد",
+            "این اقدام واکنشی به استفاده از هوش مصنوعی برای استثمار مالی مشتریان است"
+        ],
+        "impact": "محدود شدن قدرت شرکت‌های بزرگ در بهره‌کشی از داده‌های کاربران",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": 0.3,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/economy/policy/articles/york-city-bans-companies-using-212624119.html",
+        "clean_url": "https://finance.yahoo.com/economy/policy/articles/york-city-bans-companies-using-212624119.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/03bb225e4889490d1aa61e79ab99e8817e8299bc158137eaab23b75748206097/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_business_491%2Ff8accfc89f2e6ae85917869ea7676b62.jpg",
+        "timestamp": 1797254760.0
+    },
+    {
+        "id": "89f95102a0",
+        "title_fa": "حمله تند جو اسکاربرو به وزیر دفاع ترامپ",
+        "title_en": "Joe Scarborough Trashes Hegseth For Ultimate Hypocrisy: ‘Absolute Clown’",
+        "summary": [
+            "جو اسکاربرو، پیت هگست را به دلیل تناقض در مواضعش درباره دستورات نظامی، دلقک خواند",
+            "درگیری حقوقی میان پنتاگون و سناتور مارک کلی بر سر دستورات غیرقانونی بالا گرفته است"
+        ],
+        "impact": "افزایش تنش‌های سیاسی در بدنه نظامی و مدیریتی دولت ترامپ",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/joe-scarborough-pete-hegseth-mark-kelly-legal-battle_n_6b201089e4b06df78a813e11",
+        "clean_url": "https://www.huffpost.com/entry/joe-scarborough-pete-hegseth-mark-kelly-legal-battle_n_6b201089e4b06df78a813e11",
+        "image": "http://www.bing.com/th?id=ONUT.vZx8P2492wAzDOyorE9mrg&pid=News",
+        "timestamp": 1797254280.0
+    },
+    {
         "id": "6b1111c26a",
         "title_fa": "انزوای منطقه‌ای ج.ا با محکومیت حملات به کویت",
         "title_en": "Qatar, UAE condemn renewed Iranian attacks on Kuwait",
@@ -582,6 +654,24 @@
         "clean_url": "https://www.iranintl.com/en/202612146263",
         "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
         "timestamp": 1797248040.0
+    },
+    {
+        "id": "7442ff4fec",
+        "title_fa": "انزوای پوتین و ترامپ در نشست گروه ۲۰",
+        "title_en": "Entire G20 Slams Putin—and by Extension, Trump—at Summit",
+        "summary": [
+            "اجماع جهانی در نشست گروه ۲۰ علیه سیاست‌های پوتین، سایه سنگینی بر عملکرد ترامپ نیز انداخته است",
+            "رویکردهای بین‌المللی ترامپ در این نشست با انتقادات جدی مواجه شده است"
+        ],
+        "impact": "تضعیف جایگاه دیپلماتیک ترامپ در ائتلاف‌های بین‌المللی",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "The New Republic",
+        "url": "https://newrepublic.com/post/218981/world-leaders-donald-trump-vladimir-putin-g20",
+        "clean_url": "https://newrepublic.com/post/218981/world-leaders-donald-trump-vladimir-putin-g20",
+        "image": "http://www.bing.com/th?id=ONUT.4LTuGykkFCPZVxm6wxP9Ew&pid=News",
+        "timestamp": 1797247920.0
     },
     {
         "id": "4931c960fc",
@@ -656,6 +746,24 @@
         "timestamp": 1797246600.0
     },
     {
+        "id": "9f48566211",
+        "title_fa": "کاهش قیمت بنزین در آمریکا به زیر ۳ دلار",
+        "title_en": "Map Shows States Where Average Gas Price Is Under $3",
+        "summary": [
+            "میانگین قیمت بنزین در چندین ایالت آمریکا به دلیل کاهش تقاضا و تغییرات بازار به زیر ۳ دلار رسیده است",
+            "این روند نزولی، فشار تورمی بر مصرف‌کنندگان آمریکایی را تا حدی کاهش داده است"
+        ],
+        "impact": "بهبود نسبی قدرت خرید خانوارها و کاهش فشارهای تورمی در آمریکا",
+        "tag": "اقتصادی",
+        "urgency": 4,
+        "sentiment": 0.5,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/map-shows-states-where-average-gas-price-is-under-3-12823291",
+        "clean_url": "https://www.newsweek.com/map-shows-states-where-average-gas-price-is-under-3-12823291",
+        "image": "http://www.bing.com/th?id=ONUT.Pe5GYJ32itKmPpJ5zkdFBw&pid=News",
+        "timestamp": 1797246180.0
+    },
+    {
         "id": "1388423c31",
         "title_fa": "ضرورت کاهش کربن برای نجات اقیانوس‌ها",
         "title_en": "Cut CO₂ to Protect the Oceans",
@@ -710,6 +818,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmNvVzNCUzZTV0gtUkVlNUxBakxESVJfUXBEeU0xM1dMb1JDSFRCcmVRcjVnQ21EWnVJR3dGeFUtWWlkaEMweWRoQ1ZGTnMtUllsX21WMEVCYlFlMUhxU3VwenlyVHZfVXM2LVZRNjFyMGYwTXlRME9xLTlTTHJhYVVwS2MyZUFoRndB0gGQAUFVX3lxTE1xSXNGY0dOWk41bllVYWNCNUlraklvSjNFbDJRSGJiRWxFblVjWmhEbFZadS15bkg2aUJxNTFQTHFFaUd0WDRyRFlqNldUMjRLNFFpLThmTWRMTWZGdjRtRHk3a01IYmFYOGlDdGhJTXFaRTdzTExyNmd0NlZhZ1djdXJMYnloRWkyczBlaVNBdw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797244875.0
+    },
+    {
+        "id": "bfa910c03d",
+        "title_fa": "سقوط قدرت خرید؛ حقوق بازنشستگان ایران به اندازه یک آجیل",
+        "title_en": "Iran's economy grapples under US pressure. A monthly pension payment barely covers a bowl of nuts",
+        "summary": [
+            "تورم افسارگسیخته و سقوط ارزش ریال، معیشت بازنشستگان را به مرز فروپاشی رسانده است",
+            "فشار تحریم‌ها و سوءمدیریت، قدرت خرید مردم را به حداقل ممکن رسانده است"
+        ],
+        "impact": "تشدید نارضایتی‌های عمومی و فقر گسترده در میان اقشار آسیب‌پذیر",
+        "tag": "اقتصادی",
+        "urgency": 7,
+        "sentiment": -0.9,
+        "source": "International Business Times on MSN",
+        "url": "https://www.msn.com/en-us/news/other/irans-economy-grapples-under-us-pressure-a-monthly-pension-payment-barely-covers-a-bowl-of-nuts/ar-AA2jxrrO",
+        "clean_url": "https://www.msn.com/en-us/news/other/irans-economy-grapples-under-us-pressure-a-monthly-pension-payment-barely-covers-a-bowl-of-nuts/ar-AA2jxrrO",
+        "image": "http://www.bing.com/th?id=ONUT.A1t7BW4gpbKwGt3_U11oCQ&pid=News",
+        "timestamp": 1797244372.0
     },
     {
         "id": "ae7a780002",
@@ -912,6 +1038,24 @@
         "timestamp": 1797230978.0
     },
     {
+        "id": "a27add8dc2",
+        "title_fa": "اتحادیه اروپا ورزشکاران روسیه را از پرچم‌داری محروم کرد",
+        "title_en": "EU sanctions include Russian athlete bans",
+        "summary": [
+            "اروپا با ممنوعیت استفاده از پرچم و سرود روسیه، عملاً ورزشکاران این کشور را در مسابقات بین‌المللی خنثی کرد",
+            "مقامات دولتی روسیه نیز از حضور رسمی در رویدادهای ورزشی اتحادیه اروپا منع شدند"
+        ],
+        "impact": "انزوای کامل ورزشی روسیه در خاک اروپا و فشار مضاعف بر نهادهای ورزشی این کشور",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "BBC",
+        "url": "https://www.bbc.com/sport/articles/cmkgvw0qzjq4o",
+        "clean_url": "https://www.bbc.com/sport/articles/cmkgvw0qzjq4o",
+        "image": "http://www.bing.com/th?id=ONUT.ezhAm3fk38m3C2b6g4Li-g&pid=News",
+        "timestamp": 1797230640.0
+    },
+    {
         "id": "8575b48337",
         "title_fa": "دکترین هسته‌ای جـمـهـورۍ اسـلا‌مـی؛ تغییر یا تداوم؟",
         "title_en": "Change or Continuity in Iran’s Nuclear Doctrine?",
@@ -946,6 +1090,24 @@
         "clean_url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation",
         "image": "http://www.bing.com/th?id=ONUT.MongbuFATthKWIUc87lcsg&pid=News",
         "timestamp": 1797227040.0
+    },
+    {
+        "id": "75e6bdfaae",
+        "title_fa": "حمایت چهره‌های جمهوری‌خواه از مواضع اقتصادی ونس",
+        "title_en": "Very important Republican gives Vance boost after speech: ‘Powerful and important’",
+        "summary": [
+            "ون‌س با طرح شعارهای پوپولیستی مانند مراقبت‌های بهداشتی برای همه، بخشی از بدنه جمهوری‌خواه را با خود همراه کرد",
+            "این رویکرد با وجود مخالفت‌های داخلی، به عنوان یک استراتژی جدید در حزب مطرح شده است"
+        ],
+        "impact": "تغییر جهت‌گیری‌های اقتصادی حزب جمهوری‌خواه به سمت پوپولیسم",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": 0.2,
+        "source": "NJ.com",
+        "url": "https://www.nj.com/politics/2026/12/very-important-republican-gives-vance-boost-after-speech-powerful-and-important.html",
+        "clean_url": "https://www.nj.com/politics/2026/12/very-important-republican-gives-vance-boost-after-speech-powerful-and-important.html",
+        "image": "http://www.bing.com/th?id=ONUT.Fwa_3RjdDjP8Z8vGdfvODw&pid=News",
+        "timestamp": 1797226920.0
     },
     {
         "id": "f4368e951c",
@@ -5305,167 +5467,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeEdubGx4ZU9UZGZsUG9ZZUM1NXNUSGpaWlNVRlJiWkxIN3lZX0hCQzFyRTdtdW92WENudGo5bHZocXFRb1FjZm1fX0NMNTFDV3A4ZVpESklOT2VtNzV1U3Ytb2xUMFJVeDVxd2VsSkg3UDFtbUEzNVlvdGw0dHJLTGVWOA",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797028132.0
-    },
-    {
-        "id": "09042cc0da",
-        "title_fa": "ادعای سپاه درباره سرنگونی پهپاد آمریکایی",
-        "title_en": "IRGC says it downed US drones in southern Iran",
-        "summary": [
-            "سپاه پاسداران مدعی شد پهپادهای آمریکایی را در جنوب ایران هدف قرار داده است.",
-            "این ادعاها بیشتر مصرف داخلی و جنگ روانی دارد تا بازدارندگی واقعی."
-        ],
-        "impact": "افزایش تنش‌های لفظی و نظامی در آب‌های جنوبی و منطقه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.5,
-        "source": "Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQk4tdkd0eWVmRm5fXzJpX2FXYUZuMEItd1BPMUxmYlZNdGQ0cG5kbkZZSFdGWVJVQjI5MThKeFZmYUJ4Q2RjV1BlMExCOWs4LVhhaElpMDUwUUZKSWZzZlRGaGthWmYzVVh3cmZBRW00NW9rSkxuV2ZJTTBWRF9pZmNoeGh1NFZ5N01xaFdHYU83MnFoU1p4bE8tWm52N0hfNkE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQk4tdkd0eWVmRm5fXzJpX2FXYUZuMEItd1BPMUxmYlZNdGQ0cG5kbkZZSFdGWVJVQjI5MThKeFZmYUJ4Q2RjV1BlMExCOWs4LVhhaElpMDUwUUZKSWZzZlRGaGthWmYzVVh3cmZBRW00NW9rSkxuV2ZJTTBWRF9pZmNoeGh1NFZ5N01xaFdHYU83MnFoU1p4bE8tWm52N0hfNkE",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797027300.0
-    },
-    {
-        "id": "5d5bf0709f",
-        "title_fa": "تمرکز کشورهای خلیج فارس بر آینده سیاسی تـجـرزمی",
-        "title_en": "As Iran's economy crumbles, the Gulf looks to Eisenkot",
-        "summary": [
-            "فروپاشی اقتصادی ایران به دلیل سوءمدیریت و هزینه‌کرد در جنگ‌های نیابتی، محاسبات امنیتی کشورهای عربی خلیج فارس را کاملاً تغییر داده است.",
-            "کشورهای منطقه با رصد تحولات داخلی، به دنبال چهره‌های کلیدی امنیتی و سیاسی اسرائیل مانند گادی آیزنکوت برای مهار تهدیدات جـمـهوری اسـلامی هستند."
-        ],
-        "impact": "افزایش همگرایی امنیتی میان اسرائیل و کشورهای عربی همزمان با بحران شدید اقتصادی در ایران.",
-        "tag": "منطقه",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Israel Hayom",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR042RmNCeElwVkRhNTY0aVFiVmwyUDE5cVI3TTVZTVQxZjdoUW5OTWhRUDl4aTFHWmRZRlNZeDRwdmVnSlExVWRoa2JvblRkb043SlhrclE1REkxblN4NDg0elY1SDNCU3BVLWFhQnFlc2hEU2MzRlNTX3VnVlBlUGhMVHFWckF1X2FIYlRBbEFLYkpPUHBB?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR042RmNCeElwVkRhNTY0aVFiVmwyUDE5cVI3TTVZTVQxZjdoUW5OTWhRUDl4aTFHWmRZRlNZeDRwdmVnSlExVWRoa2JvblRkb043SlhrclE1REkxblN4NDg0elY1SDNCU3BVLWFhQnFlc2hEU2MzRlNTX3VnVlBlUGhMVHFWckF1X2FIYlRBbEFLYkpPUHBB",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797026501.0
-    },
-    {
-        "id": "fa14ace579",
-        "title_fa": "بحران مشروعیت در شورای امنیت سازمان ملل متحد",
-        "title_en": "UN leadership contest exposes the Security Council’s lack of moral authority",
-        "summary": [
-            "رقابت برای تعیین دبیرکل جدید سازمان ملل بار دیگر ناکارآمدی و نبود اخلاق سیاسی در شورای امنیت را عیان کرد.",
-            "پارلمان ایرلند با وجود مخالفت منتقدان، لایحه دفاعی جنجالی خود را به تصویب رساند."
-        ],
-        "impact": "تضعیف جایگاه نهادهای بین‌المللی در تامین امنیت و صلح جهانی.",
-        "tag": "دیپلماتیک",
-        "urgency": 4,
-        "sentiment": -0.3,
-        "source": "The Irish Times",
-        "url": "https://www.irishtimes.com/opinion/2026/12/13/un-leadership-contest-exposes-the-security-councils-lack-of-moral-authority/",
-        "clean_url": "https://www.irishtimes.com/opinion/2026/12/13/un-leadership-contest-exposes-the-security-councils-lack-of-moral-authority",
-        "image": "http://www.bing.com/th?id=ONUT.ZW2IDPaEIG1XFGCtXHxPEA&pid=News",
-        "timestamp": 1797026400.0
-    },
-    {
-        "id": "c5702703b0",
-        "title_fa": "تغییر دکترین نظامی ایرلند زیر سایه جنگ اوکراین",
-        "title_en": "Irish neutrality wars: From the triple lock to EU cooperation, where does Ireland stand now?",
-        "summary": [
-            "فشارها برای حذف قانون سه قفل و کاهش حضور صلح‌بانان ایرلندی در لبنان، سیاست بی‌طرفی این کشور را وارد فاز جدیدی کرده است.",
-            "کشورهای اروپایی به سرعت بودجه‌های نظامی خود را افزایش می‌دهند."
-        ],
-        "impact": "گسترش نظامی‌گری در اروپا و دور شدن کشورهای بی‌طرف سنتی از دکترین گذشته.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "The Irish Times",
-        "url": "https://www.irishtimes.com/life-style/people/2026/12/12/irish-neutrality-wars-from-the-triplelock-to-eu-cooperation-where-does-ireland-stand-now/",
-        "clean_url": "https://www.irishtimes.com/life-style/people/2026/12/12/irish-neutrality-wars-from-the-triplelock-to-eu-cooperation-where-does-ireland-stand-now",
-        "image": "http://www.bing.com/th?id=ONUT.HBggs8rH0oUmCG6mBVuAhQ&pid=News",
-        "timestamp": 1797026400.0
-    },
-    {
-        "id": "4af193414e",
-        "title_fa": "بحران در استراتژی جنگی ج.ا. در منطقه",
-        "title_en": "Iran War Strategy Woes",
-        "summary": [
-            "تحلیل‌ها نشان می‌دهد استراتژی‌های نظامی و نیابتی ج.ا. با بن‌بست‌های جدی روبرو شده است.",
-            "تغییر موازنه قوا، هزینه‌های سنگین و بی‌نتیجه‌ای را به سیستم تحمیل کرده است."
-        ],
-        "impact": "افزایش فشار بر بدنه نظامی و کاهش کارآمدی بازوهای منطقه‌ای ج.ا.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Progressive Policy Institute",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NRmluOTV4ekp4bktlVUMxMFNxX0FQSDdTa3AyZ2NKYVktaWdNSm1Eb2lHTkpTSWdaU1VuYm5iVW9hdWdnM0xBZ0k1TVR2bVJMdFZBYWFqa2xDMnljSTdmVUdIRWM5c2dU?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NRmluOTV4ekp4bktlVUMxMFNxX0FQSDdTa3AyZ2NKYVktaWdNSm1Eb2lHTkpTSWdaU1VuYm5iVW9hdWdnM0xBZ0k1TVR2bVJMdFZBYWFqa2xDMnljSTdmVUdIRWM5c2dU",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797020532.0
-    },
-    {
-        "id": "4beae57330",
-        "title_fa": "تلاش دموکرات‌های آمـ.ـریـ.ـکا برای قطع بودجه جنگ با ایـ.ـران",
-        "title_en": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
-        "summary": [
-            "نمایندگان حزب دموکرات در کنگره آخرین تلاش‌ها را برای بستن مسیر بودجه جنگی علیه تـ.ـهـ.ـران کلید زدند.",
-            "این تحرکات همزمان با بن‌بست بودجه‌ای دولت آمـ.ـریـ.ـکا شکل گرفته است تا مانع هرگونه اقدام نظامی ناخواسته شود."
-        ],
-        "impact": "مخالفت با بودجه نظامی، دست دولت آمـ.ـریـ.ـکا را در تنش‌های منطقه‌ای محدودتر می‌کند.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.2,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNFTnlueDZKSG1SeEFTMEFHUUMzbXFLTTl6cUhzTFY4eDc3RVozZWdnUXVBZWJKOFdBa3VITy1hb2N3aThXSVM3bVVvdlNZYV9SMmdTd0FxbFh1UGhZMlJGb1p0UE9WR2E3OFlRSXZhZFJxcGdSV29YTE5RclRuUERvOXZpWTVlTUV5SVpyRk1UcVBCNnZKeVNDRUViODQwQXFVSmh2N1R1Z05KQXdLTXdmLU1TcXFx0gG-AUFVX3lxTE55U2JHTEZhZTFGUzZkSmt2c0pFdldXejN5YXcwS21fLXdKdHU5ZExMQnVQWTJwb21aakdZM1hpRWpuTUtiWFJTUHhraDZDMTN4TVB2M25qWkpWQXVCOVZvS1pwUHoyaWJXMkFiZlNGTTQtMGk2LXVwZVhzUDdJbEJiZFRVNzVYd0Vxd285VE0zZkdpZVltYWJLN2xpOW5hTXJQZi1Cd2xvTWo5OXZjN3VjM1ViLU9jSHltbnpPSEE",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797018658.0
-    },
-    {
-        "id": "31360271af",
-        "title_fa": "موضع احتیاطی آیزنکوت در قبال حمله فوری به تاسیسات اتمی ایران",
-        "title_en": "Eisenkot warns Israel's enemies but reportedly sees no urgent need to strike Iran",
-        "summary": [
-            "نخست‌وزیر جدید اسرائیل برخلاف فشارهای نتانیاهو، دلیلی برای اقدام نظامی شتاب‌زده علیه برنامه‌های اتمی تهران نمی‌بیند.",
-            "تغییرات سیاسی در تل‌آویو به معنای کاهش آمادگی دفاعی اسرائیل نیست و امنیت ملی همچنان خط قرمز باقی می‌ماند."
-        ],
-        "impact": "تنش‌های نظامی فعلاً در سطح لفاظی باقی می‌ماند و حمله فوری در دستور کار نیست.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.1,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612112068",
-        "clean_url": "https://www.iranintl.com/en/202612112068",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/c56699a5e912f675c0d66352c32527bff766201c-5535x3690.jpg?rect=0,3,5535,3684&amp;w=320&amp;h=213&amp;q=90&amp;fit=max&amp;auto=format",
-        "timestamp": 1797018360.0
-    },
-    {
-        "id": "f2739b1685",
-        "title_fa": "خسارت سنگین ۳۵ میلیارد دلاری محاصره دریایی به جیب تـ.....ک",
-        "title_en": "Eisenkot vows to serve all Israelis; CENTCOM: Blockade costs Iran $35B+ TV7 Israel News - 11 Dec.",
-        "summary": [
-            "ستاد فرماندهی مرکزی ایالات متحده (سنتکام) اعلام کرد که سیاست مسدودسازی و محاصره، ضربه مالی بیش از ۳۵ میلیارد دلاری به بدنه جـ.....وری اسـ.....امی وارد کرده است.",
-            "این آمار نشان می‌دهد که فشارهای اقتصادی و امنیتی در حوزه دریا تا چه حد منابع مالی لازم برای پشتیبانی از نیابتی‌ها را محدود کرده است."
-        ],
-        "impact": "تخلیه شدید منابع مالی و ارزی جـ.....وری اسـ.....امی به دلیل فشارهای دریایی آمریکا.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "TV7 Israel News",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RcDZHc3NnNlRSZGFqMlF5QXVUbUl2UzBPcjRKbW9FNXlza1VRNTJKc3I3MGtvVC12NzB6NmFiSDJodXVDUTJNYnFSMUNXZzBKTDJvcExxN2Y4cHp3SEsxbmdkWDJHZUdSUy1hdDdrSG52OXJjU0Fr?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RcDZHc3NnNlRSZGFqMlF5QXVUbUl2UzBPcjRKbW9FNXlza1VRNTJKc3I3MGtvVC12NzB6NmFiSDJodXVDUTJNYnFSMUNXZzBKTDJvcExxN2Y4cHp3SEsxbmdkWDJHZUdSUy1hdDdrSG52OXJjU0Fr",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797017574.0
-    },
-    {
-        "id": "efa10d53da",
-        "title_fa": "بررسی حملات تازه از سوی ترامپ علیه جـ.ـهـ.ـوری اِسـ.ـلامی",
-        "title_en": "Trump weighs additional strikes as Iran war passes 9-month mark",
-        "summary": [
-            "دونالد ترامپ گزینه انجام حملات نظامی جدید را روی میز گذاشته است.",
-            "این تصمیم همزمان با عبور درگیری‌ها از ماه نهم اتخاذ شده است."
-        ],
-        "impact": "افزایش ریسک نظامی و تنش‌های شدید در منطقه خاورمیانه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "NewsNation",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajRhemVXN0UwdnBENG9aWmlXVndDeEIyM01UWjJCSk5lRHgtZTlpWGFCRnhua3dBeEd2THZTWVVLVjNDVm44aTh5Qk5SMll4OHhqWEJaMDFYSzA4bENCcWJ4XzNBV1ltTFNTYnExZFhrdjd6azlPUW5PanBxWE5mRU5HZi3SAYoBQVVfeXFMUEU1VTQwdUVhSlU2emVnQ3ZfYXpoN0pzT1gzU0Y1cDk2Qm5zMWg2YnBjeU55Uk4wNnJjY1BnUUN0R1VsakZBMGZfRGlHdmpjakdTWGd4em9GSEFzeVhxQXRPQWRwX21ackdjMi1yUDZPQ3FyQ2V2Q2JDWTkzQ1EwOE8tYmdiaGJPWGJR?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajRhemVXN0UwdnBENG9aWmlXVndDeEIyM01UWjJCSk5lRHgtZTlpWGFCRnhua3dBeEd2THZTWVVLVjNDVm44aTh5Qk5SMll4OHhqWEJaMDFYSzA4bENCcWJ4XzNBV1ltTFNTYnExZFhrdjd6azlPUW5PanBxWE5mRU5HZi3SAYoBQVVfeXFMUEU1VTQwdUVhSlU2emVnQ3ZfYXpoN0pzT1gzU0Y1cDk2Qm5zMWg2YnBjeU55Uk4wNnJjY1BnUUN0R1VsakZBMGZfRGlHdmpjakdTWGd4em9GSEFzeVhxQXRPQWRwX21ackdjMi1yUDZPQ3FyQ2V2Q2JDWTkzQ1EwOE8tYmdiaGJPWGJR",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797017197.0
     }
 ]
