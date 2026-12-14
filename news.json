@@ -1,5 +1,24 @@
 [
     {
+        "id": "cbe8f04683",
+        "title_fa": "هشدار درباره فروپاشی اقتصاد ایــــران بر اثر بحران‌های مداوم",
+        "title_en": "Khamenei's refusal of clerical rank raises questions over religious funds",
+        "summary": [
+            "مسعود نیلی، مشاور اقتصادی پیشین، از افت شدید تولید ناخالص داخلی و زمانبر بودن جبران آن خبر داد.",
+            "سایه سنگین جنگ و ابهام درباره رویکرد دونالد ترامپ، آینده سرمایه‌گذاری در ایــــران را به شدت نامطمئن کرده است.",
+            "اقتصاد کشور پیش از این نیز زیر بار تورم مزمن و دودهه رکود له شده بود."
+        ],
+        "impact": "تداوم بی‌ثباتی و ترس از درگیری نظامی، سرمایه‌ها را فراری داده و مسیر احیای اقتصادی را طولانی‌تر می‌کند.",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612141667",
+        "clean_url": "https://www.iranintl.com/en/202612141667",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/babf6265c82172508831c718ccb8963639f9f9db-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797284280.0
+    },
+    {
         "id": "1a5cadb6ca",
         "title_fa": "تلاش جریان اصلاح‌طلب برای تغییر ساختار مرجعیت شیعه",
         "title_en": "Iranian reformists seek to establish a religious leadership council",
@@ -5448,23 +5467,5 @@
         "clean_url": "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu",
         "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/RHRZZFUG3JILPVC43EEEQK4HJM.JPG&w=1200",
         "timestamp": 1797016560.0
-    },
-    {
-        "id": "2a36f4f02c",
-        "title_fa": "گم شدن رد اورانیوم ۶۰ درصد تسلیحاتی از دید بازرسان آژانس",
-        "title_en": "The IAEA Can't Say Where Iran's Enriched Uranium Is, Chief Admits",
-        "summary": [
-            "مدیرکل آژانس اتمی اعتراف کرد بازرسان از ژوئن ۲۰۲۵ هیچ دیدی نسبت به محل نگهداری و وضعیت اورانیوم غنی‌شده ندارند.",
-            "گروسی هشدار داد هرگونه توافق بدون راستی‌آزمایی آژانس هیچ ارزشی ندارد."
-        ],
-        "impact": "کور شدن چشم نظارتی آژانس، دسترسی ج.ا به بمب را وارد فاز مبهم و خطرناکی کرده است.",
-        "tag": "هسته‌ای",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Latin Times",
-        "url": "https://www.latintimes.com/iaea-cannot-locate-irans-enriched-uranium-602603",
-        "clean_url": "https://www.latintimes.com/iaea-cannot-locate-irans-enriched-uranium-602603",
-        "image": "http://www.bing.com/th?id=ONUT.H2tXChlL7W-F8mCrtj7ykQ&pid=News",
-        "timestamp": 1797016200.0
     }
 ]
