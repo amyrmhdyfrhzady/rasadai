@@ -986,6 +986,25 @@
         "timestamp": 1797221760.0
     },
     {
+        "id": "5e667cd0ff",
+        "title_fa": "پروپاگاندای رسانه‌ای غرب در خدمت توجیه جنگ و نسل‌کشی",
+        "title_en": "US media justify genocide in Donbass for money — American blogger",
+        "summary": [
+            "ادعای دریافت پول توسط رسانه‌های آمریکایی برای وارونه‌نمایی واقعیت‌های جنگ در دونباس و غزه",
+            "تلاش روسیه برای استفاده از بلاگرهای خارجی جهت مشروعیت‌بخشی به روایت خود از جنگ اوکراین",
+            "افشای پشت‌پرده جریان‌های رسانه‌ای که به دنبال تطهیر اقدامات نظامی تحت لوای منافع گروه‌های خاص هستند"
+        ],
+        "impact": "افزایش شکاف در روایت‌های رسانه‌ای جهانی و تقویت جنگ روانی میان بلوک شرق و غرب",
+        "tag": "رسانه",
+        "urgency": 4,
+        "sentiment": -0.6,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2234615",
+        "clean_url": "https://tass.com/world/2234615",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797221160.0
+    },
+    {
         "id": "0d4d4a1127",
         "title_fa": "ادعای حمله سپاه به پایگاه آمریکا و هشدار ترامپ",
         "title_en": "US-Iran War Live Updates: IRGC claims attack on US base in Kuwait, Trump warns of new Iran strikes",
@@ -5447,23 +5466,5 @@
         "clean_url": "https://www.latintimes.com/iaea-cannot-locate-irans-enriched-uranium-602603",
         "image": "http://www.bing.com/th?id=ONUT.H2tXChlL7W-F8mCrtj7ykQ&pid=News",
         "timestamp": 1797016200.0
-    },
-    {
-        "id": "9abaf3fef4",
-        "title_fa": "دعوت ترامپ از آیزنکوت به کاخ سفید",
-        "title_en": "Trump invites Israel’s Eisenkot to the White House as both sides seek to mend ties",
-        "summary": [
-            "دونالد ترامپ، آیزک آیزنکوت را به کاخ سفید دعوت کرد.",
-            "هدف این دیدار ترمیم و بازسازی روابط دوجانبه عنوان شده است."
-        ],
-        "impact": "تقویت هماهنگی‌های امنیتی و سیاسی میان ایالات متحده و اسرائیل",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.4,
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797015240.0
     }
 ]
