@@ -1,5 +1,43 @@
 [
     {
+        "id": "7cc91e4340",
+        "title_fa": "ادعای دفاعی عراقچی در سایه بحران معیشتی رانندگان",
+        "title_en": "Araghchi says Iran can defend itself after two wars",
+        "summary": [
+            "عراقچی با تکیه بر ادبیات جنگی، سعی در بازسازی چهره اقتدار نظامی دارد در حالی که بدنه اقتصادی کشور در حال فروپاشی است.",
+            "صف‌های طولانی کامیون‌ها در مرز بازرگان و هزینه‌های سنگین توقف، نشان‌دهنده شکست سیاست‌های تجاری و انزوای لجستیکی است.",
+            "خرید و فروش نوبت در مرز، عمق فاجعه اقتصادی و استیصال رانندگان را در برابر ناکارآمدی ساختار حاکم عیان می‌کند."
+        ],
+        "impact": "فروپاشی زنجیره تامین و افزایش هزینه‌های حمل‌ونقل، تورم کالاهای اساسی را تشدید می‌کند.",
+        "tag": "اقتصاد",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612149231",
+        "clean_url": "https://www.iranintl.com/en/202612149231",
+        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
+        "timestamp": 1797255060.0
+    },
+    {
+        "id": "6b1111c26a",
+        "title_fa": "انزوای منطقه‌ای ج.ا با محکومیت حملات به کویت",
+        "title_en": "Qatar, UAE condemn renewed Iranian attacks on Kuwait",
+        "summary": [
+            "محکومیت صریح حملات پهپادی توسط قطر و امارات، نشان‌دهنده شکست پروژه عادی‌سازی روابط با همسایگان است.",
+            "این موضع‌گیری متحد کشورهای عربی، ج.ا را در موقعیت تهاجمی و مخل امنیت منطقه قرار داده است.",
+            "تکرار حملات به همسایگان، هزینه‌های دیپلماتیک را بالا برده و عملاً راه را برای ائتلاف‌های امنیتی علیه تهران هموار می‌کند."
+        ],
+        "impact": "افزایش فشار دیپلماتیک و احتمال شکل‌گیری اجماع امنیتی منطقه‌ای علیه فعالیت‌های پهپادی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612144299",
+        "clean_url": "https://www.iranintl.com/en/202612144299",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/c4c1f1934ac2902bb447cb3bc7e3716cdf442527-1526x1031.png?rect=0,8,1526,1017&w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797252660.0
+    },
+    {
         "id": "70f9b903bc",
         "title_fa": "تشدید لحن و اقدامات خصمانه از سوی جــمهوری اســلامی",
         "title_en": "Iran escalates hostilities and rhetoric",
@@ -5422,41 +5460,5 @@
         "clean_url": "https://www.algemeiner.com/2026/12/11/irans-energy-public-health-crises-deepen-amid-mounting-us-economic-pressure",
         "image": "https://www.algemeiner.com/wp-content/uploads/2026/09/2026-09-22T122001Z_2_LYNXMPEM8L0VR_RTROPTP_4_IRAN-CRISIS-1.jpg",
         "timestamp": 1796985240.0
-    },
-    {
-        "id": "0f0db14b85",
-        "title_fa": "هشدار مقام سابق دولتی درباره فروپاشی اقتصاد ایران",
-        "title_en": "Watch: Pahlavi's office calls for marches worldwide on January 8-9",
-        "summary": [
-            "مسعود نیلی، مشاور اقتصادی پیشین دولت، اعلام کرد جبران افت تولید ناخالص داخلی به یک دهه زمان نیاز دارد.",
-            "سایه جنگ و ابهام ناشی از تحولات سیاسی، سرمایه‌گذاری در کشور را به نقطه صفر رسانده است."
-        ],
-        "impact": "اقتصاد ایران در باتلاق بی‌ثروتی و رکود عمیق گرفتار شده است.",
-        "tag": "اقتصاد",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612117631",
-        "clean_url": "https://www.iranintl.com/en/202612117631",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/e5323065cda60536c21a2c8a4b91ff72ec66352e-1280x853.jpg?rect=67,90,1034,689&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1796985240.0
-    },
-    {
-        "id": "59a543b469",
-        "title_fa": "کنگره آمریکا مانع تغییر نام وزارت دفاع توسط ت-رمپ",
-        "title_en": "Defense policy bill would block Trump's 'Department of War' rebranding and push for Iran war details",
-        "summary": [
-            "قانون‌گذاران آمریکایی در لایحه بودجه دفاعی به دنبال مسدود کردن تغییر نام وزارت دفاع به وزارت جنگ هستند.",
-            "این لایحه دولت را برای ارائه جزئیات دقیق درباره هرگونه درگیری نظامی احتمالی با ای-ران تحت فشار می‌گذارد."
-        ],
-        "impact": "محدود کردن اختیارات کاخ سفید در تصمیم‌گیری‌های یک‌جانبه نظامی علیه ت-هران.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.1,
-        "source": "Los Angeles Times on MSN",
-        "url": "https://www.msn.com/en-us/news/other/defense-policy-bill-would-block-trump-s-department-of-war-rebranding-and-push-for-iran-war-details/ar-AA2jmxIr",
-        "clean_url": "https://www.msn.com/en-us/news/other/defense-policy-bill-would-block-trump-s-department-of-war-rebranding-and-push-for-iran-war-details/ar-AA2jmxIr",
-        "image": "http://www.bing.com/th?id=ONUT.XjEaYD4Jy6LPARz7zHKZKA&pid=News",
-        "timestamp": 1796984553.0
     }
 ]
