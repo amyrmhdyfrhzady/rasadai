@@ -1,5 +1,23 @@
 [
     {
+        "id": "ee9d69670a",
+        "title_fa": "تحریم‌های جدید اتحادیه اروپا علیه عوامل سایبری جـ.هـ.ا.مـ.ی",
+        "title_en": "EU imposes sanctions on Iranian individuals and entities for cyberattack on refrigerators",
+        "summary": [
+            "اتحادیه اروپا چند شخص و نهاد وابسته به حـ.کـ.و‌.مـ.ت را به دلیل حملات سایبری به تجهیزات برودتی تحریم کرد.",
+            "این اقدام نشان‌دهنده افزایش حساسیت غربی‌ها نسبت به فعالیت‌های مخرب سایبری عوامل وابسته به تهران است."
+        ],
+        "impact": "محدودیت‌های مالی و مسافرتی جدید برای اشخاص و نهادهای درگیر در عملیات سایبری.",
+        "tag": "سایبری",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Belga Share",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3NZZEZYaTVHQnRWSkJYTUJweXRyZ0twNjhzUThady1lSGpaRV9GNEs2QlRJRGl6TU8zblBOWUV1cm1MWE9qWHpvbzV4N2VjSExBYUdQeDkxb0xGNjV6b2lHYjRzZFBZdDY5TVo0S3ZJMHU1RjN3NS0xMGNSc0xsNTc3QWRhTGk3TEw4cmRXVHZGelI2T2ZLYmI2UXQ1WDI4RXpNYmFJS0VuV29GV2ctSHpwQmpaMkctV1RxSUtBaXhUOE9pX0NOTEJfWHhsTXlVOEExZnpsZVNudw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN3NZZEZYaTVHQnRWSkJYTUJweXRyZ0twNjhzUThady1lSGpaRV9GNEs2QlRJRGl6TU8zblBOWUV1cm1MWE9qWHpvbzV4N2VjSExBYUdQeDkxb0xGNjV6b2lHYjRzZFBZdDY5TVo0S3ZJMHU1RjN3NS0xMGNSc0xsNTc3QWRhTGk3TEw4cmRXVHZGelI2T2ZLYmI2UXQ1WDI4RXpNYmFJS0VuV29GV2ctSHpwQmpaMkctV1RxSUtBaXhUOE9pX0NOTEJfWHhsTXlVOEExZnpsZVNudw",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797262226.0
+    },
+    {
         "id": "3f0d314f1e",
         "title_fa": "افشای پنهان‌کاری درباره حملات اخیر ایران به اسرائیل",
         "title_en": "Ben Gvir accuses Eisenkot of hiding recent Iranian attempts to attack Israel",
@@ -5440,24 +5458,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeVZMMGpaeFFQcjhjZk1fd0ZYZ1Naa0h5bkU2c3B1RW5VV0pkUE9vNlNLNjA5eTNzMjFPNC05cHp4dVU4MEh5TFRaYk1GeldhYlR5aWMxdVVLWTdzcU4wZm5obUsxYlp6UG0teXFGeS15UXpvcGhmWHpTZlBLdFcwd2xZb2ZyWW5xRElISUtpUVo3R2QzUXV6bTdOZkg3WDcwV3Z4V2dn",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796990779.0
-    },
-    {
-        "id": "7d3f88c460",
-        "title_fa": "فشار حداکثری دریایی و فروپاشی درآمد نفتی حـکـومـت",
-        "title_en": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-        "summary": [
-            "مسدود شدن کامل صادرات نفت ایران تحت فشار محاصره دریایی آمریکا، سیستم مالی حـکـومـت را به نقطه بحرانی رسانده است.",
-            "مقام‌های ارشد آمریکایی تایید کردند که اقتصاد ایران زیر بار تحریم‌ها وارد مرحله رکود عمیق و فروپاشی شده است.",
-            "تهران برای فرار از این بن‌بست اقتصادی احتمالا به اقدامات نظامی بیشتر در تنگه هرمز روی می‌آورد."
-        ],
-        "impact": "قطع کامل درآمدهای نفتی، سیستم اقتصادی جمهوری اسلامی را در آستانه فروپاشی کامل قرار داده است.",
-        "tag": "نفت",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-        "clean_url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-        "image": "http://www.bing.com/th?id=ONUT.VLemVh_NCleVORYF60RDQQ&pid=News",
-        "timestamp": 1796986320.0
     }
 ]
