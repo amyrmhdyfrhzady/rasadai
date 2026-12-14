@@ -401,6 +401,24 @@
         "timestamp": 1797247511.0
     },
     {
+        "id": "10d34fac29",
+        "title_fa": "سپاه: نفتکش‌های آسیب‌دیده زیر اسکورت نظامی آمریکا بودند",
+        "title_en": "IRGC says two tankers that struck mines were under US escort",
+        "summary": [
+            "سپاه پاسداران مدعی شد دو فروند نفتکش در زمان برخورد با مین تحت اسکورت نیروی دریایی آمریکا قرار داشتند.",
+            "این ادعا حضور مستقیم ناوگان آمریکا در صحنه حادثه را برجسته می‌کند و سوالاتی درباره امنیت مسیرهای تجاری ایجاد کرده است."
+        ],
+        "impact": "افزایش هزینه‌های بیمه دریایی و تنش‌های نظامی در آب‌های خلیج فارس و تنگه هرمز.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "scanx",
+        "url": "https://scanx.trade/stock-market-news/global/irgc-says-two-tankers-that-struck-mines-were-under-us-escort/58820997",
+        "clean_url": "https://scanx.trade/stock-market-news/global/irgc-says-two-tankers-that-struck-mines-were-under-us-escort/58820997",
+        "image": "https://news-images.dhan.co/irgc-says-two-tankers-that-struck-mines-were-under-us-escort.jpg",
+        "timestamp": 1797246600.0
+    },
+    {
         "id": "1388423c31",
         "title_fa": "ضرورت کاهش کربن برای نجات اقیانوس‌ها",
         "title_en": "Cut CO₂ to Protect the Oceans",
@@ -5445,24 +5463,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3JKMHg5RUtfN1I4Z084c2NJNWRLcjlFQVRER2szdzB4aFowTG9JeDZiUGpWVmUtbkJhMDZzdTdiQUNPQ1MwYkc4SzU4QXYzbEVramNIUlZlZUNlak9TSHNvQm5qb0tLUjl6U2VHbl9jQkRHUUZsUlRnNDRvaWZIN3phQWlCMWdUTGZ2a200dm91d1NKNGkxaU1aVGVCenF3M1pFejktM1BtNUhJNTZub0R2bDBnX2wzdmpF",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797007377.0
-    },
-    {
-        "id": "87b98d294b",
-        "title_fa": "تخریب گسترده اکوسیستم‌های کوهستانی ایران به دلیل سوءمدیریت",
-        "title_en": "Hormuz shipping traffic remained 80% below pre-war levels last week",
-        "summary": [
-            "نبود قوانین حمایتی و مدیریت اصولی باعث شده کوه‌های ایران به حال خود رها شوند.",
-            "بهره‌برداری‌های بی‌رویه و زمین‌خواری، تنوع زیستی و منابع آبی کشور را در معرض نابودی قرار داده است.",
-            "کارشناسان محیط‌زیست نسبت به فقدان متولی مشخص برای کوه‌ها و تخریب زیستگاه‌های حیاتی هشدار می‌دهند."
-        ],
-        "impact": "تخریب کوه‌ها منجر به کاهش منابع آبی و تشدید بحران‌های زیست‌محیطی در آینده نزدیک می‌شود.",
-        "tag": "محیط‌زیست",
-        "urgency": 5,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612112484",
-        "clean_url": "https://www.iranintl.com/en/202612112484",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/cf3e87c45c177c6538b93b6a172c996c70991993-800x453.jpg?rect=0,17,800,420&w=1200&h=630&q=66&fit=max&auto=format",
-        "timestamp": 1797005760.0
     }
 ]
