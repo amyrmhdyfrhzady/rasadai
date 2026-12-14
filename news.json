@@ -36,6 +36,24 @@
         "timestamp": 1797277118.0
     },
     {
+        "id": "8dcecf265a",
+        "title_fa": "ادعای سپاه درباره برخورد نفت‌کش‌ها با مین در هرمز",
+        "title_en": "Iran's Revolutionary Guards say two tankers hit mines while leaving Hormuz",
+        "summary": [
+            "نیروی دریایی سپاه ادعا کرد دو نفت‌کش هنگام خروج از تنگه هرمز با مین‌های دریایی برخورد کرده‌اند.",
+            "ارتش آمریکا این ادعا را رد کرد و اعلام نمود مسیرهای بین‌المللی کاملاً از مین پاکسازی شده‌اند."
+        ],
+        "impact": "افزایش تنش‌های نظامی و تلاش برای ناامن‌سازی مسیرهای کلیدی انرژی در خلیج فارس.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612144952",
+        "clean_url": "https://www.iranintl.com/en/202612144952",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/67ac6cd811850a420c6e1e640a2ef6d82d484b18-1080x672.png?rect=3,0,1075,672&w=576&h=360&q=90&fit=max&auto=format",
+        "timestamp": 1797276780.0
+    },
+    {
         "id": "d838bf32bf",
         "title_fa": "اوپک: بازار نفت آمادگی مهار بحران در ا...ن و یمن را دارد",
         "title_en": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
@@ -5445,23 +5463,5 @@
         "clean_url": "https://www.iranintl.com/en/202612113131",
         "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
         "timestamp": 1797012300.0
-    },
-    {
-        "id": "d771100d92",
-        "title_fa": "تصویب بودجه موقت سه ماهه در کنگره آمریکا",
-        "title_en": "Congress approves 3-month funding patch, ending shutdown threat",
-        "summary": [
-            "مضراب آخر کنگره برای جلوگیری از تعطیلی دولت به صدا درآمد و بودجه موقت سه ماهه تصویب شد.",
-            "نمایندگان در آخرین ساعات مهلت قانونی مانع از فلج شدن نهادهای دولتی شدند."
-        ],
-        "impact": "دولت آمریکا از بحران تعطیلی موقت نجات یافت.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039",
-        "clean_url": "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039",
-        "image": "http://www.bing.com/th?id=ONUT.dceCyNNHiDpRwgYFflCwuw&pid=News",
-        "timestamp": 1797011820.0
     }
 ]
