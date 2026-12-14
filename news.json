@@ -566,6 +566,25 @@
         "timestamp": 1797192947.0
     },
     {
+        "id": "05a71c4405",
+        "title_fa": "سقوط آزاد ریال؛ شکاف عمیق نرخ دولتی و بازار آزاد",
+        "title_en": "Iran's CBI releases official foreign exchange rates for December 14",
+        "summary": [
+            "بانک مرکزی با افزایش دستوری نرخ ارز دولتی، عملاً به شکست سیاست‌های تثبیت نرخ اعتراف کرد.",
+            "اختلاف نزدیک به یک میلیون تومانی نرخ دولتی و بازار آزاد، موتور محرک تورم و رانت‌خواری سیستماتیک است.",
+            "سیاست‌های ارزی ج.ا.ا در کنترل بازار شکست خورده و ناتوانی در تامین ارز، فشار را بر معیشت مردم دوچندان کرده است."
+        ],
+        "impact": "افزایش نرخ ارز دولتی به معنای گرانی زنجیره‌ای کالاهای اساسی و تشدید رکود تورمی است.",
+        "tag": "ارز",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Trend News Agency",
+        "url": "https://www.trend.az/iran/4257224.html",
+        "clean_url": "https://www.trend.az/iran/4257224.html",
+        "image": "https://www.trend.az/media/2024/12/21/trend_iranmoney_1.jpg",
+        "timestamp": 1797192840.0
+    },
+    {
         "id": "21d7c612bf",
         "title_fa": "سرنگونی پهپاد آمریکایی؛ افزایش خطر درگیری نظامی",
         "title_en": "Iran says it shot down US military drone south of Qeshm Island",
@@ -5438,23 +5457,5 @@
         "clean_url": "https://www.foxnews.com/world/world-powers-remain-divided-next-un-secretary-general-guterres-term-nears-end",
         "image": "http://www.bing.com/th?id=ONUT.9ENo0KBWGed1pfXyPIBDTA&pid=News",
         "timestamp": 1796954400.0
-    },
-    {
-        "id": "bb8f4b9c45",
-        "title_fa": "انتصاب یک ایرانی‌تبار به سمت معاونت وزارت خارجه اسرائیل",
-        "title_en": "Iran-born former Mossad operative named Israel’s deputy foreign minister",
-        "summary": [
-            "یک چهره متولد ایران به عنوان معاون وزیر امور خارجه اسرائیل منصوب شد.",
-            "این انتصاب در شرایط بحرانی تنش‌های منطقه‌ای میان تهران و تل‌آویو صورت گرفته است."
-        ],
-        "impact": "تقویت رویکرد امنیتی و اطلاعاتی در دیپلماسی منطقه‌ای اسرائیل",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoWVU3TmZaSC04TGtsWnhLRmFNemZBVWVVWXRMUHowS0hZMzNlX0ZBUGoxX0hqOXpZdW5MTnJ2aG5DeDJKMGhLMFBVRlQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoWVU3TmZaSC04TGtsWnhLRmFNemZBVWVVWXRMUHowS0hZMzNlX0ZBUGoxX0hqOXpZdW5MTnJ2aG5DeDJKMGhLMFBVRlQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1796952617.0
     }
 ]
