@@ -110,6 +110,24 @@
         "timestamp": 1797219309.0
     },
     {
+        "id": "24f367de5e",
+        "title_fa": "آماده‌باش پایگاه‌های آمریکایی در اروپا برابر خطرات ج.ا",
+        "title_en": "US strengthens security at European bases amid expanding Iranian threats – WSJ",
+        "summary": [
+            "ارتش ایالات متحده سطح حفاظتی پایگاه‌های خود در خاک اروپا را بالا برد.",
+            "گزارش‌ها از افزایش تحرکات و تهدیدات مرتبط با شبکه نیابتی و عوامل وابسته به حکومت ایران حکایت دارد."
+        ],
+        "impact": "افزایش سطح هشدار امنیتی نشان‌دهنده بالارفتن احتمال تحرکات خرابکارانه است.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10U25VUThxVXVoOXpDX0pxVVFwVGd5Z2ttV0NMaVBrRGllaE02YTdfMEJqQmxaWGd5bzhocFhkNVJuRFI1eEFVT0lXWlJRRVN3ZFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10U25VUThxVXVoOXpDX0pxVVFwVGd5Z2ttV0NMaVBrRGllaE02YTdfMEJqQmxaWGd5bzhocFhkNVJuRFI1eEFVT0lXWlJRRVN3ZFE",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797215572.0
+    },
+    {
         "id": "051f34da5a",
         "title_fa": "دو حمله تاییدشده در تنگه هرمز میان تقابل ایران و آمریکا",
         "title_en": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
@@ -5438,24 +5456,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoWVU3TmZaSC04TGtsWnhLRmFNemZBVWVVWXRMUHowS0hZMzNlX0ZBUGoxX0hqOXpZdW5MTnJ2aG5DeDJKMGhLMFBVRlQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1796952617.0
-    },
-    {
-        "id": "b7a9bd615e",
-        "title_fa": "تلفات واقعی پهپادهای جـ.ـهـ.ـوری اسـ.ـلامـ.ـی در کویت پنهانکاری شد",
-        "title_en": "Iran attack in Kuwait wounded more US troops than previously known",
-        "summary": [
-            "گزارش واشینگتن‌پست نشان می‌دهد حمله پهپادی به کویت در ماه مارس بیش از ۴۳ زخمی برجای گذاشته است.",
-            "فرماندهان ارتش آمریکا آمار واقعی آسیب‌دیدگان را از کنگره پنهان کرده بودند.",
-            "بازماندگان این حمله افشا کردند که هشدارهای اطلاعاتی پیش از جنگ توسط فرماندهان نادیده گرفته شده است."
-        ],
-        "impact": "افزایش فشار سیاسی بر پنتاگون به دلیل پنهان‌کاری در آمار تلفات نظامیان در منطقه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612116617",
-        "clean_url": "https://www.iranintl.com/en/202612116617",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/d281437a6faaeaa9378a28f989420c0a1553678e-6000x4000.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1796952240.0
     }
 ]
