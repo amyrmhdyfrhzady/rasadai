@@ -401,6 +401,25 @@
         "timestamp": 1797347490.0
     },
     {
+        "id": "dab93023aa",
+        "title_fa": "قطع گاز ایران و روی آوردن عراق به برق ترکیه",
+        "title_en": "Iraq moves to dissolve three brigades linked to Iran-backed Kataib Hezbollah",
+        "summary": [
+            "جریان گاز ایران به عراق بدون اخطار قبلی قطع شده و تامین انرژی این کشور را دچار بحران کرده است.",
+            "عراق برای جبران کسری برق خود به خطوط انتقال انرژی ترکیه متکی شده و واردات از آنکارا را افزایش می‌دهد.",
+            "پروژه‌های داخلی عراق برای جمع‌آوری گازهای همراه چاه‌ها هنوز نتوانسته وابستگی این کشور به انرژی خارجی را قطع کند."
+        ],
+        "impact": "کاهش نفوذ انرژی جمهوری اسلامی در عراق و وابستگی بیشتر بغداد به زیرساخت‌های ترکیه.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612158311",
+        "clean_url": "https://www.iranintl.com/en/202612158311",
+        "image": "http://www.bing.com/th?id=ONUT.RHAlhi-Rw7lncuOazIVoBg&pid=News",
+        "timestamp": 1797345480.0
+    },
+    {
         "id": "c83f8cf6e7",
         "title_fa": "ارتقای توان دفاع موشکی آمریکا با سامانه پیکان ۴",
         "title_en": "Arrow-4 Offers the United States Better Ballistic Missile Defense",
@@ -5442,24 +5461,6 @@
         "url": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1",
         "clean_url": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797120000.0
-    },
-    {
-        "id": "4f83bb6b5b",
-        "title_fa": "بازسازی پدافند ج م ا و قطع صادرات نفت به چین",
-        "title_en": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
-        "summary": [
-            "علیرضا الهامی مدعی شد سامانه‌های پدافندی نابودشده توسط آمریکا و اسرائیل کاملاً بازسازی شده‌اند.",
-            "اسکات بسنت، وزیر خزانه‌داری آمریکا، اعلام کرد محاصره دریایی بنادر، صادرات نفت ج م ا به چین را عملاً متوقف کرده است."
-        ],
-        "impact": "فشار سنگین اقتصادی واشنگتن همزمان با تلاش‌های نظامی تهران برای ترمیم خطوط دفاعی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
-        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=730,410&quality=80",
         "timestamp": 1797120000.0
     }
 ]
