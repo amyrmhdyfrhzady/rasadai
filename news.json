@@ -690,6 +690,24 @@
         "timestamp": 1797294150.0
     },
     {
+        "id": "1220afaa18",
+        "title_fa": "پوشش سراسری تحولات بین‌المللی و تنش‌های جهانی",
+        "title_en": "WORLD NEWS",
+        "summary": [
+            "این بخش به رصد لحظه‌ای تحولات دیپلماتیک و درگیری‌های منطقه‌ای در سراسر جهان می‌پردازد.",
+            "تمرکز ویژه روی رخدادهای خاورمیانه، سیاست‌های ایالات متحده و تحولات سیاسی اروپا قرار دارد."
+        ],
+        "impact": "آگاهی از روند تحولات جهانی و بحران‌های در حال شکل‌گیری در مناطق مختلف.",
+        "tag": "جهانی",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/world",
+        "clean_url": "https://timesofindia.indiatimes.com/world",
+        "image": "https://static.toiimg.com/thumb/imgsize-106167,msid-136744475,width-600,resizemode-4/136744475.jpg",
+        "timestamp": 1797292800.0
+    },
+    {
         "id": "cca0f75a23",
         "title_fa": "افت شدید دلار کانادا همزمان با اوج‌گیری دلار آمریکا",
         "title_en": "Canadian Dollar remains near 21-month lows against US Dollar despite rising oil prices",
@@ -5448,23 +5466,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnJuekRlSXc5NWs2NkNBTFlTVUhEaVpxTFZuRW5IaS1Pck9nRkh4M1RnZFpsbmlzVW50eGpVd01ROVZmQldLdlZmRkktaFZGY1ZvVVE2dlpEM0h6TkEtV0I5ZWZiZ1lEbEZaV2FTYUdOaUpfQml0TFBqdlVVX05Gd0hSSnNFTzFxaDB5MnB4VlEtM2ZCMVJLcjlKcWZ0c1JJMHFYOXl3SE5sbVN0aUNjOWNwT09YM3czVVhEXw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797083801.0
-    },
-    {
-        "id": "857be2e008",
-        "title_fa": "جنگ لفظی تهران و واشنگتن روی زخم ناترازی انرژی در ایران",
-        "title_en": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
-        "summary": [
-            "مقامات آمریکایی با دست گذاشتن بر قطعی‌های گسترده برق و بحران انرژی، ناکارآمدی زیرساخت‌ها در ایران را هدف قرار دادند.",
-            "واکنش تدافعی تهران نشان می‌دهد دستگاه سیاسی تا چه حد نگران پیوند خوردن قطعی برق با نارضایتی‌های اجتماعی است."
-        ],
-        "impact": "تثبیت بحران انرژی به‌عنوان نقطه‌ضعف کلیدی در جنگ روانی و افزایش فشار بر افکار عمومی.",
-        "tag": "انرژی",
-        "urgency": 5,
-        "sentiment": -0.5,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnFRWlFTeXZrMExmd2xmc185MFVzSk5QU1N6UjdpZE9XNGRrTnZJTGh3Y3Q1NV9kV3ViUjV5Q2xOaW96SE1WbTcxUTB5bGI5My1nU0FDbGNYTzZSbVY5VFNLc1A5QXhqRDFyams0UURoczNSUlZCdE4yUjFPVnBOdTVXUjNrRWJBbXFFc210TmcwT3R2NkE2ZUdYSXczcExQTjJPN2pjMmF5Y3JvZ08zZ01tM0IwMy1LR3fSAb8BQVVfeXFMTkR2WGNLMWluSTRXTlZSLWgwWTRmbm5tdEtpQzQ4Z1R1eDFFdExCUUhpTTR0dmswMjlaVE8wVFhwT1NNTVp6OUxqQlBjMzRmY0xLVkFVYzRpWDZwdi00aURrR0VMR1E2ZmZrWDdseUdYSlNQbnR3UlRYenVQYUdVeEhqX28zNHJtS2RvTjZLdGc4TW9MWnQwSVMxbHZGZ0FROXlFR3g2UFV3UHJmZmZFaTZzbVZTNUd2dEN4V085SUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnFRWlFTeXZrMExmd2xmc185MFVzSk5QU1N6UjdpZE9XNGRrTnZJTGh3Y3Q1NV9kV3ViUjV5Q2xOaW96SE1WbTcxUTB5bGI5My1nU0FDbGNYTzZSbVY5VFNLc1A5QXhqRDFyams0UURoczNSUlZCdE4yUjFPVnBOdTVXUjNrRWJBbXFFc210TmcwT3R2NkE2ZUdYSXczcExQTjJPN2pjMmF5Y3JvZ08zZ01tM0IwMy1LR3fSAb8BQVVfeXFMTkR2WGNLMWluSTRXTlZSLWgwWTRmbm5tdEtpQzQ4Z1R1eDFFdExCUUhpTTR0dmswMjlaVE8wVFhwT1NNTVp6OUxqQlBjMzRmY0xLVkFVYzRpWDZwdi00aURrR0VMR1E2ZmZrWDdseUdYSlNQbnR3UlRYenVQYUdVeEhqX28zNHJtS2RvTjZLdGc4TW9MWnQwSVMxbHZGZ0FROXlFR3g2UFV3UHJmZmZFaTZzbVZTNUd2dEN4V085SUE",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797081803.0
     }
 ]
