@@ -1,39 +1,39 @@
 {
-    "date": "2026-12-15 14:00",
-    "executive_tldr": "The regime has transitioned from asymmetric posturing to direct kinetic provocation in the Strait of Hormuz, signaling a desperate attempt to leverage global energy instability as a shield against mounting regional isolation.",
+    "date": "2026-12-15 14:30",
+    "executive_tldr": "جمهوری اسلامی با تشدید خرابکاری دریایی در تنگه هرمز و فرافکنی بحران‌های زیرساختی، در حال ورود به فاز انتحاری برای خروج از محاصره منطقه‌ای است.",
     "themes": [
-        "Escalation of maritime sabotage in the Strait of Hormuz as a tool of state-sponsored disruption.",
-        "Deepening regional security integration between GCC states and Israel, effectively neutralizing the regime's 'Axis of Resistance' narrative.",
-        "Internal regime collapse of infrastructure management, now being scapegoated as 'foreign sabotage' to suppress domestic unrest.",
-        "Strategic confusion within the incoming US administration regarding the efficacy of maximum pressure versus diplomatic containment."
+        "تشدید عملیات خرابکارانه در تنگه هرمز به عنوان ابزار باج‌گیری انرژی",
+        "تکمیل حلقه محاصره امنیتی با نزدیکی کویت به پیمان ابراهیم",
+        "تلاش مذبوحانه برای مقصرنمایی دشمن خارجی در فروپاشی زیرساخت‌های انرژی",
+        "سردرگمی در واشنگتن میان سیاست فشار حداکثری و وسوسه دیپلماسی"
     ],
     "regime_vulnerabilities": {
-        "regime_internal_friction": "The IRGC is increasingly bypassing the civilian government to dictate foreign policy, creating a dangerous power vacuum in decision-making circles.",
-        "infrastructure_vulnerability": "Systemic failure in the energy grid is being masked by the regime as 'war damage,' exposing the total decay of national power generation capacity.",
-        "sanctions_evasion_watch": "The reliance on deep-discount oil sales to maintain liquidity is failing to offset the skyrocketing insurance and shipping costs caused by their own maritime provocations."
+        "regime_internal_friction": "شکاف میان بدنه نظامی و تیم دیپلماتیک بر سر نحوه پاسخ به فشارهای بین‌المللی در حال عمیق‌تر شدن است.",
+        "infrastructure_vulnerability": "فرسودگی شبکه توزیع برق و گاز به مرحله بحرانی رسیده و حاکمیت دیگر قادر به پنهان کردن ناکارآمدی خود نیست.",
+        "sanctions_evasion_watch": "تخفیف‌های بی‌سابقه در فروش نفت نشان‌دهنده شکست استراتژی دور زدن تحریم‌ها و کمبود شدید ارز است."
     },
-    "proxy_network_status": "Proxies are increasingly acting as a liability; the failed ballistic missile attack on Riyadh confirms that the network is losing its tactical precision and becoming a target for regional retaliation.",
-    "opposition_momentum": "The diaspora is successfully lobbying for a more aggressive stance in Washington, while domestic civil disobedience is shifting from economic grievances to direct challenges against the regime's war-mongering narrative.",
-    "regime_narrative": "State media is aggressively framing the self-inflicted economic crisis and regional isolation as a 'heroic resistance' against a global colonial blockade.",
-    "predicted_regime_response": "Expect a surge in cyber-attacks against regional energy infrastructure and further 'deniable' maritime sabotage to force a rise in global oil prices.",
+    "proxy_network_status": "شبکه نیابتی با وجود ادعای قدرت، در حال از دست دادن بازدارندگی است و حملات موشکی آن‌ها به ریاض تنها منجر به تسریع ائتلاف‌های دفاعی علیه تهران می‌شود.",
+    "opposition_momentum": "افزایش نارضایتی عمومی ناشی از قطعی‌های مکرر انرژی، پتانسیل تبدیل اعتراضات صنفی به خیزش‌های سراسری را به شدت بالا برده است.",
+    "regime_narrative": "رسانه‌های حکومتی با تکرار واژه «استعمار نوین» و «محاصره»، سعی دارند بحران‌های داخلی را به توطئه‌های خارجی نسبت دهند.",
+    "predicted_regime_response": "احتمال انجام یک عملیات ایذایی محدود دیگر در خلیج فارس برای ایجاد شوک قیمتی در بازار نفت و خرید زمان برای مذاکرات پشت پرده.",
     "forecast": {
-        "most_likely_scenario": "The regime will continue to test the limits of US and regional tolerance through limited maritime harassment, hoping to force a diplomatic concession before the new US administration fully consolidates its policy, leading to a period of high-tension stalemate.",
-        "regime_worst_case_scenario": "A miscalculated strike on a major international tanker triggers a direct, kinetic response from a US-led coalition, leading to the rapid destruction of the regime's naval and missile launch capabilities and a total collapse of the domestic economy.",
-        "flashpoint_indicator": "The sinking of a commercial vessel or the loss of life on a foreign-flagged tanker in the Strait of Hormuz."
+        "most_likely_scenario": "در ۳ تا ۷ روز آینده، تنش‌ها در تنگه هرمز در سطح «درگیری‌های خاکستری» باقی می‌ماند. رژیم به دلیل ترس از واکنش مستقیم آمریکا، از جنگ تمام‌عیار پرهیز کرده اما به خرابکاری‌های محدود ادامه می‌دهد تا قیمت نفت را بالا نگه دارد.",
+        "regime_worst_case_scenario": "وقوع یک حادثه بزرگ در زیرساخت‌های نفتی که منجر به توقف کامل صادرات شود، در کنار اعتراضات گسترده مردمی به دلیل قطعی برق و گاز، می‌تواند منجر به شکاف در لایه‌های امنیتی و ریزش نیروهای وفادار شود.",
+        "flashpoint_indicator": "هرگونه برخورد مستقیم نظامی میان ناوهای آمریکایی و قایق‌های تندرو سپاه در تنگه هرمز."
     },
     "probability_matrix": {
-        "military_escalation_percent": 85,
-        "economic_shock_percent": 90,
-        "domestic_unrest_percent": 75,
-        "regime_defection_risk_percent": 40
+        "military_escalation_percent": 75,
+        "economic_shock_percent": 85,
+        "domestic_unrest_percent": 70,
+        "regime_defection_risk_percent": 35
     },
     "key_figures_in_focus": [
-        "Gadi Eisenkot - Leading the diplomatic-security pivot to isolate Tehran",
-        "Donald Trump - His incoming administration's policy ambiguity remains the regime's primary strategic variable"
+        "گادی آیزنکوت - تغییر احتمالی استراتژی اسرائیل از نظامی به دیپلماتیک",
+        "دونالد ترامپ - کانون اصلی تصمیم‌گیری برای بازگشت به فشار حداکثری"
     ],
-    "strategic_assessment": "The regime is currently trapped in a 'death spiral' of its own making. By escalating maritime tensions, they are attempting to create a global energy crisis that they hope will force the West to negotiate. However, this has backfired by accelerating the security alignment of the Gulf states with Israel, effectively creating a regional containment wall that the regime cannot penetrate.",
-    "market_impact": "The energy market is entering a phase of extreme volatility. The combination of physical supply risks in the Strait of Hormuz and the regime's desperate need for hard currency is creating a 'risk premium' that is unsustainable for the Iranian economy, pushing the Rial toward a total collapse.",
-    "currency_outlook": "جهش دلار | نوسان بالا | ثبات شکننده",
+    "strategic_assessment": "رژیم در یک بن‌بست استراتژیک گرفتار شده است. خرابکاری در تنگه هرمز نه تنها باعث لغو تحریم‌ها نشده، بلکه کشورهای عربی را به سمت همکاری امنیتی با اسرائیل سوق داده است. این «خودزنی استراتژیک» نشان می‌دهد که حاکمیت برای بقای خود، امنیت ملی و زیرساخت‌های حیاتی کشور را به گروگان گرفته است.",
+    "market_impact": "بازار انرژی به دلیل ریسک‌های ژئوپلیتیک در وضعیت ناپایدار قرار دارد. کاهش درآمدهای نفتی به دلیل تخفیف‌های اجباری، فشار بر ذخایر ارزی را به نقطه جوش رسانده و سقوط ریال اجتناب‌ناپذیر است.",
+    "currency_outlook": "جهش دلار",
     "risk_level": 9,
     "change_from_previous": "افزایش"
 }
