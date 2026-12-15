@@ -1,5 +1,23 @@
 [
     {
+        "id": "6f74bf3c66",
+        "title_fa": "تحریم گروه هکری وابسته به تهران توسط اتحادیه اروپا",
+        "title_en": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
+        "summary": [
+            "اتحادیه اروپا در واکنش به حملات سایبری به زیرساخت‌های اروپایی، گروه هکری وابسته به نهادهای امنیتی را تحریم کرد.",
+            "این اقدام نشان‌دهنده تغییر رویکرد اروپا از دیپلماسی به سمت تنبیه مستقیم فعالیت‌های مخرب سایبری است."
+        ],
+        "impact": "محدود شدن توانمندی‌های سایبری و افزایش فشار دیپلماتیک بر نهادهای امنیتی.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "Infosecurity Magazine",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYTzd3eW1uWm8xQy14UUY1UzdFTkNObE81elNha2taR2xrd2lSTGwySnBlcE9HZlBuUmJmZ05UcVBWbUdtbEU1bjZZSWJkVURCVjN5V1RGSFBGTkRfcUsxVDVHWkZDMU5yMGN5V251N1RraFpoeWxSSnYtZw?oc=5",
+        "clean_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYTzd3eW1uWm8xQy14UUY1UzdFTkNObE81elNha2taR2xrd2lSTGwySnBlcE9HZlBuUmJmZ05UcVBWbUdtbEU1bjZZSWJkVURCVjN5V1RGSFBGTkRfcUsxVDVHWkZDMU5yMGN5V251N1RraFpoeWxSSnYtZw",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797342300.0
+    },
+    {
         "id": "e4a1d29ba0",
         "title_fa": "سیاست‌های آخرالزمانی و سایه جنگ بین تهران و تل‌آویو",
         "title_en": "Iran, Israel and messianic politics",
@@ -471,6 +489,42 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKaVhaak9hTHlkUWFTNnRRZTk0NEZsemRCcTg4RzVlZmFxX1AwSFBpSVEzeGo5WE5YamkxZXYyN2dVN2pURk15UU1mRHVQLUpMdHhGTmxB",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797305027.0
+    },
+    {
+        "id": "7b45b1fda7",
+        "title_fa": "تهدید محسن رضایی به هدف قرار دادن ناوهای آمریکایی",
+        "title_en": "Iran Says It Ordered Forces to Strike US Warships to Break Blockade",
+        "summary": [
+            "محسن رضایی با ادبیات جنگ‌طلبانه مدعی صدور دستور حمله به ناوهای آمریکایی برای شکستن محاصره دریایی شد.",
+            "ادعای دستیابی به فناوری کنترل پهپادهای آمریکایی، بخشی از جنگ روانی برای پوشش ضعف‌های نظامی است."
+        ],
+        "impact": "افزایش تنش‌های دریایی در خلیج فارس و احتمال درگیری مستقیم نظامی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships/",
+        "clean_url": "https://thedefensepost.com/2026/12/15/iran-strike-us-warships",
+        "image": "http://www.bing.com/th?id=ONUT.V8_jevnMSxAl64KjFsTGxg&pid=News",
+        "timestamp": 1797302160.0
+    },
+    {
+        "id": "b8d77ec967",
+        "title_fa": "اتحاد امنیتی ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی با کشورهای ساحل",
+        "title_en": "Iran, Sahel Alliance Agree to Build Security and Defense Partnership",
+        "summary": [
+            "عراقچی با هدف خروج از انزوای بین‌المللی، به دنبال نفوذ در آفریقا و ایجاد پایگاه‌های نیابتی جدید است.",
+            "این ائتلاف با کشورهای نظامی‌گرا، تلاشی برای دور زدن تحریم‌ها و صدور ایدئولوژی تحت پوشش مبارزه با تروریسم است."
+        ],
+        "impact": "تلاش برای گسترش نفوذ منطقه‌ای و ایجاد شبکه جدیدی از متحدان در آفریقا.",
+        "tag": "نیابتی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/15/iran-sahel-alliance-partnership/",
+        "clean_url": "https://thedefensepost.com/2026/12/15/iran-sahel-alliance-partnership",
+        "image": "http://www.bing.com/th?id=ONUT.NP96odruq4xJMVdvqhQGqg&pid=News",
+        "timestamp": 1797302040.0
     },
     {
         "id": "de5aa02a5a",
@@ -5413,59 +5467,5 @@
         "clean_url": "https://www.iranintl.com/en/202612128047",
         "image": "http://www.bing.com/th?id=ONUT.vrx8fVMnIwk8D0KpIgOXHg&pid=News",
         "timestamp": 1797075960.0
-    },
-    {
-        "id": "4d6de3bd23",
-        "title_fa": "پافشاری جمهوری‌خواهان بر اجرای برنامه‌های پوپولیستی",
-        "title_en": "Vance doubles down on populist agenda as Republicans try to chart path forward",
-        "summary": [
-            "جی‌دی ونس با تکیه بر مطالبات طبقه کارگر، مسیر جدیدی برای حزب جمهوری‌خواه ترسیم کرده است.",
-            "این رویکرد تلاشی برای تصاحب پایگاه رأی رقیب در انتخابات آینده است."
-        ],
-        "impact": "بازآرایی سیاسی در آمریکا به سمت سیاست‌های حمایت‌گرایانه داخلی.",
-        "tag": "سیاست",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward/",
-        "clean_url": "https://www.washingtonpost.com/politics/2026/12/12/vance-doubles-down-populist-agenda-republicans-try-chart-path-forward",
-        "image": "http://www.bing.com/th?id=ONUT.i0108IQOnaXkdkqAs8y1ow&pid=News",
-        "timestamp": 1797075180.0
-    },
-    {
-        "id": "df81dbc805",
-        "title_fa": "تخلیه فشار سیاسی؛ ترامپ لایحه بودجه موقت را امضا کرد",
-        "title_en": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
-        "summary": [
-            "دونالد ترامپ با امضای لایحه مصوب سنا، از تعطیلی دولت فدرال آمریکا جلوگیری کرد.",
-            "آژانس‌های دولتی آمریکا دست‌کم تا نوزدهم مارس به فعالیت خود ادامه خواهند داد."
-        ],
-        "impact": "رفع خطر بحران مالی و رکود موقت در نهادهای دولتی ایالات متحده.",
-        "tag": "ارز",
-        "urgency": 6,
-        "sentiment": 0.4,
-        "source": "Seeking Alpha",
-        "url": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill",
-        "clean_url": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill",
-        "image": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
-        "timestamp": 1797074100.0
-    },
-    {
-        "id": "f0fe9f414c",
-        "title_fa": "چالش‌های رسانه‌ای کاخ سفید با خالی ماندن کرسی سخنگویی",
-        "title_en": "Trump faces messaging challenges as White House press shop sits dark until New Year",
-        "summary": [
-            "تاخیر در آغاز به کار مایک والتز به عنوان سخنگوی جدید کاخ سفید تا ژانویه ۲۰۲۷، سیستم رسانه‌ای دولت ترامپ را با دردسر مواجه کرده است.",
-            "خروج استیون چانگ از تیم مشاوره رسانه‌ای، بحران مدیریت خبر در دولت آمریکا را عمیق‌تر کرده است."
-        ],
-        "impact": "ایجاد خلأ در روایت‌گری رسانه‌ای کاخ سفید و افزایش فشار سیاسی بر دولت.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.3,
-        "source": "Washington Examiner",
-        "url": "https://www.washingtonexaminer.com/news/white-house/4832481/trump-messaging-challenge-white-house-press-secretary/",
-        "clean_url": "https://www.washingtonexaminer.com/news/white-house/4832481/trump-messaging-challenge-white-house-press-secretary",
-        "image": "http://www.bing.com/th?id=ONUT.jeUVHcUO2YH_rzynXXU8MQ&pid=News",
-        "timestamp": 1797073620.0
     }
 ]
