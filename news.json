@@ -1,5 +1,23 @@
 [
     {
+        "id": "d32df5e8ac",
+        "title_fa": "مقاومت اقتصادی ج.ا در برابر فشار حداکثری ترامپ",
+        "title_en": "Trump Just Got Hit with a New Problem: Western Intelligence Says Iran's Regime Can Withstand His Blockade for at Least Another Year",
+        "summary": [
+            "ارزیابی‌های اطلاعاتی غرب نشان می‌دهد ج.ا با وجود فروپاشی ارزش ریال و تورم نزدیک به ۹۰ درصد، حداقل یک سال دیگر توان استقامت در برابر تحریم‌های نفتی را دارد.",
+            "فشار اقتصادی شدید روی زندگی مردم عادی سایه اندکده، اما بدنه مسلح و ارکان سرکوب هنوز ضربه نهایی را دریافت نکرده‌اند."
+        ],
+        "impact": "تداوم بحران معیشتی تا زمان اثرگذاری واقعی تحریم‌ها بر نهادهای نظامی.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "nationalsecurityjournal",
+        "url": "https://nationalsecurityjournal.org/trump-just-got-hit-with-a-new-problem-western-intelligence-says-irans-regime-can-withstand-his-blockade-for-at-least-another-year/",
+        "clean_url": "https://nationalsecurityjournal.org/trump-just-got-hit-with-a-new-problem-western-intelligence-says-irans-regime-can-withstand-his-blockade-for-at-least-another-year",
+        "image": "https://nationalsecurityjournal.org/wp-content/uploads/2026/11/Donald-Trump-Speaking-2.jpg",
+        "timestamp": 1797351660.0
+    },
+    {
         "id": "237c96b93c",
         "title_fa": "هشدار جدی کایا کالاس: ایران نباید به سلاح اتمی برسد",
         "title_en": "EU Foreign Policy Chief Kaja Kallas Says Iran Must Never Obtain Nuclear Weapons",
@@ -5449,24 +5467,5 @@
         "clean_url": "https://www.iranintl.com/en/202612128472",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/6c84c385700ce15d4d40532d4d82d044934d1110-1200x808.jpg?rect=146,91,1054,703&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1797092940.0
-    },
-    {
-        "id": "1a145764d0",
-        "title_fa": "سفر عباس عراقچی به لیبی پس از ۱۵ سال",
-        "title_en": "Iran’s foreign minister makes first visit to Libya in 15 years",
-        "summary": [
-            "عراقچی با هدف بازسازی روابط سیاسی و اقتصادی وارد طرابلس شد.",
-            "حضور سپاه قدس در لیبی پس از سقوط قذافی، سایه سنگینی بر این سفر انداخته است.",
-            "تهران تلاش می‌کند جای پای خود را در شمال آفریقا محکم کند."
-        ],
-        "impact": "تلاش ج.ا برای نفوذ در شمال آفریقا و دور زدن فشارهای بین‌المللی از طریق بازارهای جدید.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612137110",
-        "clean_url": "https://www.iranintl.com/en/202612137110",
-        "image": "http://www.bing.com/th?id=ONUT.JyPVHu9BBxYKTLco9e1yvQ&pid=News",
-        "timestamp": 1797092460.0
     }
 ]
