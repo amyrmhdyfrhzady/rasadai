@@ -436,6 +436,24 @@
         "timestamp": 1797367977.0
     },
     {
+        "id": "b301ab2f2e",
+        "title_fa": "ریزش سهام فناوری در وال‌استریت و سرریز نوسانات به آسیا",
+        "title_en": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St.",
+        "summary": [
+            "بازارهای آسیایی تحت تأثیر افت سنگین شرکت‌های بزرگ فناوری در آمریکا نوسان منفی ثبت کردند.",
+            "هم‌زمان با افت شاخص بورس ژاپن، قیمت نفت صعودی شد."
+        ],
+        "impact": "افزایش نااطمینانی در بازارهای مالی جهانی و رشد بهای انرژی.",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "Associated Press News on MSN",
+        "url": "https://www.msn.com/en-us/money/top-stocks/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/ar-AA2jEsR8",
+        "clean_url": "https://www.msn.com/en-us/money/top-stocks/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/ar-AA2jEsR8",
+        "image": "http://www.bing.com/th?id=ONUT.wBfJ9VsVyYJkd8J_X2UKCg&pid=News",
+        "timestamp": 1797366480.0
+    },
+    {
         "id": "3b81c71282",
         "title_fa": "ضربة سنگین بغداد به بازوی منطقه‌ای سپاه",
         "title_en": "Iraq’s move against Iranian-backed Kataib Hezbollah could be major blow to Iran’s axis - analysis",
@@ -891,6 +909,23 @@
         "clean_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYVlpR3BsYVA0REg0WFJRNS1Hc3Uxd3ZXUGtwTTRYZU0xY3l0eWtubE5wY19UM3lKbjdWVzFwVnBiZVI3YXd3ZkE4TGVOeUdCLTFCLW01dENFRVhxekwydHpqSGM5Zi1ndndsSXRmWmpCdGFhY1psZUpfSEVaZ0Y5V1FnMmVuUmVVM2k2eDNJYU4wSHNFRXdiREFZOUdwdFptZ3A3WkxHd05IcGdoelQ0UGdIallQNFc2QVplOXJZUHB3RUFONlE",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797347490.0
+    },
+    {
+        "id": "49e546a14f",
+        "title_fa": "پیوستن پنسیلوانیا به طرح بورسیه جنجالی دولت",
+        "title_en": "Pennsylvania Gov. Shapiro opts state into Trump’s scholarship plan",
+        "summary": [
+            "فرماندار پنسیلوانیا از پیوستن این ایالت به بزرگترین برنامه ملی استفاده از بودجه عمومی برای آموزش خصوصی خبر داد."
+        ],
+        "impact": "تغییر مسیر بودجه‌های آموزشی به سمت بخش خصوصی و مدارس غیرانتفاعی.",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": 0.1,
+        "source": "The Washington Post",
+        "url": "https://www.washingtonpost.com/education/2026/12/15/pennsylvania-will-take-part-federal-voucher-like-program/",
+        "clean_url": "https://www.washingtonpost.com/education/2026/12/15/pennsylvania-will-take-part-federal-voucher-like-program",
+        "image": "http://www.bing.com/th?id=ONUT.yqlbYabvb0TustEdN0Hnmw&pid=News",
+        "timestamp": 1797346800.0
     },
     {
         "id": "dab93023aa",
@@ -5428,42 +5463,5 @@
         "clean_url": "https://tass.com/world/2234175",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1797134280.0
-    },
-    {
-        "id": "f97cbd5563",
-        "title_fa": "بحران عمیق انرژی در زمستان ایران زیر سایه تحریم‌ها",
-        "title_en": "Iran faces deepening winter energy crisis amid US sanctions and war",
-        "summary": [
-            "فشار تحریم‌های ایالات متحده همراه با شرایط جنگی، شبکه تامین انرژی ایران را با فروپاشی تدریجی روبه‌رو کرده است.",
-            "کمبود گاز و سوخت در فصل سرما زندگی شهروندان را مختل کرده و توان حکومت برای مدیریت بحران به شدت کاهش یافته است."
-        ],
-        "impact": "فلج شدن صنایع و نارضایتی عمومی به دلیل قطعی‌های گسترده گاز و برق در زمستان.",
-        "tag": "انرژی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "National Herald",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzAtZkhzbWd1Z0F5RVRBZkVXUGdzZEFPZXQ4T1ZLejJ3MkRacDJKaWJVSDhkYXVaOEpPUHlmVGZsdUFQRTRkWjl4clNhSktxM2pyZlYweFRFM3Fkd01iN0RPQ1J1aHkydGg5MXlNbjZqMEhfWU9wblJsZGoyWE82UjB6clRFYXVYUXZuMExNREwwckpsbml1OFBlOUFYajJvaEVTZVJ5aUdnWTQ0aXlMZ3ZBQWxKeVhN0gHGAUFVX3lxTE1ZbmJJcXBQaW4tMTA2ZUJEYVFtOFVFclpqcl8xZlc3RFh6blhoajE0V0RLZzBUTzFMdTR6MUNKUXdpUTlWUjEyalYtaG1CZXR0VFAtckc4QUhBb284UXp0V0tTd0ZrMzZRb2xkS2lzdmc1YXgycTF0QWs0aE5LazgxX0FVRnRmRTc4TGlzWUNtT19lOUlpUlVpU2ZXYWhFejdKbjA0Z2hsc0ZKTV8wLTNIQkkyeEEzdktJc0tTX2JMVGRpRnNaQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzAtZkhzbWd1Z0F5RVRBZkVXUGdzZEFPZXQ4T1ZLejJ3MkRacDJKaWJVSDhkYXVaOEpPUHlmVGZsdUFQRTRkWjl4clNhSktxM2pyZlYweFRFM3Fkd01iN0RPQ1J1aHkydGg5MXlNbjZqMEhfWU9wblJsZGoyWE82UjB6clRFYXVYUXZuMExNREwwckpsbml1OFBlOUFYajJvaEVTZVJ5aUdnWTQ0aXlMZ3ZBQWxKeVhN0gHGAUFVX3lxTE1ZbmJJcXBQaW4tMTA2ZUJEYVFtOFVFclpqcl8xZlc3RFh6blhoajE0V0RLZzBUTzFMdTR6MUNKUXdpUTlWUjEyalYtaG1CZXR0VFAtckc4QUhBb284UXp0V0tTd0ZrMzZRb2xkS2lzdmc1YXgycTF0QWs0aE5LazgxX0FVRnRmRTc4TGlzWUNtT19lOUlpUlVpU2ZXYWhFejdKbjA0Z2hsc0ZKTV8wLTNIQkkyeEEzdktJc0tTX2JMVGRpRnNaQQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797133982.0
-    },
-    {
-        "id": "6652774924",
-        "title_fa": "اعتراف مقام سابق به فروپاشی رویاهای حاکمیت و هدررفت منابع",
-        "title_en": "Iran's unrealistic goals eroding national pride, ex-senior official warns",
-        "summary": [
-            "علی دارابی از چهره‌های نزدیک به دفتر خامنه‌ای، صراحتاً اعتراف کرده که اهداف بلندپروازانه و غیرواقعی، غرور ملی را نابود و جامعه را به سمت افسردگی برده است.",
-            "وجود ۷۵ هزار پروژه نیمه‌تمام که تکمیل آن‌ها ۵۰ سال زمان می‌برد، نشان‌دهنده عمق فاجعه در مدیریت منابع کشور است.",
-            "هشدار درباره محاصره اقتصادی واقعی، کاهش درآمدهای نفتی و ضرورت پذیرش واقعیت‌های تلخ در بودجه‌ریزی، نشان از وحشت بدنه کارشناسی از آینده دارد."
-        ],
-        "impact": "تایید رسمی ناکارآمدی ساختاری و بن‌بست کامل در تامین بودجه برای پروژه‌های عمرانی.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612130188",
-        "clean_url": "https://www.iranintl.com/en/202612130188",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/51e275a72af876e39008940993967824b3d88d8f-1280x851.jpg?rect=2,0,1277,851&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1797132360.0
     }
 ]
