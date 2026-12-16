@@ -18,6 +18,25 @@
         "timestamp": 1797403036.0
     },
     {
+        "id": "693aac9010",
+        "title_fa": "واکنش تند به گزارش‌های آژانس و بحران پیرامون لبنان",
+        "title_en": "Iranian lawmaker threatens IAEA chief over reports that could prompt new attacks",
+        "summary": [
+            "یک نماینده مجلس جـمهوری اسـلامی مدیرکل آژانس اتمی را تهدید کرد.",
+            "عباس عراقچی مدعی شد تصمیم‌گیری درباره تسلیحات حزب‌الله بر عهده خود لبنانی‌هاست.",
+            "تحلیلگران وابسته به حاکمیت معتقدند تحولات لبنان مستقیماً به امنیت ملی ایران گره خورده است."
+        ],
+        "impact": "افزایش شکاف میان مواضع رسمی دستگاه دیپلماسی و تندروهای داخلی درباره نیابتی‌ها.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612163019",
+        "clean_url": "https://www.iranintl.com/en/202612163019",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/acca4e710579672c40c83b10457113b58ec8d9bf-1280x853.jpg?rect=170,111,948,711&w=576&h=432&q=90&fit=max&auto=format",
+        "timestamp": 1797402540.0
+    },
+    {
         "id": "9e4125cfd5",
         "title_fa": "فلج شدن اقـتصاد جـ.ا با فشار حداکثری واشینگتن",
         "title_en": "Editorial: US blockade wreaks havoc on Iran’s economy",
@@ -361,6 +380,24 @@
         "clean_url": "https://www.iranintl.com/en/202612151711",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/84ef1a6dc34d63252b55f56429e96ca9e32c9b55-800x533.jpg?rect=37,52,641,481&amp;w=576&amp;h=432&amp;q=90&amp;fit=max&amp;auto=format",
         "timestamp": 1797369900.0
+    },
+    {
+        "id": "731fc17e13",
+        "title_fa": "هشدار درباره خطر وقوع فاجعه اتمی در پی تنش‌ها",
+        "title_en": "War on Iran brings world closer to nuclear disaster: Kuznic",
+        "summary": [
+            "تشدید درگیری‌های نظامی، ریسک فاجعه اتمی را به بالاترین حد رسانده است.",
+            "کارشناسان نسبت به پیامدهای غیرقابل کنترل اقدامات نظامی علیه ایران هشدار می‌دهند."
+        ],
+        "impact": "افزایش فوری نگرانی‌های بین‌المللی درباره احتمال وقوع بحران بزرگ هسته‌ای.",
+        "tag": "هسته ای",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "The Daily Observer",
+        "url": "https://www.observerbd.com/news/613855",
+        "clean_url": "https://www.observerbd.com/news/613855",
+        "image": "https://observerbd.com/2026/12/16/ob_84.1797398167.jpg",
+        "timestamp": 1797369300.0
     },
     {
         "id": "3a7703bee0",
@@ -5428,42 +5465,5 @@
         "clean_url": "https://www.iranintl.com/en/202612130188",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/51e275a72af876e39008940993967824b3d88d8f-1280x851.jpg?rect=2,0,1277,851&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1797132360.0
-    },
-    {
-        "id": "e5bbf26b5e",
-        "title_fa": "خط و نشان جدید مسکو؛ ارتقای موشک‌های سنگین سارمات",
-        "title_en": "Russia to further upgrade Sarmat missile system — Putin",
-        "summary": [
-            "رئیس‌جمهور روسیه از تداوم بهینه‌سازی و آزمایش‌های جدید روی سامانه موشکی خطرناک سارمات خبر داد.",
-            "مسکو با وجود فشارهای بین‌المللی، توسعه تسلیحات استراتژیک خود را متوقف نمی‌کند."
-        ],
-        "impact": "افزایش زنگ خطر برای کشورهای غربی و ناتو با توسعه تجهیزات اتمی روسیه",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.3,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/defense/2234253",
-        "clean_url": "https://tass.com/defense/2234253",
-        "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261213/1496139.jpg",
-        "timestamp": 1797131400.0
-    },
-    {
-        "id": "81ea9ded5f",
-        "title_fa": "پرواز هواپیمای شناسایی آمریکا در نزدیکی سواحل دریای سیاه",
-        "title_en": "US signals intelligence aircraft spotted near Black Sea's western coast",
-        "summary": [
-            "یک منبع کنترل ترافیک هوایی به خبرگزاری تاس خبر داد که یک فروند هواپیمای شناسایی سیگنالی بوئینگ RC-135U آمریکا، پس از برخاستن از پایگاه هوایی میلدنهال، در حریم هوایی رومانی و نزدیکی ساحل غربی دریای سیاه رصد شده است.",
-            "تنها دو فروند از این مدل هواپیما در سراسر جهان در حال خدمت است که طبق گفته این منبع، توانایی جمع‌آوری اطلاعات از فاصله صدها کیلومتری و رصد سامانه‌های پدافند هوایی و پرتاب موشک‌ها را دارند.",
-            "از اوایل دسامبر، همین هواپیما در حریم هوایی لهستان و لیتوانی پیرامون منطقه کالینینگراد، بر فراز آب‌های بین‌المللی دریای بالتیک و همچنین برای ساعاتی بر فراز غرب دریای سیاه پرواز کرده است."
-        ],
-        "impact": "تداوم پرواز این هواپیمای تخصصی در حاشیه دریای سیاه و بالتیک، طبق داده‌های منتشرشده در تاس، بیانگر رصد مستمر سامانه‌های پدافندی و تحرکات موشکی در منطقه است.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2234251",
-        "clean_url": "https://tass.com/world/2234251",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1797131220.0
     }
 ]
