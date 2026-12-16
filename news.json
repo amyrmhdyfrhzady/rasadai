@@ -802,6 +802,24 @@
         "timestamp": 1797341925.0
     },
     {
+        "id": "2a28a2bfd3",
+        "title_fa": "بازگشت ربیعی به ذوب‌آهن پس از تسویه بخشی از مطالبات",
+        "title_en": "پس از یک هفته غیبت، محمد ربیعی به ذوب‌آهن برگشت",
+        "summary": [
+            "محمد ربیعی پس از یک هفته قهر و غیبت، به دلیل واریز بخشی از پول بازیکنان و کادر فنی به تمرینات ذوب‌آهن برگشت.",
+            "این مربی پیشتر به دلیل مشکلات شدید مالی و افت کیفیت زمین تمرین دست به اعتصاب زده بود."
+        ],
+        "impact": "تنش موقت در باشگاه ذوب‌آهن با تزریق قطره‌چکانی پول فروکش کرد.",
+        "tag": "ورزشی",
+        "urgency": 2,
+        "sentiment": 0.1,
+        "source": "ایران اینترنشنال",
+        "url": "https://www.iranintl.com/202612152053",
+        "clean_url": "https://www.iranintl.com/202612152053",
+        "image": "http://www.bing.com/th?id=ONUT.VXpveLz4t6yMPDQzH6-N6Q&pid=News",
+        "timestamp": 1797341520.0
+    },
+    {
         "id": "010a7db9fc",
         "title_fa": "فشار آلمان بر تهران؛ تنگه هرمز در کانون تنش",
         "title_en": "German Finance Minister Klingbeil calls for end to war in Iran",
@@ -5446,24 +5464,5 @@
         "clean_url": "https://tass.com/world/2234249",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1797130080.0
-    },
-    {
-        "id": "645de523bb",
-        "title_fa": "استقرار پدافند آمریکا در فجیره برای مهار تهدیدات ج.ا",
-        "title_en": "US weighs extending air defenses to Fujairah after Iran attacks",
-        "summary": [
-            "آمریکا پس از حملات ج.ا به کشتی‌های تجاری، بررسی استقرار سامانه دفاع هوایی در بندر فجیره امارات را آغاز کرده است.",
-            "ترافیک نفتکش‌ها در این منطقه حیاتی به شدت کاهش یافته و انتقال نفت به مناطق امن‌تر مانند عمان و هند پیشنهاد شده است.",
-            "جریان صادرات نفت از تنگه هرمز سقوط شدیدی را تجربه کرده و به کمتر از نصف میزان قبل از جنگ رسیده است."
-        ],
-        "impact": "افزایش هزینه‌های حمل‌ونقل انرژی و تحکیم حضور نظامی آمریکا در حاشیه خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612139584",
-        "clean_url": "https://www.iranintl.com/en/202612139584",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/deb2fd95e5a0d73dfdd5fde0788011950b4ca9c4-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1797128460.0
     }
 ]
