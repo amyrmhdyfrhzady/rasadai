@@ -491,6 +491,25 @@
         "timestamp": 1797358075.0
     },
     {
+        "id": "30b0a52ddd",
+        "title_fa": "دروغ‌پردازی درباره ناترازی گاز؛ بحران زیرساختی یا بهانه جنگی؟",
+        "title_en": "Iran's gas shortage defies the official explanation",
+        "summary": [
+            "حاکمیت برای پوشش ناکارآمدی مزمن در میدان پارس جنوبی، کمبود گاز را به گردن حملات اسرائیل می‌اندازد.",
+            "آمارها نشان می‌دهد ناترازی گاز بسیار فراتر از خسارات ادعایی است و ریشه در افت تولید بلندمدت دارد.",
+            "ادعای کاهش ۲۳۰ میلیون مترمکعبی تولید در حالی مطرح می‌شود که زیرساخت‌های فرسوده، عامل اصلی بحران زمستان امسال هستند."
+        ],
+        "impact": "فروپاشی شبکه توزیع انرژی و احتمال قطعی‌های گسترده برق و گاز در زمستان پیش رو.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612158682",
+        "clean_url": "https://www.iranintl.com/en/202612158682",
+        "image": "http://www.bing.com/th?id=ONUT.9NXprAjO0EseQ199JgkJ-w&pid=News",
+        "timestamp": 1797357480.0
+    },
+    {
         "id": "c0e43d8908",
         "title_fa": "تماس واتیکان با رئیس‌جمهور ایران درباره تنش‌های منطقه",
         "title_en": "Cardinal Parolin expresses pope’s concerns for Middle East in call with Iran president",
@@ -5446,23 +5465,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXNqamtTZFVCaU1zQkNaR1JMWHdOVXR2VktBN3E0OVRjSjQyZldZeWp2bWx3RDBzRk1BUEhSdENpTTJtandFMldiNmF2NlRfX3JzOHQwdTBKa2V3c1VNTXZoQUFyNURTb2laUU94blk1R0wtZTVKYU83a1BrekpxM3VFaVczZjRjOUxtU1ZVdDUtWE43WVFBdUswNW1kcjBpV05NMlI0ZjgxanJoTm02RG9ZT2Q1Q0poS3F3TEt3",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797128100.0
-    },
-    {
-        "id": "266609c5cc",
-        "title_fa": "پایان فرار ببر خطرناک در جنوب هند پس از ۹ روز",
-        "title_en": "Tiger that escaped from zoo in southern India recaptured after nine-day search",
-        "summary": [
-            "ببری که از باغ‌وحشی در ایالت تامیل نادو فرار کرده بود، پس از ۹ روز جستجوی گسترده زنده به دام افتاد.",
-            "این حیوان پیش‌تر به دلیل ناتوانی در شکار و فرسودگی دندان‌ها از طبیعت به باغ‌وحش منتقل شده بود."
-        ],
-        "impact": "رفع نگرانی عمومی و امنیتی اهالی منطقه پس از یک عملیات جستجوی طولانی.",
-        "tag": "بین‌الملل",
-        "urgency": 2,
-        "sentiment": 0.2,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/society/2234247",
-        "clean_url": "https://tass.com/society/2234247",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1797127980.0
     }
 ]
