@@ -55,6 +55,24 @@
         "timestamp": 1797383963.0
     },
     {
+        "id": "db01cc3134",
+        "title_fa": "نظرسنجی جدید آمریکا درباره پیامدهای جنگ احتمالی با ج.ا",
+        "title_en": "CIVIC Releases New US Opinion Polling on Civilian Harm, Iran War",
+        "summary": [
+            "افکار عمومی آمریکا نسبت به هزینه‌های انسانی درگیری نظامی با ج.ا حساسیت بالایی نشان داده است.",
+            "این گزارش نشان می‌دهد بدنه جامعه آمریکا در مورد ورود به یک جنگ جدید در خاورمیانه تردیدهای جدی دارد."
+        ],
+        "impact": "کاهش تمایل سیاسی در واشنگتن برای درگیری مستقیم نظامی به دلیل فشارهای افکار عمومی.",
+        "tag": "نظامی",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "Center for Civilians in Conflict",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdlRERWZuZmd6NGJTdTB4clUxNVRONVZIVDNwdEk2cEt4cDZxb1pOMG5veWRwMHMwSS1NdlI5WVBOcUNfWGZlTnducm93eXMtNm9zQWVFUGtBLUFyRXgyUzB5cXF2bUJTaXMwVENfbjB3YUZmRmRzQlZzYjRjM29VN0JKYXNjcEZTQXRERDd1ZGVOb3M4dUhzSmtwUmYwVzVMdWJuOTQ2WklDZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdlRERWZuZmd6NGJTdTB4clUxNVRONVZIVDNwdEk2cEt4cDZxb1pOMG5veWRwMHMwSS1NdlI5WVBOcUNfWGZlTnducm93eXMtNm9zQWVFUGtBLUFyRXgyUzB5cXF2bUJTaXMwVENfbjB3YUZmRmRzQlZzYjRjM29VN0JKYXNjcEZTQXRERDd1ZGVOb3M4dUhzSmtwUmYwVzVMdWJuOTQ2WklDZw",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797383036.0
+    },
+    {
         "id": "817855eeba",
         "title_fa": "خیز گدی آیزنکوت برای تصاحب قدرت در اسرائیل",
         "title_en": "Israel’s 2026 Election: What to Know About Gadi Eisenkot’s New Government",
@@ -5446,23 +5464,5 @@
         "clean_url": "https://www.chicagotribune.com/2026/12/13/column-midwestern-moderate-cheri-bustos-advice-shaw",
         "image": "http://www.bing.com/th?id=ONUT.yXNPa13TcmfgAL5t404Vqg&pid=News",
         "timestamp": 1797130800.0
-    },
-    {
-        "id": "9683a8437b",
-        "title_fa": "افزایش قربانیان انفجار صربستان به ۱۳ نفر",
-        "title_en": "Death toll from blast near Belgrade rises to 13 — Serbian Interior Ministry",
-        "summary": [
-            "پیدا شدن دو جسد دیگر در اطراف کارخانه تسلیحاتی در باریچ، تلفات انفجار را به ۱۳ نفر رساند.",
-            "تیم‌های امداد و نجات همچنان درباره خطر وقوع انفجارهای ثانویه در محل حادثه هشدار می‌دهند."
-        ],
-        "impact": "تداوم وضعیت بحرانی و امنیتی در اطراف منطقه انفجار در صربستان.",
-        "tag": "حوادث",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2234249",
-        "clean_url": "https://tass.com/world/2234249",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1797130080.0
     }
 ]
