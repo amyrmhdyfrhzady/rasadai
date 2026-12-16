@@ -274,6 +274,24 @@
         "timestamp": 1797383963.0
     },
     {
+        "id": "3b6acc8296",
+        "title_fa": "هشدار وتوی لایحه دفاعی توسط ترامپ بر سر اختیارات مرتبط با ایران",
+        "title_en": "Trump says he’d veto defense bill over Iran limits — and finish it all up",
+        "summary": [
+            "به گزارش آرکانزاس پابلیک ادوکیت، دونالد ترامپ تهدید کرده لایحه اختیارات دفاعی را در صورت اعمال محدودیت بر اختیارات جنگی پیرامون ایران وتو می‌کند.",
+            "این موضع‌گیری زمینه تقابل رئیس‌جمهور و کنگره را بر سر حدود اختیارات قانونی در حوزه جنگ و صلح تقویت می‌کند."
+        ],
+        "impact": "احتمال بروز اختلاف قانونی بین قوه مجریه و مقننه آمریکا درباره تصمیم‌گیری‌های نظامی در خاورمیانه.",
+        "tag": "روابط_بین‌الملل",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Arkansas Public Advocate on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-says-he-d-veto-defense-bill-over-iran-limits-and-finish-it-all-up/ar-AA2jFGAc",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-says-he-d-veto-defense-bill-over-iran-limits-and-finish-it-all-up/ar-AA2jFGAc",
+        "image": "http://www.bing.com/th?id=ONUT.LzEMJ0hmgLtM0JK0vdje-g&pid=News",
+        "timestamp": 1797383462.0
+    },
+    {
         "id": "db01cc3134",
         "title_fa": "نظرسنجی جدید آمریکا درباره پیامدهای جنگ احتمالی با ج.ا",
         "title_en": "CIVIC Releases New US Opinion Polling on Civilian Harm, Iran War",
@@ -290,6 +308,42 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdlRERWZuZmd6NGJTdTB4clUxNVRONVZIVDNwdEk2cEt4cDZxb1pOMG5veWRwMHMwSS1NdlI5WVBOcUNfWGZlTnducm93eXMtNm9zQWVFUGtBLUFyRXgyUzB5cXF2bUJTaXMwVENfbjB3YUZmRmRzQlZzYjRjM29VN0JKYXNjcEZTQXRERDd1ZGVOb3M4dUhzSmtwUmYwVzVMdWJuOTQ2WklDZw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797383036.0
+    },
+    {
+        "id": "45460a46c6",
+        "title_fa": "پیام نتانیاهو به مردم ایران پس از تغییرات سیاسی در اسرائیل",
+        "title_en": "Internet disruptions intensify across Iran",
+        "summary": [
+            "به گزارش ایران اینترنشنال، بنیامین نتانیاهو پس از رای کنست به دولت جدید به نخست‌وزیری گادی آیزنکوت، پیامی خطاب به مردم ایران منتشر کرد.",
+            "نتانیاهو در پیام خود با تأکید بر ادامه مقابله با حکومت ایران، از حمایت‌های پیشین تقدیر کرد و خواستار پایان محدودیت‌ها برای مردم ایران شد."
+        ],
+        "impact": "تغییر ساختار سیاسی در اسرائیل و اعلام تداوم سیاست‌های تقابلی با حکومت ایران.",
+        "tag": "اسرائیل",
+        "urgency": 7,
+        "sentiment": 0.0,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612166471",
+        "clean_url": "https://www.iranintl.com/en/202612166471",
+        "image": "http://www.bing.com/th?id=ONUT.MzSJRQmHE6JPMWHj2LQKdA&pid=News",
+        "timestamp": 1797381840.0
+    },
+    {
+        "id": "0b1d76835e",
+        "title_fa": "چالش‌های پیش‌روی توسعه راکتورهای هسته‌ای کوچک در آمریکای شمالی",
+        "title_en": "Can small modular reactors overcome setbacks and revive nuclear power?",
+        "summary": [
+            "به گزارش یاهو فایننس، صنعت برق هسته‌ای در تلاش است با راکتورهای کوچک مدولار (SMR) ظرفیت تولید انرژی بدون کربن را ارتقا دهد.",
+            "گزارش‌ها حاکی از آن است که پروژه پیشگام در انتاریوی کانادا با افزایش هزینه‌ها و حداقل یک سال تاخیر روبه‌رو شده است."
+        ],
+        "impact": "کند شدن احتمالی گذار به انرژی‌های پاک از طریق فناوری هسته‌ای مقیاس‌کوچک در کوتاه‌مدت.",
+        "tag": "انرژی",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/small-modular-reactors-overcome-setbacks-083000221.html",
+        "clean_url": "https://finance.yahoo.com/energy/articles/small-modular-reactors-overcome-setbacks-083000221.html",
+        "image": "http://www.bing.com/th?id=ONUT.nAPuQRhStgdNMRg_XFrgOQ&pid=News",
+        "timestamp": 1797381000.0
     },
     {
         "id": "817855eeba",
@@ -417,6 +471,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGFkaTFwTUg4bXBndTN4MnRMcFg1dzFOWXhYdHZka3dXMFppaWZHSXNQaXA5akxubC05bzRoNVlEU0tnV19LamVELVBPcHpmSEJDblBFNDh5ODhNV3hWOU80QjVMVFJTMFo5blZya2FPVVVHMHRMQTB1dkVqS04tejZJT3V5T1ktSFNtZXB6Wld6cVVnUGdxVU5DdHNhZ3E3b2cyb3dSUlU4ek5ENXVNMjhubkMtRV9yTzVFdC1jVWg",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797376797.0
+    },
+    {
+        "id": "0fe9413627",
+        "title_fa": "انتقاد هیلاری کلینتون از رویکرد ترامپ در برابر روسیه",
+        "title_en": "Hillary Clinton Puts Donald Trump On The Naughty List With Scathing Christmas Cartoon",
+        "summary": [
+            "به گزارش هاف‌پست، هیلاری کلینتون با بازنشر یک کاریکاتور به مناسبت کریسمس، مواضع دونالد ترامپ در قبال ولادیمیر پوتین در اجلاس گروه ۲۰ را مورد انتقاد قرار داد.",
+            "این کاریکاتور با اشاره به مطالبات مسکو پیرامون اوکراین و ناتو، رویکرد دیپلماتیک ترامپ را به چالش کشیده است."
+        ],
+        "impact": "تشدید مناقشات حزبی در ایالات متحده درباره سیاست خارجی در قبال روسیه و جنگ اوکراین.",
+        "tag": "سیاست_خارجی_آمریکا",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/hillary-clinton-cartoon-donald-trump-putin_n_6b2236a4e4b0405440ffd628",
+        "clean_url": "https://www.huffpost.com/entry/hillary-clinton-cartoon-donald-trump-putin_n_6b2236a4e4b0405440ffd628",
+        "image": "http://www.bing.com/th?id=ONUT.BaH80DibWvrXZuYVEBJt_Q&pid=News",
+        "timestamp": 1797376500.0
     },
     {
         "id": "bf202322a2",
@@ -873,6 +945,24 @@
         "timestamp": 1797354000.0
     },
     {
+        "id": "34e8f92403",
+        "title_fa": "تاکید ترامپ بر جایگاه اقتصادی آمریکا در پایان نشست گروه ۲۰",
+        "title_en": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+        "summary": [
+            "به گزارش فاکس‌نیوز، دونالد ترامپ در اختتامیه نشست گروه ۲۰ در فلوریدا، ایالات متحده را قدرت برتر و پیشرو در اقتصاد جهان توصیف کرد.",
+            "ترامپ از تعهدات و سرمایه‌گذاری‌های ۶۲۵ میلیارد دلاری خبر داد و نشست دورال را گامی در جهت تامین منافع اقتصادی آمریکا خواند."
+        ],
+        "impact": "تثبیت رویکرد ملی‌گرایی اقتصادی در روابط تجاری بین‌المللی ایالات متحده.",
+        "tag": "اقتصاد_جهانی",
+        "urgency": 5,
+        "sentiment": 0.5,
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+        "clean_url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
+        "image": "http://www.bing.com/th?id=ONUT.lDN66TZXo-qY-So5aAaRlg&pid=News",
+        "timestamp": 1797352500.0
+    },
+    {
         "id": "d32df5e8ac",
         "title_fa": "مقاومت اقتصادی ج.ا در برابر فشار حداکثری ترامپ",
         "title_en": "Trump Just Got Hit with a New Problem: Western Intelligence Says Iran's Regime Can Withstand His Blockade for at Least Another Year",
@@ -1001,6 +1091,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlSzk3eUtYc3R6SURRdjZuRV9OSXNzaDN4QUlTQ2QtSVF2MXVhZEJ3RDRncWlray04aEJ4dWdaMmZiYTZSRlY3NFZRSmhHNEJfWGRHY252MlFPUS1Q",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797349767.0
+    },
+    {
+        "id": "d96a77f2ad",
+        "title_fa": "مرور منظوم وضعیت اقتصادی در یک یادداشت رسانه‌ای",
+        "title_en": "An Economic Review and Outlook Penned In Christmas Tune",
+        "summary": [
+            "به گزارش ریل‌کلیر مارکتس، نویسنده در قالب سروده‌ای کریسمسی به بررسی متغیرها و روندهای اقتصادی سال پرداخته است.",
+            "این نوشتار تحلیلی نگاهی نمادین به تغییرات الگوهای مصرف و تحولات فرهنگی-اقتصادی معاصر دارد."
+        ],
+        "impact": "بازتاب دیدگاه‌های اقتصادی در قالب رسانه‌ای غیررسمی بدون اثر فوری اجرایی.",
+        "tag": "تحلیل_اقتصادی",
+        "urgency": 1,
+        "sentiment": 0.0,
+        "source": "RealClearMarkets",
+        "url": "https://www.realclearmarkets.com/articles/2026/12/16/an_economic_review_and_outlook_penned_in_christmas_tune_1226133.html",
+        "clean_url": "https://www.realclearmarkets.com/articles/2026/12/16/an_economic_review_and_outlook_penned_in_christmas_tune_1226133.html",
+        "image": "https://assets.realclear.com/images/63/636672_6_.jpeg",
+        "timestamp": 1797349620.0
     },
     {
         "id": "f75fbddba6",
@@ -5354,115 +5462,5 @@
         "clean_url": "https://tass.com/world/2234279",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1797144600.0
-    },
-    {
-        "id": "17dcffc1cf",
-        "title_fa": "تحلیل اندیشکده یوآنی از ساختار نهادی سپاه پاسداران",
-        "title_en": "Iran’s Revolutionary Guard Is a System — Not a Strongman",
-        "summary": [
-            "اندیشکده «اتحاد علیه ایران هسته‌ای» (UANI) در تحلیلی اعلام کرده که قدرت سپاه پاسداران متکی به یک فرد خاص نیست، بلکه حاصل یک سیستم نهادینه‌شده است.",
-            "بر اساس این ارزیابی، ساختار بوروکراتیک و شبکه‌ای سپاه پاسداران امکان تداوم کارکرد آن را مستقل از اشخاص یا فرماندهان مشخص فراهم می‌کند."
-        ],
-        "impact": "این ارزیابی بر نحوه تحلیل اندیشکده‌ها و سیاست‌گذاران غربی در اتخاذ استراتژی‌های تحریمی و تقابل ساختاری موثر است.",
-        "tag": "سپاه پاسداران",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "United Against Nuclear Iran | UANI",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOME1pY2VvSW0tV2JibWU0emRtMVBDLTJ3b28xY0FDRUU3QTZOa1JLMXE3OU56WjFNbk5DajJpVnFUNDdZR25leVMwYXlpOFNBZXdkYmRTMG5PVWdXcXl0bmR4X3hwTVpoZnVnYUxpaXRNVlg3WG1KdHFmb3ZhRVg0WExtcERuYUlheTJuaWRUTnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOME1pY2VvSW0tV2JibWU0emRtMVBDLTJ3b28xY0FDRUU3QTZOa1JLMXE3OU56WjFNbk5DajJpVnFUNDdZR25leVMwYXlpOFNBZXdkYmRTMG5PVWdXcXl0bmR4X3hwTVpoZnVnYUxpaXRNVlg3WG1KdHFmb3ZhRVg0WExtcERuYUlheTJuaWRUTnc",
-        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797144527.0
-    },
-    {
-        "id": "2cdf33ae11",
-        "title_fa": "برکناری نتانیاهو و روی کار آمدن آیزنکوت در اسرائیل",
-        "title_en": "Michael Che Turns Netanyahu's Ouster Into A Brutal Punchline On 'Weekend Update'",
-        "summary": [
-            "بنیامین نتانیاهو پس از سال‌ها قدرت، جای خود را به گادی آیزنکوت داد.",
-            "این تغییر مدیریتی بازتاب گسترده‌ای در محافل سیاسی و رسانه‌ای جهان داشته است."
-        ],
-        "impact": "تغییر موازنه‌های سیاسی در تل‌آویو و دگرگونی رویکردهای منطقه‌ای اسرائیل.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": 0.1,
-        "source": "HuffPost",
-        "url": "https://www.huffpost.com/entry/weekend-update-michael-che-benjamin-netanyahu-ousted_n_6b1e9663e4b0ae36ddeb6c00",
-        "clean_url": "https://www.huffpost.com/entry/weekend-update-michael-che-benjamin-netanyahu-ousted_n_6b1e9663e4b0ae36ddeb6c00",
-        "image": "http://www.bing.com/th?id=ONUT.0uxvZ_fsFg5ak2B40jDNQg&pid=News",
-        "timestamp": 1797144360.0
-    },
-    {
-        "id": "e8828db9f4",
-        "title_fa": "پایان رقابت‌های انتخاباتی میان‌دوره ۲۰۲۶ کنگره",
-        "title_en": "14 numbers that tell the story of the 2026 midterm elections",
-        "summary": [
-            "پرونده انتخابات میان‌دوره‌ای پرهزینه آمریکا با پیروزی دموکرات‌ها بسته شد.",
-            "این رقابت‌ها پس از ماه‌ها چالش سنگین سیاسی به خط پایان رسید."
-        ],
-        "impact": "تغییر ترکیب قدرت در ساختار قانون‌گذاری ایالات متحده.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "The Seattle Times",
-        "url": "https://www.seattletimes.com/nation-world/nation-politics/14-numbers-that-tell-the-story-of-the-2026-midterm-elections/",
-        "clean_url": "https://www.seattletimes.com/nation-world/nation-politics/14-numbers-that-tell-the-story-of-the-2026-midterm-elections",
-        "image": "http://www.bing.com/th?id=ONUT.2QDh_p47zfRnThubwyPFAg&pid=News",
-        "timestamp": 1797143580.0
-    },
-    {
-        "id": "ebaf90a048",
-        "title_fa": "بقای وزیر کار در مجلس با وجود بحران معیشت",
-        "title_en": "Iran’s labor minister survives impeachment over deepening poverty",
-        "summary": [
-            "مجلس با استیضاح احمد میدری مخالفت کرد تا بحران فقر و اعتراضات هفتگی بازنشستگان بی‌سرپرست بماند.",
-            "مسعود پزشکیان با هشدار درباره شکاف‌های داخلی، مانع برکناری وزیر شد و زمان را نامناسب خواند.",
-            "حقوق کارگران کفاف کمتر از یک‌سوم هزینه‌ها را می‌دهد اما نمایندگان پرونده ناکارآمدی رفاهی را بستند."
-        ],
-        "impact": "تداوم سوءمدیریت در صندوق‌های بازنشستگی و فشار حداکثری بر معیشت کارگران و مستمری‌بگیران.",
-        "tag": "اقتصادی",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612132579",
-        "clean_url": "https://www.iranintl.com/en/202612132579",
-        "image": "http://www.bing.com/th?id=ONUT.-YLPhCLK3qbVcSyq7RorCg&pid=News",
-        "timestamp": 1797140580.0
-    },
-    {
-        "id": "d287075c21",
-        "title_fa": "بحران انرژی و تعطیلی مدارس؛ فروپاشی زیرساخت‌های ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی",
-        "title_en": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
-        "summary": [
-            "ناترازی شدید برق و گاز باعث شده تا دولت برای جلوگیری از فروپاشی شبکه، مدارس و صنایع را تعطیل کند.",
-            "این وضعیت نشان‌دهنده شکست کامل سیاست‌های کلان در مدیریت منابع انرژی و اولویت‌دهی به هزینه‌های نظامی بر رفاه عمومی است.",
-            "توقف فعالیت‌های صنعتی به معنای تشدید تورم و بیکاری در ماه‌های پیش رو خواهد بود."
-        ],
-        "impact": "فلج شدن چرخ تولید و افزایش نارضایتی‌های اجتماعی به دلیل سوءمدیریت در تامین انرژی.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "i24NEWS",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797140580.0
-    },
-    {
-        "id": "54d7381403",
-        "title_fa": "وضعیت موشک‌ها و پهپادهای ج.ا پس از ضربات آمریکا و اسرائیل",
-        "title_en": "Prospects for Iranian missile and UAV capabilities after US–Israeli strikes",
-        "summary": [
-            "مؤسسه بین‌المللی مطالعات استراتژیک وضعیت توانمندی‌های موشکی و پهپادی ج.ا را بعد از حملات اخیر بررسی کرده است.",
-            "این ارزیابی نشان می‌دهد زیرساخت‌های نظامی و تسلیحاتی ج.ا تحت فشار سنگینی قرار گرفته‌اند."
-        ],
-        "impact": "آسیب‌پذیری بیشتر ارکان نظامی ج.ا در برابر حملات هدفمند هوایی",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "The International Institute for Strategic Studies",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFc4LUxNRDBDNlJ2ZzZKREw4bTRwa0hTeUcwUFo1dXVnaDg4amU5QVk5bHZBcjk1WkRlVGdLaEtjb3NQcVdFQ3dWVXNkak1FWXRnRHVMUzVmTzBqWDBXZGZyMHdIR3pQVmMwbW9lX1dWSlY5MlJrWGRrQmc1Nm5HYUxVRVl1clZpTUo3WTU4SEc2YUV4OURMSkFtZGNTcTYyd1NZV2Y1OHg2YUZQd1pEbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFc4LUxNRDBDNlJ2ZzZKREw4bTRwa0hTeUcwUFo1dXVnaDg4amU5QVk5bHZBcjk1WkRlVGdLaEtjb3NQcVdFQ3dWVXNkak1FWXRnRHVMUzVmTzBqWDBXZGZyMHdIR3pQVmMwbW9lX1dWSlY5MlJrWGRrQmc1Nm5HYUxVRVl1clZpTUo3WTU4SEc2YUV4OURMSkFtZGNTcTYyd1NZV2Y1OHg2YUZQd1pEbw",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797140381.0
     }
 ]
