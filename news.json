@@ -565,6 +565,25 @@
         "timestamp": 1797401057.0
     },
     {
+        "id": "7698048cb3",
+        "title_fa": "سایه سنگین جنگ بر سواحل جنوب؛ بوی نفت و صدای موشک به جای توریست",
+        "title_en": "A life on hold for residents on Iran's war-torn coast",
+        "summary": [
+            "زندگی در بنادر جنوبی ایران عملاً فلج شده؛ مردم به جای مسافر، شاهد سوختن نفت‌کش‌ها و شلیک موشک‌های س*پ*ا*ه از نزدیکی خانه‌هایشان هستند.",
+            "امنیت روانی در قشم و بندرعباس از بین رفته و پروژه‌های اقتصادی خرد به دلیل ترس از درگیری‌های نظامی با شکست کامل روبرو شده‌اند.",
+            "روایت شهروندان از بوی نفت خام در دریا و صدای انفجارها نشان می‌دهد که جنوب ایران به یک منطقه جنگی غیررسمی تبدیل شده است."
+        ],
+        "impact": "نابودی کامل صنعت گردشگری جنوب و تبدیل شدن زندگی روزمره مردم به بخشی از تنش‌های نظامی منطقه.",
+        "tag": "اجتماعی-نظامی",
+        "urgency": 6,
+        "sentiment": -0.8,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/world/articles/life-hold-residents-irans-war-140325120.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/life-hold-residents-irans-war-140325120.html",
+        "image": "http://www.bing.com/th?id=ONUT.HsHmFj_EovgQHHPcVNCUlw&pid=News",
+        "timestamp": 1797400980.0
+    },
+    {
         "id": "2c8e473931",
         "title_fa": "افزایش ترورهای مشکوک در مناطق مرزی ج.ا",
         "title_en": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
@@ -5448,24 +5467,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTnpqSFRWZHpRejZKTDQ1cnNMdVVfSmVTNm96NU9oTXlSME9uLXYySFlUV0FXeWVHMEpnRVNfSUktZDZ2bUo5NV9MT1ZJQThfb3NtX19ra3Ftb1laMDREMURWTHRyc3ktRUFQS0NuNHlIZjdwaXp5eHJnQzRJV1U0cFU2Ni1YZ05oZFlUOXhWeGZqLTRjYldfWV9teXpiLTNZeVgwMVJPN2VLZGo1UkV6ZzBsZlNidTVEaVEwR1JEd2RNeFpBZU5XckxYQ1Q3SkJ2TVpzNXVGUGM1UQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797166605.0
-    },
-    {
-        "id": "5c779fb8c8",
-        "title_fa": "دیدار قریب‌الوقوع آیزنکوت و ترامپ در فلوریدا",
-        "title_en": "Israel's new PM plans to meet with Trump in Florida next week — media",
-        "summary": [
-            "آیزنکوت در اولین سفر خارجی خود برای هماهنگی استراتژیک با ترامپ راهی آمریکا می‌شود",
-            "تغییر دولت در اسرائیل و همسویی با تیم ترامپ، فشار بر ج.ا را وارد فاز جدیدی می‌کند",
-            "برگزاری نشست گروه ۲۰ در مار-آ-لاگو فرصتی برای بازتعریف اتحاد امنیتی تل‌آویو و واشینگتن است"
-        ],
-        "impact": "تقویت محور ضد ج.ا و احتمال تشدید فشارهای دیپلماتیک و امنیتی در منطقه",
-        "tag": "دیپلماتیک",
-        "urgency": 7,
-        "sentiment": 0.6,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2234331",
-        "clean_url": "https://tass.com/world/2234331",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1797165540.0
     }
 ]
