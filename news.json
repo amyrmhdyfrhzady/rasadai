@@ -145,6 +145,24 @@
         "timestamp": 1797369900.0
     },
     {
+        "id": "3a7703bee0",
+        "title_fa": "دیدار ترامپ و نخست‌وزیر جدید اسرائیل با محور پرونده ایران",
+        "title_en": "Trump Expects to Discuss Iran With New Israeli Prime Minister Gadi Eisenkot Next Week",
+        "summary": [
+            "دونالد ترامپ هفته آینده میزبان گادی ایزنکوت در فلوریدا خواهد بود و پرونده ایران در صدر گفتگوهای دو طرف قرار دارد.",
+            "ترامپ تأیید کرد که پس از این دیدار ممکن است تصمیمات جدیدی درباره نحوه برخورد با جـ.ـمـ.ـهـ.ـوری اسـ.ـلـ.ـامـ.ـی اتخاذ کند."
+        ],
+        "impact": "این دیدار می‌تواند راهبرد جدید واشنگتن و تل‌آویو برای مهار تهران را وارد فاز عملیاتی کند.",
+        "tag": "دیپلماسی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "newscord",
+        "url": "https://newscord.org/article/trump-expects-to-meet-israeli-prime-minister-gadi-eisenkot-next-week-with-iran-c--Story_20261215_TrumptoMeetEisenkotNa7e68244",
+        "clean_url": "https://newscord.org/article/trump-expects-to-meet-israeli-prime-minister-gadi-eisenkot-next-week-with-iran-c--Story_20261215_TrumptoMeetEisenkotNa7e68244",
+        "image": "https://newscord.org/api/coverage-image/Story_20261215_TrumptoMeetEisenkotNa7e68244?format=landscape",
+        "timestamp": 1797368520.0
+    },
+    {
         "id": "5180f1b226",
         "title_fa": "احتمال ازسرگیری حملات اسرائیل به اهداف ج.ا با آیزنکوت",
         "title_en": "Israel likely to resume Iran attacks under Eisenkot, security expert warns",
@@ -5445,24 +5463,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd1hHSzBlNUNnQ3VoNWhpTUhpWmR0NUtPSllKSGFCT1d3RjV5akxSNzhpSW9xUlVsMldpSGdqbzh4aGNQclpxVlRZcnFkVDAwU1l0R3pkRkJld3hGTVczZnJXdDNUanplRDJTWjZta3JjN2RLZzdTTGNXRWdUT1dZX00xZkdmT1RpVlFybnhneEtNd3FoUS0tNVd0dHA0Vm1QazMwYmYyUVdKSHUxdm9sTW15WmxuQkZJQm9zdHpyNGZ5djA1Rm9Fb3piRGtweGt3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797126540.0
-    },
-    {
-        "id": "df881989ca",
-        "title_fa": "ادعای جنجالی س-پ-ا-ه درباره انفجار نفتکش‌ها در هرمز",
-        "title_en": "Three tankers under US air cover hit mines in Strait of Hormuz — IRGC",
-        "summary": [
-            "س-پ-ا-ه با انتشار بیانیه‌ای مدعی برخورد سه نفتکش با مین دریایی تحت پوشش هوایی آمریکا شد.",
-            "این ادعا تلاشی برای قدرت‌نمایی و زیر سوال بردن توان بازدارندگی آمریکا در خلیج فارس است.",
-            "اشاره به سرنگونی پهپاد MQ-9 نشان‌دهنده تلاش برای بازسازی تصویر تهاجمی پس از شکست‌های اخیر است."
-        ],
-        "impact": "افزایش تنش‌های نظامی و احتمال ناامنی در مسیرهای حیاتی انتقال انرژی جهان.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2234233",
-        "clean_url": "https://tass.com/world/2234233",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1797126300.0
     }
 ]
