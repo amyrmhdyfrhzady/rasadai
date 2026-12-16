@@ -164,6 +164,25 @@
         "timestamp": 1797362820.0
     },
     {
+        "id": "927eec9333",
+        "title_fa": "طرح جدید برای مالیات‌ستانی سنگین از مراکز داده آمریکا",
+        "title_en": "New Analysis: States Could Raise $13.6 Billion Next Year by Taxing Data Centers",
+        "summary": [
+            "مراکز داده با مصرف برق و آب بالا، فشار زیادی به زیرساخت‌های محلی وارد می‌کنند.",
+            "پیشنهاد شده با وضع مالیات ۴ سنتی بر هر کیلووات ساعت برق مصرفی، سالانه ۱۳.۶ میلیارد دلار درآمد ایجاد شود.",
+            "با تکمیل پروژه‌های در حال ساخت، این درآمد می‌تواند تا ۴۰ میلیارد دلار افزایش یابد."
+        ],
+        "impact": "افزایش هزینه‌های عملیاتی غول‌های تکنولوژی و فشار بر سودآوری مراکز داده در سراسر آمریکا.",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "Common Dreams",
+        "url": "https://www.commondreams.org/newswire/new-analysis-states-could-raise-13-6-billion-next-year-by-taxing-data-centers",
+        "clean_url": "https://www.commondreams.org/newswire/new-analysis-states-could-raise-13-6-billion-next-year-by-taxing-data-centers",
+        "image": "https://www.commondreams.org/media-library/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82NjgzNzk4My9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg1NDAwNzA1OH0.IJs35jaeCQ3jGYrrWjwnupdDJO4OtMUelRKt4Cngd3I/image.png?width=210",
+        "timestamp": 1797362280.0
+    },
+    {
         "id": "f1f1c2430e",
         "title_fa": "تلاش دولت ترامپ برای توجیه قانونی پروژه جنجالی",
         "title_en": "Trump Administration Flails to Justify Illegal Arch",
@@ -5442,23 +5461,5 @@
         "clean_url": "https://www.iranintl.com/en/202612134840",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/51e275a72af876e39008940993967824b3d88d8f-1280x851.jpg?rect=2,0,1277,851&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1797124140.0
-    },
-    {
-        "id": "78d94cc1af",
-        "title_fa": "تشدید تنش‌ها در منطقه؛ از اعتراضات داخلی تا ساقط شدن پهپاد آمریکایی",
-        "title_en": "Protests in Israel, Yemen Claims Operations, Iran Downs US Drone — Middle East News Roundup",
-        "summary": [
-            "اعتراضات داخلی در اسرائیل فشار سیاسی بر کابینه را به شدت بالا برده است.",
-            "ادعای یمن درباره عملیات‌های جدید و انهدام پهپاد آمریکایی توسط ج.ه. ابعاد نظامی درگیری‌ها را وارد فاز تازه‌ای کرده است."
-        ],
-        "impact": "افزایش ریسک درگیری نظامی مستقیم و ناپایداری بیشتر در مسیر آب‌های راهبردی منطقه",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Palestine Chronicle",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREdGSTJkdzd3aW5vdXB5eXRDMUtJR3gxVnBBWEJQNnZKdVJzcFRNUEpvQ0VLd2RzWi1LRGFOdVlRMWlJNFptRzZUMjI3Z2FEMVlMQVlzT1NHcmZpV3FETmZRYklFcGptVTJicnpBS3c1cGJlSzk1ZWhyQWd3ZnVtS2hnOFlhVHhNTE9aQlMxd3FZQk1PNU9rd2pWX1EzQXN4VzZMUS1OQldTUWh3cDFvOHZuUmhVYllWNGgtWHd2RFM?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREdGSTJkdzd3aW5vdXB5eXRDMUtJR3gxVnBBWEJQNnZKdVJzcFRNUEpvQ0VLd2RzWi1LRGFOdVlRMWlJNFptRzZUMjI3Z2FEMVlMQVlzT1NHcmZpV3FETmZRYklFcGptVTJicnpBS3c1cGJlSzk1ZWhyQWd3ZnVtS2hnOFlhVHhNTE9aQlMxd3FZQk1PNU9rd2pWX1EzQXN4VzZMUS1OQldTUWh3cDFvOHZuUmhVYllWNGgtWHd2RFM",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797120641.0
     }
 ]
