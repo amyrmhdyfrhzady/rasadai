@@ -346,6 +346,25 @@
         "timestamp": 1797401057.0
     },
     {
+        "id": "2c8e473931",
+        "title_fa": "افزایش ترورهای مشکوک در مناطق مرزی ج.ا",
+        "title_en": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+        "summary": [
+            "ترور چهره‌های مذهبی نزدیک به حاکمیت در سیستان و بلوچستان و غرب کشور، نشان‌دهنده نفوذ امنیتی در مناطق پیرامونی است.",
+            "حاکمیت با برچسب زدن به گروه‌های جدایی‌طلب، سعی در پوشش ضعف ساختار امنیتی در کنترل مرزها دارد.",
+            "تنش‌های قومی در مناطق کرد و بلوچ‌نشین، همزمان با درگیری‌های منطقه‌ای، پتانسیل تبدیل شدن به یک بحران امنیتی پایدار را دارد."
+        ],
+        "impact": "تضعیف کنترل مرکزی بر مناطق مرزی و افزایش هزینه‌های امنیتی برای ج.ا.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders",
+        "clean_url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders",
+        "image": "http://www.bing.com/th?id=ONUT.oKlaEWJPh0tzcXyYmIE8hA&pid=News",
+        "timestamp": 1797397740.0
+    },
+    {
         "id": "201a495230",
         "title_fa": "بحران انرژی در ج.ا؛ زمستان سخت و ناترازی گاز",
         "title_en": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1UzbjRPVWxlR3RwUllwYnlwTThUN2VnY2tQeXpMODItc3lNUGVZME9CR1BEMndWaXJVbjEwN3h2eS1iTWVmcHVRd0hRbTlRM0RVM0FIR1BFUEE5Y2p0U0s4SW5PXzcyU1laRkVJREg0RWU4THcxY192RjJ3RzhXbW10aEZpdFBsaXpKVU9zb090bmlfajQ2aGs2ZGw5Nll3VWpGelFB",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797158038.0
-    },
-    {
-        "id": "97a99c1246",
-        "title_fa": "توافق احتمالی دموکرات‌ها و ترامپ بر سر لایحه دفاعی",
-        "title_en": "Tammy Duckworth says ‘a deal can be made’ on defense bill",
-        "summary": [
-            "دموکرات‌ها در حال رایزنی فشرده با جمهوری‌خواهان برای خروج از بن‌بست بودجه دفاعی هستند.",
-            "مذاکرات با تیم دونالد ترامپ برای حصول توافق نهایی جریان دارد."
-        ],
-        "impact": "باز شدن گره کور بودجه دفاعی آمریکا با انعطاف طرفین درگیر.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/13/duckworth-iran-deal-defense-bill-01208947",
-        "clean_url": "https://www.politico.com/news/2026/12/13/duckworth-iran-deal-defense-bill-01208947",
-        "image": "http://www.bing.com/th?id=ONUT.vgvAmjfuCk2M28usGDk-xA&pid=News",
-        "timestamp": 1797157560.0
     }
 ]
