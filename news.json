@@ -401,6 +401,42 @@
         "timestamp": 1797411393.0
     },
     {
+        "id": "cab56b77b7",
+        "title_fa": "سفر محرمانه رئیس اف‌بی‌آی به مسکو و نارضایتی دیپلمات‌ها",
+        "title_en": "Why State Department Officials Are Pissed at Kash Patel (This Time)",
+        "summary": [
+            "کاش پتل در سفری کاملاً پنهانی به روسیه رفت و با مقامات ارشد امنیتی این کشور دیدار کرد.",
+            "این سفر بی‌خبر موجب خشم و تعجب دیپلمات‌های آمریکایی در سفارتخانه‌های منطقه شد."
+        ],
+        "impact": "ایجاد شکاف در هماهنگی‌های دیپلماتیک و امنیتی ایالات متحده در عرصه بین‌المللی.",
+        "tag": "امنیتی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "The New Republic",
+        "url": "https://newrepublic.com/post/219114/state-department-officials-kash-patel-seccret-trip",
+        "clean_url": "https://newrepublic.com/post/219114/state-department-officials-kash-patel-seccret-trip",
+        "image": "http://www.bing.com/th?id=ONUT.chW-TfhAigZl-FhN_y7bqg&pid=News",
+        "timestamp": 1797411060.0
+    },
+    {
+        "id": "671027e366",
+        "title_fa": "شکایت چهار ایالت آمریکا از توسعه‌دهندگان فناوری هوش مصنوعی",
+        "title_en": "AI companies sued by 4 states seeking more safety measures before high-risk technology is released",
+        "summary": [
+            "چهار ایالت مختلف آمریکا با ثبت شکایتی خواستار توقف عرضه سیستم‌های پرخطر هوش مصنوعی شدند.",
+            "این اقدام با هدف اعمال استانداردهای ایمنی سخت‌گیرانه‌تر پیش از گسترش این فناوری انجام گرفته است."
+        ],
+        "impact": "افزایش فشار حقوقی بر غول‌های فناوری برای کنترل محصولات هوش مصنوعی.",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "Associated Press News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/ar-AA2jGZcA",
+        "clean_url": "https://www.msn.com/en-us/news/other/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/ar-AA2jGZcA",
+        "image": "http://www.bing.com/th?id=ONUT.GDWLWhWDc5MOREtCDuxPsQ&pid=News",
+        "timestamp": 1797410575.0
+    },
+    {
         "id": "740890da97",
         "title_fa": "فشار حداکثری تـ...مپ و بحران تورم در ایران",
         "title_en": "Trump just delivered a masterclass to Iran as a painful lesson: he says its inflation is now the highest anywhere in the world",
@@ -417,6 +453,42 @@
         "clean_url": "https://www.msn.com/en-us/news/other/trump-just-delivered-a-masterclass-to-iran-as-a-painful-lesson-he-says-its-inflation-is-now-the-highest-anywhere-in-the-world/ar-AA2jHlGx",
         "image": "http://www.bing.com/th?id=ONUT.AMrQp2lVRF-hWCiPkQFOOA&pid=News",
         "timestamp": 1797410193.0
+    },
+    {
+        "id": "75ed957467",
+        "title_fa": "حمله توپخانه‌ای اسرائیل به مقر صلح‌بانان سازمان ملل در سوریه",
+        "title_en": "Israeli artillery fire kills two UN peacekeepers in Syria",
+        "summary": [
+            "شلیک گلوله توپ توسط ارتش اسرائیل به یک مرکز سازمان ملل در جنوب سوریه منجر به کشته شدن دو صلح‌بان شد.",
+            "این حمله همچنین ۱۵ زخمی برجای گذاشته و واکنش نهادهای بین‌المللی را به همراه داشته است."
+        ],
+        "impact": "افزایش تنش‌های منطقه‌ای و خطرات مستمر در مرزهای جنوبی سوریه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "CNN on MSN",
+        "url": "https://www.msn.com/en-us/news/other/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/ar-AA2jGGCR",
+        "clean_url": "https://www.msn.com/en-us/news/other/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/ar-AA2jGGCR",
+        "image": "http://www.bing.com/th?id=ONUT.hDsC0FhqBj0uWF0uW_X08Q&pid=News",
+        "timestamp": 1797410115.0
+    },
+    {
+        "id": "029533d52e",
+        "title_fa": "اعتراف پزشکیان به نقش موشکی در مهار تهدیدات خارجی",
+        "title_en": "Without missiles, Iran would have faced Gaza’s fate, Pezeshkian says",
+        "summary": [
+            "مسعود پزشکیان اذعان کرد که بدون توان موشکی، سرنوشتی مشابه غزه در انتظار کشور بود.",
+            "مقام‌های دولتی تلاش می‌کنند بحران شدید ارزی و اقتصادی را پنهان کرده و شرایط تجاری را عادی جلوه دهند."
+        ],
+        "impact": "اذعان رسمی به وابستگی بقای ساختار به قدرت نظامی در سایه فروپاشی اقتصادی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612168997",
+        "clean_url": "https://www.iranintl.com/en/202612168997",
+        "image": "http://www.bing.com/th?id=ONUT.0_46HJDR1SnX0DuGSBGyqQ&pid=News",
+        "timestamp": 1797410040.0
     },
     {
         "id": "46707b4447",
@@ -562,6 +634,24 @@
         "clean_url": "https://www.msn.com/en-ca/money/general/iran-how-war-and-poverty-are-militarizing-classrooms/ar-AA2jGyub",
         "image": "http://www.bing.com/th?id=ONUT.ZGC9VizemXbzvjR8Ck9g3A&pid=News",
         "timestamp": 1797402660.0
+    },
+    {
+        "id": "d191a79d58",
+        "title_fa": "واکنش‌های تند به اظهارات جنجالی ترامپ درباره هوش مصنوعی و چین",
+        "title_en": "'Jabbering National Security Nightmare' Trump Gets Destroyed For 1 Press Exchange At G20",
+        "summary": [
+            "اظهارات چهار دقیقه‌ای ترامپ در نشست گروه ۲۰ درباره تراشه‌ها و امنیت ملی موجی از انتقادها را برانگیخت.",
+            "وی قابلیت‌های مدیرعامل انویدیا را به مسائل امنیتی و ارتباط با پکن گره زد."
+        ],
+        "impact": "افزایش چالش‌های نظارتی بر صنایع فناوری پیشرفته در سطح جهانی.",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/trump-bet-on-the-wrong-horse-huang-response_n_6b22841ce4b06df78a838531",
+        "clean_url": "https://www.huffpost.com/entry/trump-bet-on-the-wrong-horse-huang-response_n_6b22841ce4b06df78a838531",
+        "image": "http://www.bing.com/th?id=ONUT.BaH80DibWvrXZuYVEBJt_Q&pid=News",
+        "timestamp": 1797402600.0
     },
     {
         "id": "99fa832ad6",
@@ -752,6 +842,24 @@
         "timestamp": 1797395940.0
     },
     {
+        "id": "fae4eb4ea5",
+        "title_fa": "دیدار ترامپ و شی جین‌پینگ درباره صادرات تراشه و تحولات تایوان",
+        "title_en": "Live updates: Trump discusses chip exports with Xi; Supreme Court to take up $83M E. Jean Carroll verdict",
+        "summary": [
+            "دونالد ترامپ در دیدار با همتای چینی خود از آمادگی آمریکا برای افزایش صادرات تراشه‌های کامپیوتری به چین خبر داد.",
+            "پکن مدعی شد که واشنگتن از مواضع رهبر تایوان پشتیبانی نمی‌کند."
+        ],
+        "impact": "تغییرات راهبردی در زنجیره تامین فناوری و تنظیم روابط تجاری دو قدرت بزرگ.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-ukraine-china-ai-iran-fisa-congress-live-updates-rcna614823",
+        "clean_url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-ukraine-china-ai-iran-fisa-congress-live-updates-rcna614823",
+        "image": "http://www.bing.com/th?id=ONUT.RrgU5BYxg-HX7kcqJGaLsQ&pid=News",
+        "timestamp": 1797395280.0
+    },
+    {
         "id": "3247ebfc4e",
         "title_fa": "افزایش قیمت نفت در سایه تنش‌های نظامی با ج.ا",
         "title_en": "Oil prices edge higher despite supply surplus concerns amid Iran war",
@@ -880,6 +988,24 @@
         "clean_url": "https://www.jpost.com/middle-east/iran-news/article-918419",
         "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751121",
         "timestamp": 1797386160.0
+    },
+    {
+        "id": "50982d5fd9",
+        "title_fa": "فشار حداکثری ترامپ علیه بحران‌های اقتصادی و پرونده ایران",
+        "title_en": "Trump erupts when confronted with corruption question: ‘Listen to me’",
+        "summary": [
+            "دونالد ترامپ با انتقاد شدید از وضعیت گذشته کشور، تاکید کرد که ایالات متحده را از بحران‌ها از جمله چالش‌های مرتبط با ایران نجات می‌دهد.",
+            "موضع صریح ترامپ نشان‌دهنده تداوم رویکرد فشار اقتصادی و مهار تهران است."
+        ],
+        "impact": "تشدید رویکرد سخت‌گیرانه واشنگتن در قبال توافقات و منابع مالی ایران.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "mlive",
+        "url": "https://www.mlive.com/politics/2026/12/trump-erupts-when-confronted-with-corruption-question-listen-to-me.html",
+        "clean_url": "https://www.mlive.com/politics/2026/12/trump-erupts-when-confronted-with-corruption-question-listen-to-me.html",
+        "image": "http://www.bing.com/th?id=ONUT.COJClQ4GdLrHJVsguWUn5A&pid=News",
+        "timestamp": 1797384720.0
     },
     {
         "id": "9ff8852a41",
@@ -5345,131 +5471,5 @@
         "clean_url": "https://irannewsupdate.com/news/infightings/iranian-regime-lawmaker-acknowledges-cyber-operations-calls-for-nuclear-weapons-and-links-talks-to-hormuz",
         "image": "https://irannewsupdate.com/wp-content/uploads/2026/12/68768786.png",
         "timestamp": 1797181200.0
-    },
-    {
-        "id": "af996bbdd9",
-        "title_fa": "ادعای سپاه درباره شکار دوازدهمین پهپاد آمریکایی",
-        "title_en": "Iran says it captured 12th US MQM-170 drone near Strait of Hormuz",
-        "summary": [
-            "تهران مدعی شد دوازدهمین پهپاد تجسسی آمریکا را در منطقه تنگه هرمز هدف قرار داده و به کنترل خود درآورده است.",
-            "این ادعاها در چارچوب جنگ روانی و نمایش اقتدار پوشالی سیستم نظامی ج.ه. ا. مطرح می‌شود."
-        ],
-        "impact": "افزایش تنش‌های نظامی و جنگ الکترونیک در آب‌های خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmFmNFBaU05odU5Jb3IyaXlDQnIwckpCNlZNMXR4YjBoWTFFUGdONlhiZXo4RjR2c1laT19xeXFnWW5mUEZIVkdISFRpOEt2MUM1a3V0NUp4eWJOWWswNFJ0ZC1QWGdUMGlmU2dMbnlKVWcxRGFlVUVDVzR0N1RNd3h3aldma0l4Uy05c2VVWXBnV2tRcmhyRUZyMURlQWV1ZEpBamE4emVHZC1GVG93?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmFmNFBaU05odU5Jb3IyaXlDQnIwckpCNlZNMXR4YjBoWTFFUGdONlhiZXo4RjR2c1laT19xeXFnWW5mUEZIVkdISFRpOEt2MUM1a3V0NUp4eWJOWWswNFJ0ZC1QWGdUMGlmU2dMbnlKVWcxRGFlVUVDVzR0N1RNd3h3aldma0l4Uy05c2VVWXBnV2tRcmhyRUZyMURlQWV1ZEpBamE4emVHZC1GVG93",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797178781.0
-    },
-    {
-        "id": "b5067c798a",
-        "title_fa": "رایزنی وزیر دفاع عربستان با ترامپ درباره کاهش تنش با تهران",
-        "title_en": "Scoop: Saudi defense minister to meet Trump, urge deescalation in Iran",
-        "summary": [
-            "وزیر دفاع عربستان در سفری مهم با دونالد ترامپ دیدار می کند تا راهکارهای فروکش کردن بحران با ج-م-ه-و-ر-ی ا-س-لا-م-ی را بررسی کنند.",
-            "ریاض به دنبال مهار تنش های منطقه ای است و تلاش می کند واشنگتن را به رویکردی دیپلماتیک تر ترغیب کند."
-        ],
-        "impact": "تغییر احتمالی در معادلات دیپلماتیک منطقه و تلاش عربستان برای جلوگیری از بحران نظامی جدید.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "Axios",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUNNMmZCNXo5WTE1RWMxREJkUVN0QUV5YUJHSW1haFVKMU9ZWUt0N1lZY1lsWnpFYkxJNHlHaHBjV1p2RlN2T0dEYVFGZEJtazNsazluVDVKQm42NllYcnVhSDZpNFlya0JGRDZ3UEhlUDBFNFJIakE5TnB3SHFDNkFPdmtRcHdLQjJoUA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUNNMmZCNXo5WTE1RWMxREJkUVN0QUV5YUJHSW1haFVKMU9ZWUt0N1lZY1lsWnpFYkxJNHlHaHBjV1p2RlN2T0dEYVFGZEJtazNsazluVDVKQm42NllYcnVhSDZpNFlya0JGRDZ3UEhlUDBFNFJIakE5TnB3SHFDNkFPdmtRcHdLQjJoUA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797177692.0
-    },
-    {
-        "id": "aa3ff89509",
-        "title_fa": "انتقاد شدید جیمی راسکین از طرح‌های عمرانی ترامپ",
-        "title_en": "Jamie Raskin Mocks Trump's Revamped Reflecting Pool With A Truly Slimy Nickname",
-        "summary": [
-            "نماینده دموکرات کنگره از تغییرات حوضچه یادبود لینکلن توسط ترامپ به شدت انتقاد کرد.",
-            "او این اقدامات را نشانه‌ای از دست‌درازی به اموال عمومی و فراتر رفتن از اختیارات قانونی دانست."
-        ],
-        "impact": "افزایش تنش‌های سیاسی میان دموکرات‌ها و کاخ سفید بر سر حدود اختیارات ریاست‌جمهوری.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.5,
-        "source": "HuffPost",
-        "url": "https://www.huffpost.com/entry/raskin-reflecting-pool-strait-of-warm-ooze_n_6b1f0e04e4b0ae36ddeb9668",
-        "clean_url": "https://www.huffpost.com/entry/raskin-reflecting-pool-strait-of-warm-ooze_n_6b1f0e04e4b0ae36ddeb9668",
-        "image": "http://www.bing.com/th?id=ONUT.QX3M--hu5b16yZpkYtMkIQ&pid=News",
-        "timestamp": 1797177600.0
-    },
-    {
-        "id": "d759a82e54",
-        "title_fa": "راه‌اندازی شراکت امنیت انرژی میان آمریکا و هند",
-        "title_en": "US and India launch energy security partnership",
-        "summary": [
-            "وزارت انرژی آمریکا و وزارت نفت هند شراکت جدیدی را برای تامین امنیت انرژی کلید زدند.",
-            "این توافق شامل همکاری در زمینه سوخت‌های فسیلی، فناوری‌های نو و مواد معدنی حیاتی است."
-        ],
-        "impact": "تقویت زنجیره تامین انرژی و هم‌پیمانی اقتصادی واشنگتن و دهلی نو در بازارهای جهانی.",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": 0.6,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/us/articles/us-india-launch-energy-security-012126609.html",
-        "clean_url": "https://www.yahoo.com/news/us/articles/us-india-launch-energy-security-012126609.html",
-        "image": "http://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News",
-        "timestamp": 1797177600.0
-    },
-    {
-        "id": "877bfe4f21",
-        "title_fa": "سود کلان شرکت‌های نفتی از بحران تنگه هرمز",
-        "title_en": "1 Trillion Windfall: How Can Companies, Countries Boost Energy Security",
-        "summary": [
-            "بحران و درگیری‌ها در ایران و مسدود شدن تنگه هرمز جهش قیمت نفت را به دنبال داشت.",
-            "این رویداد به سود ناخالص ۱ تریلیون دلاری شرکت‌های بزرگ انرژی جهان منجر شد."
-        ],
-        "impact": "تمرکز شرکت‌های نفتی بر ایمن‌سازی مسیرهای تجاری و ساخت خطوط لوله جایگزین.",
-        "tag": "ارز",
-        "urgency": 8,
-        "sentiment": -0.3,
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/energy/articles/1-trillion-windfall-companies-countries-031957339.html",
-        "clean_url": "https://finance.yahoo.com/energy/articles/1-trillion-windfall-companies-countries-031957339.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/3746f35aa7ab3e36dcbc78db94a4380db55bfd9ea4ef98537da1f265569972ac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F99516c1d9b08dd26e88dd40943cc93d3.png_up.jpg",
-        "timestamp": 1797177600.0
-    },
-    {
-        "id": "744e11141c",
-        "title_fa": "قطع گاز بزرگ‌ترین مراکز خرید وسط بحران انرژی",
-        "title_en": "Iran just did the unthinkable: it cut off gas to its largest shopping mall while sitting on the world’s 2nd-largest gas reserves",
-        "summary": [
-            "حکومت در دومین دارنده ذخایر گاز جهان، مجبور به قطع گاز پاساژهای بزرگ شده تا خانه‌ها یخ نزنند.",
-            "این اقدام نشان‌دهنده ابعاد فاجعه‌بار ناترازی انرژی و درماندگی مسئولان در مدیریت شبکه توزیع است."
-        ],
-        "impact": "فلج شدن بخش تجاری و خدمات در پی عمیق‌تر شدن بحران کمبود سوخت",
-        "tag": "انرژی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "National Security Journal on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-just-did-the-unthinkable-it-cut-off-gas-to-its-largest-shopping-mall-while-sitting-on-the-world-s-2nd-largest-gas-reserves/ar-AA2ju6of",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-just-did-the-unthinkable-it-cut-off-gas-to-its-largest-shopping-mall-while-sitting-on-the-world-s-2nd-largest-gas-reserves/ar-AA2ju6of",
-        "image": "http://www.bing.com/th?id=ONUT._LO1MouRltFN1utB8cyM7w&pid=News",
-        "timestamp": 1797177397.0
-    },
-    {
-        "id": "a8082051ed",
-        "title_fa": "آغاز به کار دولت جدید اسرائیل با چالش‌های سنگین امنیتی",
-        "title_en": "The 20 International and Domestic Challenges Facing Prime Minister Eisenkot",
-        "summary": [
-            "گادی آیزنکوت به عنوان نخست‌وزیر جدید اسرائیل قدرت را از نتانیاهو تحویل گرفت.",
-            "دولت ائتلافی جدید با رأی شکننده ۵۸ به ۵۰ در کنست شکل گرفته و چالش‌های بزرگی در حوزه داخلی و سیاست خارجی پیش رو دارد."
-        ],
-        "impact": "تغییر ساختار سیاسی تل‌آویو و رویکردهای جدید در قبال پرونده هسته‌ای و نظامی تهران.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.1,
-        "source": "The Media Line",
-        "url": "https://themedialine.org/top-stories/the-20-international-and-domestic-challenges-facing-prime-minister-eisenkot/",
-        "clean_url": "https://themedialine.org/top-stories/the-20-international-and-domestic-challenges-facing-prime-minister-eisenkot",
-        "image": "https://themedialine.org/wp-content/uploads/2026/12/GettyImages-2309282298-e1797176238359.jpg",
-        "timestamp": 1797176340.0
     }
 ]
