@@ -1,5 +1,23 @@
 [
     {
+        "id": "e0ee480a16",
+        "title_fa": "افزایش تنش و ثبت هزاران حمله در خاک سوریه",
+        "title_en": "Syria records over 5,000 Israeli violations in two years — foreign minister",
+        "summary": [
+            "وزیر خارجه سوریه از ثبت بیش از پنج هزار مورد اقدام نظامی منسوب به اسرائیل طی دو سال اخیر خبر داد.",
+            "دمشق خواستار واکنش صریح شورای امنیت سازمان ملل متحد به این رویدادها شد."
+        ],
+        "impact": "تشدید بحران مرزی و افزایش بی‌ثباتی در منطقه جولان.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2237383",
+        "clean_url": "https://tass.com/world/2237383",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797530760.0
+    },
+    {
         "id": "f774f7b911",
         "title_fa": "شکست استراتژیک ج.ا در سایه پیروزی‌های نظامی",
         "title_en": "Report: Iran war won militarily, but not strategically",
@@ -5452,23 +5470,5 @@
         "clean_url": "https://www.channelnewsasia.com/commentary/israel-prime-minister-iran-war-gaza-change-6714891",
         "image": "https://dam.mediacorp.sg/image/upload/s--uLKY5Mp5--/c_crop,h_533,w_666,x_0,y_1/c_fill,g_center,h_598,w_747/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T050931Z_2_LYNXMPEMB90E2_RTROPTP_3_ISRAEL-POLITICS.JPG?itok=qz3fvyju",
         "timestamp": 1797264000.0
-    },
-    {
-        "id": "d8e88172de",
-        "title_fa": "فشار طیف چپ دموکرات برای توقف تقابل با ج.ا",
-        "title_en": "Colorado Dem calls for end to Iran war",
-        "summary": [
-            "بخشی از بدنه حزب دموکرات در کلرادو با رویکردی انفعالی، خواستار پایان تنش‌ها با تهران شده‌اند.",
-            "این صداها نشان‌دهنده شکاف در استراتژی سیاست خارجی دموکرات‌ها در قبال خاورمیانه است."
-        ],
-        "impact": "تضعیف احتمالی اجماع واشنگتن برای اعمال فشار حداکثری بر تهران.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "JNS",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWbDRRd2g2WWUwck9TYUx3Z0I5OGptZG45aS1JQTNqa1o4YWlxNnBSU01NQnZuQWVFQWlIV3Rqc3JXelNqZm9qN0ZrZkRsOVRTLUpCWmY1OUJTQWN4RzRFbGFDOTZlUVhtMWtFbEdfd0JKUTNyUUc2dFR6MEk?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWbDRRd2g2WWUwck9TYUx3Z0I5OGptZG45aS1JQTNqa1o4YWlxNnBSU01NQnZuQWVFQWlIV3Rqc3JXelNqZm9qN0ZrZkRsOVRTLUpCWmY1OUJTQWN4RzRFbGFDOTZlUVhtMWtFbEdfd0JKUTNyUUc2dFR6MEk",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797263397.0
     }
 ]
