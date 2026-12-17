@@ -708,6 +708,24 @@
         "timestamp": 1797465600.0
     },
     {
+        "id": "04c706b0e2",
+        "title_fa": "مروری بر کارنامه و مسیر سیاسی دونالد ترامپ",
+        "title_en": "Donald Trump",
+        "summary": [
+            "دونالد ترامپ به عنوان چهره جنجالی عرصه بیزینس و سیاست شناخته می شود.",
+            "مسیر رسیدن او به قدرت در سال ۲۰۱۶ معادلات سیاسی ایالات متحده را دگرگون کرد."
+        ],
+        "impact": "بازگشت احتمالی او به قدرت تاثیر مستقیم بر سیاست خارجی و فشارهای اقتصادی بر جـ.هـ.وـ.رـ.ی اـ.سـ.لاـ.مـ.ی خواهد داشت.",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0.1,
+        "source": "irishstar",
+        "url": "https://www.irishstar.com/all-about/donald-trump",
+        "clean_url": "https://www.irishstar.com/all-about/donald-trump",
+        "image": "https://www.irishstar.com/nav-web-static/release-NAV-15775-8d8c999f0e50c5ef567dff07cc5b24c06c3c9332/public/assets/irishstar/logos/logo-irishstar-social-sharing.png",
+        "timestamp": 1797465240.0
+    },
+    {
         "id": "78ea20c0ba",
         "title_fa": "دور زدن تـحریم‌ها با کمک شبکه‌های ترکیه",
         "title_en": "US court case exposes how Iran taps into Turkey’s corporate and financial sectors to evade sanctions",
@@ -5444,23 +5462,5 @@
         "clean_url": "https://scanx.trade/stock-market-news/global/irgc-says-two-tankers-that-struck-mines-were-under-us-escort/58820997",
         "image": "https://news-images.dhan.co/irgc-says-two-tankers-that-struck-mines-were-under-us-escort.jpg",
         "timestamp": 1797246600.0
-    },
-    {
-        "id": "9f48566211",
-        "title_fa": "کاهش قیمت بنزین در آمریکا به زیر ۳ دلار",
-        "title_en": "Map Shows States Where Average Gas Price Is Under $3",
-        "summary": [
-            "میانگین قیمت بنزین در چندین ایالت آمریکا به دلیل کاهش تقاضا و تغییرات بازار به زیر ۳ دلار رسیده است",
-            "این روند نزولی، فشار تورمی بر مصرف‌کنندگان آمریکایی را تا حدی کاهش داده است"
-        ],
-        "impact": "بهبود نسبی قدرت خرید خانوارها و کاهش فشارهای تورمی در آمریکا",
-        "tag": "اقتصادی",
-        "urgency": 4,
-        "sentiment": 0.5,
-        "source": "Newsweek",
-        "url": "https://www.newsweek.com/map-shows-states-where-average-gas-price-is-under-3-12823291",
-        "clean_url": "https://www.newsweek.com/map-shows-states-where-average-gas-price-is-under-3-12823291",
-        "image": "http://www.bing.com/th?id=ONUT.Pe5GYJ32itKmPpJ5zkdFBw&pid=News",
-        "timestamp": 1797246180.0
     }
 ]
