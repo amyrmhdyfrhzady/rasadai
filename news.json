@@ -290,6 +290,25 @@
         "timestamp": 1797491384.0
     },
     {
+        "id": "e426372f2b",
+        "title_fa": "حمله همزمان به هشت نفتکش؛ تشدید تنش در خلیج فارس",
+        "title_en": "Iran hits at least eight oil tankers in a day, sources say",
+        "summary": [
+            "هدف قرار دادن هشت نفتکش در یک شبانه روز، نشان‌دهنده تغییر استراتژی ج.ا برای ایجاد ناامنی گسترده در آب‌های منطقه است.",
+            "این حجم از حملات همزمان، توانایی پدافندی و نظارتی نیروهای ائتلاف را به چالش کشیده و ریسک بیمه کشتی‌ها را به سقف می‌رساند.",
+            "ج.ا با این اقدام عملاً در حال گروگان‌گیری انرژی جهان برای خروج از بن‌بست فشارهای بین‌المللی است."
+        ],
+        "impact": "جهش ناگهانی قیمت نفت و احتمال واکنش نظامی مستقیم علیه زیرساخت‌های بندری ج.ا.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+        "clean_url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797489900.0
+    },
+    {
         "id": "c74573cf4c",
         "title_fa": "مرگ یک افسر سـپـاه در غرب کشور",
         "title_en": "IRGC officer dies during mission in western Iran",
@@ -5444,23 +5463,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQS1FxRTNwTk1ueW5zYlAtT3U1RTFpTUZjVXY2WUZhZWFERGV5TllqMDhfZnZ5c0ZUUWlJNHZSdVBjbW5seGNpV3F1RVlickd1U2ZHRnlScDdFUERVLXNaZm9xX19IOUJjSlo5bFBKUGVQTTNJakQ2aDJoalB1cmpSWGJ2RTBRU3owbFNBdkdqS1h6QlllQVVLM3h3STNzODBFQ3hvWmtLMW1OdWJlMXJkQkFMVFlrc2JER0Z2QWhLdVVyQlMzbGdicGJfMjA5Wl95N19veGtROFVVLVBqajlRUUFiNjBQejladF9rZXdJZ2RGbmlFZkFpR2JwTWdaSmNCeXdmeXZB",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797247511.0
-    },
-    {
-        "id": "10d34fac29",
-        "title_fa": "سپاه: نفتکش‌های آسیب‌دیده زیر اسکورت نظامی آمریکا بودند",
-        "title_en": "IRGC says two tankers that struck mines were under US escort",
-        "summary": [
-            "سپاه پاسداران مدعی شد دو فروند نفتکش در زمان برخورد با مین تحت اسکورت نیروی دریایی آمریکا قرار داشتند.",
-            "این ادعا حضور مستقیم ناوگان آمریکا در صحنه حادثه را برجسته می‌کند و سوالاتی درباره امنیت مسیرهای تجاری ایجاد کرده است."
-        ],
-        "impact": "افزایش هزینه‌های بیمه دریایی و تنش‌های نظامی در آب‌های خلیج فارس و تنگه هرمز.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "scanx",
-        "url": "https://scanx.trade/stock-market-news/global/irgc-says-two-tankers-that-struck-mines-were-under-us-escort/58820997",
-        "clean_url": "https://scanx.trade/stock-market-news/global/irgc-says-two-tankers-that-struck-mines-were-under-us-escort/58820997",
-        "image": "https://news-images.dhan.co/irgc-says-two-tankers-that-struck-mines-were-under-us-escort.jpg",
-        "timestamp": 1797246600.0
     }
 ]
