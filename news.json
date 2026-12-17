@@ -1,5 +1,24 @@
 [
     {
+        "id": "c0c15fbcb4",
+        "title_fa": "دولت جدید اسرائیل به دنبال تغییر مسیر در قبال تهران",
+        "title_en": "New government in Israel: Easy wins, hard questions, and an image to repair",
+        "summary": [
+            "کابینه جدید اسرائیل قصد دارد چهره بین‌المللی این کشور را بازسازی کند.",
+            "سیاست‌های دوران نتانیاهو در خصوص غزه، فلسطین و پرونده ایران بازنگری می‌شود.",
+            "این تغییرات در بحبوحه چالش‌های سنگین ژئوپلیتیک منطقه‌ای کلید خورده است."
+        ],
+        "impact": "تغییر احتمالی در دکترین امنیتی و نحوه رویارویی با جبهه نیابتی جمهوری اسلامی",
+        "tag": "منطقه‌ای",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/explained/explained-global/new-government-israel-easy-wins-hard-questions-image-to-repair-11008862/",
+        "clean_url": "https://indianexpress.com/article/explained/explained-global/new-government-israel-easy-wins-hard-questions-image-to-repair-11008862",
+        "image": "https://images.indianexpress.com/2026/12/Israel_Politics_2_535-e8a30.jpg?w=1024",
+        "timestamp": 1797467400.0
+    },
+    {
         "id": "ae21780a2a",
         "title_fa": "انتقاد از اسکان نظامیان آمریکایی در هتل‌ها حین جنگ با ای-ران",
         "title_en": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says",
@@ -5448,25 +5467,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sRlllanUza29pTjh6ZDVBLVVLdjFUNDNIVW83Q3N2WVdzNERiVFVQS1lkVk5Hd2Nqdnl6QVB3VVJSVWFDYzZRUl9JakFXTHMtWHNqNFlGM1pvREJCdjA4",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797210106.0
-    },
-    {
-        "id": "bb305c44ee",
-        "title_fa": "فلج شدن ناوگان ترانزیت ایران در مرزها",
-        "title_en": "Over 26,000 trucks held up at Iran's borders",
-        "summary": [
-            "بیش از ۲۶ هزار کامیون به دلیل تحریم‌ها و مسدود شدن مسیرهای پرداخت در مرزها زمین‌گیر شده‌اند.",
-            "زمان انتظار برای عبور از مرز به ۲۵ روز رسیده و هزینه‌های حمل‌ونقل تا سه برابر افزایش یافته است.",
-            "فرسودگی ناوگان، کمبود سوخت و بدقولی دولت در پرداخت کرایه‌ها، کمر رانندگان را شکسته است.",
-            "تحریم‌های بانکی عملاً صادرات و واردات زمینی را به بن‌بست کشانده است."
-        ],
-        "impact": "توقف کامل چرخ‌های لجستیک کشور و افزایش شدید قیمت کالاهای وارداتی در بازار داخلی.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612146044",
-        "clean_url": "https://www.iranintl.com/en/202612146044",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/ff21e505e098790a77dfed16cdca122c159afe08-600x400.png?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1797207180.0
     }
 ]
