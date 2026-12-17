@@ -1,5 +1,23 @@
 [
     {
+        "id": "ebb420a9da",
+        "title_fa": "نشست آژانس درباره هوش مصنوعی و امنیت اتمی",
+        "title_en": "International Workshop on Artificial Intelligence for Nuclear Security",
+        "summary": [
+            "آژانس بین‌المللی انرژی اتمی کارگاهی برای بررسی کاربرد هوش مصنوعی در تاسیسات هسته‌ای برگزار کرده است.",
+            "هدف این نشست، شناخت فرصت‌ها و چالش‌های امنیتی استفاده از فناوری‌های نوین در بخش اتمی است."
+        ],
+        "impact": "تلاش نهادهای بین‌المللی برای تنظیم چارچوب‌های امنیتی جدید پیرامون فناوری‌های پیشرفته اتمی.",
+        "tag": "هسته‌ای",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "iaea.org",
+        "url": "https://www.iaea.org/events/evt2504955",
+        "clean_url": "https://www.iaea.org/events/evt2504955",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797482760.0
+    },
+    {
         "id": "1bd2688e33",
         "title_fa": "دعوای سیاسی در اسرائیل بر سر حمله به ایران",
         "title_en": "Israel’s Yashar party accuses former ministers of spreading lies about Eisenkot’s stance on Iran strike",
@@ -5449,23 +5467,5 @@
         "clean_url": "https://english.dhanamonline.com/markets/nifty-targets-26000-as-markets-eye-further-gains-this-week-9004256",
         "image": "https://media.assettype.com/dhanamonline-english/2026-07-09/ba2w0emf/morningbusiness.png?w=480&auto=format,compress&fit=max",
         "timestamp": 1797215280.0
-    },
-    {
-        "id": "48e85baf2b",
-        "title_fa": "ترامپ: آیزنکوت هم مسیر نتانیاهو را در قبال ایران می‌رود",
-        "title_en": "Trump says Israel’s new premier Eisenkot's attitude on Iran 'similar' to Netanyahu",
-        "summary": [
-            "دونالد ترامپ رویکرد نخست‌وزیر جدید اسرائیل در قبال ایران را کاملاً همسو با سیاست‌های بنیامین نتانیاهو ارزیابی کرد.",
-            "این موضع‌گیری نشان می‌دهد تغییرات مدیریتی در تل‌آویو تأثیری بر فشار حداکثری علیه ته‌ران نخواهد گذاشت."
-        ],
-        "impact": "تداوم خط مشی سخت‌گیرانه اسرائیل علیه برنامه‌های منطقه‌ای و اتمی جـ.ا.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWnZKQ1RtTnlmaVhaTHdCZkQwbkppLUtHVjVqSGJzMnhreV83MFdUaFc0OFB3QUNkRk9xWklGSEg5c0czZlc2eUFmOGxGZjJqS2JzSExMd2hvTW96SGFhengzQzk2aUNvWkR6ZDktbUNBdW1HdVJXT3gxMUFncUpJRGlvTndNbWViSFpkUV9hMkxLVWI3aV9xRmVGamJIYkUzaVplNlEwLTNYMl9XYXB6ejYzNlAyUUxqMVdoNm9n?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWnZKQ1RtTnlmaVhaTHdCZkQwbkppLUtHVjVqSGJzMnhreV83MFdUaFc0OFB3QUNkRk9xWklGSEg5c0czZlc2eUFmOGxGZjJqS2JzSExMd2hvTW96SGFhengzQzk2aUNvWkR6ZDktbUNBdW1HdVJXT3gxMUFncUpJRGlvTndNbWViSFpkUV9hMkxLVWI3aV9xRmVGamJIYkUzaVplNlEwLTNYMl9XYXB6ejYzNlAyUUxqMVdoNm9n",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797213754.0
     }
 ]
