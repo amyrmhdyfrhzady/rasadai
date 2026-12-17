@@ -308,6 +308,25 @@
         "timestamp": 1797491384.0
     },
     {
+        "id": "611b394146",
+        "title_fa": "تهدید ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی به حمله علیه ناوهای آمریکایی",
+        "title_en": "Orders are issued: Iran is ready to declare war on the US Navy to break the blockade and start attacking warships",
+        "summary": [
+            "تهران با ادعای شکستن محاصره دریایی، مجوز حمله به ناوهای جنگی آمریکا را صادر کرده است.",
+            "این لفاظی‌ها بخشی از استراتژی جنگ روانی برای فرار از فشارهای اقتصادی و تحریم‌های نفتی است.",
+            "افزایش تنش در آب‌های خلیج فارس، ریسک درگیری مستقیم نظامی را به بالاترین سطح رسانده است."
+        ],
+        "impact": "افزایش بی‌سابقه ریسک درگیری نظامی و ناامنی در مسیرهای حیاتی انتقال انرژی.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/orders-are-issued-iran-is-ready-to-declare-war-on-the-us-navy-to-break-the-blockade-and-start-attacking-warships/ar-AA2jMB4z",
+        "clean_url": "https://www.msn.com/en-us/news/other/orders-are-issued-iran-is-ready-to-declare-war-on-the-us-navy-to-break-the-blockade-and-start-attacking-warships/ar-AA2jMB4z",
+        "image": "http://www.bing.com/th?id=ONUT.jAKRD9CB-Tm5I1HQZzT-0w&pid=News",
+        "timestamp": 1797490664.0
+    },
+    {
         "id": "e426372f2b",
         "title_fa": "حمله همزمان به هشت نفتکش؛ تشدید تنش در خلیج فارس",
         "title_en": "Iran hits at least eight oil tankers in a day, sources say",
@@ -5447,23 +5466,5 @@
         "clean_url": "https://www.iranintl.com/en/202612146263",
         "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
         "timestamp": 1797248040.0
-    },
-    {
-        "id": "7442ff4fec",
-        "title_fa": "انزوای پوتین و ترامپ در نشست گروه ۲۰",
-        "title_en": "Entire G20 Slams Putin—and by Extension, Trump—at Summit",
-        "summary": [
-            "اجماع جهانی در نشست گروه ۲۰ علیه سیاست‌های پوتین، سایه سنگینی بر عملکرد ترامپ نیز انداخته است",
-            "رویکردهای بین‌المللی ترامپ در این نشست با انتقادات جدی مواجه شده است"
-        ],
-        "impact": "تضعیف جایگاه دیپلماتیک ترامپ در ائتلاف‌های بین‌المللی",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "The New Republic",
-        "url": "https://newrepublic.com/post/218981/world-leaders-donald-trump-vladimir-putin-g20",
-        "clean_url": "https://newrepublic.com/post/218981/world-leaders-donald-trump-vladimir-putin-g20",
-        "image": "http://www.bing.com/th?id=ONUT.4LTuGykkFCPZVxm6wxP9Ew&pid=News",
-        "timestamp": 1797247920.0
     }
 ]
