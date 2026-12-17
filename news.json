@@ -308,6 +308,24 @@
         "timestamp": 1797478851.0
     },
     {
+        "id": "423aeeeade",
+        "title_fa": "بحران انرژی در ایران و دستور استفاده از بخاری نفتی",
+        "title_en": "Iran could face a 50% energy shortfall this winter. Officials are telling citizens to prepare kerosene heaters.",
+        "summary": [
+            "ایران با وجود دارا بودن ذخایر عظیم گاز، در تامین نیاز داخلی با کمبود جدی روبه‌رو است.",
+            "مقام‌های حکومتی به شهروندان هشدار داده‌اند که خود را برای قطعی‌های گسترده و کمبود پنجاه درصدی انرژی در زمستان آماده کنند."
+        ],
+        "impact": "فلج شدن صنایع، تشدید نارضایتی عمومی و فروپاشی تدریجی ساختار تامین انرژی کشور.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "International Business Times on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-could-face-a-50-energy-shortfall-this-winter-officials-are-telling-citizens-to-prepare-kerosene-heaters/ar-AA2jLVKf",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-could-face-a-50-energy-shortfall-this-winter-officials-are-telling-citizens-to-prepare-kerosene-heaters/ar-AA2jLVKf",
+        "image": "http://www.bing.com/th?id=ONUT.GCWlOlgEJkP86eM_zLmlOA&pid=News",
+        "timestamp": 1797478382.0
+    },
+    {
         "id": "b9d6b023a9",
         "title_fa": "جنگی که تمام نمی‌شود",
         "title_en": "The War That Cannot Finish",
@@ -5446,23 +5464,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUmJLRy1PdU1PZUJNbnNhM2tlUk1DMDlBU1RSQi16OExjMkZXaFpMeGVWUzJaX0xmYnMyMWhLTmpmZUxrbU52VzY2cGZiemI3NEhNcDN6Y1RvR2FfNnN2NmtXT1BzcTZkNW4wcklFcnMtTmJlZHlaU3RrbHdjNUhRbUpyZUp6aDNPYnpoc1YyQ3pkT3RKMXFhRXZ6ZVpIbHdLMmlPOWlTN2l4cHF4TV8xclpXNmhsdWFVTlBXSzR3",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797233940.0
-    },
-    {
-        "id": "909133415a",
-        "title_fa": "کشیده شدن پای کویت به مخمصه تنش با ج.ا",
-        "title_en": "Kuwait drawn back into Iran conflict after reported US base strike",
-        "summary": [
-            "کویت پس از گزارش‌هایی درباره حمله به پایگاه آمریکایی در خاک این کشور، ناخواسته وارد دایره درگیری‌های مستقیم منطقه‌ای شد.",
-            "این رویداد نشان می‌دهد که چتر امنیتی پایگاه‌های خارجی در خلیج فارس دیگر سپر مطمئنی برای کشورهای میزبان نیست."
-        ],
-        "impact": "افزایش شدید ریسک امنیتی برای کشورهای حاشیه جنوبی خلیج فارس در تقابل‌های نظامی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Arab Weekly",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQazlpNldCZUlxYm1wdUpJY3FkdmNqazVHc2ZNSVgwQ0VMVndvd1hsUm0tUE5SZUZYbFZ2a3otRXVQU3VpNDB0S0xCR2x1d0Vhall5enVnbktOX3Rad2pLVXlLUERDWDRkdlRULVFjek8zajExNDB5SjVpWUdMRGRqZVVXdDdhX3VyVkhnSjBrbGI?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQazlpNldCZUlxYm1wdUpJY3FkdmNqazVHc2ZNSVgwQ0VMVndvd1hsUm0tUE5SZUZYbFZ2a3otRXVQU3VpNDB0S0xCR2x1d0Vhall5enVnbktOX3Rad2pLVXlLUERDWDRkdlRULVFjek8zajExNDB5SjVpWUdMRGRqZVVXdDdhX3VyVkhnSjBrbGI",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797233562.0
     }
 ]
