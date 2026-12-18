@@ -380,6 +380,24 @@
         "timestamp": 1797563515.0
     },
     {
+        "id": "404dc05624",
+        "title_fa": "ثبت رکورد تازه در حملات به نفتکش‌ها در خلیج فارس",
+        "title_en": "Tanker Attacks Hit One-Day High as Iran Targets Gulf Oil Routes: Report",
+        "summary": [
+            "حملات پهپادی به هشت نفتکش در یک روز، بالاترین آمار ثبت شده از زمان آغاز درگیری‌هاست.",
+            "تمرکز عملیات روی مسیرهای صادراتی عمان و تنگه هرمز برای مختل کردن شریان‌های انرژی است."
+        ],
+        "impact": "فلج شدن تردد نفتکش‌ها و جهش آنی قیمت انرژی در بازارهای جهانی.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/",
+        "clean_url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers",
+        "image": "http://www.bing.com/th?id=ONUT.UX9VE_YdTObLoemZL2Lvdw&pid=News",
+        "timestamp": 1797562920.0
+    },
+    {
         "id": "2485a97bc6",
         "title_fa": "درگیری دریایی در تنگه هرمز و تشدید تنش‌ها",
         "title_en": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
@@ -778,6 +796,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XNEFfTVI0dFJNQ0JOWkVYbG13RzFDZEtxVXJ4RHpXMjczMk1IeXBfN3REdVJhaHRqeHBDZjZteG1ldU1LMFdDNGplY2o4cGtPZ2tGMkN0a2JIendRQXpRSFVuMnAwX2R2TmIzWWJWS2hUYVRDalUtZ2k1eWQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797541369.0
+    },
+    {
+        "id": "d95de2431f",
+        "title_fa": "تغییر مسیر کریدورهای انرژی و تجارت آفریقای جنوبی تحت تاثیر جنگ",
+        "title_en": "The Iran War Is Reshaping Southern Africa’s Energy And Trade Corridors",
+        "summary": [
+            "پروژه‌های اورانیوم مالاوی و ترمینال غلات موزامبیک نقشه تجاری منطقه را تغییر داده‌اند.",
+            "تنش‌های خاورمیانه کشورها را به سمت تامین امنیت انرژی و غذایی از مسیرهای جایگزین هل داده است."
+        ],
+        "impact": "شکل‌گیری زنجیره‌های جدید تامین در خارج از محدوده بحران‌زده خاورمیانه.",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "Forbes",
+        "url": "https://www.forbes.com/sites/josephhammond/2026/12/18/the-iran-war-is-reshaping-southern-africas-energy-and-trade-corridors/",
+        "clean_url": "https://www.forbes.com/sites/josephhammond/2026/12/18/the-iran-war-is-reshaping-southern-africas-energy-and-trade-corridors",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797541200.0
     },
     {
         "id": "8b2c5d914d",
@@ -5431,41 +5467,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/the-us-navy-has-a-problem-iran-says-it-will-strike-american-ships-without-a-doubt-if-they-come-too-close-to-its-own/ar-AA2jC8tg",
         "image": "http://www.bing.com/th?id=ONUT.I16UHl-BZthp6rqAQhX2og&pid=News",
         "timestamp": 1797331422.0
-    },
-    {
-        "id": "d21fe23724",
-        "title_fa": "اعتراف رسانه‌های داخلی به هزینه‌های سنگین بن بست اقتصادی",
-        "title_en": "Tehran Announces Start of Efforts to Break the Blockade as Iranian Press Warns of the Mounting Cost to the Public",
-        "summary": [
-            "تهران از تلاش‌های جدید برای دور زدن محاصره اقتصادی خبر داده است.",
-            "رسانه‌های داخلی نسبت به افزایش فشارها و هزینه‌های سرسام‌آور روی دوش مردم هشدار می‌دهند."
-        ],
-        "impact": "تداوم بحران اقتصادی و تنگ‌تر شدن عرصه معیشتی برای جامعه.",
-        "tag": "اقتصاد",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Jerusalem Center for Security and Foreign Affairs",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWlhPSWR2dUpNU2pTV3M2YXE2VmRkMmNVRnlRSHpoNnUtMmFVR0JDNFNlVW9fMVVzbC16TXdSVWxfQUtoakRrOXlJMzhpNU5OMnVVTGhjZ1o2VWZFRHNqT1JXbmp0TjBpdTdTc1dNQkc2bnp4TEY2YXJRM3djcExiR2xYQ3hvQW1sd1l3aUQ5WTBHdjFETWNIMjhDVWJITm5ObGtJY3JVSWl3cDh5M0MwdWtFS0RKM1JrUUNTOHpIZ3l5MFhoYk5lYW9yMA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWlhPSWR2dUpNU2pTV3M2YXE2VmRkMmNVRnlRSHpoNnUtMmFVR0JDNFNlVW9fMVVzbC16TXdSVWxfQUtoakRrOXlJMzhpNU5OMnVVTGhjZ1o2VWZFRHNqT1JXbmp0TjBpdTdTc1dNQkc2bnp4TEY2YXJRM3djcExiR2xYQ3hvQW1sd1l3aUQ5WTBHdjFETWNIMjhDVWJITm5ObGtJY3JVSWl3cDh5M0MwdWtFS0RKM1JrUUNTOHpIZ3l5MFhoYk5lYW9yMA",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797331072.0
-    },
-    {
-        "id": "898535d310",
-        "title_fa": "مرگبار بودن وسایل گرمایشی معیوب در بحران اقتصادی",
-        "title_en": "Faulty heaters are claiming lives in Iran, and new ones can cost more than a monthly wage",
-        "summary": [
-            "ثبت بیش از ۱۵۰۰ مورد مسمومیت و نزدیک به ۱۰۰ جان‌باخته با گاز منواکسید کربن از شهریور ماه.",
-            "ناتوانی مردم در خرید وسایل گرمایشی استاندارد به دلیل تورم و حقوق‌های ناکافی."
-        ],
-        "impact": "فروپاشی استانداردهای زندگی و قربانی شدن شهروندان به دلیل فقر فزاینده.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "International Business Times on MSN",
-        "url": "https://www.msn.com/en-us/news/other/faulty-heaters-are-claiming-lives-in-iran-and-new-ones-can-cost-more-than-a-monthly-wage/ar-AA2jCMUA",
-        "clean_url": "https://www.msn.com/en-us/news/other/faulty-heaters-are-claiming-lives-in-iran-and-new-ones-can-cost-more-than-a-monthly-wage/ar-AA2jCMUA",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797330650.0
     }
 ]
