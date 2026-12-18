@@ -380,6 +380,24 @@
         "timestamp": 1797530760.0
     },
     {
+        "id": "6539f0e659",
+        "title_fa": "بحران گاز و تعطیلی مدارس زیر سایه ضربات اسرائیل",
+        "title_en": "A gas crisis is keeping schools closed and turning lights out in Iran",
+        "summary": [
+            "حملات اسرائیل به میادین گازی بزرگ در شروع درگیری‌ها، حالا با شروع سرما اثرات ویرانگر خود را نشان داده است.",
+            "کمبود شدید سوخت باعث قطعی برق و تعطیلی گسترده مدارس در سراسر کشور شده است."
+        ],
+        "impact": "فلج شدن بخش عمده‌ای از فعالیت‌های روزمره و آموزشی به دلیل ناتوانی حکومت در تأمین انرژی.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "The Wall Street Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran/ar-AA2jOCdR",
+        "clean_url": "https://www.msn.com/en-us/news/other/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran/ar-AA2jOCdR",
+        "image": "http://www.bing.com/th?id=ONUT.eoL2OEY1KCznxjx1G31wwA&pid=News",
+        "timestamp": 1797530400.0
+    },
+    {
         "id": "f774f7b911",
         "title_fa": "شکست استراتژیک ج.ا در سایه پیروزی‌های نظامی",
         "title_en": "Report: Iran war won militarily, but not strategically",
@@ -5450,23 +5468,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKaVhaak9hTHlkUWFTNnRRZTk0NEZsemRCcTg4RzVlZmFxX1AwSFBpSVEzeGo5WE5YamkxZXYyN2dVN2pURk15UU1mRHVQLUpMdHhGTmxB",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797305027.0
-    },
-    {
-        "id": "ba9a269988",
-        "title_fa": "افزایش لابی‌گری شرکت سوپرمایکرو زیر سایه قاچاق چیپ به چین",
-        "title_en": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-        "summary": [
-            "شرکت سوپرمایکرو پس از افشای قاچاق چیپ‌های انویدیا به چین، هزینه‌های لابی‌گری خود را به شدت افزایش داده است.",
-            "این شرکت با استخدام چهره‌های بانفوذ در واشنگتن، تلاش دارد از محدودیت‌های صادراتی سخت‌گیرانه فرار کند."
-        ],
-        "impact": "تشدید نظارت‌های امنیتی آمریکا بر زنجیره تأمین تکنولوژی‌های پیشرفته.",
-        "tag": "تکنولوژی",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-        "clean_url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-        "image": "http://www.bing.com/th?id=ONUT.KS7qeLsJY6bVSeCpLc2EIQ&pid=News",
-        "timestamp": 1797304260.0
     }
 ]
