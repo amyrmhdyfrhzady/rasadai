@@ -379,6 +379,25 @@
         "timestamp": 1797524580.0
     },
     {
+        "id": "6de5009e12",
+        "title_fa": "فرافکنی ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی درباره حضور نظامی آمریکا",
+        "title_en": "Iran criticizes US over reported troop relocation to civilian sites in Persian Gulf",
+        "summary": [
+            "اسماعیل بقایی با ادعای استفاده آمریکا از اماکن غیرنظامی، سعی در ایجاد شکاف بین کشورهای خلیج فارس و واشنگتن دارد.",
+            "این موضع‌گیری تلاشی برای توجیه حملات موشکی و پهپادی گذشته به کشورهای همسایه با پوشش دفاع از امنیت غیرنظامیان است.",
+            "تهران با این ادبیات به دنبال فشار بر کشورهای عربی برای کاهش همکاری‌های امنیتی با آمریکا در منطقه است."
+        ],
+        "impact": "تلاش برای ناامن جلوه دادن حضور آمریکا در کشورهای حاشیه خلیج فارس جهت تضعیف ائتلاف‌های منطقه‌ای.",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "iranintl",
+        "url": "https://www.iranintl.com/en/202612183139",
+        "clean_url": "https://www.iranintl.com/en/202612183139",
+        "image": "http://www.bing.com/th?id=ONUT.V44wXIsU2tg30uchBeKIzg&pid=News",
+        "timestamp": 1797524520.0
+    },
+    {
         "id": "7d6e68ab94",
         "title_fa": "فاز جدید تنش در تنگه هرمز؛ بلوف یا تهدید واقعی؟",
         "title_en": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
@@ -5446,23 +5465,5 @@
         "clean_url": "https://www.fxstreet.com/news/wti-flatlines-above-7650-as-traders-weigh-middle-east-tensions-forecasts-of-oil-surplus-202612150036",
         "image": "https://editorial.fxsstatic.com/images/i/West-Texas-Intermediate_1_Small.png",
         "timestamp": 1797292800.0
-    },
-    {
-        "id": "948ec80b6c",
-        "title_fa": "تهدید ترامپ به پایان دادن کار با گزینه نظامی",
-        "title_en": "Donald Trump just dropped a new Iran war threat: 'We may go offensive and just finish it all up'",
-        "summary": [
-            "ترامپ با ادبیاتی صریح از احتمال حمله تهاجمی برای بستن پرونده جمهوری اسلامی سخن گفته است.",
-            "او با تهدید به وتوی لوایح محدودکننده، دست ارتش آمریکا را برای عملیات نظامی علیه تهران باز می‌گذارد."
-        ],
-        "impact": "افزایش شدید ریسک درگیری مستقیم نظامی و خروج از فاز فشارهای صرفاً اقتصادی.",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.9,
-        "source": "National Security Journal",
-        "url": "https://www.msn.com/en-us/news/other/donald-trump-just-dropped-a-new-iran-war-threat-we-may-go-offensive-and-just-finish-it-all-up/ar-AA2jyQjH",
-        "clean_url": "https://www.msn.com/en-us/news/other/donald-trump-just-dropped-a-new-iran-war-threat-we-may-go-offensive-and-just-finish-it-all-up/ar-AA2jyQjH",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2imHlg.img?w=768&h=488&m=6",
-        "timestamp": 1797291847.0
     }
 ]
