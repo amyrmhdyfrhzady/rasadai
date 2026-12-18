@@ -327,6 +327,25 @@
         "timestamp": 1797582115.0
     },
     {
+        "id": "4e65313efc",
+        "title_fa": "فشار وزرای خارجه جهان برای توقف جنگ و بازگشت به دیپلماسی",
+        "title_en": "Ministers at Berlin gathering call for diplomatic solution to Iran war",
+        "summary": [
+            "نشست برلین با حضور مقام‌های ارشد چند کشور بر ضرورت راه‌حل دیپلماتیک برای جنگ تاکید کرد.",
+            "وزیر خارجه انگلیس از تهران خواست شرایط جهانی و منافع حاصل از توافق را بپذیرد.",
+            "مصر درباره پیامدهای ویرانگر ادامه درگیری‌ها بر اقتصاد جهانی و امنیت منطقه هشدار داد."
+        ],
+        "impact": "افزایش فشارهای بین‌المللی برای مهار بحران و باز کردن مسیر مذاکره",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.3,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/world/articles/ministers-berlin-gathering-call-diplomatic-161824193.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/ministers-berlin-gathering-call-diplomatic-161824193.html",
+        "image": "http://www.bing.com/th?id=ONUT.aD_1OfZ-iRmNm-BCmojSNg&pid=News",
+        "timestamp": 1797581940.0
+    },
+    {
         "id": "3142287877",
         "title_fa": "گزارش از افت ۱۰.۸ درصدی اقتصاد و صادرات ایران",
         "title_en": "Iran just got hit with a new problem: its economy shrank 10.8 percent, exports fell 38.3 percent and seaborne oil shipments have stopped",
@@ -399,6 +418,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9JMmExbVNITWtWQ2IyeldhSjVUYXJrVTJIbFBBblpXYkpKd2dnV1ZobDZXVjlmSmdFT0pr",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797578160.0
+    },
+    {
+        "id": "6aac2c5f5b",
+        "title_fa": "شکست طرح محدودیت اختیارات جنگی ترامپ در مجلس نمایندگان",
+        "title_en": "House narrowly rejects Iran war powers resolution in early test of Trump's strategy",
+        "summary": [
+            "مجلس نمایندگان آمریکا با اختلاف آرای بسیار کم، قطعنامه توقف حملات به ایران را رد کرد.",
+            "این رای‌گیری نشان‌دهنده نگرانی فزاینده در کنگره درباره ابعاد گسترده درگیری نظامی است.",
+            "اقدام یک‌جانبه رئیس‌جمهور آمریکا بدون مجوز کنگره، شکاف عمیقی بین قانون‌گذاران ایجاد کرده است."
+        ],
+        "impact": "باز شدن دست دولت آمریکا برای ادامه عملیات نظامی بدون موافقت رسمی کنگره",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.6,
+        "source": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/03/05/house-vote-iran-war-powers-resolution",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/03/05/house-vote-iran-war-powers-resolution",
+        "image": "http://www.bing.com/th?id=ONUT.3lhDE-GlTCqmgb-hV_L4XA&pid=News",
+        "timestamp": 1797577860.0
     },
     {
         "id": "81baa2d0a3",
@@ -5439,41 +5477,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0OUxieDgtclQyQ0NJWHVKRm5XSE9zZ3o1SzV5ZXFZZDFELWZBQjJMVlVJU2h3a2VISkhNRGFJZ2ktU2JIS2JxV0VoeHpNWUVKN0d2YkpOTUpQQQ",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797354000.0
-    },
-    {
-        "id": "34e8f92403",
-        "title_fa": "تاکید ترامپ بر جایگاه اقتصادی آمریکا در پایان نشست گروه ۲۰",
-        "title_en": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
-        "summary": [
-            "به گزارش فاکس‌نیوز، دونالد ترامپ در اختتامیه نشست گروه ۲۰ در فلوریدا، ایالات متحده را قدرت برتر و پیشرو در اقتصاد جهان توصیف کرد.",
-            "ترامپ از تعهدات و سرمایه‌گذاری‌های ۶۲۵ میلیارد دلاری خبر داد و نشست دورال را گامی در جهت تامین منافع اقتصادی آمریکا خواند."
-        ],
-        "impact": "تثبیت رویکرد ملی‌گرایی اقتصادی در روابط تجاری بین‌المللی ایالات متحده.",
-        "tag": "اقتصاد_جهانی",
-        "urgency": 5,
-        "sentiment": 0.5,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
-        "clean_url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes",
-        "image": "http://www.bing.com/th?id=ONUT.lDN66TZXo-qY-So5aAaRlg&pid=News",
-        "timestamp": 1797352500.0
-    },
-    {
-        "id": "d32df5e8ac",
-        "title_fa": "مقاومت اقتصادی ج.ا در برابر فشار حداکثری ترامپ",
-        "title_en": "Trump Just Got Hit with a New Problem: Western Intelligence Says Iran's Regime Can Withstand His Blockade for at Least Another Year",
-        "summary": [
-            "ارزیابی‌های اطلاعاتی غرب نشان می‌دهد ج.ا با وجود فروپاشی ارزش ریال و تورم نزدیک به ۹۰ درصد، حداقل یک سال دیگر توان استقامت در برابر تحریم‌های نفتی را دارد.",
-            "فشار اقتصادی شدید روی زندگی مردم عادی سایه اندکده، اما بدنه مسلح و ارکان سرکوب هنوز ضربه نهایی را دریافت نکرده‌اند."
-        ],
-        "impact": "تداوم بحران معیشتی تا زمان اثرگذاری واقعی تحریم‌ها بر نهادهای نظامی.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "nationalsecurityjournal",
-        "url": "https://nationalsecurityjournal.org/trump-just-got-hit-with-a-new-problem-western-intelligence-says-irans-regime-can-withstand-his-blockade-for-at-least-another-year/",
-        "clean_url": "https://nationalsecurityjournal.org/trump-just-got-hit-with-a-new-problem-western-intelligence-says-irans-regime-can-withstand-his-blockade-for-at-least-another-year",
-        "image": "https://nationalsecurityjournal.org/wp-content/uploads/2026/11/Donald-Trump-Speaking-2.jpg",
-        "timestamp": 1797351660.0
     }
 ]
