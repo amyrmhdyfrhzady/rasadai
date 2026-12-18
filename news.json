@@ -310,6 +310,24 @@
         "timestamp": 1797588634.0
     },
     {
+        "id": "5fe6a503a4",
+        "title_fa": "رد پیشنهاد ترامپ توسط ملانیا و ایوانکا برای سفارت سازمان ملل",
+        "title_en": "Melania Trump rules out UN ambassador job — joining Ivanka in rebuffing president",
+        "summary": [
+            "ملانیا ترامپ با رد پیشنهاد همسرش برای تصدی نمایندگی آمریکا در سازمان ملل، بر تمرکز بر فعالیت‌های فعلی خود تاکید کرد.",
+            "ایوانکا ترامپ نیز پیش‌تر پیشنهادهای مشابه برای نقش‌های دولتی را نپذیرفته بود که نشان‌دهنده استقلال عمل خانواده ترامپ در تصمیم‌گیری‌های سیاسی است."
+        ],
+        "impact": "تغییر در محاسبات ترامپ برای چینش تیم دیپلماتیک دولت جدید.",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0.1,
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/18/us-news/melania-trump-rules-out-un-ambassador-job-joining-ivanka-in-rebuffing-president/",
+        "clean_url": "https://nypost.com/2026/12/18/us-news/melania-trump-rules-out-un-ambassador-job-joining-ivanka-in-rebuffing-president",
+        "image": "http://www.bing.com/th?id=ONUT.5URPff_YA85x7XrSJTPNXA&pid=News",
+        "timestamp": 1797585960.0
+    },
+    {
         "id": "d097b6cd22",
         "title_fa": "تحرک بریتانیا برای ساخت ائتلاف غربی-عربی علیه تهران",
         "title_en": "Britain rallies European and Gulf powers over Iran conflict",
@@ -326,6 +344,43 @@
         "clean_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOczdhM2JPYlBvcHBGMWV3ZjYzTUEtaG1lQWJGTUVvRENKS2dLX1gxdi11NUNZZDhNVXFqYWJ0NFdLR3ZSU1hTZUhLeTNPMmcwZENWWWRTVDF3U1hwc1pReFRqTjR6bFg2UVd3YVc5VUJXVTdBQ1Btand0VW9VVnJiN3FheUl4ZFpCa0RTeTV3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797585615.0
+    },
+    {
+        "id": "8733d978ee",
+        "title_fa": "تقابل فدرال رزرو با ترامپ؛ دومین افزایش نرخ بهره در ۲۰۲۶",
+        "title_en": "The Fed just defied President Trump with its 2nd rate hike of 2026. History says this is what comes next for stocks.",
+        "summary": [
+            "فدرال رزرو با وجود مخالفت‌های ترامپ، نرخ بهره را برای دومین بار در سال ۲۰۲۶ افزایش داد.",
+            "تاریخ نشان می‌دهد بازارهای سهام در کوتاه‌مدت به این سیاست واکنش مثبت نشان می‌دهند، اما چشم‌انداز میان‌مدت همچنان مبهم است."
+        ],
+        "impact": "افزایش تنش میان کاخ سفید و بانک مرکزی بر سر سیاست‌های پولی.",
+        "tag": "اقتصاد",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "The Motley Fool on MSN",
+        "url": "https://www.msn.com/en-us/money/economy/the-fed-just-defied-president-trump-with-its-2nd-rate-hike-of-2026-history-says-this-is-what-comes-next-for-stocks/ar-AA2jSiMF",
+        "clean_url": "https://www.msn.com/en-us/money/economy/the-fed-just-defied-president-trump-with-its-2nd-rate-hike-of-2026-history-says-this-is-what-comes-next-for-stocks/ar-AA2jSiMF",
+        "image": "http://www.bing.com/th?id=ONUT.-RH6eFxgyIjbEQPiMrhDdA&pid=News",
+        "timestamp": 1797585301.0
+    },
+    {
+        "id": "ed27549b40",
+        "title_fa": "گزارش رسمی استرالیا: خـامـنه‌ای مسئول ترویج افراط‌گرایی و یهودستیزی است",
+        "title_en": "European, Mideast powers urge end to attacks on ships amid Iran war",
+        "summary": [
+            "کمیسیون سلطنتی استرالیا در گزارشی جامع، نهادهای وابسته به جـمـهـوری اسـلامی را به دخالت خارجی و حمایت از جریان‌های افراطی متهم کرد.",
+            "این گزارش مسئولیت نهایی اقدامات مخرب سپاه پاسداران در خاک استرالیا را مستقیماً متوجه خـامـنه‌ای می‌داند.",
+            "دولت استرالیا در پی این یافته‌ها، بودجه‌های حمایتی نهادهای وابسته به این جریان‌ها را قطع کرده است."
+        ],
+        "impact": "افزایش فشارهای دیپلماتیک و امنیتی غرب بر شبکه نفوذ جـمـهـوری اسـلامی در خارج از کشور.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612181223",
+        "clean_url": "https://www.iranintl.com/en/202612181223",
+        "image": "http://www.bing.com/th?id=ONUT.ZpobhyBoNjMw-CioR2EpCg&pid=News",
+        "timestamp": 1797585240.0
     },
     {
         "id": "b73f344e48",
@@ -1061,6 +1116,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00VVdhZnBUSnhGWk5SWmhVeC1uYWFXQllFUHVQS0xnZzNpTlVNSlFlOW52RklzUThHSFBnUks5ZXNWLUp0TnI3bmc1OUFJVVkwZUE",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797565779.0
+    },
+    {
+        "id": "675dd3c5b1",
+        "title_fa": "سقوط سهام میکرون و چالش‌های بازار تراشه‌های هوش مصنوعی",
+        "title_en": "Micron earnings test tech-fueled stock market rally",
+        "summary": [
+            "با وجود گزارش درآمدهای خیره‌کننده میکرون، افت ارزش سهام این شرکت نشان‌دهنده حساسیت بالای بازار به محدودیت‌های صادراتی تراشه به چین است.",
+            "شهادت وزیر بازرگانی آمریکا درباره محدودیت‌های انویدیا، سایه سنگینی بر آینده صنعت نیمه‌هادی‌ها انداخته است."
+        ],
+        "impact": "نوسان شدید در بازار تکنولوژی و تاثیر مستقیم بر زنجیره تامین جهانی تراشه.",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+        "clean_url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+        "image": "http://www.bing.com/th?id=ONUT.r7MRrxGpe_E3_hjcw2sG1Q&pid=News",
+        "timestamp": 1797563580.0
     },
     {
         "id": "31360759c6",
@@ -5404,78 +5477,5 @@
         "clean_url": "https://www.msn.com/en-us/money/top-stocks/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/ar-AA2jEsR8",
         "image": "http://www.bing.com/th?id=ONUT.wBfJ9VsVyYJkd8J_X2UKCg&pid=News",
         "timestamp": 1797366480.0
-    },
-    {
-        "id": "3b81c71282",
-        "title_fa": "ضربة سنگین بغداد به بازوی منطقه‌ای سپاه",
-        "title_en": "Iraq’s move against Iranian-backed Kataib Hezbollah could be major blow to Iran’s axis - analysis",
-        "summary": [
-            "اقدام دولت عراق علیه کتائب حزب‌الله، یکی از ستون‌های اصلی نفوذ منطقه‌ای ایران را هدف قرار داده است.",
-            "این اقدام می‌تواند موازنه قوا در عراق را به ضرر شبکه نیابتی تهران تغییر دهد."
-        ],
-        "impact": "تضعیف کریدور زمینی و زنجیره تامین تسلیحاتی نیابتی‌ها در منطقه.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWak96ZUZhcnU0Y3RzTWNmN2tGVEF4bEJfM2VWSk15VmhnaXVXaGNlbVRaMGFaeUpHWHdhbTEwcm1xZ1pwT2JlaUt6NHdrZUpzNWVJcjN2TXd5NEtj?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWak96ZUZhcnU0Y3RzTWNmN2tGVEF4bEJfM2VWSk15VmhnaXVXaGNlbVRaMGFaeUpHWHdhbTEwcm1xZ1pwT2JlaUt6NHdrZUpzNWVJcjN2TXd5NEtj",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797366453.0
-    },
-    {
-        "id": "938e61b020",
-        "title_fa": "ادعای ج.ا درباره تاثیر تحریم‌ها بر دارو و غذا",
-        "title_en": "Iran says US sanctions blocking food and medicine",
-        "summary": [
-            "مقام‌های تهران بار دیگر مدعی شدند تحریم‌های آمریکا مسیر ورود اقلام بشردوستانه را بسته است.",
-            "این ادعاها معمولاً ابزاری برای فرافکنی مشکلات داخلی و سوءمدیریت اقتصادی است."
-        ],
-        "impact": "تلاش برای شکستن دیوار تحریم‌ها با بهانه قراردادن موضوعات بشردوستانه",
-        "tag": "تحریم",
-        "urgency": 4,
-        "sentiment": -0.3,
-        "source": "Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUdTYVVERWxqUExTQ0NvWWd0a2dXSlV4UHFoOHI2cmxSb2hBNlg2ZXdsdlpzdDVqbU90X0xNTEpJWHV4M2U4dHU0UldsNVBnRWpMejFreWc0T0s3NWdjV3hyVzgxd2l3eFRBRFotcTV0WU52VDJQd2cwQVNqUWhZenJ5Yy1BLUFoTHU5LVExb0V4NDJLZ1lsUXV3dVRIS3Y5VHdGaS04akV3dw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUdTYVVERWxqUExTQ0NvWWd0a2dXSlV4UHFoOHI2cmxSb2hBNlg2ZXdsdlpzdDVqbU90X0xNTEpJWHV4M2U4dHU0UldsNVBnRWpMejFreWc0T0s3NWdjV3hyVzgxd2l3eFRBRFotcTV0WU52VDJQd2cwQVNqUWhZenJ5Yy1BLUFoTHU5LVExb0V4NDJLZ1lsUXV3dVRIS3Y5VHdGaS04akV3dw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797365760.0
-    },
-    {
-        "id": "c3bf8048fb",
-        "title_fa": "تلاش محسن رضایی برای دور زدن تحریم‌های آمریکا",
-        "title_en": "Iran taking concrete steps to break US blockade, top security official Rezaei says",
-        "summary": [
-            "محسن رضایی مدعی شد برنامه‌های عملیاتی برای بی‌اثر کردن تحریم‌های واشنگتن کلید خورده است.",
-            "این ادعاها در حالی مطرح می‌شود که اقتصاد کشور زیر فشار سنگین ارزی و تورم کمرشکن دست‌وپا می‌زند."
-        ],
-        "impact": "تلاش مهره‌های کلیدی امنیتی برای سرپوش گذاشتن بر شکست سیاست‌های اقتصادی با ادعاهای رسانه‌ای",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeEZMcTJEUGxwWmhmemZvZEpYUld6eXB1bHYxYzV2ektZM0FCYXdKUEVrcWNOdjVwR0RJZ0UtMFdIb2k0blFvZzZqNUZQdHRtX0VNNHBrclp1VzBDQkliaFVvUUFHSWt4STZNdXJNQ0lwY0ZubzRjcWNpRUhZM185S0NhOF9yeXppQjFqOVN3d25maEVfMlphRWNVV01WWEpZSzdOOEJrQk1WRXFzMTJYOTF6amN3MlF6V1RLM25RbzdILVllVkE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeEZMcTJEUGxwWmhmemZvZEpYUld6eXB1bHYxYzV2ektZM0FCYXdKUEVrcWNOdjVwR0RJZ0UtMFdIb2k0blFvZzZqNUZQdHRtX0VNNHBrclp1VzBDQkliaFVvUUFHSWt4STZNdXJNQ0lwY0ZubzRjcWNpRUhZM185S0NhOF9yeXppQjFqOVN3d25maEVfMlphRWNVV01WWEpZSzdOOEJrQk1WRXFzMTJYOTF6amN3MlF6V1RLM25RbzdILVllVkE",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797365694.0
-    },
-    {
-        "id": "bc65519410",
-        "title_fa": "تداوم فشار اسرائیل بر سه جبهه و خط‌ونشان ترامپ برای ج.ا",
-        "title_en": "Israel targets terror threats on 3 fronts; Trump reiterates vow to deny Iran nukes TV7 Israel Dec 15",
-        "summary": [
-            "اسرائیل با گسترش عملیات‌های خود در سه جبهه، عملاً استراتژی حذف تهدیدهای پیرامونی را به مرحله اجرا درآورده است.",
-            "ترامپ با تکرار وعده جلوگیری از دستیابی ج.ا به سلاح هسته‌ای، فضای تنفسی برای تهران را بیش از پیش تنگ کرده است.",
-            "تزریق همزمان فشار نظامی از سوی اسرائیل و تهدیدهای سیاسی ترامپ، نشان‌دهنده هماهنگی برای مهار کامل نفوذ منطقه‌ای ج.ا است."
-        ],
-        "impact": "افزایش بی‌سابقه ریسک‌های امنیتی برای ج.ا و احتمال تشدید حملات به زیرساخت‌های کلیدی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "TV7 Israel News",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaZzl0dVVqMmlEbUZjTGJjdmw5U2xPNXhKZ1I3RVRzYW9Hal82cWhUcmM3TjVGWFdnUnc0dklrQkExR0luZ0ItdVFqVFhCajJLV0JfcWhJM2dJQXF1QURPWkl3X2kyb3NlX1ZaT09IM2x1MnhkbC1B?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaZzl0dVVqMmlEbUZjTGJjdmw5U2xPNXhKZ1I3RVRzYW9Hal82cWhUcmM3TjVGWFdnUnc0dklrQkExR0luZ0ItdVFqVFhCajJLV0JfcWhJM2dJQXF1QURPWkl3X2kyb3NlX1ZaT09IM2x1MnhkbC1B",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797363147.0
     }
 ]
