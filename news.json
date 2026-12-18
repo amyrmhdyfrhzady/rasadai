@@ -453,6 +453,24 @@
         "timestamp": 1797522975.0
     },
     {
+        "id": "424652ab37",
+        "title_fa": "بازی خطرناک واشنگتن و تهران در خلیج فارس",
+        "title_en": "The U.S. and Iran are playing with fire – and Trump isn’t paying attention",
+        "summary": [
+            "افزایش خطر درگیری نظامی به دلیل تلاش جمهوری اسلامی برای شکستن محاصره دریایی و امتناع دو طرف از عقب‌نشینی.",
+            "دونالد ترامپ با ادعای پیروزی کامل و تمایل شدید تهران به توافق، واقعیت‌های میدان را نادیده می‌گیرد."
+        ],
+        "impact": "بالا رفتن ریسک تنش نظامی و بی‌ثباتی بیشتر در آب‌های خلیج فارس.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/u-iran-playing-fire-trump-232720652.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/u-iran-playing-fire-trump-232720652.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/81fc6d1f310792371d877e3bda1c8b36e71af3218ffcd0e5fb46211be311b212/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmsnbc_articles_593%2F23cd54435be657281ecde8a1f1b67f66.jpg",
+        "timestamp": 1797521220.0
+    },
+    {
         "id": "f97e4f80a5",
         "title_fa": "صعود ج.ا.ا به رتبه ۳۰ شاخص درگیری‌های ۲۰۲۶",
         "title_en": "Myanmar replaces ‘Palestine’ in ACLED’s 2026 Conflict Index as Iran rises to top 30",
@@ -5447,23 +5465,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUEFhaF9uU2RvNUFrY0RvOUtOOUpLMm40RGY0UkpxZXJ0UjVINmtKWF95VkpSaGM0RndHYmoyNUtOTXRiU2UwSFpNUjVCOVJFZndSdFRucFVYSHZLUUMyQkQ0cW8yVkpuMHV6WmJ5aE1VYk5vZ09CX0h1LWR4dkVrcWs5dlNxWWlxSmJNMWRtczUxMTZxSzN0RWxkX1o5SlhlRHJNZk93dENVNmlCdHc0SFVJdWQ1cUROeUxPb04zQTRHVXJSRHdwZ2lSOU1SaTZUZlhFbzFGbkpJNVFCTkFPWDFhSkk3ZDE2dTBN",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797294150.0
-    },
-    {
-        "id": "1220afaa18",
-        "title_fa": "پوشش سراسری تحولات بین‌المللی و تنش‌های جهانی",
-        "title_en": "WORLD NEWS",
-        "summary": [
-            "این بخش به رصد لحظه‌ای تحولات دیپلماتیک و درگیری‌های منطقه‌ای در سراسر جهان می‌پردازد.",
-            "تمرکز ویژه روی رخدادهای خاورمیانه، سیاست‌های ایالات متحده و تحولات سیاسی اروپا قرار دارد."
-        ],
-        "impact": "آگاهی از روند تحولات جهانی و بحران‌های در حال شکل‌گیری در مناطق مختلف.",
-        "tag": "جهانی",
-        "urgency": 2,
-        "sentiment": 0.0,
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/world",
-        "clean_url": "https://timesofindia.indiatimes.com/world",
-        "image": "https://static.toiimg.com/thumb/imgsize-106167,msid-136744475,width-600,resizemode-4/136744475.jpg",
-        "timestamp": 1797292800.0
     }
 ]
