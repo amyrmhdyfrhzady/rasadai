@@ -1,5 +1,23 @@
 [
     {
+        "id": "ab483253c0",
+        "title_fa": "رایزنی تل‌آویو و دهلی‌نو برای مهار اتمی ج.م.ا",
+        "title_en": "Eisenkot speaks with Indian PM Modi: 'Preventing nuclear Iran top priority'",
+        "summary": [
+            "گادی آیزنکوت در گفت‌وگو با نخست‌وزیر هند، پرونده هسته‌ای تهران را خطر اول امنیت بین‌الملل معرفی کرد.",
+            "جلب حمایت هند به عنوان یک قدرت نوظهور آسیایی برای افزایش فشار دیپلماتیک بر برنامه‌های اتمی حکومت."
+        ],
+        "impact": "تنگ‌تر شدن حلقه انزوای سیاسی و دیپلماتیک ج.م.ا در سطح آسیا.",
+        "tag": "هسته ای",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Ynetnews",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DQmdiNWMxY2lYRlpvaGR6RVNoaERLeVhSZTFRZFhzdTlWSEoweWNYZkhEOFh2M3h2YWRCUVdWMUg1RUhaMzltemR3bHl5VHhlcTRzSC1n?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DQmdiNWMxY2lYRlpvaGR6RVNoaERLeVhSZTFRZFhzdTlWSEoweWNYZkhEOFh2M3h2YWRCUVdWMUg1RUhaMzltemR3bHl5VHhlcTRzSC1n",
+        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797601182.0
+    },
+    {
         "id": "182b178a0d",
         "title_fa": "رکوردشکنی قیمت سوخت در آمریکا همزمان با بحران نظامی",
         "title_en": "After Iran war began, Americans sought transportation options less dependent on costly gas",
@@ -396,6 +414,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaC1vaGQ1eXhsUzJMNERUbEM2VG9NQzg3aEpVZHRhWTZaZ3Y0WXRkQzJPZERMdXNSMUo2Rk9ic0lLNHN2S29FSHZ4dk5zYWdIZ25mNE9qZDVMaVJjc0RwblV3bWNSV0w0WURUT01ENTZEX0hMX1NJdEkyYjBSUzZGUFJlcUpKWnIyM2lyWGQxQ0VHeGhEYlhMc3BMY3VUZFdmWG9FN2VaLUE3M2h4R0xWZVV1em5PdkIwYmRPSXVHTTNnQ0tBWVQwRzd30gHPAUFVX3lxTE9mM3djU0YyT0wtbDhBdjlLYWRYQ1UtdUdmM0hwRGpycTlRMVRTZk5DcEdqd3VZSUhlamFMWExNQVZuSXVseXVwNGpuYmNoSkhmclI5YVZFemFUVEVIS1dHWUs5d01rOGN5ejU0SU1zZGFyVklTMFVRUkJrTjQ0OFI5TWtLdkRIaG9xQkhmUVRuOE81Z2tXQmpfMnFLSzlSQjRWVE1XWm5RVmdYNjh3U1YtWmw3M3VyaXRtZlgxTUt2VHh5dVZjdi1tWURkUFJ5Zw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797572741.0
+    },
+    {
+        "id": "2db3e33fce",
+        "title_fa": "تهدید کشورهای عربی و هشدار تند تهران درباره خلیج فارس",
+        "title_en": "Why Iran is demanding compensation from five Arab countries over Iran war",
+        "summary": [
+            "تهران از پنج کشور عربی غرامت جنگی مطالبه کرده و به دنبال فشار مالی و سیاسی بر همسایگان است.",
+            "مقام‌های نظامی ج.م.ا به هرگونه همکاری منطقه‌ای با تحریم دریایی آمریکا واکنش نظامی نشان خواهند داد."
+        ],
+        "impact": "افزایش تنش در آب‌های جنوبی و احتمال درگیری با ناوگان‌های تجاری و نظامی در منطقه.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Al Jazeera on MSN",
+        "url": "https://www.msn.com/en-us/news/other/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war/ar-AA2jS6Lz",
+        "clean_url": "https://www.msn.com/en-us/news/other/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war/ar-AA2jS6Lz",
+        "image": "http://www.bing.com/th?id=ONUT.bbPZaf58Xn1etiKO6owsqA&pid=News",
+        "timestamp": 1797572296.0
     },
     {
         "id": "369614695b",
@@ -5433,42 +5469,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXRsWFY5ZjNfaWo1WU5kd3hUcEhIclBsc2hRWWxOOWxLX3lHTHphTHNrelpFb2VoekM1bEhLUU9EVnhmdkZxZ3RmVUhrNWlQaldydHhGc0ZfVXVoYkJmRXdNdHJacklsUnlYTl9oLUhnRjJOaUhBQ21Nbkg1SFA2R2VHS082VC1OM0FCWkV5dDFMV2hBS2JRYnhIZFRyZGhMd0JTQmlaWnc5MkQ1QXVlSTQxeXhsZ1NpNC1CUnFXTktkSWE0UHdJMEs3UHlod1o2",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797341925.0
-    },
-    {
-        "id": "2a28a2bfd3",
-        "title_fa": "بازگشت ربیعی به ذوب‌آهن پس از تسویه بخشی از مطالبات",
-        "title_en": "پس از یک هفته غیبت، محمد ربیعی به ذوب‌آهن برگشت",
-        "summary": [
-            "محمد ربیعی پس از یک هفته قهر و غیبت، به دلیل واریز بخشی از پول بازیکنان و کادر فنی به تمرینات ذوب‌آهن برگشت.",
-            "این مربی پیشتر به دلیل مشکلات شدید مالی و افت کیفیت زمین تمرین دست به اعتصاب زده بود."
-        ],
-        "impact": "تنش موقت در باشگاه ذوب‌آهن با تزریق قطره‌چکانی پول فروکش کرد.",
-        "tag": "ورزشی",
-        "urgency": 2,
-        "sentiment": 0.1,
-        "source": "ایران اینترنشنال",
-        "url": "https://www.iranintl.com/202612152053",
-        "clean_url": "https://www.iranintl.com/202612152053",
-        "image": "http://www.bing.com/th?id=ONUT.VXpveLz4t6yMPDQzH6-N6Q&pid=News",
-        "timestamp": 1797341520.0
-    },
-    {
-        "id": "010a7db9fc",
-        "title_fa": "فشار آلمان بر تهران؛ تنگه هرمز در کانون تنش",
-        "title_en": "German Finance Minister Klingbeil calls for end to war in Iran",
-        "summary": [
-            "درخواست وزیر دارایی آلمان برای پایان دادن به درگیری‌ها و بازگشایی تنگه هرمز، نشان‌دهنده نگرانی عمیق اروپا از امنیت انرژی است.",
-            "ادعای حمید بورد درباره بی‌اثر بودن تحریم‌های نفتی، در تضاد کامل با واقعیت‌های اقتصادی و فشارهای فزاینده بر خزانه ج.ا قرار دارد.",
-            "اروپا در حال تغییر استراتژی برای کاهش وابستگی به انرژی خاورمیانه است که این امر می‌تواند در بلندمدت، اهرم فشار اصلی تهران را خنثی کند."
-        ],
-        "impact": "افزایش انزوای دیپلماتیک و احتمال تشدید تحریم‌های نفتی علیه ج.ا.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "scanx",
-        "url": "https://scanx.trade/stock-market-news/global/german-finance-minister-klingbeil-calls-end-war-iran/58915770",
-        "clean_url": "https://scanx.trade/stock-market-news/global/german-finance-minister-klingbeil-calls-end-war-iran/58915770",
-        "image": "https://news-images.dhan.co/german-finance-minister-klingbeil-calls-end-war-iran.jpg",
-        "timestamp": 1797341340.0
     }
 ]
