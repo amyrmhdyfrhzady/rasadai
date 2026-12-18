@@ -328,6 +328,24 @@
         "timestamp": 1797588634.0
     },
     {
+        "id": "28868bcfae",
+        "title_fa": "جهش نفت به بالای ۹۰ دلار پس از حملات به نفتکش‌ها",
+        "title_en": "Brent Crude Tops $90 and WTI Holds Above $81 After Strikes Hit Eight Middle East Oil Tankers",
+        "summary": [
+            "بهای نفت برنت با عبور از کانال ۹۰ دلار، واکنش مستقیمی به ناامنی‌های اخیر در آب‌های منطقه نشان داد.",
+            "تنش‌های نظامی و ریسک عرضه، بازار انرژی را به شدت تحت تاثیر قرار داده و هزینه‌های حمل‌ونقل دریایی را بالا برده است."
+        ],
+        "impact": "افزایش قیمت انرژی مستقیماً فشار تورمی بر اقتصاد داخلی و هزینه‌های واردات را تشدید می‌کند.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "TipRanks",
+        "url": "https://www.tipranks.com/news/brent-crude-tops-90-and-wti-holds-above-81-after-strikes-hit-eight-middle-east-oil-tankers",
+        "clean_url": "https://www.tipranks.com/news/brent-crude-tops-90-and-wti-holds-above-81-after-strikes-hit-eight-middle-east-oil-tankers",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797586080.0
+    },
+    {
         "id": "5fe6a503a4",
         "title_fa": "رد پیشنهاد ترامپ توسط ملانیا و ایوانکا برای سفارت سازمان ملل",
         "title_en": "Melania Trump rules out UN ambassador job — joining Ivanka in rebuffing president",
@@ -5461,23 +5479,5 @@
         "clean_url": "https://www.iranintl.com/en/202612151711",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/84ef1a6dc34d63252b55f56429e96ca9e32c9b55-800x533.jpg?rect=37,52,641,481&amp;w=576&amp;h=432&amp;q=90&amp;fit=max&amp;auto=format",
         "timestamp": 1797369900.0
-    },
-    {
-        "id": "731fc17e13",
-        "title_fa": "هشدار درباره خطر وقوع فاجعه اتمی در پی تنش‌ها",
-        "title_en": "War on Iran brings world closer to nuclear disaster: Kuznic",
-        "summary": [
-            "تشدید درگیری‌های نظامی، ریسک فاجعه اتمی را به بالاترین حد رسانده است.",
-            "کارشناسان نسبت به پیامدهای غیرقابل کنترل اقدامات نظامی علیه ایران هشدار می‌دهند."
-        ],
-        "impact": "افزایش فوری نگرانی‌های بین‌المللی درباره احتمال وقوع بحران بزرگ هسته‌ای.",
-        "tag": "هسته ای",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Daily Observer",
-        "url": "https://www.observerbd.com/news/613855",
-        "clean_url": "https://www.observerbd.com/news/613855",
-        "image": "https://observerbd.com/2026/12/16/ob_84.1797398167.jpg",
-        "timestamp": 1797369300.0
     }
 ]
