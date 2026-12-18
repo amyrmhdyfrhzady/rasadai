@@ -1,5 +1,24 @@
 [
     {
+        "id": "53029e4e47",
+        "title_fa": "رکود سنگین اقتصادی و سقوط تولید ناخالص ایران",
+        "title_en": "Iran's economy shrinks 10.8% in six months amid war",
+        "summary": [
+            "اقتصاد کشور در نیمه نخست سال با سقوط ۱۰.۸ درصدی مواجه شد که نشان‌دهنده عمق بحران مالی است.",
+            "افت شدید صادرات نفت و تحریم‌های دریایی آمریکا عامل اصلی ۷.۷ درصد از این کسری بزرگ بوده‌اند.",
+            "بخش غیرنفتی اقتصاد نیز افت ۴ درصدی را ثبت کرد تا فشار بر معیشت مردم بیشتر شود."
+        ],
+        "impact": "فلج شدن درآمدهای نفتی دولت و تشدید بحران معیشتی و تورم در بازار داخلی.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612181737",
+        "clean_url": "https://www.iranintl.com/en/202612181737",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/0c1dbbd44536bc7a880ea572e5abea9f461895cc-1280x853.png?rect=0,1,1280,852&w=320&h=213&q=90&fit=max&auto=format",
+        "timestamp": 1797558300.0
+    },
+    {
         "id": "fd0ad4eab8",
         "title_fa": "اعتراف ام‌تی‌ان به دور زدن تحریم‌ها برای ایرانسل",
         "title_en": "MTN acknowledges role in Irancell’s purchase of restricted US technology",
@@ -5447,23 +5466,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaENYSXRxSFR5dHZJLTd4Q1FQZ2VmMnBZZXVoVHZ3Q2dwbEo0dFVIOXhHa1hpNWl3U2djb2NWSXRBd3hJbGFyUVFmOUpXbU5FWlFxRnc1ZlFWZUxNMkY1d05zUWZWaHp2YWVzamJzSWVzQUlyb0xmSDRwSndsVktSYjZDNkdKYU0wY051c3AwOEE5NlUyTVVUdHp3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797300262.0
-    },
-    {
-        "id": "0defddcc3c",
-        "title_fa": "شکاف در واشنگتن بر سر جنگ با ا...ی...ر...ا...ن",
-        "title_en": "Texas Rep. Crenshaw says he doesn't care about Vance's take on the Iran war",
-        "summary": [
-            "نماینده تگزاس اختلاف نظر خود را با موضع معاون رئیس‌جمهور علنی کرد.",
-            "بحث‌ها درباره نحوه مواجهه با تنش‌ها در کنگره بالا گرفته است."
-        ],
-        "impact": "سردرگمی در سیاست خارجی آمریکا در قبال تحولات خاورمیانه",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "WGME",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUEFhaF9uU2RvNUFrY0RvOUtOOUpLMm40RGY0UkpxZXJ0UjVINmtKWF95VkpSaGM0RndHYmoyNUtOTXRiU2UwSFpNUjVCOVJFZndSdFRucFVYSHZLUUMyQkQ0cW8yVkpuMHV6WmJ5aE1VYk5vZ09CX0h1LWR4dkVrcWs5dlNxWWlxSmJNMWRtczUxMTZxSzN0RWxkX1o5SlhlRHJNZk93dENVNmlCdHc0SFVJdWQ1cUROeUxPb04zQTRHVXJSRHdwZ2lSOU1SaTZUZlhFbzFGbkpJNVFCTkFPWDFhSkk3ZDE2dTBN?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUEFhaF9uU2RvNUFrY0RvOUtOOUpLMm40RGY0UkpxZXJ0UjVINmtKWF95VkpSaGM0RndHYmoyNUtOTXRiU2UwSFpNUjVCOVJFZndSdFRucFVYSHZLUUMyQkQ0cW8yVkpuMHV6WmJ5aE1VYk5vZ09CX0h1LWR4dkVrcWs5dlNxWWlxSmJNMWRtczUxMTZxSzN0RWxkX1o5SlhlRHJNZk93dENVNmlCdHc0SFVJdWQ1cUROeUxPb04zQTRHVXJSRHdwZ2lSOU1SaTZUZlhFbzFGbkpJNVFCTkFPWDFhSkk3ZDE2dTBN",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797294150.0
     }
 ]
