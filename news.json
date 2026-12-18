@@ -1,5 +1,23 @@
 [
     {
+        "id": "36680cde45",
+        "title_fa": "هشدار میلیبند به واشنگتن درباره تشدید تنش با تهران",
+        "title_en": "Miliband warns US against renewing hostilities against Iran",
+        "summary": [
+            "دیوید میلیبند نسبت به پیامدهای خطرناک بازگشت به سیاست‌های تقابلی و خصمانه علیه ایران هشدار داد",
+            "این موضع‌گیری نشان‌دهنده نگرانی محافل سیاسی غرب از خروج از مسیر دیپلماسی و ورود به فاز درگیری مستقیم است"
+        ],
+        "impact": "افزایش فشارهای دیپلماتیک بر دولت ترامپ برای پرهیز از اقدامات نظامی تحریک‌آمیز",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVdtSUQzbTRua1FKWXZjb1I3MGVOLVAyenZzNTZpaWQ5WEM2UzBzMXFXbkJfcFhpZzJjRFIxY3dzSWtMczZrMldHSjZScmx3cGJJWmlZZXFKUWhjZGQwWThyejFRY3VnbnNtZldNenk3SWtJNWNPN3Yza0l5MlpRSWl5ekd3TVVSRXZyZ05fVlptNW1DSWlna0ZVY3c3U3N6NHBhc2NsVEQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVdtSUQzbTRua1FKWXZjb1I3MGVOLVAyenZzNTZpaWQ5WEM2UzBzMXFXbkJfcFhpZzJjRFIxY3dzSWtMczZrMldHSjZScmx3cGJJWmlZZXFKUWhjZGQwWThyejFRY3VnbnNtZldNenk3SWtJNWNPN3Yza0l5MlpRSWl5ekd3TVVSRXZyZ05fVlptNW1DSWlna0ZVY3c3U3N6NHBhc2NsVEQ",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797614220.0
+    },
+    {
         "id": "3379673229",
         "title_fa": "اعلام تحریم‌ها و مجوز عمومی جدید آمریکا مرتبط با ایران",
         "title_en": "US issues Iran-related sanctions and general license",
@@ -346,6 +364,24 @@
         "timestamp": 1797583740.0
     },
     {
+        "id": "8050517526",
+        "title_fa": "سرمایه‌گذاری میلیاردی مایکرون و سامسونگ در صنعت نیمه‌هادی آمریکا",
+        "title_en": "Micron, Samsung make multibillion-dollar US semiconductor investments",
+        "summary": [
+            "مایکرون با سرمایه‌گذاری ۲۵ میلیارد دلاری، سایت پیشرفته بسته‌بندی تراشه در نیویورک احداث می‌کند",
+            "این پروژه بخشی از تلاش آمریکا برای کاهش وابستگی به تولیدات خارجی در حوزه تکنولوژی است"
+        ],
+        "impact": "تقویت زیرساخت‌های تولید تراشه و ایجاد هزاران فرصت شغلی در آمریکا",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": 0.8,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/articles/micron-samsung-multibillion-dollar-us-164813270.html",
+        "clean_url": "https://finance.yahoo.com/technology/articles/micron-samsung-multibillion-dollar-us-164813270.html",
+        "image": "http://www.bing.com/th?id=ONUT.kBAa9p2ydx5e8yQN1V0tkA&pid=News",
+        "timestamp": 1797583680.0
+    },
+    {
         "id": "0f620532a1",
         "title_fa": "گزارش دویچه‌وله از دور جدید حملات آمریکا همزمان با تشدید تنش‌ها",
         "title_en": "Iran: US launches fresh strikes as hostilities flare again",
@@ -381,6 +417,24 @@
         "clean_url": "https://www.msn.com/en-ca/news/other/iran-proves-trump-wrong-by-hitting-new-record-for-shipping-strikes-report/ar-AA2jSqqm",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797583438.0
+    },
+    {
+        "id": "80990c296c",
+        "title_fa": "هجوم مردم آمریکا به فروشگاه‌ها برای خرید اقلام اضطراری",
+        "title_en": "Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper products",
+        "summary": [
+            "شایعات فضای مجازی درباره خاموشی‌های گسترده باعث هجوم مردم به کاستکو برای خرید آذوقه شده است",
+            "این رفتار نشان‌دهنده بی‌اعتمادی عمومی و آسیب‌پذیری جامعه در برابر اخبار جعلی است"
+        ],
+        "impact": "افزایش تقاضای غیرعادی برای کالاهای اساسی و ایجاد اختلال در زنجیره تامین",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/small-business/articles/costco-cfo-says-members-clearing-164049925.html",
+        "clean_url": "https://finance.yahoo.com/small-business/articles/costco-cfo-says-members-clearing-164049925.html",
+        "image": "http://www.bing.com/th?id=ONUT.CPNWALkbH0pChwnRmuMdIw&pid=News",
+        "timestamp": 1797583260.0
     },
     {
         "id": "01a65073a7",
@@ -421,6 +475,24 @@
         "timestamp": 1797581940.0
     },
     {
+        "id": "999816f816",
+        "title_fa": "جنجال اخلاقی قاضی فدرال با شغل دوم شعبده‌بازی",
+        "title_en": "LI federal judge who moonlights as magician accused of bullying lawyers, hawking tricks in ethics flap",
+        "summary": [
+            "یک قاضی فدرال به دلیل استفاده از عنوان قضایی برای تبلیغ وسایل شعبده‌بازی تحت بازرسی قرار گرفت",
+            "شکایت‌هایی مبنی بر رفتار نامناسب و قلدری این قاضی در دادگاه مطرح شده است"
+        ],
+        "impact": "تضعیف اعتبار دستگاه قضایی در پی رفتارهای غیرحرفه‌ای یک قاضی",
+        "tag": "اجتماعی",
+        "urgency": 3,
+        "sentiment": -0.7,
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/18/us-news/li-federal-judge-who-moonlights-as-magician-accused-of-bullying-lawyers-hawking-tricks-in-ethics-flap/",
+        "clean_url": "https://nypost.com/2026/12/18/us-news/li-federal-judge-who-moonlights-as-magician-accused-of-bullying-lawyers-hawking-tricks-in-ethics-flap",
+        "image": "http://www.bing.com/th?id=ONUT.jrpMKL_u8v4_r2bAff4Xzg&pid=News",
+        "timestamp": 1797581640.0
+    },
+    {
         "id": "3142287877",
         "title_fa": "گزارش از افت ۱۰.۸ درصدی اقتصاد و صادرات ایران",
         "title_en": "Iran just got hit with a new problem: its economy shrank 10.8 percent, exports fell 38.3 percent and seaborne oil shipments have stopped",
@@ -440,6 +512,42 @@
         "timestamp": 1797581265.0
     },
     {
+        "id": "2ea1e97a3f",
+        "title_fa": "تصویب لایحه کلان کشاورزی در کنگره پیش از تغییر قدرت",
+        "title_en": "Congress passes first farm bill in 8 years with major impacts to SNAP, pesticides and more",
+        "summary": [
+            "کنگره با تصویب این لایحه، تغییرات در یارانه‌های غذایی را تا پایان دوره ترامپ به تعویق انداخت",
+            "این اقدام یک پیروزی تاکتیکی برای دموکرات‌ها در آخرین روزهای تسلط جمهوری‌خواهان بر کنگره محسوب می‌شود"
+        ],
+        "impact": "تثبیت وضعیت یارانه‌های غذایی و جلوگیری از تغییرات فوری در مقررات کشاورزی",
+        "tag": "اقتصادی",
+        "urgency": 4,
+        "sentiment": 0.2,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote",
+        "clean_url": "https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote",
+        "image": "http://www.bing.com/th?id=ONUT.Z5wb2SBjVYInF_rPRGsjKg&pid=News",
+        "timestamp": 1797580260.0
+    },
+    {
+        "id": "1e4b82ea13",
+        "title_fa": "خلاء قانونی در لایحه کشاورزی برای مقابله با چین",
+        "title_en": "Congress sends massive farm package to Trump without ban on Chinese farmland purchases",
+        "summary": [
+            "لایحه جدید کشاورزی فاقد ممنوعیت صریح خرید زمین‌های کشاورزی آمریکا توسط شرکت‌های چینی است",
+            "سناتور جان تون معتقد است دولت ترامپ می‌تواند از طریق ابزارهای نظارتی CFIUS این خلاء را پر کند"
+        ],
+        "impact": "تداوم نگرانی‌های امنیتی در مورد نفوذ اقتصادی چین در بخش کشاورزی آمریکا",
+        "tag": "اقتصادی",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "Fox News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/republicans-erupt-after-farm-bill-leaves-out-ban-on-chinese-farmland-purchases/ar-AA2jRbtx",
+        "clean_url": "https://www.msn.com/en-us/news/other/republicans-erupt-after-farm-bill-leaves-out-ban-on-chinese-farmland-purchases/ar-AA2jRbtx",
+        "image": "http://www.bing.com/th?id=ONUT.1NxvRGDug1eFcHSS7VUfVw&pid=News",
+        "timestamp": 1797580206.0
+    },
+    {
         "id": "4e31a4b4ca",
         "title_fa": "ریزش قیمت نفت پس از عقب‌نشینی تـرامپ از حمله به ایـران",
         "title_en": "Oil Prices Drop After Trump Cancels Attack on Iran to Seek Nuclear Deal",
@@ -456,6 +564,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVhNRUxua1ZjN1NZdkwxZVJyeEE4QWRBQU1jc19pSXlxTFQ3RmRjSGJGUUdxc21kM0RHQkNKa0g0TGhFbVlnMzhPaElxSzd4R1cxOUQxb0VSeV9lNjNVR0hBNEJYTk1ZNWRqQlBlbmRrS01zWURlTDRuWVdVbTUtU3doclQ1R2loalYyR3lxOFJGbUVGbGZ2anJWWVRPWHZad25z",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797579397.0
+    },
+    {
+        "id": "e2c4260ade",
+        "title_fa": "اعتراض خلبان آمریکایی به بمباران مدرسه در ایران",
+        "title_en": "Air Force conscientious objector cites Iran school bombing as catalyst",
+        "summary": [
+            "یک خلبان نیروی هوایی آمریکا به دلیل مخالفت با عملیات‌های نظامی، از خدمت استعفا داد",
+            "او بمباران یک مدرسه در ایران را نقطه عطف تغییر دیدگاه خود و دلیل مخالفتش عنوان کرد"
+        ],
+        "impact": "بازتاب اخلاقی و رسانه‌ای در مورد عملیات‌های نظامی در خاورمیانه",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "UPI on MSN",
+        "url": "https://www.msn.com/en-us/news/other/air-force-conscientious-objector-cites-iran-school-bombing-as-catalyst/ar-AA2jItdw",
+        "clean_url": "https://www.msn.com/en-us/news/other/air-force-conscientious-objector-cites-iran-school-bombing-as-catalyst/ar-AA2jItdw",
+        "image": "http://www.bing.com/th?id=ONUT.js1Yd5uLYf1LyG6tc-97aA&pid=News",
+        "timestamp": 1797578889.0
     },
     {
         "id": "aad00a39ba",
@@ -955,6 +1081,24 @@
         "timestamp": 1797563515.0
     },
     {
+        "id": "f8af28bf5a",
+        "title_fa": "پایان پرونده قضایی ریچارد گلاسپ پس از سال‌ها حبس",
+        "title_en": "Former death row inmate Richard Glossip sentenced to time served",
+        "summary": [
+            "ریچارد گلاسپ که سال‌ها در انتظار اعدام بود، با حکم جدید آزاد شد",
+            "این پرونده یکی از جنجالی‌ترین پرونده‌های قضایی در سیستم کیفری آمریکا بود"
+        ],
+        "impact": "تغییر وضعیت حقوقی یک زندانی محکوم به اعدام پس از دهه‌ها",
+        "tag": "اجتماعی",
+        "urgency": 2,
+        "sentiment": 0.5,
+        "source": "UPI",
+        "url": "https://www.upi.com/Top_News/US/2026/12/18/oklahoma-death-row-inmate-richard-glossip-sentenced-time-served/8421797608999/",
+        "clean_url": "https://www.upi.com/Top_News/US/2026/12/18/oklahoma-death-row-inmate-richard-glossip-sentenced-time-served/8421797608999",
+        "image": "http://www.bing.com/th?id=ONUT.tRRgeI5MZvLfrjLxsmeQzA&pid=News",
+        "timestamp": 1797563100.0
+    },
+    {
         "id": "07ff63d654",
         "title_fa": "استفاده ترامپ از دلال متهم به کلاهبرداری برای مذاکره با تهران",
         "title_en": "Trump administration using businessman accused of fraud as Iran talks broker: report",
@@ -992,6 +1136,24 @@
         "timestamp": 1797562920.0
     },
     {
+        "id": "a6431f643c",
+        "title_fa": "خداحافظی دبیرکل سازمان ملل با ابراز نگرانی عمیق",
+        "title_en": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+        "summary": [
+            "آنتونیو گوترش در پایان دوران تصدی خود، جهان را در وضعیتی بحرانی و بی‌ثبات توصیف کرد",
+            "او با وجود ناکامی در حل بحران‌های بزرگ، همچنان بر ضرورت همکاری‌های چندجانبه تاکید دارد"
+        ],
+        "impact": "تغییر در راس هرم دیپلماسی جهانی در اوج تنش‌های بین‌المللی",
+        "tag": "سیاسی",
+        "urgency": 4,
+        "sentiment": -0.6,
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+        "clean_url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+        "image": "http://www.bing.com/th?id=ONUT.nTe6GdcQxw_mX-sm5PbPgA&pid=News",
+        "timestamp": 1797562800.0
+    },
+    {
         "id": "2485a97bc6",
         "title_fa": "درگیری دریایی در تنگه هرمز و تشدید تنش‌ها",
         "title_en": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
@@ -1026,6 +1188,24 @@
         "clean_url": "https://www.msn.com/en-in/news/other/iran-gold-imports-iran-imported-65-tonnes-worth-58-billion-gold-sustained-trade-despite-sanctions/ar-AA2jR994",
         "image": "http://www.bing.com/th?id=ONUT.odcALg23SyzRVwLmhUaB3A&pid=News",
         "timestamp": 1797559860.0
+    },
+    {
+        "id": "bc40a1c83c",
+        "title_fa": "کاهش قیمت بنزین در آمریکا به پایین‌ترین سطح",
+        "title_en": "Gas prices for 12/18/26: What are drivers paying as the weekend begins?",
+        "summary": [
+            "میانگین قیمت بنزین در آمریکا به ۳.۳۶ دلار رسیده که کمترین نرخ در ماه‌های اخیر است",
+            "این کاهش قیمت می‌تواند فشار تورمی بر خانوارهای آمریکایی را در کوتاه‌مدت کاهش دهد"
+        ],
+        "impact": "بهبود نسبی قدرت خرید مصرف‌کنندگان در آستانه تعطیلات",
+        "tag": "اقتصادی",
+        "urgency": 3,
+        "sentiment": 0.6,
+        "source": "al.com",
+        "url": "https://www.al.com/news/2026/12/gas-prices-for-121826-what-are-drivers-paying-as-the-weekend-begins.html",
+        "clean_url": "https://www.al.com/news/2026/12/gas-prices-for-121826-what-are-drivers-paying-as-the-weekend-begins.html",
+        "image": "http://www.bing.com/th?id=ONUT.SZFC0b_6Hli3E933E40mrw&pid=News",
+        "timestamp": 1797558600.0
     },
     {
         "id": "a3666f93dd",
@@ -5297,188 +5477,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaZzl0dVVqMmlEbUZjTGJjdmw5U2xPNXhKZ1I3RVRzYW9Hal82cWhUcmM3TjVGWFdnUnc0dklrQkExR0luZ0ItdVFqVFhCajJLV0JfcWhJM2dJQXF1QURPWkl3X2kyb3NlX1ZaT09IM2x1MnhkbC1B",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797363147.0
-    },
-    {
-        "id": "8b7ad7cc58",
-        "title_fa": "خیز واشنگتن برای قطع کامل شریان‌های مالی ج.ا",
-        "title_en": "US says other nations are joining its campaign to isolate Iran",
-        "summary": [
-            "تامی پیگات از وزارت خارجه آمریکا تأکید کرد که هدف نهایی، قطع تمام راه‌های درآمدی رژیم است.",
-            "آمریکا با همراهی متحدان بین‌المللی، فشار بر صادرات نفت ایران را به حداکثر رسانده است.",
-            "ادعای توقف کامل تجارت نفت ایران در ۱۰۰ روز اخیر، نشان‌دهنده تغییر استراتژی از تحریم‌های موردی به محاصره اقتصادی است."
-        ],
-        "impact": "تشدید بحران ارزی و ناتوانی بیشتر در تأمین هزینه‌های جاری حاکمیت.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612157259",
-        "clean_url": "https://www.iranintl.com/en/202612157259",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/ea236d436f7f5e39653ede95ea3eb28c4cfb9532-3984x2656.jpg?rect=203,254,3181,2117&w=320&h=213&q=90&fit=max&auto=format",
-        "timestamp": 1797362820.0
-    },
-    {
-        "id": "927eec9333",
-        "title_fa": "طرح جدید برای مالیات‌ستانی سنگین از مراکز داده آمریکا",
-        "title_en": "New Analysis: States Could Raise $13.6 Billion Next Year by Taxing Data Centers",
-        "summary": [
-            "مراکز داده با مصرف برق و آب بالا، فشار زیادی به زیرساخت‌های محلی وارد می‌کنند.",
-            "پیشنهاد شده با وضع مالیات ۴ سنتی بر هر کیلووات ساعت برق مصرفی، سالانه ۱۳.۶ میلیارد دلار درآمد ایجاد شود.",
-            "با تکمیل پروژه‌های در حال ساخت، این درآمد می‌تواند تا ۴۰ میلیارد دلار افزایش یابد."
-        ],
-        "impact": "افزایش هزینه‌های عملیاتی غول‌های تکنولوژی و فشار بر سودآوری مراکز داده در سراسر آمریکا.",
-        "tag": "اقتصادی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Common Dreams",
-        "url": "https://www.commondreams.org/newswire/new-analysis-states-could-raise-13-6-billion-next-year-by-taxing-data-centers",
-        "clean_url": "https://www.commondreams.org/newswire/new-analysis-states-could-raise-13-6-billion-next-year-by-taxing-data-centers",
-        "image": "https://www.commondreams.org/media-library/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82NjgzNzk4My9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg1NDAwNzA1OH0.IJs35jaeCQ3jGYrrWjwnupdDJO4OtMUelRKt4Cngd3I/image.png?width=210",
-        "timestamp": 1797362280.0
-    },
-    {
-        "id": "f1f1c2430e",
-        "title_fa": "تلاش دولت ترامپ برای توجیه قانونی پروژه جنجالی",
-        "title_en": "Trump Administration Flails to Justify Illegal Arch",
-        "summary": [
-            "دولت ترامپ خواستار لغو دستور موقت دادگاه برای توقف ساخت یک بنای یادبود جنجالی شد.",
-            "وکلای پروژه ادعا کرده‌اند این ساخت‌وساز برای امنیت ملی ضروری است که با واکنش تند منتقدان مواجه شده است."
-        ],
-        "impact": "چالش حقوقی جدید برای دولت و بهانه‌جویی پیرامون پروژه‌های عمرانی با پوشش امنیتی",
-        "tag": "آمریکا",
-        "urgency": 3,
-        "sentiment": -0.1,
-        "source": "Common Dreams",
-        "url": "https://www.commondreams.org/newswire/trump-administration-flails-to-justify-illegal-arch",
-        "clean_url": "https://www.commondreams.org/newswire/trump-administration-flails-to-justify-illegal-arch",
-        "image": "https://www.commondreams.org/media-library/image.png?id=53070245&width=1500&height=2000&quality=70&coordinates=270,0,270,0",
-        "timestamp": 1797362220.0
-    },
-    {
-        "id": "5d3737ae8e",
-        "title_fa": "نگاهی به راهبرد سیاسی گادی آیزنکوت در اسرائیل",
-        "title_en": "A Guide to Gadi Eisenkot’s Policy Vision for Israel",
-        "summary": [
-            "بررسی رویکردهای امنیتی و سیاسی یکی از چهره‌های کلیدی نظامی اسرائیل.",
-            "تمرکز بر دکترین نظامی ص وزیر سابق و تاثیر آن بر معادلات منطقه‌ای."
-        ],
-        "impact": "آشکار شدن جهت‌گیری‌های احتمالی تل‌آویو در تقابل با جبهه مـقـاو‌مت.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "Council on Foreign Relations",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalRMVlBub0J3NldPRzFzU29vTVgycTJZS2RVN05EVFI3REZyd1E4QkVlLUNqakwxM1dOdXNtcWRFOHcxVVJfVHZpRW9kMXdMU056ckxTQ0xjTldSSjFPSjUxSmk5djRZZmdHS0dEMWs4OUtjZjJjdU85VGJPNGJPdEhWclNQdw?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalRMVlBub0J3NldPRzFzU29vTVgycTJZS2RVN05EVFI3REZyd1E4QkVlLUNqakwxM1dOdXNtcWRFOHcxVVJfVHZpRW9kMXdMU056ckxTQ0xjTldSSjFPSjUxSmk5djRZZmdHS0dEMWs4OUtjZjJjdU85VGJPNGJPdEhWclNQdw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797361669.0
-    },
-    {
-        "id": "2c1b26b128",
-        "title_fa": "افشاگری از خشم نتانیاهو علیه فرماندهان ارتش بر سر حمله به ایران",
-        "title_en": "Report: 2 days before he was ousted as PM, Netanyahu railed at IDF chief, other top officers for thwarting Iran attack plans",
-        "summary": [
-            "نتانیاهو درست دو روز پیش از برکناری‌اش در سال ۲۰۲۱، ارشدترین فرماندهان نظامی اسرائیل را به دلیل کارشکنی در اجرای طرح حمله به ایران شدیداً توبیخ کرده بود.",
-            "این گزارش ابعاد پنهان شکاف عمیق میان سران سیاسی و بدنه نظامی اسرائیل در مواجهه نظامی مستقیم با جمهوری‌اسلامی را فاش می‌کند."
-        ],
-        "impact": "افشای این پرونده، ریسک‌پذیری بالای نتانیاهو برای اقدام نظامی تک‌روانه علیه مواضع ایران را تأیید می‌کند.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.7,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNC1VUUFWc1IzaUtZZXpCMGdOZjNXbFZOZnJudkVhMk1NN2VqSVdBaVB4NkdWeDYxOTZGaVJHOGhSR0s1Tmd0b1ZMenl5bUtzOEJQNG9MZGJYbmNFdjR4QjhSUDV0YWI5T0Eyak1NWWVibmtOQ2JkRVkxUG9yWk1aQzd6WGpHWmVtWEJkMDByRk9ING82SGN0M3pSWUIwdXhxdjRCMWppTzdwcjRqbnNjLTA1T0dXQzUxV3M5azRhcjVVYjNEOXROak12b3pod25UQ2Z1NC1UdWRBMnBwc1JqNmVXTWxObnBoell3cWFoVzJFSWlVZEgtYm1Ubw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNC1VUUFWc1IzaUtZZXpCMGdOZjNXbFZOZnJudkVhMk1NN2VqSVdBaVB4NkdWeDYxOTZGaVJHOGhSR0s1Tmd0b1ZMenl5bUtzOEJQNG9MZGJYbmNFdjR4QjhSUDV0YWI5T0Eyak1NWWVibmtOQ2JkRVkxUG9yWk1aQzd6WGpHWmVtWEJkMDByRk9ING82SGN0M3pSWUIwdXhxdjRCMWppTzdwcjRqbnNjLTA1T0dXQzUxV3M5azRhcjVVYjNEOXROak12b3pod25UQ2Z1NC1UdWRBMnBwc1JqNmVXTWxObnBoell3cWFoVzJFSWlVZEgtYm1Ubw",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797360294.0
-    },
-    {
-        "id": "9b3f5dd20a",
-        "title_fa": "هماهنگی امنیتی آمریکا و اسرائیل برای مهار چالش‌ها",
-        "title_en": "American-Israeli Common Challenges Coordination",
-        "summary": [
-            "مقامات واشنگتن و تل‌آویو روی تقابل با تهدیدات مشترک منطقه‌ای متمرکز شده‌اند.",
-            "این دیدارها نشان‌دهنده تقویت خط دفاعی مشترک در برابر جمهوری اسلامی است."
-        ],
-        "impact": "تداوم فشارها و هم‌افزایی اطلاعاتی برای خنثی‌سازی تحرکات نظامی در منطقه.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "TV7 Israel News",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQl9WdHlrcTFtdG1Sc01oU1lla1cyZEt3WGFBc0ctMnAxQ0tYZW1rV19zbTVXYmZGazUydEotcGoxVHNNQ2N4amFkRU1zM0VlblpUa2UxOF9pd1pIUml6OHpqZktieXIwMlZhTnVkYU04SzBULXNJSm53?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YQl9WdHlrcTFtdG1Sc01oU1lla1cyZEt3WGFBc0ctMnAxQ0tYZW1rV19zbTVXYmZGazUydEotcGoxVHNNQ2N4amFkRU1zM0VlblpUa2UxOF9pd1pIUml6OHpqZktieXIwMlZhTnVkYU04SzBULXNJSm53",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797359853.0
-    },
-    {
-        "id": "a7e1d51f4d",
-        "title_fa": "توقیف شناور بدون سرنشین آمریکایی توسط سپاه در خلیج فارس",
-        "title_en": "Iran captures third US unmanned vessel in Strait of Hormuz, IRGC says",
-        "summary": [
-            "نیروهای دریایی سپاه برای سومین بار اقدام به توقیف یک فروند شناور بدون سرنشین آمریکایی در تنگه هرمز کردند.",
-            "این اقدامات با هدف خودنمایی نظامی و ارسال سیگنال‌های تنشی در آب‌های جنوبی انجام می‌شود."
-        ],
-        "impact": "افزایش تنش‌های نظامی و دریایی در آبراه حیاتی تنگه هرمز.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaVJNOHAyRWNaa2NPaVZTX2xjX2pzR2h6NjJpMjV6OVdEeU54ajRWSk5EN1NLdVI2QWJPMnZhOEJUb0pRZld2QmNKaDV1NHlTLUR2SEVscFhKMVkwRjNqVVhWUG9DWlJUMFYycGM0UloxQ2hmRi1SUkphUFFUWmRrMm5vWlVrbE9UbDU0azhNZUtPSGotbGw1c1dQeC1uaDVtdnV1WHptRk8wcWQ1YmUxczhNWlVxalZqdjRj?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaVJNOHAyRWNaa2NPaVZTX2xjX2pzR2h6NjJpMjV6OVdEeU54ajRWSk5EN1NLdVI2QWJPMnZhOEJUb0pRZld2QmNKaDV1NHlTLUR2SEVscFhKMVkwRjNqVVhWUG9DWlJUMFYycGM0UloxQ2hmRi1SUkphUFFUWmRrMm5vWlVrbE9UbDU0azhNZUtPSGotbGw1c1dQeC1uaDVtdnV1WHptRk8wcWQ1YmUxczhNWlVxalZqdjRj",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797359760.0
-    },
-    {
-        "id": "557a9ddf5f",
-        "title_fa": "رونق نفتی قاره آمریکا فراتر از تنش‌های ایران",
-        "title_en": "The Americas’ Oil Bonanza Will Outlast the Iran Conflict: Bousso",
-        "summary": [
-            "بازار جهانی انرژی به سمت جایگزینی نفت ایران با منابع قاره آمریکا حرکت می‌کند.",
-            "تولیدکنندگان آمریکایی آماده‌اند تا هرگونه خلأ ناشی از درگیری‌های خاورمیانه را پر کنند."
-        ],
-        "impact": "کاهش وابستگی بازار جهانی به نفت منطقه و بی‌اثر شدن اهرم فشار انرژی ج.ا.",
-        "tag": "انرژی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "EnergyNow",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFZwSjBUcFNSWTI3a1dLWlVBVzI5NDlmWU1BTnY2ZV9JbDhPT0hGQnowR3llbU04dWt3cjFidlVXZXR3SHh5Y0hrYVhsVHBYX0xxS2hoUHNnZ1dzZHRjTkoyOEdPNnd5UlE2WU9TNllVSm1qTkl2ZzBXWk5lZXB1ZGdRLTE3T01nTG5pTjU5S09oeFJQMWlF?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFZwSjBUcFNSWTI3a1dLWlVBVzI5NDlmWU1BTnY2ZV9JbDhPT0hGQnowR3llbU04dWt3cjFidlVXZXR3SHh5Y0hrYVhsVHBYX0xxS2hoUHNnZ1dzZHRjTkoyOEdPNnd5UlE2WU9TNllVSm1qTkl2ZzBXWk5lZXB1ZGdRLTE3T01nTG5pTjU5S09oeFJQMWlF",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797359617.0
-    },
-    {
-        "id": "1bdf2518a4",
-        "title_fa": "دور زدن تحریم‌های نفتی توسط مـسکو و تـهران",
-        "title_en": "How Russia and Iran Keep Their Oil Moving Past Sanctions",
-        "summary": [
-            "مـسکو و تـهران با استفاده از ناوگان‌های مخفی نفتکش‌ها توانسته‌اند تحریم‌های غرب را دور بزنند.",
-            "فروش نفت پنهانی به خریداران عمده آسیایی منبع درآمد اصلی برای بقای این دو اقتصاد تحریم‌شده است."
-        ],
-        "impact": "تداوم فروش نفت از طریق مسیرهای زیرزمینی، اثربخشی فشار حداکثری غرب را به شدت کاهش داده است.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Geopolitical Monitor",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1NjVGlieE9jbDRmeURmV3hBV1lULWRjZ2ZjNndwWWpSUGhYaW42ODJrcmFOenV3M1lkTE1la2dZYzhMOW5kRGkwMGhQcS1XQ2w2VEFWZ0JyLTdURWxqSUtPNG0yWnhVQkhrVE5pb0pXdkJiRFpBbnpCU3RHalktT1lHUVBCQjR4cWdvN0ZOVE5JLWhoOGQyTg?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1NjVGlieE9jbDRmeURmV3hBV1lULWRjZ2ZjNndwWWpSUGhYaW42ODJrcmFOenV3M1lkTE1la2dZYzhMOW5kRGkwMGhQcS1XQ2w2VEFWZ0JyLTdURWxqSUtPNG0yWnhVQkhrVE5pb0pXdkJiRFpBbnpCU3RHalktT1lHUVBCQjR4cWdvN0ZOVE5JLWhoOGQyTg",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797358075.0
-    },
-    {
-        "id": "30b0a52ddd",
-        "title_fa": "دروغ‌پردازی درباره ناترازی گاز؛ بحران زیرساختی یا بهانه جنگی؟",
-        "title_en": "Iran's gas shortage defies the official explanation",
-        "summary": [
-            "حاکمیت برای پوشش ناکارآمدی مزمن در میدان پارس جنوبی، کمبود گاز را به گردن حملات اسرائیل می‌اندازد.",
-            "آمارها نشان می‌دهد ناترازی گاز بسیار فراتر از خسارات ادعایی است و ریشه در افت تولید بلندمدت دارد.",
-            "ادعای کاهش ۲۳۰ میلیون مترمکعبی تولید در حالی مطرح می‌شود که زیرساخت‌های فرسوده، عامل اصلی بحران زمستان امسال هستند."
-        ],
-        "impact": "فروپاشی شبکه توزیع انرژی و احتمال قطعی‌های گسترده برق و گاز در زمستان پیش رو.",
-        "tag": "انرژی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612158682",
-        "clean_url": "https://www.iranintl.com/en/202612158682",
-        "image": "http://www.bing.com/th?id=ONUT.9NXprAjO0EseQ199JgkJ-w&pid=News",
-        "timestamp": 1797357480.0
     }
 ]
