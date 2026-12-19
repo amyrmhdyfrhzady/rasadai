@@ -641,6 +641,26 @@
         "timestamp": 1797629732.0
     },
     {
+        "id": "20c28fd176",
+        "title_fa": "اسپکتروم نیوز: مرگ خامنه‌ای پس از حمله آمریکا و اسرائیل",
+        "title_en": "Iran’s supreme leader dead following major attack by U.S., Israel",
+        "summary": [
+            "به گزارش اسپکتروم نیوز، رسانه‌های دولتی ایران شامل تلویزیون دولتی و خبرگزاری ایرنا بامداد یکشنبه مرگ علی خامنه‌ای ۸۶ ساله را پس از حمله گسترده اسرائیل و آمریکا تأیید کردند، اما علتی برای مرگ او گزارش ندادند.",
+            "دونالد ترامپ، رئیس‌جمهور آمریکا، ساعاتی پیش‌تر در شبکه‌های اجتماعی خبر مرگ او را اعلام کرد، او را «یکی از شرورترین افراد تاریخ» خواند و گفت این اتفاق «بزرگ‌ترین فرصت» را برای «بازپس‌گیری» کشور در اختیار ایرانیان گذاشته است.",
+            "بر اساس همین گزارش، ترامپ درباره ادامه «بمباران سنگین و نقطه‌ای» در طول هفته و حتی پس از آن هشدار داد؛ حمله‌ای که دولت آمریکا آن را برای از کار انداختن توانمندی‌های هسته‌ای ایران ضروری توصیف کرده است.",
+            "اسپکتروم نیوز گزارش داده است که این حمله آینده جمهوری اسلامی را در هاله‌ای از ابهام قرار می‌دهد و خطر بی‌ثباتی منطقه‌ای را افزایش می‌دهد."
+        ],
+        "impact": "به نوشته اسپکتروم نیوز، این حمله فصل تازه‌ای در مداخله آمریکا در ایران گشوده و خطر خشونت‌های تلافی‌جویانه و گسترش جنگ در منطقه را بالا برده است.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.8,
+        "source": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
+        "image": "http://www.bing.com/th?id=ONUT.3EF-ZsqxFzfkf_uwuB7RoA&pid=News",
+        "timestamp": 1797629640.0
+    },
+    {
         "id": "59affd96b3",
         "title_fa": "فشار تحریم‌ها و بن‌بست اقتصادی ج.ا.ر",
         "title_en": "Iran urges BRICS to move beyond statements on sanctions",
@@ -5462,23 +5482,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObG1yX2VYaHBUVXdYS2FoNzhTRk0zY09JNWpyckZlX0E3RDZYdVRVdG54QXc5SXY0UFUyWnJ1NHJoVlB0MllXczRXS25ucW04UkJ5b2EyTlMxZFJNYkRBd0JCN2N6Z2Z1UWM5TmRNRFY3dUtNZGw0VHR5NTQ2SlRhQ212cjAwOVZFMUNnckdOWm0wRXhXMUdGQ295eF9GQQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797412169.0
-    },
-    {
-        "id": "d3724323a5",
-        "title_fa": "گزارش فاکس‌نیوز از اظهارات اقتصادی دونالد ترامپ در اجلاس میامی",
-        "title_en": "Trump's G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
-        "summary": [
-            "بر اساس گزارش فاکس‌نیوز، دونالد ترامپ در نشست میامی به انعقاد ۶۲۵ میلیارد دلار توافق تجاری جدید در چارچوب گروه ۲۰ اشاره کرده است.",
-            "به نقل از این منبع، ترامپ دسترسی به بازار ایالات متحده را به موضوعاتی همچون تعرفه‌ها، فناوری هوش مصنوعی و تحولات جنگ اوکراین مرتبط ساخته است."
-        ],
-        "impact": "تأثیرگذاری احتمالی بر روابط تجاری متحدان و رقبای اقتصادی واشنگتن از طریق ابزارهای تعرفه‌ای.",
-        "tag": "اقتصاد جهانی",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "Fox News",
-        "url": "https://www.msn.com/en-us/news/other/trump-s-g20-victory-lap-mixes-ambitious-promises-with-blunt-warnings-for-allies-and-adversaries/ar-AA2jFgSo",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-s-g20-victory-lap-mixes-ambitious-promises-with-blunt-warnings-for-allies-and-adversaries/ar-AA2jFgSo",
-        "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-g20-presser.jpg?ve=1&tl=1",
-        "timestamp": 1797411623.0
     }
 ]
