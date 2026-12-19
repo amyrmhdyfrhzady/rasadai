@@ -346,6 +346,24 @@
         "timestamp": 1797653280.0
     },
     {
+        "id": "c4847fbbbe",
+        "title_fa": "تحقیق سنای آمریکا درباره تصمیمات جنگی ترامپ",
+        "title_en": "How did Trump make this mistake? Incoming Senate panel chief eyes Iran war probe",
+        "summary": [
+            "رئیس جدید کمیته روابط خارجی سنا از کلید زدن تحقیقات درباره ریشه‌های جنگ با ایران خبر داد.",
+            "دموکرات‌ها به دنبال این هستند که بفهمند چه کسانی به دونالد ترامپ مشاوره داده و چرا متحدان واشنگتن در بی‌خبر ماندند."
+        ],
+        "impact": "فشار سیاسی داخلی بر دولت آمریکا بابت هزینه‌های سرسام‌آور جنگ و تورم.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "India Today",
+        "url": "https://www.indiatoday.in/world/story/iran-war-inquiry-chris-coons-examine-trump-decision-making-3064846-2026-12-19",
+        "clean_url": "https://www.indiatoday.in/world/story/iran-war-inquiry-chris-coons-examine-trump-decision-making-3064846-2026-12-19",
+        "image": "http://www.bing.com/th?id=ONUT.SC6RN2sIVogafj47OkP9aw&pid=News",
+        "timestamp": 1797652380.0
+    },
+    {
         "id": "42e68081df",
         "title_fa": "بحران سوخت در ایـران؛ هم‌افزایی جنگ و تحریم‌ها",
         "title_en": "Iran fuel crisis deepens amid war and sanctions",
@@ -435,6 +453,24 @@
         "clean_url": "https://www.iranintl.com/en/202612196059",
         "image": "http://www.bing.com/th?id=ONUT.Divhj9-c9NoWHNNgeh1j7w&pid=News",
         "timestamp": 1797649740.0
+    },
+    {
+        "id": "4870e9bd10",
+        "title_fa": "چالش سپاه در تنگه هرمز و تشدید تنش دریایی",
+        "title_en": "How Iran is seeking to challenge the US naval blockade around the Strait of Hormuz",
+        "summary": [
+            "سپاه با حمله به نفت‌کش‌ها و ایجاد قوانین تردد خودساخته، به دنبال دور زدن محاصره دریایی آمریکا است.",
+            "تهران تلاش می‌کند با بالا بردن هزینه‌های نظامی و اقتصادی، اراده نیروی دریایی آمریکا را در خلیج فارس به چالش بکشد."
+        ],
+        "impact": "افزایش ریسک کشتیرانی تجاری و رشد هزینه‌های امنیت انرژی در منطقه.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "The Business Standard",
+        "url": "https://www.tbsnews.net/explainer/how-iran-seeking-challenge-us-naval-blockade-around-strait-hormuz-1637026",
+        "clean_url": "https://www.tbsnews.net/explainer/how-iran-seeking-challenge-us-naval-blockade-around-strait-hormuz-1637026",
+        "image": "http://www.bing.com/th?id=ONUT.MAiSp8DvkX0_C62Tx4JUMQ&pid=News",
+        "timestamp": 1797649620.0
     },
     {
         "id": "da4723bd79",
@@ -5445,41 +5481,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnQ4MjNHNHJyQW1kTXBaZVpJYjA4empxUy10bEdtUkRCTmctM0tZR2ZudFBoUnd5cnFfRHdVaXlWeVZ5T1dGNVpfelBFMFA3Z09SR3cxQk05aTVUUW56dnZaekN2bVZJZXdYQVQzdk44TTVibk1ySmNYZzY1UnQ4YnJLdVVONEJQRXFoWUZPeDRjNUxyTjRRMVg4UG84Ti1RbUl3TXVxS0JVM1l30gGyAUFVX3lxTE90Znl4VDN4RlhySnRUdElhNW5SZFV4Ym8zNG9vUUZXb08xTkJZTjlxdVBGVmNHMjFxV0hXM0wxNG5Ta2lrUHVydXd6azBsQzhvUGNGb1dIck40YkdDM3l1cFViekNEc1lOaXhZemlUOWVhUDZIVzJBV3ZVaExLbm1FNUlPUUsxaGJLalRkeFg1VTFRT0wtdW9OMVMyTC16ZmtYaTJIaGwzblRCWDc5a0JQZ3c",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797427423.0
-    },
-    {
-        "id": "7c8cce87e6",
-        "title_fa": "شکاف در تل آویو درباره زمان حمله به ج.م.ا",
-        "title_en": "Is Iran an imminent threat? Eisenkot, Netanyahu will continue to clash over Iran",
-        "summary": [
-            "فشارها درون کابینه نتانیاهو برای اقدام نظامی فوری علیه تاسیسات اتمی روزبه‌روز بیشتر می‌شود.",
-            "نخست‌وزیر و تیم امنیتی‌اش منتقد جدی دولت جدید هستند که چرا دست به حمله پیشگیرانه نمی‌زند."
-        ],
-        "impact": "بالارفتن احتمال تصمیمات شتاب‌زده نظامی توسط تل‌آویو علیه تهران",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "The Jerusalem Post on MSN",
-        "url": "https://www.msn.com/en-ca/news/other/is-iran-an-imminent-threat-eisenkot-netanyahu-will-continue-to-clash-over-iran/ar-AA2jHKvA",
-        "clean_url": "https://www.msn.com/en-ca/news/other/is-iran-an-imminent-threat-eisenkot-netanyahu-will-continue-to-clash-over-iran/ar-AA2jHKvA",
-        "image": "http://www.bing.com/th?id=ONUT.ABL6QtKNqnVpa1xFT8dwCQ&pid=News",
-        "timestamp": 1797426790.0
-    },
-    {
-        "id": "a322d67c34",
-        "title_fa": "افشاگری درباره اختلاف در کابینه اسرائیل پیرامون ایران",
-        "title_en": "Yashar accuses Katz, Smotrich of 'campaign of lies,' says Eisenkot backed joint Israel-US action against Iran",
-        "summary": [
-            "یاشار با متهم کردن کاتز و اسموتریچ به دروغ‌گویی، از حمایت آیزنکوت برای اقدام مشترک با آمریکا علیه ج.ا خبر داد.",
-            "این درگیری لفظی نشان‌دهنده شکاف عمیق در بدنه تصمیم‌گیر اسرائیل درباره نحوه برخورد با برنامه اتمی تهران است."
-        ],
-        "impact": "تزلزل در استراتژی واحد اسرائیل برای مقابله با تهدیدات منطقه‌ای.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "i24NEWS",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcV9VTG1lOGo1QjIwMGxPVXVuWnZoc2trMFN6ZExNaVNxOWU4c2JFRFJHR2JORFkzQ0FORThUbGRvSnlqcFpNaDMzZmhUNmx3YlhkUVJFZ05PbDQwY0dfWThTMWVvNU5jZExDTTZOdE1oSU5zLVA1Vm1NZndnS3hPcHBPR1ZwcGxjbEZmS2JJVjNiNmplQndSSmY3ai1HUzNtZ0hUclRBbThLakF1YTJ1NHNCS24yREM1OU5yWkRjV3cyZFZnX0J6UnNiWkpfbGZlTFlpakpvNTB0S1ZOWmxZcmtqRnl4TDNISXlWYWp3?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcV9VTG1lOGo1QjIwMGxPVXVuWnZoc2trMFN6ZExNaVNxOWU4c2JFRFJHR2JORFkzQ0FORThUbGRvSnlqcFpNaDMzZmhUNmx3YlhkUVJFZ05PbDQwY0dfWThTMWVvNU5jZExDTTZOdE1oSU5zLVA1Vm1NZndnS3hPcHBPR1ZwcGxjbEZmS2JJVjNiNmplQndSSmY3ai1HUzNtZ0hUclRBbThLakF1YTJ1NHNCS24yREM1OU5yWkRjV3cyZFZnX0J6UnNiWkpfbGZlTFlpakpvNTB0S1ZOWmxZcmtqRnl4TDNISXlWYWp3",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797425997.0
     }
 ]
