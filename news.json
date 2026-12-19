@@ -402,6 +402,25 @@
         "timestamp": 1797647820.0
     },
     {
+        "id": "a74640e1a5",
+        "title_fa": "گزارش ایران اینترنشنال از فشار اقتصادی و خطر محاصره دریایی",
+        "title_en": "Iran cuts gas supplies to more than 91,000 villas",
+        "summary": [
+            "بر اساس گزارش ایران اینترنشنال به نقل از برنامه «فردای اقتصاد»، جمعی از اقتصاددانان و تحلیلگران مالی ارزیابی کرده‌اند که برای پایان دادن به سال‌ها رکود، در کنار بازگشت به بازارهای جهانی و درآمدهای نفتی، تغییر اساسی در سیاست‌های اقتصادی داخلی نیز ضروری است.",
+            "در این برنامه تفاوت میان تحریم‌های متعارف و محاصره دریایی بررسی شده است؛ از آنجا که بخش بزرگی از تجارت خارجی ایران از خلیج فارس می‌گذرد، اختلال در مسیرهای دریایی هم صادرات نفت و هم واردات ماشین‌آلات و قطعات صنعتی مورد نیاز تولید داخل را تهدید می‌کند.",
+            "این متن به حضور محمدمهدی بهکیش، اقتصاددان، اشاره دارد اما ادامه جمله قطع شده است؛ همچنین با وجود آنکه تیتر ارائه‌شده از ایران اینترنشنال از قطع گاز بیش از ۹۱ هزار ویلا خبر می‌دهد، متن پیوست‌شده هیچ توضیحی درباره قطع گاز ندارد و صرفاً به موضوعات اقتصادی مذکور می‌پردازد."
+        ],
+        "impact": "طبق ارزیابی مطرح‌شده در «فردای اقتصاد»، هرگونه اختلال در حمل‌ونقل دریایی خلیج فارس می‌تواند هم‌زمان صادرات نفت و واردات تجهیزات ضروری تولید داخل را با محدودیت مواجه کند.",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612193664",
+        "clean_url": "https://www.iranintl.com/en/202612193664",
+        "image": "http://www.bing.com/th?id=ONUT.DUb8jSGDjbJrJqcJsF__7A&pid=News",
+        "timestamp": 1797647760.0
+    },
+    {
         "id": "65e1ba111f",
         "title_fa": "خیز مجلس برای قانونی کردن سرکوب خونین معترضان",
         "title_en": "Iran revisits protest, use-of-force laws ahead of crackdown anniversary",
@@ -5464,24 +5483,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTXpFUWkydk9hbjBUMXRMRGF5ODQ0dmlWeWFRZmxNdDMyYjZjZ3ZsV3ZYaWJxYklLZUFIYXlyUFVWbnh4WHVqRTRhNWlhZEl4R09EMHZHb0NnRjhxMDBNSW5SRGtYZnpMekZHeHNpT0FOTnRESGdVSWdzemhGT2hTa3M0bVpmZTlMTENpcA",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797416501.0
-    },
-    {
-        "id": "97e7fba45c",
-        "title_fa": "روایت دیپلماتیک اینسایت از شکست طرح تغییر حکومت در ایران",
-        "title_en": "Regime Change Reversed? Endpoint of Netanyahu-Trump Company and the Iran War",
-        "summary": [
-            "به گزارش نشریه دیپلماتیک اینسایت، ده ماه پس از آغاز بمباران ایران و فراخوان دونالد ترامپ و بنیامین نتانیاهو برای تصرف قدرت، دولت اسرائیل سقوط کرده و جریان حامی جنگ در واشنگتن نیز در انتخابات شکست خورده است.",
-            "این تحلیلگر می‌نویسد با وجود کشته شدن علی خامنه‌ای در روز نخست درگیری و از میان رفتن مقامات ارشد از جمله علی لاریجانی، ساختار حاکمیت در تهران فرو نپاشید و همچنان شروط خود را تحمیل می‌کند.",
-            "این رسانه راهبرد مشترک تل‌آویو و کاخ سفید را محاسبه‌ای اشتباه توصیف کرده که به اشتباه تصور می‌کرد با حذف راس هرم قدرت، اعتراضات خیابانی کار تغییر نظام را یکسره خواهد کرد."
-        ],
-        "impact": "بر اساس این گزارش، ناکامی راهبرد تغییر حاکمیت از مسیر نظامی، موازنه سیاسی در تل‌آویو و واشنگتن را به زیان طراحان جنگ برهم زده است.",
-        "tag": "سیاسی-نظامی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "thediplomaticinsight",
-        "url": "https://thediplomaticinsight.com/regime-change-reversed-endpoint-trump-netanyahu/",
-        "clean_url": "https://thediplomaticinsight.com/regime-change-reversed-endpoint-trump-netanyahu",
-        "image": "https://thediplomaticinsight.com/wp-content/uploads/0-128.avif",
-        "timestamp": 1797415500.0
     }
 ]
