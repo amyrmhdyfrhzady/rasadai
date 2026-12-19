@@ -308,6 +308,25 @@
         "timestamp": 1797670860.0
     },
     {
+        "id": "0c7038f6c6",
+        "title_fa": "گسترش جنگ دریایی ج.ا فراتر از تنگه هرمز",
+        "title_en": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+        "summary": [
+            "نیروهای نظامی ج.ا در واکنش به فشار حداکثری آمریکا، حملات به کشتی‌های تجاری و لنگر انداخته را فراتر از تنگه هرمز شدت بخشیده‌اند.",
+            "آمارها نشان می‌دهد فقط در ماه دسامبر بیش از بیست حمله موشکی و پهپادی به شناورها در آب‌های عمان و امارات ثبت شده است.",
+            "این تنش‌های دریایی شریان‌های حیاتی انتقال نفت و امنیت آبراه‌های منطقه‌ای را به شدت تهدید می‌کند."
+        ],
+        "impact": "اختلال جدی در امنیت تجارت دریایی و جهش ریسک انتقال انرژی در منطقه",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
+        "clean_url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait",
+        "image": "http://www.bing.com/th?id=ONUT.dK6xTJijVsTTBT4c83DSNg&pid=News",
+        "timestamp": 1797670560.0
+    },
+    {
         "id": "4b9582a21d",
         "title_fa": "پیشتاز‌ی جی‌دی ونس در پایگاه مردمی جمهوری‌خواهان",
         "title_en": "Vance plays to the base",
@@ -5464,23 +5483,5 @@
         "clean_url": "https://yalibnan.com/2026/12/17/a-guide-to-eisenkots-policy-vision-for-israel",
         "image": "https://yalibnan.com/wp-content/uploads/2026/11/image-64-e1794365050872.png",
         "timestamp": 1797465600.0
-    },
-    {
-        "id": "04c706b0e2",
-        "title_fa": "مروری بر کارنامه و مسیر سیاسی دونالد ترامپ",
-        "title_en": "Donald Trump",
-        "summary": [
-            "دونالد ترامپ به عنوان چهره جنجالی عرصه بیزینس و سیاست شناخته می شود.",
-            "مسیر رسیدن او به قدرت در سال ۲۰۱۶ معادلات سیاسی ایالات متحده را دگرگون کرد."
-        ],
-        "impact": "بازگشت احتمالی او به قدرت تاثیر مستقیم بر سیاست خارجی و فشارهای اقتصادی بر جـ.هـ.وـ.رـ.ی اـ.سـ.لاـ.مـ.ی خواهد داشت.",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": 0.1,
-        "source": "irishstar",
-        "url": "https://www.irishstar.com/all-about/donald-trump",
-        "clean_url": "https://www.irishstar.com/all-about/donald-trump",
-        "image": "https://www.irishstar.com/nav-web-static/release-NAV-15775-8d8c999f0e50c5ef567dff07cc5b24c06c3c9332/public/assets/irishstar/logos/logo-irishstar-social-sharing.png",
-        "timestamp": 1797465240.0
     }
 ]
