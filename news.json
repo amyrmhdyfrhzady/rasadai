@@ -365,6 +365,25 @@
         "timestamp": 1797641820.0
     },
     {
+        "id": "cbc88177e1",
+        "title_fa": "انتقاد مک‌انتی از جنگ ایران و گمانه‌زنی درباره ۲۰۲۸",
+        "title_en": "John McEntee Sparks 2028 Buzz As He Criticizes Iran War At AmericaFest",
+        "summary": [
+            "بر اساس گزارش نیوزویک، جان مک‌انتی، مفسر محافظه‌کار و مشاور پیشین دونالد ترامپ، در سخنرانی خود در همایش امریکافست در فینیکس آریزونا، جنگ با ایران را «یک اشتباه بزرگ» توصیف کرد.",
+            "به گزارش این نشریه، اظهارات مک‌انتی مبنی بر اینکه جمهوری‌خواهان برای پیروزی دوباره باید حقیقت را بگویند، با تشویق حاضران و سر دادن شعارهای «آمریکا، آمریکا» روبه‌رو شد.",
+            "نیوزویک نوشته است ویدئوی این سخنرانی در شبکه‌های اجتماعی بسیار پربازدید شد و نیک سورتر، مفسر محافظه‌کار، در پلتفرم ایکس از تجمع گروهی از جوانان حول مک‌انتی و سر دادن شعارهای «۲۸» و «اسب سیاه» برای نامزدی او در انتخابات ریاست‌جمهوری ۲۰۲۸ خبر داد."
+        ],
+        "impact": "طبق گزارش نیوزویک، واکنش‌ها به این سخنرانی، بحث درباره مخالفت برخی محافظه‌کاران با جنگ ایران و گمانه‌زنی پیرامون چهره‌های احتمالی انتخابات ۲۰۲۸ جمهوری‌خواهان را شدت بخشیده است.",
+        "tag": "سیاست آمریکا",
+        "urgency": 4,
+        "sentiment": 0.0,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/john-mcentee-sparks-2028-buzz-as-he-criticizes-iran-war-at-americafest-12842369",
+        "clean_url": "https://www.newsweek.com/john-mcentee-sparks-2028-buzz-as-he-criticizes-iran-war-at-americafest-12842369",
+        "image": "http://www.bing.com/th?id=ONUT.PtO6II_1RHbQCVX25BQhDw&pid=News",
+        "timestamp": 1797640740.0
+    },
+    {
         "id": "2771461a69",
         "title_fa": "ورود مسئول جدید سیاست خارجی اتحادیه اروپا به نشست شورا",
         "title_en": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival",
@@ -636,6 +655,25 @@
         "clean_url": "https://www.ynetnews.com/opinions-analysis/article/hj8mfy7zmg",
         "image": "https://ynet-pic1.yit.co.il/cdn-cgi/image/format=auto/picserver6/crop_images/2026/12/18/rJyvC6GZme/rJyvC6GZme_0_0_850_479_0_x-large.jpg",
         "timestamp": 1797627780.0
+    },
+    {
+        "id": "725a30de8f",
+        "title_fa": "گسترش حملات ایران به فراتر از تنگه هرمز و افت جریان نفت",
+        "title_en": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+        "summary": [
+            "بر اساس گزارش سی‌ان‌ان، ایران دامنه و شدت حملات پهپادی و موشکی خود را به فراتر از خلیج فارس گسترش داده است؛ اقدامی که رشد اخیر صادرات نفت خام از مسیر تنگه هرمز را تهدید می‌کند.",
+            "این رسانه توضیح می‌دهد در ماه‌های گذشته، نفتکش‌ها با کمک ارتش آمریکا از روش انتقال محموله میان کشتی‌ها در دریای عمان برای خروج نفت خام و گاز مایع از خلیج فارس استفاده می‌کردند.",
+            "به گزارش سی‌ان‌ان، داده‌های جدید نشان می‌دهد میزان عبور نفت خام از تنگه هرمز با حفاظت نیروی دریایی آمریکا از نزدیک ۸۵ درصد سطح پیش از جنگ در ماه اکتبر، در هفته نخست این ماه دوباره به حدود ۶۰ درصد عقب‌نشینی کرده است."
+        ],
+        "impact": "طبق گزارش سی‌ان‌ان، گسترش حملات به آب‌های دریای عمان می‌تواند مسیر جایگزین انتقال انرژی را که از تابستان به یک شریان حیاتی برای بازار نفت تبدیل شده بود، دوباره مختل کند.",
+        "tag": "نظامی و انرژی",
+        "urgency": 9,
+        "sentiment": -0.7,
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+        "clean_url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+        "image": "http://www.bing.com/th?id=ONUT.Emu-EBebmafbADs99Iv1hA&pid=News",
+        "timestamp": 1797627720.0
     },
     {
         "id": "187e4b1a40",
@@ -5440,41 +5478,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/trump-just-delivered-a-masterclass-to-iran-as-a-painful-lesson-he-says-its-inflation-is-now-the-highest-anywhere-in-the-world/ar-AA2jHlGx",
         "image": "http://www.bing.com/th?id=ONUT.AMrQp2lVRF-hWCiPkQFOOA&pid=News",
         "timestamp": 1797410193.0
-    },
-    {
-        "id": "75ed957467",
-        "title_fa": "حمله توپخانه‌ای اسرائیل به مقر صلح‌بانان سازمان ملل در سوریه",
-        "title_en": "Israeli artillery fire kills two UN peacekeepers in Syria",
-        "summary": [
-            "شلیک گلوله توپ توسط ارتش اسرائیل به یک مرکز سازمان ملل در جنوب سوریه منجر به کشته شدن دو صلح‌بان شد.",
-            "این حمله همچنین ۱۵ زخمی برجای گذاشته و واکنش نهادهای بین‌المللی را به همراه داشته است."
-        ],
-        "impact": "افزایش تنش‌های منطقه‌ای و خطرات مستمر در مرزهای جنوبی سوریه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "CNN on MSN",
-        "url": "https://www.msn.com/en-us/news/other/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/ar-AA2jGGCR",
-        "clean_url": "https://www.msn.com/en-us/news/other/israeli-artillery-fire-kills-2-un-peacekeepers-in-syria-official-says/ar-AA2jGGCR",
-        "image": "http://www.bing.com/th?id=ONUT.hDsC0FhqBj0uWF0uW_X08Q&pid=News",
-        "timestamp": 1797410115.0
-    },
-    {
-        "id": "029533d52e",
-        "title_fa": "اعتراف پزشکیان به نقش موشکی در مهار تهدیدات خارجی",
-        "title_en": "Without missiles, Iran would have faced Gaza’s fate, Pezeshkian says",
-        "summary": [
-            "مسعود پزشکیان اذعان کرد که بدون توان موشکی، سرنوشتی مشابه غزه در انتظار کشور بود.",
-            "مقام‌های دولتی تلاش می‌کنند بحران شدید ارزی و اقتصادی را پنهان کرده و شرایط تجاری را عادی جلوه دهند."
-        ],
-        "impact": "اذعان رسمی به وابستگی بقای ساختار به قدرت نظامی در سایه فروپاشی اقتصادی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612168997",
-        "clean_url": "https://www.iranintl.com/en/202612168997",
-        "image": "http://www.bing.com/th?id=ONUT.0_46HJDR1SnX0DuGSBGyqQ&pid=News",
-        "timestamp": 1797410040.0
     }
 ]
