@@ -271,6 +271,24 @@
         "timestamp": 1797676284.0
     },
     {
+        "id": "256fe14949",
+        "title_fa": "فشار اقتصادی و تهدید بحران صادرات نفت",
+        "title_en": "Iran, Pakistan foreign ministers discuss regional developments",
+        "summary": [
+            "تحلیل‌گران اقتصادی تاکید می‌کنند که اقتصاد کشور برای خروج از رکود عمیق به اصلاحات اساسی ساختاری نیاز دارد.",
+            "مختل شدن مسیرهای تجاری دریایی و احتمال ایجاد محاصره دریایی، صادرات نفت و ورود کالاهای اساسی را به شدت تهدید می‌کند."
+        ],
+        "impact": "آسیب‌پذیری شدید درآمدهای نفتی و سقوط بیشتر ارزش پول ملی.",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612194979",
+        "clean_url": "https://www.iranintl.com/en/202612194979",
+        "image": "http://www.bing.com/th?id=ONUT.OUYXXxoz5fbXZph7RIZVZA&pid=News",
+        "timestamp": 1797676260.0
+    },
+    {
         "id": "54cfca23e1",
         "title_fa": "حملات گسترده به ۱۴ شناور در خلیج فارس",
         "title_en": "Iran expands attacks across Persian Gulf, hits 14 vessels over past week: Report",
@@ -5463,24 +5481,5 @@
         "clean_url": "https://www.iranintl.com/en/202612174390",
         "image": "http://www.bing.com/th?id=ONUT.P-Ap4CgC6aKfGcCBzpBxPA&pid=News",
         "timestamp": 1797469200.0
-    },
-    {
-        "id": "c0c15fbcb4",
-        "title_fa": "دولت جدید اسرائیل به دنبال تغییر مسیر در قبال تهران",
-        "title_en": "New government in Israel: Easy wins, hard questions, and an image to repair",
-        "summary": [
-            "کابینه جدید اسرائیل قصد دارد چهره بین‌المللی این کشور را بازسازی کند.",
-            "سیاست‌های دوران نتانیاهو در خصوص غزه، فلسطین و پرونده ایران بازنگری می‌شود.",
-            "این تغییرات در بحبوحه چالش‌های سنگین ژئوپلیتیک منطقه‌ای کلید خورده است."
-        ],
-        "impact": "تغییر احتمالی در دکترین امنیتی و نحوه رویارویی با جبهه نیابتی جمهوری اسلامی",
-        "tag": "منطقه‌ای",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "The Indian Express",
-        "url": "https://indianexpress.com/article/explained/explained-global/new-government-israel-easy-wins-hard-questions-image-to-repair-11008862/",
-        "clean_url": "https://indianexpress.com/article/explained/explained-global/new-government-israel-easy-wins-hard-questions-image-to-repair-11008862",
-        "image": "https://images.indianexpress.com/2026/12/Israel_Politics_2_535-e8a30.jpg?w=1024",
-        "timestamp": 1797467400.0
     }
 ]
