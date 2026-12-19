@@ -309,6 +309,24 @@
         "timestamp": 1797683160.0
     },
     {
+        "id": "9465ac54c9",
+        "title_fa": "نگرانی واشنگتن از چنددستگی و فقدان اختیار در دستگاه حاکمه تهران",
+        "title_en": "Top clerical body urges prosecution of those seeking to curb Khamenei's powers",
+        "summary": [
+            "دیدارهای محرمانه مهره‌های حاشیه‌ای با مقامات ارشد دولت آمریکا نشان می‌دهد کانال‌های موازی زیادی برای ارتباط با تهران فعال شده‌اند.",
+            "مسئله اصلی برای کاخ سفید نه پیام‌ها، بلکه این است که چه کسی در تهران واقعاً اختیار تصمیم‌گیری نهایی را دارد."
+        ],
+        "impact": "سردرگمی دیپلماتیک و بی‌ثمر شدن کانال‌های پنهان مذاکره به دلیل تناقض در ساختار قدرت.",
+        "tag": "دیپلماتیک",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612196668",
+        "clean_url": "https://www.iranintl.com/en/202612196668",
+        "image": "http://www.bing.com/th?id=ONUT.9ADiWq3shpMHX0rScrhvbQ&pid=News",
+        "timestamp": 1797682320.0
+    },
+    {
         "id": "baa29764f0",
         "title_fa": "تحقیق سنای آمریکا درباره تصمیم جنگ با ج.ا",
         "title_en": "US Senate to probe Trump’s decision to enter Iran war as Democrats prepare tougher oversight",
@@ -451,6 +469,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdUNEd0tTanFlNnlJTkJxbFZUNF9iVHZJQ3BVVlFLSTVaZ2Q3d0Z3U01SdGM1WHFnUDJiajB0LXJ1T0M0Z28wcTZscV85VjN1LUd6T2xZU0ZQQ1haTzhzbUFWcnlVSmt4WXk2TTUyUlJfRU15ZWfSAXtBVV95cUxNYXV6SHZKUS1PcVlLdEQ4dmdzNUdKck1JLTg0V0F1TzFEc1g2UzBHUXdUdUd0MkdOSzg0MlNhVXVZakVUTDdBWmI2QnRKVWQ3SG95djhkbUo2S0NmbEZ3bENMamdiVF92XzBzdlcyUDVSTEpWcWVUeEIyb0U",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797672593.0
+    },
+    {
+        "id": "8b280d9950",
+        "title_fa": "افزایش حملات مسلحانه به عوامل حکومتی در نقاط مختلف کشور",
+        "title_en": "2026 attacks on Iranian security personnel and regime loyalists mount amid renewed unrest",
+        "summary": [
+            "یک فرد مسلح با حمله به نماز جمعه در حاجی‌آباد خراسان جنوبی، چهار نفر از جمله رئیس اداره ارشاد اسلامی را کشت و هشت تن دیگر را زخمی کرد.",
+            "این واقعه دهمین مورد از سلسله حملات هدفمند به نیروهای امنیتی و مذهبی حکومت پس از آتش‌بس با آمریکاست.",
+            "مقام‌های امنیتی تلاش می‌کنند این رویدادها را غیرسیاسی جلوه دهند، اما هم زمانی آن‌ها با موج جدید نارضایتی‌های عمومی چشمگیر است."
+        ],
+        "impact": "بالا رفتن هزینه حضور عوامل حکومتی در سطح جامعه و فرسایش شدید ضریب امنیت داخلی.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "FDD's Long War Journal",
+        "url": "https://www.longwarjournal.org/archives/2026/12/2026-attacks-on-iranian-security-personnel-and-regime-loyalists-mount-amid-renewed-unrest.php",
+        "clean_url": "https://www.longwarjournal.org/archives/2026/12/2026-attacks-on-iranian-security-personnel-and-regime-loyalists-mount-amid-renewed-unrest.php",
+        "image": "http://www.bing.com/th?id=ONUT.tP5NGkSUSmh7UGCiJPqFYg&pid=News",
+        "timestamp": 1797672540.0
     },
     {
         "id": "996fa69539",
@@ -5445,42 +5482,5 @@
         "clean_url": "https://www.realclearpolitics.com/united-nations/links/icjs-myanmar-ruling-a-genocide-standard-tailored-for-israel-2026-12-17",
         "image": "http://www.bing.com/th?id=ONUT.SbfzT_LtX2bWOtHlVAeDhQ&pid=News",
         "timestamp": 1797480060.0
-    },
-    {
-        "id": "492a87c7ea",
-        "title_fa": "انتقاد از رویکرد توافق‌محور ترامپ در قبال جنگ",
-        "title_en": "Trump’s Iran war is not The Apprentice: Dealmaking discredits deterrence",
-        "summary": [
-            "نگاه معامله‌گرانه به بحران نظامی، بازدارندگی آمریکا را تضعیف کرده و هزینه‌های جانی و اقتصادی به همراه داشته است.",
-            "برخی مقام‌ها و ناظران نسبت به مدیریت ناپایدار تنش‌ها هشدار می‌دهند."
-        ],
-        "impact": "سیاست خارجی آمریکا در مواجهه با چالش‌های امنیتی دچار چالش جدی شده است.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Washington Examiner on MSN",
-        "url": "https://www.msn.com/en-us/news/other/trump-s-iran-war-is-not-the-apprentice-dealmaking-discredits-deterrence/ar-AA2jMubO",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-s-iran-war-is-not-the-apprentice-dealmaking-discredits-deterrence/ar-AA2jMubO",
-        "image": "http://www.bing.com/th?id=ONUT.JbD23ldsOs8Dx6n_00ZjAg&pid=News",
-        "timestamp": 1797480000.0
-    },
-    {
-        "id": "afcb1ac71a",
-        "title_fa": "پایان مسیر دلارهای نفتی ج.ا و تشدید بحران ارزی",
-        "title_en": "Iran’s final oil cargoes arrive, putting last payments weeks away",
-        "summary": [
-            "با رسیدن آخرین محموله‌های نفتی، جریان ورودی ارز به خزانه ج.ا در هفته‌های آینده متوقف می‌شود.",
-            "فشار بر بازار ارز به دلیل قطع شدن درآمدهای نقدی حاصل از فروش نفت، وارد فاز جدیدی خواهد شد.",
-            "تنگ‌تر شدن حلقه تحریم‌ها، توانایی ج.ا برای تامین هزینه‌های جاری و نظامی را به شدت کاهش می‌دهد."
-        ],
-        "impact": "توقف درآمدهای نفتی، شوک جدیدی به نرخ ارز و توان مالی ج.ا وارد می‌کند.",
-        "tag": "ارز",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Aerospace and Mechanical Insider on MSN",
-        "url": "https://www.msn.com/en-us/money/economy/iran-s-final-oil-cargoes-arrive-putting-last-payments-weeks-away/ar-AA2jM3Yo",
-        "clean_url": "https://www.msn.com/en-us/money/economy/iran-s-final-oil-cargoes-arrive-putting-last-payments-weeks-away/ar-AA2jM3Yo",
-        "image": "http://www.bing.com/th?id=ONUT.X1t7aoO-tVQY_Uj_-LuI7Q&pid=News",
-        "timestamp": 1797479001.0
     }
 ]
