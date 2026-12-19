@@ -1150,6 +1150,24 @@
         "timestamp": 1797645720.0
     },
     {
+        "id": "235466878e",
+        "title_fa": "چراغ سبز واشنگتن برای ارسال تسلیحات چند میلیارد دلاری به اسرائیل",
+        "title_en": "Trump administration to send Israel billions in arms",
+        "summary": [
+            "دولت دونالد ترامپ با وجود مخالفت دموکرات‌های ارشد کنگره، بسته تسلیحاتی کلانی به ارزش ۷.۸ میلیارد دلار را برای شرکای کلیدی آمریکا از جمله اسرائیل ارسال می‌کند.",
+            "این محموله شامل تسلیحات تهاجمی است و هدف اصلی آن پر کردن انبارهای نظامی اسرائیل پس از درگیری‌ها با گروه‌های نیابتی وابسته به ج.ه.ا اعلام شده است."
+        ],
+        "impact": "تقویت توان نظامی اسرائیل و ارسال سیگنال محکم به تهران و نیروهای نیابتی‌اش در منطقه.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": 0.4,
+        "source": "Newcastle Herald",
+        "url": "https://www.newcastleherald.com.au/story/9412293/trump-administration-to-send-israel-billions-in-arms/",
+        "clean_url": "https://www.newcastleherald.com.au/story/9412293/trump-administration-to-send-israel-billions-in-arms",
+        "image": "http://www.bing.com/th?id=ONUT.iobe2PBJIExi9LgWpnUPHw&pid=News",
+        "timestamp": 1797645660.0
+    },
+    {
         "id": "d3de246e91",
         "title_fa": "تغییر ریل اقتصادی اسرائیل با کنار رفتن سیاست‌های نتانیاهو",
         "title_en": "Israel new leader begins undoing Netanyahu’s economic vision",
@@ -5464,24 +5482,5 @@
         "clean_url": "https://indianexpress.com/article/explained/explained-global/new-government-israel-easy-wins-hard-questions-image-to-repair-11008862",
         "image": "https://images.indianexpress.com/2026/12/Israel_Politics_2_535-e8a30.jpg?w=1024",
         "timestamp": 1797467400.0
-    },
-    {
-        "id": "987b6b976c",
-        "title_fa": "کمک‌هزینه ۱۰ دلاری دولت؛ صدقه‌دهی در برابر تورم افسارگسیخته",
-        "title_en": "Iran government to pay employees $10 in cost-of-living assistance",
-        "summary": [
-            "پرداخت مبلغ ناچیز ۳ میلیون تومان (حدود ۱۰ دلار) به کارمندان، اعتراف غیرمستقیم دولت به سقوط بی‌سابقه قدرت خرید حقوق‌بگیران است.",
-            "کسری بودجه شدید مانع از ترمیم واقعی دستمزدهاست و این ترمیمی‌های قطره‌چکانی هیچ تاثیری در مهار تورم کمرشکن ندارد.",
-            "تداوم این سیاست‌های بی‌اثر، نارضایتی را در بدنه اداری کشور فعال‌تر و گسترده‌تر خواهد کرد."
-        ],
-        "impact": "بی‌اثری کامل ۳ میلیون تومان در معیشت کارمندان و افزایش نارضایتی در بدنه اداری کشور.",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612170666",
-        "clean_url": "https://www.iranintl.com/en/202612170666",
-        "image": "http://www.bing.com/th?id=ONUT.w3_cCOaDn7ZRQk3g85dFlQ&pid=News",
-        "timestamp": 1797466560.0
     }
 ]
