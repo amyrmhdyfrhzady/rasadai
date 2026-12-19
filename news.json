@@ -1,5 +1,23 @@
 [
     {
+        "id": "716b005b26",
+        "title_fa": "طرح پرسش تایمز آو اسرائیل درباره رهبری آیزنکوت",
+        "title_en": "Is Eisenkot’s Leadership Threatening Israel’s Friendship with Pro-Israel Iranians?",
+        "summary": [
+            "روزنامه The Times of Israel در تیتر یکی از مطالب خود این پرسش را مطرح کرده است که آیا رهبری آیزنکوت دوستی اسرائیل با ایرانیان حامی اسرائیل را با تهدید روبه‌رو می‌کند یا خیر.",
+            "در متن ارائه‌شده از این منبع، جزئیات بیشتری درباره استدلال‌های نویسنده، موضع آیزنکوت یا واکنش چهره‌های ایرانی ذکر نشده است."
+        ],
+        "impact": "طرح این پرسش در رسانه‌های اسرائیلی بازتاب‌دهنده وجود بحث درباره تأثیر تحولات رهبری سیاسی در اسرائیل بر روابط با ایرانیان حامی این کشور است.",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": -0.1,
+        "source": "The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaExVOEYyWjFyVFBjR2xIZlRLOWs4RGFnQjBqTkJIdklRQ1FRemxoU0V2QWFFUXhzamdtb0Z2ai1JMHZQX2lUa0UtR0xtbnZCZlF4Qks2ZGpzVTd4aW1RS0hVWmVmbFYwR1VRbGNjM1ZQVmNJdkdLV2xsdFh2VW9XaXFlbExkcnBxRFJmaHJfTVBTUmZreDBjeVhFMUtkeWFLVDZEekg1WE5LLTV5UHdRN21R?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaExVOEYyWjFyVFBjR2xIZlRLOWs4RGFnQjBqTkJIdklRQ1FRemxoU0V2QWFFUXhzamdtb0Z2ai1JMHZQX2lUa0UtR0xtbnZCZlF4Qks2ZGpzVTd4aW1RS0hVWmVmbFYwR1VRbGNjM1ZQVmNJdkdLV2xsdFh2VW9XaXFlbExkcnBxRFJmaHJfTVBTUmZreDBjeVhFMUtkeWFLVDZEekg1WE5LLTV5UHdRN21R",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797678120.0
+    },
+    {
         "id": "bcbc10213e",
         "title_fa": "بررسی ابعاد هزینه‌های مالی تنش‌های نظامی آمریکا با ایران",
         "title_en": "How much is the war with Iran costing the US? - ABC News",
@@ -879,6 +897,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWVfdGdtTVpYOHlESzUtcm9aWlFJTU5uY3B1emNpUkhMQWhJLXFhN25NM2dxS1NYZ05ETF9kWkswdFlIRTIzd3BTdGhXQVdnLTJPNVF3ZV9UWXpGY3JlNFFPUlNLY2ZmQU5ZVnlxM09Iem9LZ1NzZHhTUndFNDlMQzJzWjRyWkMyYXFGd2VJRU44ejF4czBLbUI5dXNCR0Q5SkNUVm50Yw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797623750.0
+    },
+    {
+        "id": "6a1443b2b3",
+        "title_fa": "هشدار ترامپ و ادعای ایران درباره استحکام کوه کلنگ",
+        "title_en": "Iran Says Even a Nuclear Strike Cannot Destroy Pickaxe Mountain",
+        "summary": [
+            "به گزارش پایگاه خبری Tempo.co English، یک نماینده مجلس ایران ادعا کرده است که سایت زیرزمینی واقع در زیر کوه کلنگ (Pickaxe Mountain) حتی در برابر حمله هسته‌ای نیز مقاوم است.",
+            "بر اساس همین گزارش، این اظهارات در حالی مطرح شده که دونالد ترامپ تهدید کرده است در صورت ازسرگیری فعالیت‌های ایران در این مکان، آن را دوباره هدف حمله قرار خواهد داد."
+        ],
+        "impact": "این تقابل لفظی بر تداوم تنش میان تهران و واشنگتن بر سر وضعیت و سرنوشت تأسیسات زیرزمینی ایران دلالت دارد.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "Tempo.co English",
+        "url": "https://en.tempo.co/read/2125986/iran-says-even-a-nuclear-strike-cannot-destroy-pickaxe-mountain",
+        "clean_url": "https://en.tempo.co/read/2125986/iran-says-even-a-nuclear-strike-cannot-destroy-pickaxe-mountain",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797623580.0
     },
     {
         "id": "a2f236f462",
@@ -5447,41 +5483,5 @@
         "clean_url": "https://www.chicagotribune.com/2026/12/16/reino-unido-planea-cobrar-a-todos-los-hogares-para-financiar-la-bbc",
         "image": "http://www.bing.com/th?id=ONUT.vsazG4LXQSJu1h5QmCglpA&pid=News",
         "timestamp": 1797415440.0
-    },
-    {
-        "id": "05fa01ad1b",
-        "title_fa": "حمایت استارلینک از ابتکار آموزشی ملانیا ترامپ",
-        "title_en": "Elon Musk’s Starlink Backs Melania Trump’s $23M Tech Alliance — Report",
-        "summary": [
-            "شرکت‌های بزرگ فناوری از جمله استارلینک بیش از ۲۳ میلیون دلار به ابتکار آموزشی ملانیا ترامپ کمک کردند.",
-            "این برنامه شامل گسترش آموزش علوم هسته‌ای و ابزارهای دیجیتال در مدارس است."
-        ],
-        "impact": "تقویت جایگاه اجتماعی و آموزشی برنامه‌های همسر رئیس‌جمهور آمریکا با کمک غول‌های فناوری.",
-        "tag": "فناوری",
-        "urgency": 3,
-        "sentiment": 0.6,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/elon-musk-starlink-backs-melania-175937557.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/elon-musk-starlink-backs-melania-175937557.html",
-        "image": "http://www.bing.com/th?id=ONUT.7RlcMe3Mdq4PZ_FfwHbXzg&pid=News",
-        "timestamp": 1797415140.0
-    },
-    {
-        "id": "0377d2bc06",
-        "title_fa": "گزارش اینک‌استیک مدیا درباره نقش عمان در دور زدن تحریم‌ها",
-        "title_en": "On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole",
-        "summary": [
-            "به گزارش رسانه اینک‌استیک مدیا، عمان در نزدیکی تنگه هرمز به عنوان یک روزنه برای دور زدن تحریم‌های اقتصادی مرتبط با ایران مورد استفاده قرار گرفته است.",
-            "این گزارش به بررسی ترددها و تبادلات اقتصادی در این آبراه راهبردی و تلاش‌ها برای بی‌اثر کردن فشارهای مالی بین‌المللی پرداخته است."
-        ],
-        "impact": "احتمال افزایش نظارت‌های دریایی و تمرکز بین‌المللی بر شبکه مبادلات در تنگه هرمز و بنادر عمان.",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Inkstick Media",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2UtYXFxRnlFVm1DbWRvTW9QOXV0bFNNYXJsbmRocHBJX0hZOW1jc2VyazlXdmd3azNFV1o3NUUxZmh3dGRFS2JKNGszcFI1UGJFa2tzTTFmRkljOHNIVnV1aWlEQ3QxYVZEbWlaMU1OTnp2QUN6OTRyd1BBcVJTVXJBZE1GTmVOZ0lsQWUwMk9tUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2UtYXFxRnlFVm1DbWRvTW9QOXV0bFNNYXJsbmRocHBJX0hZOW1jc2VyazlXdmd3azNFV1o3NUUxZmh3dGRFS2JKNGszcFI1UGJFa2tzTTFmRkljOHNIVnV1aWlEQ3QxYVZEbWlaMU1OTnp2QUN6OTRyd1BBcVJTVXJBZE1GTmVOZ0lsQWUwMk9tUQ",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797413738.0
     }
 ]
