@@ -347,6 +347,24 @@
         "timestamp": 1797651289.0
     },
     {
+        "id": "d3799910ab",
+        "title_fa": "فشار سنا به ج-م-ا با ابزار تحریم و انسداد دریایی",
+        "title_en": "Incoming Senate foreign relations chair plans inquiry into Iran war",
+        "summary": [
+            "سناتورهای آمریکایی به دنبال کلید زدن تحقیقات جدی درباره سناریوهای جنگ و مقابله با برنامه های ج-م-ا هستند.",
+            "کارشناسان اقتصادی داخلی اذعان دارند که علاوه بر تحریم ها، خطر انسداد مسیرهای تجاری خلیج فارس شریان های حیاتی اقتصاد را کاملاً فلج خواهد کرد."
+        ],
+        "impact": "افزایش ریسک امنیتی و خروج بیشتر سرمایه از بازارهای داخلی",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612196059",
+        "clean_url": "https://www.iranintl.com/en/202612196059",
+        "image": "http://www.bing.com/th?id=ONUT.Divhj9-c9NoWHNNgeh1j7w&pid=News",
+        "timestamp": 1797649740.0
+    },
+    {
         "id": "da4723bd79",
         "title_fa": "بن‌بست بازرسی‌های هسته‌ای؛ تهران مانع ورود بازرسان آژانس شد",
         "title_en": "U.N. nuclear boss says inspectors will visit Iran sites; Tehran says only after final deal",
@@ -5465,23 +5483,5 @@
         "clean_url": "https://thediplomaticinsight.com/regime-change-reversed-endpoint-trump-netanyahu",
         "image": "https://thediplomaticinsight.com/wp-content/uploads/0-128.avif",
         "timestamp": 1797415500.0
-    },
-    {
-        "id": "d826adc7d7",
-        "title_fa": "تغییر مدل تامین مالی بی‌بی‌سی در بریتانیا",
-        "title_en": "Reino Unido planea cobrar a todos los hogares para financiar la BBC",
-        "summary": [
-            "دولت بریتانیا مدل قدیمی دریافت حق اشتراک تلویزیون از خانوارها را با مالیات جدید و فراگیر جایگزین می‌کند.",
-            "مبلغ پرداختی سالانه برای هر خانوار کاهش می‌یابد تا پایداری مالی این رسانه حفظ شود."
-        ],
-        "impact": "تغییری ساختارشکنی در بودجه‌ریزی رسانه ملی بریتانیا و واکنش‌های سیاسی متفاوت.",
-        "tag": "رسانه",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "Chicago Tribune",
-        "url": "https://www.chicagotribune.com/2026/12/16/reino-unido-planea-cobrar-a-todos-los-hogares-para-financiar-la-bbc/",
-        "clean_url": "https://www.chicagotribune.com/2026/12/16/reino-unido-planea-cobrar-a-todos-los-hogares-para-financiar-la-bbc",
-        "image": "http://www.bing.com/th?id=ONUT.vsazG4LXQSJu1h5QmCglpA&pid=News",
-        "timestamp": 1797415440.0
     }
 ]
