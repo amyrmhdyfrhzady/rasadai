@@ -545,6 +545,24 @@
         "timestamp": 1797767602.0
     },
     {
+        "id": "88d8dade08",
+        "title_fa": "انفجار امنیتی در غرب تهران و کشته شدن متخصص فناوری",
+        "title_en": "Iranian official: Targeting scientists won't stop Iran's scientific progress",
+        "summary": [
+            "حسین طائب از مقامات بسیج مدعی شد ترور متخصصان مانع پیشرفت علمی نخواهد شد.",
+            "خبرگزاری تسنیم تایید کرد انفجار خودرو در غرب تهران ابعاد امنیتی داشته و یک متخصص ارشد به همراه راننده‌اش کشته شده‌اند."
+        ],
+        "impact": "آسیب‌پذیری شدید حفاظتی پروژه‌های حساس و امنیتی در داخل خاک کشور.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Cleveland Jewish News",
+        "url": "https://www.clevelandjewishnews.com/jns/iranian-official-targeting-scientists-wont-stop-irans-scientific-progress/article_3ecc77d2-955c-5cd1-ae99-afc8e00f358d.html",
+        "clean_url": "https://www.clevelandjewishnews.com/jns/iranian-official-targeting-scientists-wont-stop-irans-scientific-progress/article_3ecc77d2-955c-5cd1-ae99-afc8e00f358d.html",
+        "image": "https://bloximages.chicago2.vip.townnews.com/clevelandjewishnews.com/content/tncms/custom/image/7278b38c-b303-11e5-a1a2-a31281943715.jpg?resize=600%2C315",
+        "timestamp": 1797767520.0
+    },
+    {
         "id": "bf3b7fd482",
         "title_fa": "انفجار خودرو در غرب تهر ان و شایعه حذف متخصصان",
         "title_en": "Car explosions west of Tehran spark unconfirmed reports of two dead tech experts",
@@ -5465,24 +5483,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1ZFQtN3Q0YzNxUUU0UzBVQVRrWGJQVDdvWHVxdmh4eGdTZ1BmT2FnSWxBMVljM2NYTFZab1NpdUg2SDdqeTl6eUFSZlRiUWl4M2tYR2d1d3owOFc0bFZ4ZkVB",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797570348.0
-    },
-    {
-        "id": "ccaa4b312b",
-        "title_fa": "واشنگتن اگزمینر: بررسی پیشینه تاریخی خشونت ایدئولوژیک در ایران",
-        "title_en": "From sacred terror to the Islamic Caliphate of Iran’s Shiite Mullahs",
-        "summary": [
-            "واشنگتن اگزمینر در یادداشتی تحلیلی می‌نویسد جریان‌های تندروی مذهبی در ایران تنها محصول تحولات دهه ۱۹۷۰ میلادی نیستند و به نوشته این رسانه، از پیوند مرجعیت دینی، سازمان‌های مخفی و تعصب ایدئولوژیک شکل گرفته‌اند.",
-            "این مطلب استدلال می‌کند که تبدیل اختلاف سیاسی به تقابل «حق و باطل» و معرفی رقیب به عنوان «دشمن دین» یا «عامل خارجی»، باعث شده گروه‌های تندرو ت-ر-و-ر و خشونت را نه یک جرم، بلکه نوعی وظیفه بدانند.",
-            "جایگزینی قانون و حقوق بشر با اطاعت از دیدگاه‌های ایدئولوژیک، اصلی‌ترین خطر از نگاه نویسنده این گزارش است و او در بخش پایانی متن موجود، نواب صفوی و گروه فدائیان اسلام را یکی از نخستین نمونه‌های سازمانی این رویکرد معرفی می‌کند."
-        ],
-        "impact": "این یادداشت صرفاً دیدگاه تحلیلی واشنگتن اگزمینر درباره پیشینه فکری و تاریخی سیاست در ایران را بازتاب می‌دهد و خبر یا تحول عملیاتی تازه‌ای را گزارش نمی‌کند.",
-        "tag": "تحلیل سیاسی",
-        "urgency": 2,
-        "sentiment": -0.8,
-        "source": "Washington Examiner",
-        "url": "https://www.washingtonexaminer.com/op-eds/4837721/iran-1979-revolution-religious-dictatorship/",
-        "clean_url": "https://www.washingtonexaminer.com/op-eds/4837721/iran-1979-revolution-religious-dictatorship",
-        "image": "http://www.bing.com/th?id=ONUT.rO1OOdVxfe-qeO8HjLQcqw&pid=News",
-        "timestamp": 1797570000.0
     }
 ]
