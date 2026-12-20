@@ -599,6 +599,25 @@
         "timestamp": 1797696151.0
     },
     {
+        "id": "2db5091788",
+        "title_fa": "اعتراضات خونین در تل‌آویو علیه دولت جدید اسرائیل",
+        "title_en": "Dozens injured as Israel anti-government protests turn violent",
+        "summary": [
+            "هزاران نفر از هواداران جریان راست به رهبری بنیامین نتانیاهو در اعتراض به نخست‌وزیری گادی آیزنکوت به خیابان‌های تل‌آویو آمدند.",
+            "درگیری شدید معترضان با پلیس به زخمی شدن ده‌ها نفر و استفاده نیروهای امنیتی از ماشین آب‌پاش و گاز اشک‌آور منجر شد.",
+            "نتانیاهو خواستار تداوم اعتراضات خیابانی تا سقوط دولت ائتلافی جدید شده است."
+        ],
+        "impact": "تشدید بحران سیاسی داخلی در اسرائیل و افزایش تنش‌های خیابانی میان جناح راست و دولت ائتلافی.",
+        "tag": "سیاسی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "BBC",
+        "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+        "clean_url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+        "image": "http://www.bing.com/th?id=ONUT.uiyMTivWiSbQ90f3eK4KVg&pid=News",
+        "timestamp": 1797696000.0
+    },
+    {
         "id": "3275450b29",
         "title_fa": "ضرورت ائتلاف بین‌المللی برای مهار گروه‌های مسلح وابسته به ایران",
         "title_en": "International Help Needed To Defeat Outlaw Armed Groups – OpEd",
@@ -5466,23 +5485,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkJrdWZCRm9MSUdkNjdGV3JRV2k2LW9vTG9lTURsN3ZNSEtrME0xY0hQb1ZUa1hVQkZIbmkzMEgyeWROQVBhaGptQVFkMXd0UnhkanktUXhFbVhkbTJSUEpsVFZ0WnNPTGJLVEdRbEhFMDFYV3VCSENTZG1JY3pyY3NoaEM",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797508800.0
-    },
-    {
-        "id": "8267a20f97",
-        "title_fa": "اعتراف عراقچی به مهارت دور زدن تحریم‌ها توسط تهران",
-        "title_en": "Iran has mastered sanctions evasion, Araghchi says",
-        "summary": [
-            "وزیر خارجه دولت ب-ر-ا-ی-ی-ن-ج-م-ه-و-ر-ی از دور زدن تحریم‌ها به کمک بخش خصوصی گفت.",
-            "تلاش‌های مالی تهران برای مقابله با فشارهای اقتصادی جدید ادامه دارد."
-        ],
-        "impact": "تداوم تلاش‌های جمهوری اسلامی برای دور زدن تحریم‌ها از مسیر واسطه‌ها",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612174276",
-        "clean_url": "https://www.iranintl.com/en/202612174276",
-        "image": "http://www.bing.com/th?id=ONUT.wQ2fJ1jEXQYVKvC7iXoivQ&pid=News",
-        "timestamp": 1797508680.0
     }
 ]
