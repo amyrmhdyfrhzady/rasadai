@@ -289,6 +289,25 @@
         "timestamp": 1797701940.0
     },
     {
+        "id": "0c1ebc6c72",
+        "title_fa": "اعتراضات خونین در تل‌آویو علیه دولت جدید اسرائیل",
+        "title_en": "Thousands gather for Israel’s biggest protest yet since Eisenkot took office",
+        "summary": [
+            "هزاران نفر از مخالفان دولت جدید با بستن بزرگراه‌های اصلی تل‌آویو، بزرگ‌ترین تجمع اعتراضی را رقم زدند.",
+            "بنیامین نتانیاهو، نخست‌وزیر پیشین، از بیرون گود حامیان خود را به خیابان کشانده و خواستار سقوط دولت فعلی شده است.",
+            "یائیر گولان، وزیر امنیت داخلی، نسبت به خشونت‌های خیابانی علیه شهروندان عرب و آشوب‌طلبی‌ها هشدار داد."
+        ],
+        "impact": "تشدید بحران سیاسی داخلی در اسرائیل و افزایش شکاف‌های اجتماعی و امنیتی در شهرهای بزرگ.",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "ms",
+        "url": "https://www.ms.now/news/israel-massive-protests-eisenkot",
+        "clean_url": "https://www.ms.now/news/israel-massive-protests-eisenkot",
+        "image": "http://www.bing.com/th?id=ONUT.eL678ECufbzRV2Cu-7P0JA&pid=News",
+        "timestamp": 1797701520.0
+    },
+    {
         "id": "f74b89a25f",
         "title_fa": "تهدید نظامی تهران و انفجار نفتکش‌ها در خلیج فارس",
         "title_en": "US-Iran war: Tehran warns Washington of greater risk on renewed conflict; oil tankers explosions rock Gulf waters",
@@ -5464,23 +5483,5 @@
         "clean_url": "https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill",
         "image": "http://www.bing.com/th?id=ONUT.p4rc2Q88vK2Nvas1hvjByA&pid=News",
         "timestamp": 1797493560.0
-    },
-    {
-        "id": "425f7bde1f",
-        "title_fa": "قاچاق ۶۵ تن طلا؛ دور زدن تحریم‌ها برای بقای اقتصادی",
-        "title_en": "Iran isn’t messing around anymore: It brought in 65 tons of gold in sanctions-busting quantities",
-        "summary": [
-            "واردات گسترده طلا نشان‌دهنده تلاش ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی برای حفظ ارزش پول ملی در برابر فشارهای خردکننده است.",
-            "این حجم از طلا، عمق شبکه دور زدن تحریم‌ها و ناتوانی غرب در مسدودسازی کامل مسیرهای مالی تهران را برملا می‌کند."
-        ],
-        "impact": "تزریق طلا به بازار داخلی، ابزار اصلی حکومت برای جلوگیری از فروپاشی کامل ریال در برابر دلار است.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "National Security Journal on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-isn-t-messing-around-anymore-it-brought-in-65-tons-of-gold-in-sanctions-busting-quantities/ar-AA2jMThS",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-isn-t-messing-around-anymore-it-brought-in-65-tons-of-gold-in-sanctions-busting-quantities/ar-AA2jMThS",
-        "image": "http://www.bing.com/th?id=ONUT.MVJ7asdxGTyUGYuSu4XAHQ&pid=News",
-        "timestamp": 1797492705.0
     }
 ]
