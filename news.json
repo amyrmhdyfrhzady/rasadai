@@ -18,6 +18,24 @@
         "timestamp": 1797803466.3080575
     },
     {
+        "id": "f5b6f51c83",
+        "title_fa": "سرکوب خونین و پر شدن زندان‌ها از معترضان",
+        "title_en": "Bessent says Iran's rulers put nuclear ambitions and proxy wars before people",
+        "summary": [
+            "حکومت جـمـهـوری اسـلامـی تمام توان خود را صرف جنگ‌های نیابتی و اتمی کرده و معیشت مردم را نابود ساخته است.",
+            "روایت‌های تکان‌دهنده از زندان اسفراین نشان می‌دهد که ماموران امنیتی با شلیک مستقیم و ضرب‌وشتم شدید، معترضان را راهی زندان‌های فوق‌العاده شلوغ کرده‌اند."
+        ],
+        "impact": "افزایش شکاف میان ملت و حاکمیت با تشدید سرکوب‌های عریان در زندان‌ها.",
+        "tag": "سرکوب",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612205654",
+        "clean_url": "https://www.iranintl.com/en/202612205654",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/aa3d1c9c008f90191b2de8ec941ec3e75fc5b4c9-1200x800.jpg?rect=0,112,1200,675&w=576&h=324&q=90&fit=max&auto=format",
+        "timestamp": 1797800460.0
+    },
+    {
         "id": "9b5405f70a",
         "title_fa": "روایت زندانیان از سرکوب خونین اعتراضات",
         "title_en": "Waltz calls efforts to curb Trump's Iran war powers 'irresponsible'",
@@ -5469,25 +5487,5 @@
         "clean_url": "https://apnews.com/article/yemen-houthis-saudis-iran-december-18-2026-90b75080b7fb8cd669023347c276a185",
         "image": "http://www.bing.com/th?id=ONUT.MIE4sZRDW3hlho5_5QwWCg&pid=News",
         "timestamp": 1797567780.0
-    },
-    {
-        "id": "c559777bbc",
-        "title_fa": "حمله گسترده پهپادی ج.ا به ۸ نفتکش در خلیج فارس",
-        "title_en": "Iran Hits At Least 8 Oil Tankers Across Middle East In 24 Hours In Biggest Daily Toll Since War Began",
-        "summary": [
-            "ثبت رکورد بی‌سابقه حمله به ۸ نفتکش در ۲۴ ساعت که نشان‌دهنده تغییر استراتژی ج.ا به سمت ناامن‌سازی کامل شریان‌های انرژی است.",
-            "هدف قرار دادن نفتکش‌ها در فجیره، تنگه هرمز و بصره، عملاً امنیت کشتیرانی بین‌المللی را به گروگان گرفته است.",
-            "استفاده از پهپاد برای ضربه به زیرساخت‌های نفتی در بصره، نشان می‌دهد ج.ا از خاک عراق برای گسترش دامنه درگیری استفاده می‌کند.",
-            "این حملات هماهنگ، پاسخی به فشارهای بین‌المللی است که ریسک بیمه و هزینه حمل‌ونقل انرژی را در منطقه به شدت بالا می‌برد."
-        ],
-        "impact": "افزایش آنی قیمت جهانی نفت و احتمال واکنش نظامی مستقیم ائتلاف دریایی به این حملات.",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.9,
-        "source": "Marine Insight",
-        "url": "https://www.marineinsight.com/iran-hits-oil-tankers-24-hours/",
-        "clean_url": "https://www.marineinsight.com/iran-hits-oil-tankers-24-hours",
-        "image": "http://www.bing.com/th?id=ONUT.LyQUmDI6J35p64xa5ADNfQ&pid=News",
-        "timestamp": 1797567000.0
     }
 ]
