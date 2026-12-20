@@ -310,6 +310,25 @@
         "timestamp": 1797771480.0
     },
     {
+        "id": "0cf0d7714e",
+        "title_fa": "پاکسازی هاردها در دفتر نخست‌وزیری اسرائیل پس از رفتن نتانیاهو",
+        "title_en": "Eisenkot's team discovers empty files, formatted hard disk drivers in PM's office — TV",
+        "summary": [
+            "تیم نخست‌وزیر جدید اسرائیل فایل‌های خالی و هارددیسک‌های فرمت‌شده را در دفتر کار کابینه قبلی کشف کرده است.",
+            "اسناد امنیتی و راهبردی مربوط به دوره بنیامین نتانیاهو ناپدید شده و این موضوع پیگرد قانونی را به همراه داشته است.",
+            "نمایندگان پارلمان خواستار تحقیقات فوری دادستانی کل درباره نقض قوانین آرشیو ملی شده‌اند."
+        ],
+        "impact": "این افشاگری جنجال سیاسی بزرگی پیرامون اموال دولتی و اسناد محرمانه امنیتی در تل‌آویو ایجاد کرده است.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2238553",
+        "clean_url": "https://tass.com/world/2238553",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797771360.0
+    },
+    {
         "id": "4720f1c273",
         "title_fa": "ترور یک متخصص فناوری در نزدیکی تهران",
         "title_en": "Senior technology specialist and driver assassinated near Tehran - IRGC outlet",
@@ -5471,23 +5490,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYzIyQ3ZmU29yTU01Vk5kdWlSRXVsbkZQS01GcHBEZGtxTHBQWUpIbGc4UnRYbDh2X2M2Y3NvanhaTWhkT251bUllUGF6dzJaQTRDY2g2cUVXWlR4SlIzYUtyaUlsd0FlM1ZhSDJVc0RUai1fRWt3UVZ6X3haYWx0OXNBR2hERndhNk9ZSDZWYnlFU0ltd1JoellQVXdmUzZPZG5PZmVrZTdRbVd5SFozRVJpSkRVOVdyN1hPUEl3aWxMOWNuNHB2NkpCeHQzTDkycEJVcTVrbExxWEhoSnp6SWs5UWl5RHh6OWEtNUt3",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797563515.0
-    },
-    {
-        "id": "f8af28bf5a",
-        "title_fa": "پایان پرونده قضایی ریچارد گلاسپ پس از سال‌ها حبس",
-        "title_en": "Former death row inmate Richard Glossip sentenced to time served",
-        "summary": [
-            "ریچارد گلاسپ که سال‌ها در انتظار اعدام بود، با حکم جدید آزاد شد",
-            "این پرونده یکی از جنجالی‌ترین پرونده‌های قضایی در سیستم کیفری آمریکا بود"
-        ],
-        "impact": "تغییر وضعیت حقوقی یک زندانی محکوم به اعدام پس از دهه‌ها",
-        "tag": "اجتماعی",
-        "urgency": 2,
-        "sentiment": 0.5,
-        "source": "UPI",
-        "url": "https://www.upi.com/Top_News/US/2026/12/18/oklahoma-death-row-inmate-richard-glossip-sentenced-time-served/8421797608999/",
-        "clean_url": "https://www.upi.com/Top_News/US/2026/12/18/oklahoma-death-row-inmate-richard-glossip-sentenced-time-served/8421797608999",
-        "image": "http://www.bing.com/th?id=ONUT.tRRgeI5MZvLfrjLxsmeQzA&pid=News",
-        "timestamp": 1797563100.0
     }
 ]
