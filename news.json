@@ -363,6 +363,24 @@
         "timestamp": 1797763178.0
     },
     {
+        "id": "f41b0469df",
+        "title_fa": "بحران انرژی و تعطیلی سراسری در ایـران",
+        "title_en": "Iran orders another nationwide shutdown as energy shortages deepen",
+        "summary": [
+            "نکته‌ی اول: ناتوانی جـمهوری اسـلامی در تامین انرژی پایدار، کشور را به سمت تعطیلی‌های مکرر کشانده است.",
+            "نکته‌ی دوم: تناقض در عملکرد مسئولان و ناکارآمدی ساختاری، زیرساخت‌های کشور را تا آستانه فروپاشی برده است."
+        ],
+        "impact": "فلج شدن فعالیت‌های اقتصادی و اداری به دلیل بحران عمیق انرژی.",
+        "tag": "بحران",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612206043",
+        "clean_url": "https://www.iranintl.com/en/202612206043",
+        "image": "http://www.bing.com/th?id=ONUT.WyzLd2QJBeVowgRq_V2qhw&pid=News",
+        "timestamp": 1797762360.0
+    },
+    {
         "id": "347d613a7c",
         "title_fa": "روایت ایران اینترنشنال از زندان اسفراین ذیل تیتر اظهارات آیزنکوت",
         "title_en": "Israeli military continues operations on all fronts, Eisenkot says",
@@ -5471,24 +5489,5 @@
         "clean_url": "https://www.fxstreet.com/news/canadian-dollar-finds-support-as-oil-prices-rise-on-middle-east-shipping-attacks-202612180148",
         "image": "https://editorial.fxsstatic.com/images/i/USDCAD-bullish-animal.png",
         "timestamp": 1797558480.0
-    },
-    {
-        "id": "53029e4e47",
-        "title_fa": "رکود سنگین اقتصادی و سقوط تولید ناخالص ایران",
-        "title_en": "Iran's economy shrinks 10.8% in six months amid war",
-        "summary": [
-            "اقتصاد کشور در نیمه نخست سال با سقوط ۱۰.۸ درصدی مواجه شد که نشان‌دهنده عمق بحران مالی است.",
-            "افت شدید صادرات نفت و تحریم‌های دریایی آمریکا عامل اصلی ۷.۷ درصد از این کسری بزرگ بوده‌اند.",
-            "بخش غیرنفتی اقتصاد نیز افت ۴ درصدی را ثبت کرد تا فشار بر معیشت مردم بیشتر شود."
-        ],
-        "impact": "فلج شدن درآمدهای نفتی دولت و تشدید بحران معیشتی و تورم در بازار داخلی.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612181737",
-        "clean_url": "https://www.iranintl.com/en/202612181737",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/0c1dbbd44536bc7a880ea572e5abea9f461895cc-1280x853.png?rect=0,1,1280,852&w=320&h=213&q=90&fit=max&auto=format",
-        "timestamp": 1797558300.0
     }
 ]
