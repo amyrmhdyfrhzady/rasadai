@@ -18,6 +18,24 @@
         "timestamp": 1797725732.0
     },
     {
+        "id": "50ff031e4d",
+        "title_fa": "تغییر نخست‌وزیر اسرائیل و چالش‌های ساختاری تل‌آویو",
+        "title_en": "The more they change…",
+        "summary": [
+            "خروج بنیامین نتانیاهو و روی کار آمدن گادی آیزنکوت تغییری در مسیر کلی سیاست‌های امنیتی و منطقه‌ای اسرائیل ایجاد نمی‌کند.",
+            "فشارها و انزوای بین‌المللی ناشی از جنگ غزه پابرجا است زیرا رهبران جدید نیز ریشه اصلی بحران را نادیده می‌گیرند."
+        ],
+        "impact": "تغییر چهره در قدرت، تأثیری بر کاهش تنش‌های منطقه‌ای و بهبود جایگاه جهانی تل‌آویو نخواهد گذاشت.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "thenews",
+        "url": "https://www.thenews.pk/tns/detail/1455066-the-more-they-change",
+        "clean_url": "https://www.thenews.pk/tns/detail/1455066-the-more-they-change",
+        "image": "https://www.thenews.pk/assets/uploads/tns/2026-12-20/1455066_051803_tns.jpg",
+        "timestamp": 1797724800.0
+    },
+    {
         "id": "cb468788ed",
         "title_fa": "ادامه درگیری‌های نظامی میان اسرائیل و حزب‌الله در لبنان",
         "title_en": "Hostilities continue between Israel, Iran-backed Hezbollah militants in Lebanon",
@@ -5466,23 +5484,5 @@
         "clean_url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797489900.0
-    },
-    {
-        "id": "c74573cf4c",
-        "title_fa": "مرگ یک افسر سـپـاه در غرب کشور",
-        "title_en": "IRGC officer dies during mission in western Iran",
-        "summary": [
-            "جزئیات دقیقی از علت مرگ این مهره نظامی منتشر نشده است.",
-            "غرب کشور بارها صحنه درگیری‌های امنیتی پنهان بوده است."
-        ],
-        "impact": "افزایش ناامنی و تنش‌های پنهان در مناطق مرزی غربی",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Rudaw",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12b3lIdFItWWNGSDh0Ri1fZ0Utbm9vaGoteHJzY3JIS0RnTVlOT0ZLNmdWbzF5UVBYbXBuOHZqWmtMZnlrV2NoekNYUUtMY05qVFdoNjE3NDNrdEJVaUJOQUo4SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12b3lIdFItWWNGSDh0Ri1fZ0Utbm9vaGoteHJzY3JIS0RnTVlOT0ZLNmdWbzF5UVBYbXBuOHZqWmtMZnlrV2NoekNYUUtMY05qVFdoNjE3NDNrdEJVaUJOQUo4SQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797489570.0
     }
 ]
