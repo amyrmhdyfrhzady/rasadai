@@ -766,6 +766,24 @@
         "timestamp": 1797747026.0
     },
     {
+        "id": "960422f15c",
+        "title_fa": "دور زدن تحریم نفت؛ تلاش جمـ.ـهوری اسـ.ـلامی برای خنثی‌سازی محاصره دریایی",
+        "title_en": "Iran Oil Export Routes: 7 Conditions Defy a Crippling US Blockade",
+        "summary": [
+            "مسعود پزشکیان اعلام کرد که برنامه‌های تازه‌ای برای ایجاد مسیرهای جایگزین صادرات نفت و افزایش ظرفیت پالایشگاهی در دست اجراست.",
+            "فشار تحریم‌های آمریکا و محاصره دریایی بنادر، تهران را وادار کرده تا به روش‌های زیرزمینی و دور زدن تحریم‌ها روی بیاورد."
+        ],
+        "impact": "تلاش برای حفظ درآمدهای نفتی در سایه سنگین‌ترین محاصره‌های بندری.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "teleSUR English",
+        "url": "https://www.telesurenglish.net/iran-oil-export-routes/",
+        "clean_url": "https://www.telesurenglish.net/iran-oil-export-routes",
+        "image": "https://ikona.telesurenglish.net/content/uploads/2026/12/image-1-20.jpg",
+        "timestamp": 1797745680.0
+    },
+    {
         "id": "9a65d3ac4a",
         "title_fa": "بحران گاز در ایران و تعطیلی اجباری ادارات",
         "title_en": "Gas shortfall forces Iran to cut office hours and weigh more closures",
@@ -836,6 +854,24 @@
         "clean_url": "https://www.dailysabah.com/business/energy/iran-appoints-new-oil-minister-amid-war-ongoing-shortages",
         "image": "http://www.bing.com/th?id=ONUT.JohkFyB7vBPa-v7ozwKdPA&pid=News",
         "timestamp": 1797741120.0
+    },
+    {
+        "id": "281ddd0bf5",
+        "title_fa": "بحران انرژی؛ تعطیلی سراسری ادارات دولتی به دلیل کمبود گاز",
+        "title_en": "Iran to shut government on Dec 22 over gas shortages",
+        "summary": [
+            "دولت به دلیل ناترازی شدید انرژی و کمبود گاز در فصل سرما، دستور تعطیلی عمومی ادارات را صادر کرد.",
+            "کشوری که روی دریایی از منابع گاز قرار دارد، از تامین سوخت گرمایشی شهروندان عاجز مانده است."
+        ],
+        "impact": "فلج شدن بخش بزرگی از فعالیت‌های اداری و آموزشی به دلیل سوءمدیریت در حوزه انرژی.",
+        "tag": "اقتصادی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "The Straits Times",
+        "url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
+        "clean_url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
+        "image": "http://www.bing.com/th?id=ONUT.HPeIqepQ7Ww9nl6nSk4tQA&pid=News",
+        "timestamp": 1797740880.0
     },
     {
         "id": "7f2288bfc3",
@@ -5453,41 +5489,5 @@
         "clean_url": "https://www.msn.com/en-in/news/other/iran-gold-imports-iran-imported-65-tonnes-worth-58-billion-gold-sustained-trade-despite-sanctions/ar-AA2jR994",
         "image": "http://www.bing.com/th?id=ONUT.odcALg23SyzRVwLmhUaB3A&pid=News",
         "timestamp": 1797559860.0
-    },
-    {
-        "id": "bc40a1c83c",
-        "title_fa": "کاهش قیمت بنزین در آمریکا به پایین‌ترین سطح",
-        "title_en": "Gas prices for 12/18/26: What are drivers paying as the weekend begins?",
-        "summary": [
-            "میانگین قیمت بنزین در آمریکا به ۳.۳۶ دلار رسیده که کمترین نرخ در ماه‌های اخیر است",
-            "این کاهش قیمت می‌تواند فشار تورمی بر خانوارهای آمریکایی را در کوتاه‌مدت کاهش دهد"
-        ],
-        "impact": "بهبود نسبی قدرت خرید مصرف‌کنندگان در آستانه تعطیلات",
-        "tag": "اقتصادی",
-        "urgency": 3,
-        "sentiment": 0.6,
-        "source": "al.com",
-        "url": "https://www.al.com/news/2026/12/gas-prices-for-121826-what-are-drivers-paying-as-the-weekend-begins.html",
-        "clean_url": "https://www.al.com/news/2026/12/gas-prices-for-121826-what-are-drivers-paying-as-the-weekend-begins.html",
-        "image": "http://www.bing.com/th?id=ONUT.SZFC0b_6Hli3E933E40mrw&pid=News",
-        "timestamp": 1797558600.0
-    },
-    {
-        "id": "a3666f93dd",
-        "title_fa": "تحلیل اف‌ایکس‌استریت از تقویت دلار کانادا پس از حملات کشتیرانی خاورمیانه",
-        "title_en": "Canadian Dollar finds support as oil prices rise on Middle East shipping attacks",
-        "summary": [
-            "به گزارش وب‌سایت اف‌ایکس‌استریت، تشدید حملات به خطوط کشتیرانی در خاورمیانه موجبات رشد بهای نفت را فراهم کرده است.",
-            "افزایش بهای نفت به عنوان یک کالای راهبردی، به تقویت دلار کانادا و کاهش نرخ برابری دلار آمریکا به حدود ۱.۴۴۲۰ منجر شده است."
-        ],
-        "impact": "نوسان افزایشی در بازار حامل‌های انرژی و تأثیر مستقیم بر ارزش ارزهای وابسته به نفت.",
-        "tag": "اقتصاد",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "FXStreet",
-        "url": "https://www.fxstreet.com/news/canadian-dollar-finds-support-as-oil-prices-rise-on-middle-east-shipping-attacks-202612180148",
-        "clean_url": "https://www.fxstreet.com/news/canadian-dollar-finds-support-as-oil-prices-rise-on-middle-east-shipping-attacks-202612180148",
-        "image": "https://editorial.fxsstatic.com/images/i/USDCAD-bullish-animal.png",
-        "timestamp": 1797558480.0
     }
 ]
