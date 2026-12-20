@@ -289,6 +289,25 @@
         "timestamp": 1797687087.0
     },
     {
+        "id": "c7863abb2e",
+        "title_fa": "دور جدید تحریم‌های نفتی آمریکا علیه شبکه واسطه ج.ا",
+        "title_en": "New US Oil Sanctions Against Iran’s Regime",
+        "summary": [
+            "وزارت خزانه‌داری آمریکا دوازده شرکت و چهار فرد مرتبط با فروش نفت و پتروشیمی را تحریم کرد.",
+            "این اقدام در راستای کارزار فشار اقتصادی دولت دونالد ترامپ برای قطع منابع مالی حکومت ایران اجرا شده است.",
+            "شبکه‌ای از واسطه‌های تجاری در چند کشور مختلف هدف این دور از محدودیت‌ها قرار گرفته‌اند."
+        ],
+        "impact": "تنگ‌تر شدن حلقه محاصره مالی و کاهش مسیرهای تنفس ارزی برای سیستم حکمرانی.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Iran Focus",
+        "url": "https://iranfocus.com/economy/59564-new-us-oil-sanctions-against-irans-regime/",
+        "clean_url": "https://iranfocus.com/economy/59564-new-us-oil-sanctions-against-irans-regime",
+        "image": "http://www.bing.com/th?id=ONUT.l1OneYK7_fDmwkcpUSGAHQ&pid=News",
+        "timestamp": 1797685560.0
+    },
+    {
         "id": "2eca1d9f06",
         "title_fa": "بحران در تنگه هرمز؛ انفجار نفت‌کش‌ها و مسدود شدن آبراه حیاتی",
         "title_en": "Why is Strait of Hormuz closed again? Here's what Iran authorities are saying",
@@ -5464,23 +5483,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWmg5aTRPRGlZNEozVkhIV25lZGctREhVd2JHNkJqQW1RcnJvcjd4MzRKUWsyazBOeVIxN2hMWGhsakRua0JhUHhkQnp1RHhnQ3hhcHFNdzlwV19nN0wtR3RpSjVJUVRlYUs0MEMwRjFvMXdKemZuOXdQT3ZIZUtBOWRPSVBZTnZGTWM0a1RsVlhmMFpLU3ZvS21OalRWQmx5UFJBc0JKV29OOG82dTRwWFk2UUFCWjRXT3VzOE81d9IBxAFBVV95cUxPeEFsMTRzUlZydVBoeGR2eWJ2bHRaTW5laDZtQWZuT1liRWVSa3lGdE9aYTJKTWNqbUdZN0ZnUnY0YndLNkNSOGVtRDNzU0k2NTNSV0NpMEdLLTkxQXJYOE53TkJJWk9RZDZfdXFOcERGemMxOTVFcmU3aUlwMkw0dE9iTlpCb3ZkM1JfYVpOT014OFFrTlpRdXlwMFpZRVRPVkhBaGw3WkYtQnhBMGlmY1RWY1I4eGFVSzR5NjFnUVl6STNT",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797482997.0
-    },
-    {
-        "id": "ebb420a9da",
-        "title_fa": "نشست آژانس درباره هوش مصنوعی و امنیت اتمی",
-        "title_en": "International Workshop on Artificial Intelligence for Nuclear Security",
-        "summary": [
-            "آژانس بین‌المللی انرژی اتمی کارگاهی برای بررسی کاربرد هوش مصنوعی در تاسیسات هسته‌ای برگزار کرده است.",
-            "هدف این نشست، شناخت فرصت‌ها و چالش‌های امنیتی استفاده از فناوری‌های نوین در بخش اتمی است."
-        ],
-        "impact": "تلاش نهادهای بین‌المللی برای تنظیم چارچوب‌های امنیتی جدید پیرامون فناوری‌های پیشرفته اتمی.",
-        "tag": "هسته‌ای",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "iaea.org",
-        "url": "https://www.iaea.org/events/evt2504955",
-        "clean_url": "https://www.iaea.org/events/evt2504955",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797482760.0
     }
 ]
