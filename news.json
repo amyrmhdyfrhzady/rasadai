@@ -402,6 +402,25 @@
         "timestamp": 1797751501.0
     },
     {
+        "id": "a9d90c9d27",
+        "title_fa": "تعطیلی سراسری در جـمـهـورۍ اسـلا‌مـۍ به دلیل بحران گاز",
+        "title_en": "Iran to shut down government on Tuesday to conserve fuel",
+        "summary": [
+            "هیئت دولت تعطیلی یک‌روزه ادارات دولتی را به دلیل ناتوانی در تأمین سوخت و کمبود شدید گاز اعلام کرد.",
+            "بحران انرژی در کشور با آسیب دیدن زیرساخت‌های گازی در درگیری‌های ماه‌های اخیر عمق بیشتری پیدا کرده است.",
+            "با وجود داشتن دومین منابع بزرگ گاز جهان، مدیریت ناکارآمد کشور را به فلج شدن در فصل سرما کشانده است."
+        ],
+        "impact": "فلج شدن موقت ادارات دولتی و غیرحضوری شدن مدارس و دانشگاه‌ها به دلیل ناترازی شدید انرژی.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "The Punch",
+        "url": "https://punchng.com/iran-to-shut-down-government-on-tuesday-to-conserve-fuel/",
+        "clean_url": "https://punchng.com/iran-to-shut-down-government-on-tuesday-to-conserve-fuel",
+        "image": "http://www.bing.com/th?id=ONUT.qwXkH1tm1wW_AfxeuQMs8g&pid=News",
+        "timestamp": 1797751080.0
+    },
+    {
         "id": "093a569bd5",
         "title_fa": "تحریم دو شرکت و سه مقام هندی به دلیل رابطه با ایران",
         "title_en": "2 Indian companies, their 3 officials target of US’ Iran-related sanctions",
@@ -5473,23 +5492,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWNSTkpnWWxVcnJsc1NsYUEzS2V5ckw3SXMydWdhTWhrS0VGUTd5bXI2QjRmRjltWTliY3o3UEI1RGtQMFhzeWljM2NkZVViX2dmOW9xYVVuRUZGbVNHX081dVcwMU0zNV8tWFZNOTh5OTgzbWxGN2RadDhFUHVneFRCZDdoNG02SXBuN2h3UDUzZFpvWUtucTRLRVFfV1F6dkNGZzViMW1EZHNJWU9jQldweXo",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797548220.0
-    },
-    {
-        "id": "cf829e5a1f",
-        "title_fa": "بخشش مهندس ایرانی متهم به انتقال قطعات پهپادی در آمریکا",
-        "title_en": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran",
-        "summary": [
-            "دادگاهی در آمریکا مهدی صادقی، مهندس دو مبیعتی متهم به صادرات غیرقانونی فناوری پهپادی به شرکت‌های وابسته به سپاه را به حبس کشیده شده محکوم نکرد.",
-            "قاضی پرونده با وجود سنگین خواندن اجرا، با توجه به ماه‌ها بازداشت قبلی، حکم به آزادی او با شرایط نظارتی داد."
-        ],
-        "impact": "ادامه نظارت شدید امنیتی بر منافذ قاچاق فناوری‌های حساس نظامی به داخل.",
-        "tag": "امنیتی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "The Star",
-        "url": "https://www.thestar.com.my/news/world/2026/12/18/iranian-born-engineer-avoids-prison-in-us-for-scheme-to-export-parts-to-iran",
-        "clean_url": "https://www.thestar.com.my/news/world/2026/12/18/iranian-born-engineer-avoids-prison-in-us-for-scheme-to-export-parts-to-iran",
-        "image": "https://www.bing.com/th?id=ONUT.oGbVcEZrjpF3z_-nVfnYVg",
-        "timestamp": 1797547270.191815
     }
 ]
