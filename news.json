@@ -347,6 +347,24 @@
         "timestamp": 1797747026.0
     },
     {
+        "id": "9a65d3ac4a",
+        "title_fa": "بحران گاز در ایران و تعطیلی اجباری ادارات",
+        "title_en": "Gas shortfall forces Iran to cut office hours and weigh more closures",
+        "summary": [
+            "کمبود شدید گاز در شبکه داخلی کشور، حکومت را وادار به کاهش ساعت کاری ادارات و برنامه‌ریزی برای تعطیلی‌های بیشتر کرده است.",
+            "ناتوانی در تامین انرژی مصرفی، فشار سنگینی بر بخش اداری و اقتصادی وارد کرده است."
+        ],
+        "impact": "فلجتاکید بیشتر بر ناکارآمدی زیرساختی و اختلال در فعالیت‌های روزمره به دلیل ناترازی انرژی.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Israel Hayom",
+        "url": "https://www.israelhayom.com/2026/12/20/iran-cuts-working-hours-gas-shortage/",
+        "clean_url": "https://www.israelhayom.com/2026/12/20/iran-cuts-working-hours-gas-shortage",
+        "image": "http://www.bing.com/th?id=ONUT.OOZFEc5H9X4JHZE36TFWYw&pid=News",
+        "timestamp": 1797744540.0
+    },
+    {
         "id": "ddc6c8601f",
         "title_fa": "درگیری در تل‌آویو همزمان با تلاش نتانیاهو برای سقوط کابینه",
         "title_en": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
@@ -710,6 +728,25 @@
         "clean_url": "https://www.iranintl.com/en/202612205635",
         "image": "http://www.bing.com/th?id=ONUT.Nd7Cx5kL0pNNwsUOHlQUWQ&pid=News",
         "timestamp": 1797728340.0
+    },
+    {
+        "id": "2b264e4d38",
+        "title_fa": "بن‌بست استراتژیک واشنگتن در پرونده ایران و مسدود شدن بودجه دفاعی",
+        "title_en": "Senate blocks $1.15 trillion defense bill over Iran as Trump and Eisenkot prepare for December 22 talks",
+        "summary": [
+            "سنای آمریکا لایحه عظیم دفاعی ۱.۱۵ تریلیون دلاری را به دلیل تنش‌ها با تهران مسدود کرد.",
+            "نهادهای امنیتی آمریکا حفاظت از وزرای کابینه را به دلیل ترس از تلافی جویی ایران افزایش داده‌اند.",
+            "دونالد ترامپ و مقامات اسرائیل خود را برای مذاکرات سرنوشت‌ساز در ۲۲ دسامبر آماده می‌کنند."
+        ],
+        "impact": "افزایش چالش‌های سیاسی داخلی در آمریکا و تشدید تنش‌های نظامی با جبهه مـقـاو‌مت.",
+        "tag": "سیاسی",
+        "urgency": 9,
+        "sentiment": -0.7,
+        "source": "bankingnews.gr",
+        "url": "https://www.bankingnews.gr/diethni/articles/918257/senate-blocks-1-15-trillion-defense-bill-over-iran-as-trump-and-eisenkot-prepare-for-december-22-talks",
+        "clean_url": "https://www.bankingnews.gr/diethni/articles/918257/senate-blocks-1-15-trillion-defense-bill-over-iran-as-trump-and-eisenkot-prepare-for-december-22-talks",
+        "image": "https://www.bankingnews.gr/media/k2/items/cache/eca8b59299bfd58cac9be4df6efc25ed_XL.jpg?v=2",
+        "timestamp": 1797726120.0
     },
     {
         "id": "6fca9ed058",
@@ -5454,41 +5491,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XNEFfTVI0dFJNQ0JOWkVYbG13RzFDZEtxVXJ4RHpXMjczMk1IeXBfN3REdVJhaHRqeHBDZjZteG1ldU1LMFdDNGplY2o4cGtPZ2tGMkN0a2JIendRQXpRSFVuMnAwX2R2TmIzWWJWS2hUYVRDalUtZ2k1eWQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797541369.0
-    },
-    {
-        "id": "d95de2431f",
-        "title_fa": "تغییر مسیر کریدورهای انرژی و تجارت آفریقای جنوبی تحت تاثیر جنگ",
-        "title_en": "The Iran War Is Reshaping Southern Africa’s Energy And Trade Corridors",
-        "summary": [
-            "پروژه‌های اورانیوم مالاوی و ترمینال غلات موزامبیک نقشه تجاری منطقه را تغییر داده‌اند.",
-            "تنش‌های خاورمیانه کشورها را به سمت تامین امنیت انرژی و غذایی از مسیرهای جایگزین هل داده است."
-        ],
-        "impact": "شکل‌گیری زنجیره‌های جدید تامین در خارج از محدوده بحران‌زده خاورمیانه.",
-        "tag": "اقتصادی",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Forbes",
-        "url": "https://www.forbes.com/sites/josephhammond/2026/12/18/the-iran-war-is-reshaping-southern-africas-energy-and-trade-corridors/",
-        "clean_url": "https://www.forbes.com/sites/josephhammond/2026/12/18/the-iran-war-is-reshaping-southern-africas-energy-and-trade-corridors",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797541200.0
-    },
-    {
-        "id": "8b2c5d914d",
-        "title_fa": "گزارش جنجالی؛ ارتش آمریکا قوانین جنگ را در خلیج فارس نقض کرده است",
-        "title_en": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-        "summary": [
-            "مخفی کردن نظامیان آمریکایی در هتل‌های کشورهای حاشیه خلیج فارس نقض آشکار قوانین جنگ شناخته شد.",
-            "این اقدام ارتش آمریکا سوالات جدی درباره امنیت و قوانین درگیری در منطقه ایجاد می‌کند."
-        ],
-        "impact": "افزایش تنش‌های حقوقی و امنیتی پیرامون حضور نظامی آمریکا در منطقه",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWElvMGZoVzQ3V2w3d1Y2WUVFc0t0dDZPNGRhUkc5VC1DYXlSaFBUX05kUjhQUnRhNVJEMGNSYm1LNkxYRVE1N3ViamhmOXo5REhrQmZEM2NBcklSZkczZUpQbGlVVkhoYlFqR01hakF5bEFaekRzV1Q2R0NNQzZITkR6ejdxV3BESV93alNpemNud2hoU3laOWdNejJnZGtfeXFKNmVWX0dSVjjSAbABQVVfeXFMT2FOaWt4clZWV05IY3hhNHQ2SEVUQlFhbFhOYldMU3k3MXptZ0M0R3BIVVZQM3lwVURyZk9lbkRIUGdWakt2YmtCWXVZY2J4N2J4UEF0UEt1NTdwSTZRUEpRM1JrcHRIbUh3S0lIUVhpWUxUYktzdmlYVWlvZ3k1a0xsQ3VtbzlwYmhqRFpoeHU1enhnTlIxbDRGQTB2NVgySjVGNHo4cTk5cDJsTUZEWDI?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWElvMGZoVzQ3V2w3d1Y2WUVFc0t0dDZPNGRhUkc5VC1DYXlSaFBUX05kUjhQUnRhNVJEMGNSYm1LNkxYRVE1N3ViamhmOXo5REhrQmZEM2NBcklSZkczZUpQbGlVVkhoYlFqR01hakF5bEFaekRzV1Q2R0NNQzZITkR6ejdxV3BESV93alNpemNud2hoU3laOWdNejJnZGtfeXFKNmVWX0dSVjjSAbABQVVfeXFMT2FOaWt4clZWV05IY3hhNHQ2SEVUQlFhbFhOYldMU3k3MXptZ0M0R3BIVVZQM3lwVURyZk9lbkRIUGdWakt2YmtCWXVZY2J4N2J4UEF0UEt1NTdwSTZRUEpRM1JrcHRIbUh3S0lIUVhpWUxUYktzdmlYVWlvZ3k1a0xsQ3VtbzlwYmhqRFpoeHU1enhnTlIxbDRGQTB2NVgySjVGNHo4cTk5cDJsTUZEWDI",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797539828.0
     }
 ]
