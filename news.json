@@ -253,6 +253,24 @@
         "timestamp": 1797710580.0
     },
     {
+        "id": "27803d25b3",
+        "title_fa": "آمباش ارتش لبنان برای مهار تجمع ح‌ز‌ب‌الـلـه در بیروت",
+        "title_en": "Lebanese army seeks to avoid bloodshed ahead of Iran-backed Hezbollah rally",
+        "summary": [
+            "نیروهای امنیتی و ارتش لبنان تلاش دارند از هرگونه درگیری خونین در جریان تجمع ح‌ز‌ب‌الـلـه جلوگیری کنند.",
+            "دولت لبنان تدابیر شدید امنیتی در اطراف مقر خود در بیروت اعمال کرده است."
+        ],
+        "impact": "افزایش تنش داخلی در لبنان و خطر رویارویی ارتش با حامیان ح‌ز‌ب‌الـلـه.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612207384",
+        "clean_url": "https://www.iranintl.com/en/202612207384",
+        "image": "http://www.bing.com/th?id=ONUT.8hYjRkX9M8ItzhEja5AW5g&pid=News",
+        "timestamp": 1797707880.0
+    },
+    {
         "id": "1eecb4d47e",
         "title_fa": "گسترش دامنه تحركات نظامي ا... در آب‌های خلیج فارس",
         "title_en": "Embattled Iran expands range of strikes in Gulf",
@@ -5465,23 +5483,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkZpX2xlcC1KUHpTMTFIUHZfT0V3YVhvYXZwWVViX0JScVlTbmg2RUpuZlhuZHVMcG14M0VMWnNRQTlYV3JjTDdWTG00NE1MOUxMTUZ4SjFiNGRGcW5qaXhNTFF3V1hBem55U1ZDdVIwZ1VOTW14YUIyMS1rOVNwQzQzQXFtTFNWX1JRbXh0bFJtQ1BRVW54YWY1VU91LS15UUhOMzhwajh6QdIBrwFBVV95cUxQNmNNbDhjYUtIVU1VbzhNT3VIdFRaODNRdGFyR0tOSDMtUWh3cVpLQ1lSc3FVbUR3NzV2bkpYdEdFTjl2VTVHQ00xVzI5TFBlVDFuS2dZdWxnVUxKUkYta2RqejdxX2YyaEJCY2JPR08zOWVYSzdscUdUaGM3b0U1akJqMUJpWE0wc1c5UzRpdUtQeC1GZzNvdVp0bTVzWkk3U3M3alN1SFV3NEtQclRr",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797495356.0
-    },
-    {
-        "id": "d5cd3cb827",
-        "title_fa": "شکست وتوی ترامپ در کنگره بر سر پرونده اپستین",
-        "title_en": "Congress votes to override Trump veto of Epstein files bill in major act of defiance",
-        "summary": [
-            "کنگره آمریکا با رأی قاطع وتوی دونالد ترامپ را درباره پرونده‌های افشاگری شکست.",
-            "این اقدام کم‌سابقه نشان‌دهنده شکاف جدی در درون حزب جمهوری‌خواه است."
-        ],
-        "impact": "آسیب جدی به جایگاه سیاسی ترامپ در آستانه کنترل دموکرات‌ها بر کنگره",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill",
-        "clean_url": "https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill",
-        "image": "http://www.bing.com/th?id=ONUT.p4rc2Q88vK2Nvas1hvjByA&pid=News",
-        "timestamp": 1797493560.0
     }
 ]
