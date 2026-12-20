@@ -472,6 +472,24 @@
         "timestamp": 1797696000.0
     },
     {
+        "id": "04c706b0e2",
+        "title_fa": "مروری بر کارنامه سیاسی و تجاری دونالد ترامپ",
+        "title_en": "Donald Trump",
+        "summary": [
+            "ترامپ پیش از ورود به دنیای سیاست به عنوان فعال حوزه املاک و چهره تلویزیونی شناخته می شد.",
+            "او در سال ۲۰۱۶ به عنوان رئیس جمهور ایالات متحده انتخاب شد."
+        ],
+        "impact": "بازگشت احتمالی او به قدرت معادلات سیاست خارجی را دستخوش تغییر می کند.",
+        "tag": "سیاسی",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "irishstar",
+        "url": "https://www.irishstar.com/all-about/donald-trump",
+        "clean_url": "https://www.irishstar.com/all-about/donald-trump",
+        "image": "https://www.irishstar.com/nav-web-static/release-NAV-15775-8d8c999f0e50c5ef567dff07cc5b24c06c3c9332/public/assets/irishstar/logos/logo-irishstar-social-sharing.png",
+        "timestamp": 1797695940.0
+    },
+    {
         "id": "4d4db9de9b",
         "title_fa": "کشمکش قدرت برای روزهای پس از خامنه‌ای",
         "title_en": "Who Really Holds Power in Post-Succession Iran?",
@@ -5466,23 +5484,5 @@
         "clean_url": "https://truthout.org/articles/air-force-officer-who-objected-to-iran-war-after-minab-strike-granted-discharge",
         "image": "http://www.bing.com/th?id=ONUT.rvopJNMA1HScEz6Ae0ORQQ&pid=News",
         "timestamp": 1797501960.0
-    },
-    {
-        "id": "d12a8615bd",
-        "title_fa": "بحران انرژی در راه است؛ ثبت رکورد حمله به کشتی‌ها",
-        "title_en": "The Iran war is heating up. The worst is yet to come.",
-        "summary": [
-            "حکومت با بحران کاهش شدید درآمدهای نفتی دست‌به‌گریبان است و دست به اقدامات انتحاری می‌زند.",
-            "ثبت رکورد خطرناک حمله به ۱۴ شناور تجاری تنها در چهار روز، زنگ خطر را برای امنیت آبراه های بین‌المللی به صدا درآورده است."
-        ],
-        "impact": "تشدید تنش‌ها در آبراه‌های حیاتی می‌تواند به جهش قیمت انرژی و فلج‌تر شدن اقتصاد داخلی منجر شود.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "MeidasTouch News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/the-iran-war-is-heating-up-the-worst-is-yet-to-come/ar-AA2jNAAs",
-        "clean_url": "https://www.msn.com/en-us/news/other/the-iran-war-is-heating-up-the-worst-is-yet-to-come/ar-AA2jNAAs",
-        "image": "http://www.bing.com/th?id=ONUT.eQd6jxeIKgd0x_WncypXpA&pid=News",
-        "timestamp": 1797501385.0
     }
 ]
