@@ -290,6 +290,24 @@
         "timestamp": 1797786642.0
     },
     {
+        "id": "7f689c3897",
+        "title_fa": "نمایش قدرت توخالی با انتشار ویدیوهای مین‌گذاری در تنگه هرمز",
+        "title_en": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+        "summary": [
+            "مصطفی ایزدی مدعی آسیب‌پذیری ناوهای آمریکایی شده است تا ضعف‌های داخلی را پشت لفاظی‌های نظامی پنهان کند.",
+            "انتشار این تصاویر بخشی از جنگ روانی سپاه برای بالا نگه داشتن روحیه نیروهای نیابتی است."
+        ],
+        "impact": "افزایش تنش در آب‌های خلیج فارس و واکنش احتمالی ارتش آمریکا",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Fox News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-puts-us-navy-fleet-on-notice-as-chilling-strait-of-hormuz-mine-laying-video-drops/ar-AA2k0FCT",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-puts-us-navy-fleet-on-notice-as-chilling-strait-of-hormuz-mine-laying-video-drops/ar-AA2k0FCT",
+        "image": "http://www.bing.com/th?id=ONUT.sywmJvd-evdnf-DthASmtw&pid=News",
+        "timestamp": 1797784548.0
+    },
+    {
         "id": "b372fad707",
         "title_fa": "بحران گاز در کشور و دور زدن تحریم‌های نفتی",
         "title_en": "US-Iran War Live Updates: Eisenkot meets Herzog ahead of Trump talks expected to focus on Iran",
@@ -362,6 +380,24 @@
         "clean_url": "https://www.azernews.az/region/269583.html",
         "image": "http://www.bing.com/th?id=ONUT.JN_saj5Kz8ufSLLHh0gkoQ&pid=News",
         "timestamp": 1797781260.0
+    },
+    {
+        "id": "509f6b57c7",
+        "title_fa": "ممنوعیت انتشار بازی جی‌تی‌ای ۶ در داخل کشور",
+        "title_en": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+        "summary": [
+            "حکومت با ۳۰ میلیون گیمر فعال در ایران، از گسترش فرهنگ مدرن و آزاد وحشت دارد.",
+            "بهانه همیشگی خشونت و جرایم، این بار برای سانسور یک بازی ویدیویی پرطرفدار استفاده شد."
+        ],
+        "impact": "تشدید فاصله عمیق میان نسلی و شکست قطعی سانسورهای دیجیتال",
+        "tag": "اجتماعی",
+        "urgency": 4,
+        "sentiment": -0.5,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+        "clean_url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+        "image": "http://www.bing.com/th?id=ONUT.MjhoYmBT6eP3bbYyNb-dHA&pid=News",
+        "timestamp": 1797781140.0
     },
     {
         "id": "c3ec35931e",
@@ -1000,6 +1036,24 @@
         "clean_url": "https://www.iranintl.com/en/202612203061",
         "image": "http://www.bing.com/th?id=ONUT.ctBY1W0gtUt53VTKv7irvQ&pid=News",
         "timestamp": 1797754080.0
+    },
+    {
+        "id": "c0e69fb9e0",
+        "title_fa": "فشار تحریم‌های آمریکا و تقلا برای مدیریت بحران انرژی",
+        "title_en": "Iran Accelerates Energy Saving Actions as US Blockade Bites",
+        "summary": [
+            "بلاک کردن مسیرهای درآمدی توسط ایالات متحده، سیستم انرژی ج.ا را به شدت تحت فشار گذاشته است.",
+            "محدودیت‌های شدید و سهمیه‌بندی‌ها نشان از بحران عمیق در تامین سوخت داخلی دارد."
+        ],
+        "impact": "فلج شدن بیشتر زیرساخت‌های اقتصادی و فرسودگی سیستم انرژی کشور",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/iran-accelerates-energy-saving-actions-as-us-blockade-bites",
+        "clean_url": "https://www.bloomberg.com/news/articles/2026-12-20/iran-accelerates-energy-saving-actions-as-us-blockade-bites",
+        "image": "http://www.bing.com/th?id=ONUT.kb9X1bN61bqw_cx3AeVzGg&pid=News",
+        "timestamp": 1797753420.0
     },
     {
         "id": "a61e3c11a8",
@@ -5430,59 +5484,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmVJWVZVQktiOXRQakpYZm9YemZZV1U4c0RLcWVDb3M0ak9SWk5pd0I1WGV4dE5LRWgxTFNZS0ctMkgtWWk4OXZDaVdOd0kxdlhoX2tqanlnVXVkX2YyanNUcWFBTlJsVEFRaE9oWmx5cDN3VmpFeUl5aThJZVhRT3dGb0xZT19NbFBtVjI5R294Rl9OcFE",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797575171.0
-    },
-    {
-        "id": "8b9363dce0",
-        "title_fa": "هشدار آمریکا به مالی، بورکینافاسو و نیجر درباره توافق با ایران",
-        "title_en": "US Threatens Mali, Burkina Faso And Niger With Sanctions Over Iran Pact: how 5 outlets framed it",
-        "summary": [
-            "واشنگتن کشورهای آفریقایی مالی، بورکینافاسو و نیجر را به دلیل توافق با جمکور اسلامی تهدید به تحریم کرد.",
-            "آمریکا به شدت نگران نفوذ و گسترش رابطه تهران با کشورهای آفریقایی است."
-        ],
-        "impact": "افزایش فشار اقتصادی واشنگتن بر متحدان نوظهور تهران در آفریقا.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "NewsCord",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSHRtZ1pOcHh6clhrZmxFTks4ZThxeWxTQkQwVHV2Nm0zeWExcldncG5sNVdrZDNjYlJzZGdkWF80U1dqcURvRllYeXM2M2licFpyaTBKS0tRQTlzTzRFQ2FULXF3X1piY29PZWdpYW51Yk5ubjk3ZnhmU0ptQ0lvYnJDdXJyTzJRdWZ4ZERkMlhrTTJjZGZGTjI0VnVZZ0hpRExwUi1yLUxHTm1NRzNidjBWQTI2MmJSVTFaR0VmZkZWYzB6QU1XR2E3NHdFMTNaZTlXV3R1VVdjR1pM?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSHRtZ1pOcHh6clhrZmxFTks4ZThxeWxTQkQwVHV2Nm0zeWExcldncG5sNVdrZDNjYlJzZGdkWF80U1dqcURvRllYeXM2M2licFpyaTBKS0tRQTlzTzRFQ2FULXF3X1piY29PZWdpYW51Yk5ubjk3ZnhmU0ptQ0lvYnJDdXJyTzJRdWZ4ZERkMlhrTTJjZGZGTjI0VnVZZ0hpRExwUi1yLUxHTm1NRzNidjBWQTI2MmJSVTFaR0VmZkZWYzB6QU1XR2E3NHdFMTNaZTlXV3R1VVdjR1pM",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797574861.0
-    },
-    {
-        "id": "86e58276d9",
-        "title_fa": "رکوردشکنی حملات در تنگه هرمز با هدف قرار گرفتن ۸ تانکر",
-        "title_en": "Iran hits record 8 tankers in a day as Hormuz attacks escalate",
-        "summary": [
-            "تنش‌ها در آبراه حیاتی تنگه هرمز به اوج رسیده و حملات به نفتکش‌ها رکورد جدیدی ثبت کرده است.",
-            "هدف گرفتن ۸ تانکر در یک روز نشان‌دهنده ابعاد تازه و خطرناک ناامنی در خلیج فارس است."
-        ],
-        "impact": "امنیت انرژی و تردد نفتکش‌ها در منطقه با بحران جدی و کم‌سابقه‌ای روبرو شده است.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "Türkiye Today",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTh3YW9lVkFkcU1ISWtEaDZ0WjJzNWtrVGpIY01QTzNESDdRLWtiS0tCeWUxcnNGTWwxVUxpSFFLdmJ2M2l2Snl0akFXU2xlMW1KNGttY0d2YVR5SG5lWXg1TU5JcWhZWTF0VkNoS09CNC1BenI1a0ppS1U3Rk9sdnRBb0VFMElKRDlmT0lMYURvWlZTZ3BCUG5uX3FBVFZhMGtRVF9kbHNldw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTh3YW9lVkFkcU1ISWtEaDZ0WjJzNWtrVGpIY01QTzNESDdRLWtiS0tCeWUxcnNGTWwxVUxpSFFLdmJ2M2l2Snl0akFXU2xlMW1KNGttY0d2YVR5SG5lWXg1TU5JcWhZWTF0VkNoS09CNC1BenI1a0ppS1U3Rk9sdnRBb0VFMElKRDlmT0lMYURvWlZTZ3BCUG5uX3FBVFZhMGtRVF9kbHNldw",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797573754.0
-    },
-    {
-        "id": "53b5e4f654",
-        "title_fa": "اقدام نمایشی قوه قضاییه حکومت برای محاکمه مقامات آمریکایی و اسرائیلی",
-        "title_en": "Iran judiciary moves to prosecute 185 US, Israeli figures over two 'wars of aggression'",
-        "summary": [
-            "دستگاه قضایی جمهوری اسلامی پرونده‌ای برای پیگرد ۱۸۵ چهره آمریکایی و اسرائیلی به راه انداخته است.",
-            "این اقدامات معمولاً جنبه تبلیغاتی و داخلی دارد و فاقد ضمانت اجرایی بین‌المللی است."
-        ],
-        "impact": "افزایش جنگ روانی و نمایش سیاسی دستگاه قضایی برای مصرف داخلی.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.3,
-        "source": "The Times of India on MSN",
-        "url": "https://www.msn.com/en-in/news/other/iran-judiciary-moves-to-prosecute-185-us-israeli-figures-over-two-wars-of-aggression/vi-AA2jQp0d",
-        "clean_url": "https://www.msn.com/en-in/news/other/iran-judiciary-moves-to-prosecute-185-us-israeli-figures-over-two-wars-of-aggression/vi-AA2jQp0d",
-        "image": "http://www.bing.com/th?id=ONUT.Oy1clGPO2gQ-yxyKT2T5LA&pid=News",
-        "timestamp": 1797573302.0
     }
 ]
