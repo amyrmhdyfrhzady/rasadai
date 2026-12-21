@@ -422,6 +422,25 @@
         "timestamp": 1797836280.0
     },
     {
+        "id": "a5996fb88c",
+        "title_fa": "یک سال بحران و سقوط آزاد ریال در ایـران",
+        "title_en": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
+        "summary": [
+            "سقوط ارزش ریال و اعتصاب کسبه بازار تهران نقطه شروع اعتراضیات گسترده در سال گذشته بود.",
+            "جنگ و ضربات سنگین نظامی، اقتصاد نیمه جان کشور را بیش از پیش فلج کرد.",
+            "نرخ دلار در مدت یک سال دو برابر شد و زندگی مردم به شدت سخت‌تر شد."
+        ],
+        "impact": "فروپاشی قدرت خرید مردم و تعمیق بحران اقتصادی زیر سایه جنگ و تنش‌های مداوم.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "The Conversation",
+        "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+        "clean_url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+        "image": "http://www.bing.com/th?id=ONUT.mBBnobahG9jlkSmL6D0McA&pid=News",
+        "timestamp": 1797835980.0
+    },
+    {
         "id": "1d552026c7",
         "title_fa": "پشت پرده نشست ترامپ و آیزنکوت درباره پرونده ایران",
         "title_en": "Trump-Eisenkot summit: What is on the table and what remains unresolved?",
@@ -5471,23 +5490,5 @@
         "clean_url": "https://www.msn.com/en-ae/news/other/zelenskiy-says-he-will-continue-to-push-for-us-support/ar-AA2jTHsL",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797624191.0
-    },
-    {
-        "id": "554cf6115b",
-        "title_fa": "پایان بازی ترامپ با جمهوری اسلامی و صلح عربستان",
-        "title_en": "Trump's Iran endgame could unlock Saudi normalization with Israel",
-        "summary": [
-            "فشار حداکثری دولت ترامپ روی تهران مسیر توافق ابراهیم و رابطه ریاض با تل‌آویو را هموار می‌کند.",
-            "تضعیف بازوهای منطقه‌ای حکومت مانع اصلی صلح در خاورمیانه را از میان برمی‌دارد."
-        ],
-        "impact": "تغییر موازنه قوا به ضرر تهران و تسریع روند عادی‌سازی روابط در منطقه.",
-        "tag": "دیپلماسی",
-        "urgency": 7,
-        "sentiment": 0.6,
-        "source": "Israel Hayom",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWVfdGdtTVpYOHlESzUtcm9aWlFJTU5uY3B1emNpUkhMQWhJLXFhN25NM2dxS1NYZ05ETF9kWkswdFlIRTIzd3BTdGhXQVdnLTJPNVF3ZV9UWXpGY3JlNFFPUlNLY2ZmQU5ZVnlxM09Iem9LZ1NzZHhTUndFNDlMQzJzWjRyWkMyYXFGd2VJRU44ejF4czBLbUI5dXNCR0Q5SkNUVm50Yw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWVfdGdtTVpYOHlESzUtcm9aWlFJTU5uY3B1emNpUkhMQWhJLXFhN25NM2dxS1NYZ05ETF9kWkswdFlIRTIzd3BTdGhXQVdnLTJPNVF3ZV9UWXpGY3JlNFFPUlNLY2ZmQU5ZVnlxM09Iem9LZ1NzZHhTUndFNDlMQzJzWjRyWkMyYXFGd2VJRU44ejF4czBLbUI5dXNCR0Q5SkNUVm50Yw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797623750.0
     }
 ]
