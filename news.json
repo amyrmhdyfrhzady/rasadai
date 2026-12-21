@@ -220,6 +220,24 @@
         "timestamp": 1797851246.0
     },
     {
+        "id": "39ae67347d",
+        "title_fa": "افشای تناقض در دستورات نظامی تل‌آویو درباره حمله به ایران",
+        "title_en": "Report: IDF never received formal order to prepare for imminent Iran strike, despite Netanyahu’s claim",
+        "summary": [
+            "ارتش هیچ دستور رسمی برای آمادگی جهت حمله به ایران دریافت نکرده است",
+            "ادعای نتانیاهو درباره دستورات نظامی با واقعیت‌های میدانی و گزارش‌های ارتش همخوانی ندارد"
+        ],
+        "impact": "افزایش شکاف‌های سیاسی درون حاکمیت اسرائیل درباره نحوه برخورد با پرونده هسته‌ای ایـران.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/report-idf-never-received-formal-order-to-prepare-for-imminent-iran-strike-despite-netanyahus-claim/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/report-idf-never-received-formal-order-to-prepare-for-imminent-iran-strike-despite-netanyahus-claim",
+        "image": "http://www.bing.com/th?id=ONUT.y5FjzUvALhxeDj6M8DQ2pw&pid=News",
+        "timestamp": 1797848220.0
+    },
+    {
         "id": "052e7e81d9",
         "title_fa": "ترور هدفمند یک کارشناس ایرانی در سکوت خبری",
         "title_en": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
@@ -328,6 +346,24 @@
         "clean_url": "https://www.hindustantimes.com/world-news/iran-losing-badly-trump-claims-tehran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-101797869653398.html",
         "image": "http://www.bing.com/th?id=ONUT.ZJyM4LOaJRe7cRzkXsJeHg&pid=News",
         "timestamp": 1797844920.0
+    },
+    {
+        "id": "d6ba26a9a5",
+        "title_fa": "ادعای محسن رضایی درباره دور زدن تحریم‌های نفتی با پالایشگاه‌های کوچک",
+        "title_en": "Eisenkot rules out compromise on preventing a nuclear-armed Iran",
+        "summary": [
+            "پیشنهاد انتقال یک میلیون بشکه نفت به بیش از ۱۵۰ پالایشگاه کوچک برای افزایش ارزش افزوده",
+            "کارشناسان صنعت نفت معتقدند این پالایشگاه‌ها فاقد تجهیزات لازم برای فرآورش نفت خام هستند و طرح غیرکارشناسی است"
+        ],
+        "impact": "شکست برنامه‌های اقتصادی دولت برای دور زدن تحریم‌های نفتی به دلیل موانع فنی ساختاری.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612210342",
+        "clean_url": "https://www.iranintl.com/en/202612210342",
+        "image": "http://www.bing.com/th?id=ONUT.KeYL5pFNLfksZM8ypGm7mg&pid=News",
+        "timestamp": 1797844500.0
     },
     {
         "id": "15b15f9aca",
@@ -551,6 +587,24 @@
         "timestamp": 1797841260.0
     },
     {
+        "id": "df075b869d",
+        "title_fa": "تایید دو حکم اعدام دیگر مرتبط با اعتراضات سراسری",
+        "title_en": "Iran upholds two more death sentences over January protests",
+        "summary": [
+            "صدور و تایید احکام جدید اعدام برای بازداشت‌شدگان اعتراضات دی‌ماه",
+            "استفاده از ابزار سرکوب و احکام سنگین قضایی برای ایجاد ارعاب و جلوگیری از شکل‌گیری دوباره اعتراضات مردمی"
+        ],
+        "impact": "تشدید جو امنیتی و افزایش نارضایتی‌های عمومی از سیستم قضایی.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612214187",
+        "clean_url": "https://www.iranintl.com/en/202612214187",
+        "image": "http://www.bing.com/th?id=ONUT.KSUqqBZVdFf0WL7AHiPoGg&pid=News",
+        "timestamp": 1797840540.0
+    },
+    {
         "id": "5159c2f9ea",
         "title_fa": "فرسایش نظامی؛ تنها امید صلح در باتلاق جنگ‌های بی‌پایان",
         "title_en": "We enter 2027 in a quagmire of forever wars. Now fatigue and attrition are our only hope of peace | Nesrine Malik",
@@ -675,6 +729,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95aVI3UVJHMkg4U3ZwZ0pFbmhrVHEzNDZ1bkxpRk8tTmY4dlBPRG1HUDJ2TC1aQjlWdHBJVDZqdmRKc0hDRTBwLWtxN0x3NUJPUGpZZmdybHNSZkN2MFFlbkxUWkxocGNwRnd0SDhFcWR5NjTSAXhBVV95cUxOT2luMmcxWF9pX2d0Zkh0YTA0bm13RXVkOXhqTzBWYjZFRnBMQlE0dkF0RnNkMzJsd3BRSXg4UGlnSGVqaGJ0UU91M2pmcE1ydGdpbElkYnFSMEJOeVlrZTdKbTZpR1h3eXNYdVMzZzlYOG1BUjBTcFU",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797837770.0
+    },
+    {
+        "id": "45c6256056",
+        "title_fa": "بحران جنگ با ایران لایحه دفاعی آمریکا را متوقف کرد",
+        "title_en": "The War In Iran Derails $1.15 Trillion US Defense Bill. Congress’ 65-Year Streak Is Now In Jeopardy.",
+        "summary": [
+            "شکست لایحه بودجه دفاعی ۱.۱۵ ت دلاری در سنا به دلیل اختلاف بر سر جنگ با ایـران",
+            "تهدید به وتوی لایحه توسط ترامپ در صورت گنجاندن محدودیت‌های عملیات نظامی",
+            "به خطر افتادن رکورد ۶۵ ساله کنگره در تصویب سالانه قوانین دفاعی"
+        ],
+        "impact": "فلج شدن روند تصویب بودجه نظامی آمریکا و افزایش تنش بین کنگره و کاخ سفید.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "International Business Times",
+        "url": "https://www.ibtimes.com/trump-iran-war-derails-us-defense-policy-bill-3811122",
+        "clean_url": "https://www.ibtimes.com/trump-iran-war-derails-us-defense-policy-bill-3811122",
+        "image": "http://www.bing.com/th?id=ONUT.dVafuIiuforH1-aXGmF_0A&pid=News",
+        "timestamp": 1797837540.0
     },
     {
         "id": "613ef29d1d",
@@ -5417,78 +5490,5 @@
         "clean_url": "https://www.nj.com/politics/2026/12/new-poll-reveals-how-voters-really-feel-about-trumps-foreign-policy.html",
         "image": "http://www.bing.com/th?id=ONUT.e0bA-SBh2QJu7bJDlZTsOQ&pid=News",
         "timestamp": 1797642000.0
-    },
-    {
-        "id": "34b5f5c451",
-        "title_fa": "ارزیابی کارشناسان از منشأ حملات به شناورها در تنگه هرمز",
-        "title_en": "Drone and missile strikes, not mines, said to be behind attacks on ships in Hormuz",
-        "summary": [
-            "روزنامه تایمز اسرائیل به نقل از تحلیل کارشناسان و خبرگزاری فرانسه گزارش داده که برخلاف ادعاهای مبنی بر برخورد شناورها با مین‌های دریایی، شواهد نشان‌دهنده حملات پهپادی و موشکی است.",
-            "این گزارش تصریح می‌کند که داده‌های فنی خطوط کشتیرانی، الگوی خسارات را ناشی از اصابت مستقیم پرتابه‌ها ارزیابی می‌کنند."
-        ],
-        "impact": "افزایش ریسک بیمه حمل‌ونقل دریایی و تشدید مراقبت‌های هوایی و پدافندی در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/drone-and-missile-strikes-not-mines-said-to-be-behind-attacks-on-ships-in-hormuz/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/drone-and-missile-strikes-not-mines-said-to-be-behind-attacks-on-ships-in-hormuz",
-        "image": "http://www.bing.com/th?id=ONUT.wSAkAQhp51YeI-hpgL21DQ&pid=News",
-        "timestamp": 1797641820.0
-    },
-    {
-        "id": "cbc88177e1",
-        "title_fa": "انتقاد مک‌انتی از جنگ ایران و گمانه‌زنی درباره ۲۰۲۸",
-        "title_en": "John McEntee Sparks 2028 Buzz As He Criticizes Iran War At AmericaFest",
-        "summary": [
-            "بر اساس گزارش نیوزویک، جان مک‌انتی، مفسر محافظه‌کار و مشاور پیشین دونالد ترامپ، در سخنرانی خود در همایش امریکافست در فینیکس آریزونا، جنگ با ایران را «یک اشتباه بزرگ» توصیف کرد.",
-            "به گزارش این نشریه، اظهارات مک‌انتی مبنی بر اینکه جمهوری‌خواهان برای پیروزی دوباره باید حقیقت را بگویند، با تشویق حاضران و سر دادن شعارهای «آمریکا، آمریکا» روبه‌رو شد.",
-            "نیوزویک نوشته است ویدئوی این سخنرانی در شبکه‌های اجتماعی بسیار پربازدید شد و نیک سورتر، مفسر محافظه‌کار، در پلتفرم ایکس از تجمع گروهی از جوانان حول مک‌انتی و سر دادن شعارهای «۲۸» و «اسب سیاه» برای نامزدی او در انتخابات ریاست‌جمهوری ۲۰۲۸ خبر داد."
-        ],
-        "impact": "طبق گزارش نیوزویک، واکنش‌ها به این سخنرانی، بحث درباره مخالفت برخی محافظه‌کاران با جنگ ایران و گمانه‌زنی پیرامون چهره‌های احتمالی انتخابات ۲۰۲۸ جمهوری‌خواهان را شدت بخشیده است.",
-        "tag": "سیاست آمریکا",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "Newsweek",
-        "url": "https://www.newsweek.com/john-mcentee-sparks-2028-buzz-as-he-criticizes-iran-war-at-americafest-12842369",
-        "clean_url": "https://www.newsweek.com/john-mcentee-sparks-2028-buzz-as-he-criticizes-iran-war-at-americafest-12842369",
-        "image": "http://www.bing.com/th?id=ONUT.PtO6II_1RHbQCVX25BQhDw&pid=News",
-        "timestamp": 1797640740.0
-    },
-    {
-        "id": "2771461a69",
-        "title_fa": "ورود مسئول جدید سیاست خارجی اتحادیه اروپا به نشست شورا",
-        "title_en": "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival",
-        "summary": [
-            "کایا کالاس در آستانه برگزاری نشست شورای وزیران خارجه اتحادیه اروپا حضور یافت.",
-            "انتظار می‌رود مواضع جدید اروپا در قبال تحولات منطقه‌ای و بین‌المللی در این نشست مطرح شود."
-        ],
-        "impact": "آغاز به کار رسمی تیم جدید دیپلماسی اروپا و شکل‌گیری رویکردهای تازه در قبال پرونده‌های کلان.",
-        "tag": "دیپلماسی",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "EEAS",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTYxNWI5ZEFhTGtSRTZua3REbEw5T3Q1aklhLTBiNWVHX1FSM2hlbVZrUGJhLVVYOUFxTjZ3dWkycmc3WTlkMnZ6SUdOMjJETFZwdEV6SnlUSThCa0xQRjdNOWFKb1NTODdpZzVEVHFzck9OYkgwTUZJMXZKRmxWclJqTGViblZUT3dvelZZRUFYcXZUSHhHVXhwVFAwdzRUY0E1Ulg0emViZGZlODFXWU5lQUpGQVFVbmEwcQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTYxNWI5ZEFhTGtSRTZua3REbEw5T3Q1aklhLTBiNWVHX1FSM2hlbVZrUGJhLVVYOUFxTjZ3dWkycmc3WTlkMnZ6SUdOMjJETFZwdEV6SnlUSThCa0xQRjdNOWFKb1NTODdpZzVEVHFzck9OYkgwTUZJMXZKRmxWclJqTGViblZUT3dvelZZRUFYcXZUSHhHVXhwVFAwdzRUY0E1Ulg0emViZGZlODFXWU5lQUpGQVFVbmEwcQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797640558.0
-    },
-    {
-        "id": "45e9068e77",
-        "title_fa": "تغییر توازن قدرت در کنگره آمریکا",
-        "title_en": "U.S. Midterm Elections Augur Oversight Shift",
-        "summary": [
-            "انتخابات میان‌دوره کنگره موازنه قدرت واشنگتن را جابجا می‌کند.",
-            "این تغییر روند نظارت بر سیاست خارجی و توافق‌های اتمی را دگرگون می‌سازد."
-        ],
-        "impact": "سخت‌تر شدن تصمیم‌گیری‌های دولت آمریکا در قبال توافق‌های منطقه‌ای.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "Arms Control Association",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1dfWTNoVEpsMzZuX2lfTkdIemhyZlgzc3B1VEFJNFVPdllMY2dkWm9BcFkyVXc4Vlc2UXk0Y1pBTmludUZ5dXlmeW80S0M2STc2YTd3Vld5YnUxNlREekpJd09pd05oem90RDVXMFBPZTFOQjU2MG93Z1k2MTFHNFQ1dDkwUG9DeGt6SFdfUWM",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797640376.0
     }
 ]
