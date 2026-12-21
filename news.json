@@ -290,6 +290,25 @@
         "timestamp": 1797786642.0
     },
     {
+        "id": "b372fad707",
+        "title_fa": "بحران گاز در کشور و دور زدن تحریم‌های نفتی",
+        "title_en": "US-Iran War Live Updates: Eisenkot meets Herzog ahead of Trump talks expected to focus on Iran",
+        "summary": [
+            "کمبود شدید گاز مدارس، ادارات و کارخانه‌ها را به تعطیلی کشاند تا حکومت جیره سوخت را اعمال کند.",
+            "وزیر خزانه‌داری آمریکا تأکید کرد که هزینه‌های برنامه هسته‌ای و نیابتی جیب مردم را خالی کرده است.",
+            "مسعود پزشکیان در مجلس از تلاش برای یافتن مسیرهای جایگزین صادرات نفت در بحبوحه فشارها خبر داد."
+        ],
+        "impact": "فلج شدن زیرساخت‌های انرژی و اصرار دولت بر تداوم صادرات نفت با وجود بلوک دریایی.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-oil-tanker-struck-strait-of-hormuz-shipping-crisis-india-crude-prices-today-11014262/",
+        "clean_url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-oil-tanker-struck-strait-of-hormuz-shipping-crisis-india-crude-prices-today-11014262",
+        "image": "http://www.bing.com/th?id=ONUT.uXPGH8lgqqDD5JRUBE70OA&pid=News",
+        "timestamp": 1797783360.0
+    },
+    {
         "id": "515c76d9db",
         "title_fa": "ترور هدفمند متخصص فنی وابسته به حـ.م در اطراف تهران",
         "title_en": "Iranian ‘technological specialist’ killed in allegedly targeted car blast near Tehran",
@@ -5466,23 +5485,5 @@
         "clean_url": "https://www.newsweek.com/us-military-used-airbnb-to-hide-troops-during-iran-war-report-says-12838646",
         "image": "http://www.bing.com/th?id=ONUT.QQpmXpZcgC30rTguM-4Wqg&pid=News",
         "timestamp": 1797573120.0
-    },
-    {
-        "id": "60f549569d",
-        "title_fa": "عراقچی: تا توافق با عزت تن به فشار آمریکا نمی‌دهیم",
-        "title_en": "Araqchi: Iran to Resist US Pressure Until It Accepts Dignified Deal to End War",
-        "summary": [
-            "عباس عراقچی بر ادامه مقاومت در برابر فشارهای واشنگتن تاکید کرد.",
-            "موضع رسمی دستگاه دیپلماتیک همچنان پافشاری بر شرایط خود برای پایان دادن به درگیری‌هاست."
-        ],
-        "impact": "تداوم بن‌بست دیپلماتیک و پابرجا ماندن سایه سنگین تحریم‌ها و تهدیدها بر اقتصاد کشور.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Tasnim",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaC1vaGQ1eXhsUzJMNERUbEM2VG9NQzg3aEpVZHRhWTZaZ3Y0WXRkQzJPZERMdXNSMUo2Rk9ic0lLNHN2S29FSHZ4dk5zYWdIZ25mNE9qZDVMaVJjc0RwblV3bWNSV0w0WURUT01ENTZEX0hMX1NJdEkyYjBSUzZGUFJlcUpKWnIyM2lyWGQxQ0VHeGhEYlhMc3BMY3VUZFdmWG9FN2VaLUE3M2h4R0xWZVV1em5PdkIwYmRPSXVHTTNnQ0tBWVQwRzd30gHPAUFVX3lxTE9mM3djU0YyT0wtbDhBdjlLYWRYQ1UtdUdmM0hwRGpycTlRMVRTZk5DcEdqd3VZSUhlamFMWExNQVZuSXVseXVwNGpuYmNoSkhmclI5YVZFemFUVEVIS1dHWUs5d01rOGN5ejU0SU1zZGFyVklTMFVRUkJrTjQ0OFI5TWtLdkRIaG9xQkhmUVRuOE81Z2tXQmpfMnFLSzlSQjRWVE1XWm5RVmdYNjh3U1YtWmw3M3VyaXRtZlgxTUt2VHh5dVZjdi1tWURkUFJ5Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaC1vaGQ1eXhsUzJMNERUbEM2VG9NQzg3aEpVZHRhWTZaZ3Y0WXRkQzJPZERMdXNSMUo2Rk9ic0lLNHN2S29FSHZ4dk5zYWdIZ25mNE9qZDVMaVJjc0RwblV3bWNSV0w0WURUT01ENTZEX0hMX1NJdEkyYjBSUzZGUFJlcUpKWnIyM2lyWGQxQ0VHeGhEYlhMc3BMY3VUZFdmWG9FN2VaLUE3M2h4R0xWZVV1em5PdkIwYmRPSXVHTTNnQ0tBWVQwRzd30gHPAUFVX3lxTE9mM3djU0YyT0wtbDhBdjlLYWRYQ1UtdUdmM0hwRGpycTlRMVRTZk5DcEdqd3VZSUhlamFMWExNQVZuSXVseXVwNGpuYmNoSkhmclI5YVZFemFUVEVIS1dHWUs5d01rOGN5ejU0SU1zZGFyVklTMFVRUkJrTjQ0OFI5TWtLdkRIaG9xQkhmUVRuOE81Z2tXQmpfMnFLSzlSQjRWVE1XWm5RVmdYNjh3U1YtWmw3M3VyaXRtZlgxTUt2VHh5dVZjdi1tWURkUFJ5Zw",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797572741.0
     }
 ]
