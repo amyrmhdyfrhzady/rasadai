@@ -420,6 +420,25 @@
         "timestamp": 1797828489.0
     },
     {
+        "id": "ac579a1d45",
+        "title_fa": "تعطیلی سراسری ادارات ایران به دلیل بحران شدید انرژی",
+        "title_en": "Iran Shuts Government Offices on Tuesday Amid Mounting Energy Shortages",
+        "summary": [
+            "سومین تعطیلی سراسری در یک ماه اخیر نشان‌دهنده شکست کامل زیرساخت‌های انرژی در ج.ا است.",
+            "دولت برای جلوگیری از فروپاشی شبکه برق و گاز، دست به دامن تعطیلی‌های مکرر شده است.",
+            "ناتوانی در تامین سوخت نیروگاه‌ها، کشور را به سمت فلج شدن خدمات عمومی سوق داده است."
+        ],
+        "impact": "فلج شدن سیستم اداری و آموزشی کشور به دلیل ناترازی فاجعه‌بار انرژی.",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Arab Times",
+        "url": "https://www.arabtimesonline.com/news/iran-shuts-government-offices-on-tuesday-amid-mounting-energy-shortages/",
+        "clean_url": "https://www.arabtimesonline.com/news/iran-shuts-government-offices-on-tuesday-amid-mounting-energy-shortages",
+        "image": "http://www.bing.com/th?id=ONUT.IVDat1zc068CLRFpcGxiRw&pid=News",
+        "timestamp": 1797828300.0
+    },
+    {
         "id": "3bc5a62233",
         "title_fa": "جهش قیمت نفت با شدت گرفتن حملات به نفتکش‌ها",
         "title_en": "Oil extends advance as Iran steps up tanker attacks in Mideast",
@@ -5464,25 +5483,6 @@
         "url": "https://finance.yahoo.com/energy/articles/iran-war-threatens-gulf-recovery-070651524.html",
         "clean_url": "https://finance.yahoo.com/energy/articles/iran-war-threatens-gulf-recovery-070651524.html",
         "image": "http://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News",
-        "timestamp": 1797609600.0
-    },
-    {
-        "id": "b32ae1e770",
-        "title_fa": "فلج شدن کشتیرانی خلیج فارس؛ بیش از ۲۰۰ حمله به شناورها",
-        "title_en": "Iran War Disrupts Gulf Shipping as 200 Attacks Target Commercial Vessels",
-        "summary": [
-            "ثبت بیش از ۲۰۰ حمله تایید شده به کشتی‌های تجاری در تنگه هرمز و اطراف آن از آغاز درگیری‌ها",
-            "کشته شدن ۲۷ دریانورد و آسیب دیدن جدی نفتکش‌ها که دو سوم اهداف حملات را تشکیل می‌دهند",
-            "غرق شدن دست‌کم ۶ فروند کشتی و اختلال شدید در زنجیره تامین انرژی جهان"
-        ],
-        "impact": "امنیت انرژی جهان به شدت به خطر افتاده و هزینه‌های حمل‌ونقل دریایی سر به فلک کشیده است.",
-        "tag": "نیابتی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "Arab Times",
-        "url": "https://www.arabtimesonline.com/news/iran-war-disrupts-gulf-shipping-as-200-attacks-target-commercial-vessels/",
-        "clean_url": "https://www.arabtimesonline.com/news/iran-war-disrupts-gulf-shipping-as-200-attacks-target-commercial-vessels",
-        "image": "http://www.bing.com/th?id=ONUT.4KyNGZLbBcTDxrOyxSh0sw&pid=News",
         "timestamp": 1797609600.0
     }
 ]
