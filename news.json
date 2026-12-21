@@ -367,6 +367,24 @@
         "timestamp": 1797854400.0
     },
     {
+        "id": "3e2a30f1d6",
+        "title_fa": "نقش کافه‌های ایران در تقویت جریان مقاومت مدنی",
+        "title_en": "The coffee shop in Iran can embolden resistance",
+        "summary": [
+            "کافه‌ها در شهرهای مختلف ایران به محلی برای شکل‌گیری گفتگوهای آزاد و همبستگی اجتماعی تبدیل شده‌اند.",
+            "این فضاها با دور زدن کنترل‌های حکومتی، بستر مناسبی برای تقویت مقاومت مدنی جامعه فراهم می‌کنند."
+        ],
+        "impact": "افزایش همبستگی و ساخت شبکه‌های ارتباطی میان نسل جوان مخالف.",
+        "tag": "اجتماعی",
+        "urgency": 5,
+        "sentiment": 0.4,
+        "source": "Newsmax on MSN",
+        "url": "https://www.msn.com/en-us/news/other/the-coffee-shop-in-iran-can-embolden-resistance/ar-AA2k51Wr",
+        "clean_url": "https://www.msn.com/en-us/news/other/the-coffee-shop-in-iran-can-embolden-resistance/ar-AA2k51Wr",
+        "image": "http://www.bing.com/th?id=ONUT.j121Un0NofeLm9OQBgHTug&pid=News",
+        "timestamp": 1797853873.0
+    },
+    {
         "id": "aa76b29a39",
         "title_fa": "هشدار تند ترامپ به دمکرات‌ها درباره جبهه ای-ران",
         "title_en": "Donald Trump Warns Senate Democrats’ Block Will Cost Lives in Iran War",
@@ -457,6 +475,24 @@
         "clean_url": "https://en.irna.ir/news/86356157/Iran-seeks-to-expand-private-sector-role-in-nuclear-technology",
         "image": "http://www.bing.com/th?id=ONUT.YBkZ4CSC9H2NgJwbELMeHw&pid=News",
         "timestamp": 1797850860.0
+    },
+    {
+        "id": "7cf807e5fd",
+        "title_fa": "دروغ بزرگ محسن رضایی درباره دور زدن تحریم‌های نفتی",
+        "title_en": "Iranian death toll in Iraq car explosion rises to three",
+        "summary": [
+            "محسن رضایی مدعی شده با انتقال نفت به پالایشگاه‌های کوچک می‌توان ارزش صادرات را ۵۰ درصد بالا برد.",
+            "کارشناسان حوزه انرژی تاکید می‌کنند این پالایشگاه‌ها اصلا تجهیزات لازم برای فرآوری نفت خام را ندارند و طرح رضایی غیرقابل اجراست."
+        ],
+        "impact": "ناتوانی جدی ساختار انرژی در جبران کسری صادرات نفت زیر ضرب تحریم‌ها.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612217769",
+        "clean_url": "https://www.iranintl.com/en/202612217769",
+        "image": "http://www.bing.com/th?id=ONUT.KSUqqBZVdFf0WL7AHiPoGg&pid=News",
+        "timestamp": 1797850260.0
     },
     {
         "id": "9094ecbc0b",
@@ -5453,41 +5489,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkJKNWdnamJaQzN3bUxrdThCd3FfUElkczBEUGpqbnN4aDJaQUZ1YzRQMDhuSFlzUjVuV2c2X1AzbVRRTWdVLTJlYlhOOUdoZUM5VWxhdzctM0gzU09ETGFrYVF3OXZpZld0eThsRGROVmJnZDk4UVlqOWZBWFprQjF3Z3ROeS12SVIzNWRRWUdvMDZDbnZpVkI5VlhMOG9NQjZYOUoyYzZOOWpfQXl1cHlOODVoVHFIUm5TZw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797654203.0
-    },
-    {
-        "id": "2512de2cad",
-        "title_fa": "تهدید بسته ماندن تنگه هرمز از سوی تهران",
-        "title_en": "Strait of Hormuz to remain closed until US meets conditions: Iran",
-        "summary": [
-            "مقام‌های نظامی ج.ا اعلام کردند تنگه هرمز تا زمان برآورده شدن خواسته‌هایشان بسته می‌ماند.",
-            "این ادعا بخشی از جنگ روانی برای تحت فشار گذاشتن بازار انرژی و آمریکا است."
-        ],
-        "impact": "افزایش تنش در آب‌های خلیج فارس و نگرانی بازار جهانی از امنیت ترانزیت نفت.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "巴士的報",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWlBYNXQ5ZWhVVEZkbmllVngzemFzX2UySkp1NHNXMmxCei1FWlRNZVo1LWF1R0wzUE9teG80YzZVU1lUTE56cGhNTnl3U01qOUZnTThrV0g4cXo4TGlETWxGcWJVNWhWVkltWkg4dzg5dE1uRGNpb0NRUm9wX1lOaklmTnV2Qm5HWTNCQTFDbnRtMDJxV3UtUkw4UU9nUkg4X1hpOVhsaDBYbVdTemszV2ZPVkhBRzQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWlBYNXQ5ZWhVVEZkbmllVngzemFzX2UySkp1NHNXMmxCei1FWlRNZVo1LWF1R0wzUE9teG80YzZVU1lUTE56cGhNTnl3U01qOUZnTThrV0g4cXo4TGlETWxGcWJVNWhWVkltWkg4dzg5dE1uRGNpb0NRUm9wX1lOaklmTnV2Qm5HWTNCQTFDbnRtMDJxV3UtUkw4UU9nUkg4X1hpOVhsaDBYbVdTemszV2ZPVkhBRzQ",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797653280.0
-    },
-    {
-        "id": "c4847fbbbe",
-        "title_fa": "تحقیق سنای آمریکا درباره تصمیمات جنگی ترامپ",
-        "title_en": "How did Trump make this mistake? Incoming Senate panel chief eyes Iran war probe",
-        "summary": [
-            "رئیس جدید کمیته روابط خارجی سنا از کلید زدن تحقیقات درباره ریشه‌های جنگ با ایران خبر داد.",
-            "دموکرات‌ها به دنبال این هستند که بفهمند چه کسانی به دونالد ترامپ مشاوره داده و چرا متحدان واشنگتن در بی‌خبر ماندند."
-        ],
-        "impact": "فشار سیاسی داخلی بر دولت آمریکا بابت هزینه‌های سرسام‌آور جنگ و تورم.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "India Today",
-        "url": "https://www.indiatoday.in/world/story/iran-war-inquiry-chris-coons-examine-trump-decision-making-3064846-2026-12-19",
-        "clean_url": "https://www.indiatoday.in/world/story/iran-war-inquiry-chris-coons-examine-trump-decision-making-3064846-2026-12-19",
-        "image": "http://www.bing.com/th?id=ONUT.SC6RN2sIVogafj47OkP9aw&pid=News",
-        "timestamp": 1797652380.0
     }
 ]
