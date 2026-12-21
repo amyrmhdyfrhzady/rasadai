@@ -1,5 +1,23 @@
 [
     {
+        "id": "61593f9a4b",
+        "title_fa": "خطای دسترسی به داده‌های تردد در تنگه هرمز",
+        "title_en": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+        "summary": [
+            "سیستم‌های رصد دریایی با مشکل فنی در پردازش درخواست‌ها مواجه شده‌اند.",
+            "محدودیت‌های دسترسی، مانع از تحلیل دقیق حجم تردد نفت‌کش‌ها در منطقه شده است."
+        ],
+        "impact": "اختلال در رصد دقیق جابجایی انرژی در یکی از حیاتی‌ترین آبراه‌های جهان",
+        "tag": "نظامی",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG5HYmpvT3Rqay1lbDdhWEt5X0xMc2ZndmZMVXVMLWNLdEhDaFZWQVNQa0xxMnRXcy0yQzQ5cmh4TEVaSEVPYlpEUlRCSHp1R2I4bjM5XzZhRFdRSXFPVFo5N3o3SUxvMkhRQUdiOHJUQ3BWUTAxX2l2VURfUW5oNlBHR042VS15anlsbXk2X3ExaUdDWXJESndQX1A1eUZ4eFhNbFMtWllKV05IZ1IyT3pYeDcwM28tOHRoWTVWOE0?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG5HYmpvT3Rqay1lbDdhWEt5X0xMc2ZndmZMVXVMLWNLdEhDaFZWQVNQa0xxMnRXcy0yQzQ5cmh4TEVaSEVPYlpEUlRCSHp1R2I4bjM5XzZhRFdRSXFPVFo5N3o3SUxvMkhRQUdiOHJUQ3BWUTAxX2l2VURfUW5oNlBHR042VS15anlsbXk2X3ExaUdDWXJESndQX1A1eUZ4eFhNbFMtWllKV05IZ1IyT3pYeDcwM28tOHRoWTVWOE0",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797831864.0
+    },
+    {
         "id": "a10c625cd9",
         "title_fa": "دیدار نخست‌وزیر جدید اسرائیل با ترامپ برای هماهنگی ضدایرانی",
         "title_en": "Israel's new PM to meet Trump, seeking joint Iran strategy: US media",
@@ -5464,24 +5482,5 @@
         "clean_url": "https://finance.yahoo.com/small-business/articles/costco-cfo-says-members-clearing-164049925.html",
         "image": "http://www.bing.com/th?id=ONUT.CPNWALkbH0pChwnRmuMdIw&pid=News",
         "timestamp": 1797583260.0
-    },
-    {
-        "id": "01a65073a7",
-        "title_fa": "اقتصاد ایران؛ در آستانه فروپاشی اما همچنان سرپا",
-        "title_en": "Iranian economy remains functioning despite severe distress",
-        "summary": [
-            "اقتصاد ایران با وجود فشارهای خردکننده و تحریم‌های گسترده، هنوز به نقطه توقف کامل نرسیده است.",
-            "تداوم حیات اقتصادی با وجود بحران‌های ساختاری، نشان‌دهنده استفاده از مسیرهای غیررسمی برای دور زدن تحریم‌هاست.",
-            "وضعیت فعلی نشان می‌دهد که فشارها تا این لحظه تنها منجر به فرسایش توان ملی شده، نه تغییر رفتار حاکمیت."
-        ],
-        "impact": "تداوم تورم افسارگسیخته و کاهش قدرت خرید مردم در سایه مدیریت ناکارآمد.",
-        "tag": "اقتصاد",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakhTU0k3U0JZMUV3UHdqQzVhSTJUaW4xdDRzRzg0QWRaWjVXSnhIaVdGd282ZWMxUmx1NGhLeDBnSGZqd1d2RlJweGVaU2p0R1dJN21rclBCSFVCUVlLSUFsTWxJdExLQmc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakhTU0k3U0JZMUV3UHdqQzVhSTJUaW4xdDRzRzg0QWRaWjVXSnhIaVdGd282ZWMxUmx1NGhLeDBnSGZqd1d2RlJweGVaU2p0R1dJN21rclBCSFVCUVlLSUFsTWxJdExLQmc",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797582115.0
     }
 ]
