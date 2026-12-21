@@ -731,6 +731,26 @@
         "timestamp": 1797816261.0
     },
     {
+        "id": "6aac2c5f5b",
+        "title_fa": "شکست طرح محدودیت اختیارات جنگی ترامپ در کنگره",
+        "title_en": "House narrowly rejects Iran war powers resolution in early test of Trump's strategy",
+        "summary": [
+            "کنگره با اختلاف اندک، طرحی که قصد داشت دست ترامپ را برای حملات نظامی به ج.ا ببندد، رد کرد.",
+            "این رای‌گیری نشان داد که با وجود نگرانی‌های داخلی، بدنه اصلی قدرت در واشینگتن همچنان از استراتژی فشار حداکثری حمایت می‌کند.",
+            "ترامپ با دور زدن کنگره، عملاً قدرت اجرایی خود را برای پیشبرد عملیات نظامی علیه ج.ا تثبیت کرده است.",
+            "فضای سیاسی آمریکا به شدت دوقطبی شده و سایه جنگ‌های طولانی خاورمیانه بر تصمیمات فعلی سنگینی می‌کند."
+        ],
+        "impact": "چراغ سبز غیررسمی کنگره به ترامپ برای ادامه عملیات نظامی علیه ج.ا و متحدانش.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/03/05/house-vote-iran-war-powers-resolution",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/03/05/house-vote-iran-war-powers-resolution",
+        "image": "http://www.bing.com/th?id=ONUT.3lhDE-GlTCqmgb-hV_L4XA&pid=News",
+        "timestamp": 1797814560.0
+    },
+    {
         "id": "c03fb508e1",
         "title_fa": "ادعای محسن رضایی درباره دور زدن تحریم‌های نفتی",
         "title_en": "Iran denies interference in Lebanon, calls Hezbollah a source of pride",
@@ -5466,23 +5486,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjZaelNYMlVHMUFBRU9Pekg3ems2bGhYT2liZlFHODFVdURlQTVqQXU0bGRrY01Da284U3owem8xTWVMRWt0TndvZ0V6dWJUaWJGSmFkSU5LUU12Q1JTSEt2eGN4ZjlCRGp4cTd5UlZoS2lPSlZkTnZFLUlXajAxYzQyUXJoa3p6ZHpMYklVOGhaeF81QVc3Y2JJcEN6Z3BZTlV0ZU9LSVgyUQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797611815.0
-    },
-    {
-        "id": "31d6912db1",
-        "title_fa": "فشار حداکثری ترامپ برای کار تمام‌کار با جمهوری اسلامی",
-        "title_en": "US-Iran War Live Updates: Trump says US needs defense bill to ‘finish the job’ with Iran",
-        "summary": [
-            "دونالد ترامپ با تاکید بر لزوم تصویب لایحه دفاعی جدید، از برنامه واشنگتن برای ضربه نهایی به نظام خبر داد.",
-            "بازار جهانی نفت بلافاصله به این تهدیدات واکنش نشان داده و نااطمینانی در خلیج فارس به اوج رسیده است."
-        ],
-        "impact": "افزایش شدید قیمت نفت و التهاب در بازارهای مالی همزمان با اوج‌گیری تنش‌های نظامی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "The Indian Express",
-        "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-trump-netanyahu-threatens-tehran-blockade-hormuz-shipping-indian-oil-prices-today-11012117/",
-        "clean_url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-trump-netanyahu-threatens-tehran-blockade-hormuz-shipping-indian-oil-prices-today-11012117",
-        "image": "http://www.bing.com/th?id=ONUT.uXPGH8lgqqDD5JRUBE70OA&pid=News",
-        "timestamp": 1797610380.0
     }
 ]
