@@ -508,6 +508,25 @@
         "timestamp": 1797782446.0
     },
     {
+        "id": "88a7b14b8d",
+        "title_fa": "افشای دروغ حاکمیت درباره محاصره دارویی ایران توسط آمریکا",
+        "title_en": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+        "summary": [
+            "ستاد فرماندهی مرکزی آمریکا اعلام کرد بیش از ۱۰۰ کشتی حامل اقلام بشردوستانه با مجوز واشنگتن از محاصره دریایی عبور کرده‌اند.",
+            "این آمار ادعاهای مکرر مقامات ج·م·ه·و·ر·ی ا·س·لا·م·ی مبنی بر قطع دارو و غذا توسط تحریم‌ها را کاملاً رسوا می‌کند.",
+            "نیروهای آمریکایی از ورود کالاهای مجاز پزشکی و غذایی به بنادر ایران با وجود اعمال محاصره آهنین جلوگیری نکرده‌اند."
+        ],
+        "impact": "فروپاشی روایت رسمی حاکمیت درباره تحریم‌های غذایی و دارویی در افکار عمومی.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/us-lets-122-humanitarian-ships-015123904.html",
+        "clean_url": "https://www.yahoo.com/news/us/articles/us-lets-122-humanitarian-ships-015123904.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/a9e65526731cf48648862fc3fa4e0f627688a1d10bf8e388e2681c750a334857/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2F4acc657baf2706ec93c5d23bfc15374c.png",
+        "timestamp": 1797782400.0
+    },
+    {
         "id": "2e98b0dffd",
         "title_fa": "شرط توماس ماسی برای پیروزی جمهوری‌خواهان در انتخابات ۲۰۲۸",
         "title_en": "Thomas Massie says the Republican presidential nominee must condemn Iran war to win in 2028",
@@ -5464,23 +5483,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/republicans-erupt-after-farm-bill-leaves-out-ban-on-chinese-farmland-purchases/ar-AA2jRbtx",
         "image": "http://www.bing.com/th?id=ONUT.1NxvRGDug1eFcHSS7VUfVw&pid=News",
         "timestamp": 1797580206.0
-    },
-    {
-        "id": "4e31a4b4ca",
-        "title_fa": "ریزش قیمت نفت پس از عقب‌نشینی تـرامپ از حمله به ایـران",
-        "title_en": "Oil Prices Drop After Trump Cancels Attack on Iran to Seek Nuclear Deal",
-        "summary": [
-            "تـرامپ با لغو گزینه نظامی به دنبال دستیابی به توافق هسته‌ای جدید با جمهوری اسلامی است.",
-            "بازار انرژی بلافاصله به این سیگنال دیپلماتیک واکنش نشان داد و قیمت نفت با کاهش روبه‌رو شد."
-        ],
-        "impact": "کاهش ریسک جنگ در خاورمیانه و افت فوری قیمت نفت در بازارهای جهانی.",
-        "tag": "نفت",
-        "urgency": 8,
-        "sentiment": 0.3,
-        "source": "EnergyNow",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVhNRUxua1ZjN1NZdkwxZVJyeEE4QWRBQU1jc19pSXlxTFQ3RmRjSGJGUUdxc21kM0RHQkNKa0g0TGhFbVlnMzhPaElxSzd4R1cxOUQxb0VSeV9lNjNVR0hBNEJYTk1ZNWRqQlBlbmRrS01zWURlTDRuWVdVbTUtU3doclQ1R2loalYyR3lxOFJGbUVGbGZ2anJWWVRPWHZad25z?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVhNRUxua1ZjN1NZdkwxZVJyeEE4QWRBQU1jc19pSXlxTFQ3RmRjSGJGUUdxc21kM0RHQkNKa0g0TGhFbVlnMzhPaElxSzd4R1cxOUQxb0VSeV9lNjNVR0hBNEJYTk1ZNWRqQlBlbmRrS01zWURlTDRuWVdVbTUtU3doclQ1R2loalYyR3lxOFJGbUVGbGZ2anJWWVRPWHZad25z",
-        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797579397.0
     }
 ]
