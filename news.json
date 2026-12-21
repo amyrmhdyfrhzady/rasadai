@@ -256,6 +256,24 @@
         "timestamp": 1797851246.0
     },
     {
+        "id": "e7cf202714",
+        "title_fa": "تلاش اتمی ج.ا برای ورود بخش خصوصی به صنعت هسته‌ای",
+        "title_en": "Iran seeks to expand private sector role in nuclear technology: Nuclear chief",
+        "summary": [
+            "رئیس سازمان انرژی اتمی ج.ا با اتاق بازرگانی دیدار کرد تا راه را برای مشارکت بخش خصوصی در پروژه‌های اتمی باز کند.",
+            "این اقدام نشان‌دهنده تلاش حکومت برای دور زدن فشارهای مالی و استفاده از ظرفیت‌های تجاری غیردولتی در برنامه‌های حساس است."
+        ],
+        "impact": "تلاش حاکمیت برای سازماندهی جدید منابع مالی جهت پیشبرد برنامه‌های اتمی زیر سایه تحریم‌ها",
+        "tag": "هسته‌ای",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "IRNA English",
+        "url": "https://en.irna.ir/news/86356157/Iran-seeks-to-expand-private-sector-role-in-nuclear-technology",
+        "clean_url": "https://en.irna.ir/news/86356157/Iran-seeks-to-expand-private-sector-role-in-nuclear-technology",
+        "image": "http://www.bing.com/th?id=ONUT.YBkZ4CSC9H2NgJwbELMeHw&pid=News",
+        "timestamp": 1797850860.0
+    },
+    {
         "id": "39ae67347d",
         "title_fa": "افشای تناقض در دستورات نظامی تل‌آویو درباره حمله به ایران",
         "title_en": "Report: IDF never received formal order to prepare for imminent Iran strike, despite Netanyahu’s claim",
@@ -5470,23 +5488,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/with-little-progress-made-against-us-blockade-iran-escalates-attacks/ar-AA2jUK18",
         "image": "http://www.bing.com/th?id=ONUT.PfGssGrYQf4HQ9vk1hwjtw&pid=News",
         "timestamp": 1797645600.0
-    },
-    {
-        "id": "9bd594eb73",
-        "title_fa": "لغو تحریم چند شرکت و نفتکش مرتبط با فروش نفت",
-        "title_en": "آمریکا تحریم شش شرکت و ۹ نفتکش متهم به فروش نفت ایران به نام عراق را لغو کرد",
-        "summary": [
-            "آمریکا تحریم ۶ شرکت و ۹ نفتکش را که نفت جـمـهـورى اسـلامى را به نام عراق می‌فروختند، لغو کرد.",
-            "این تصمیم بخشی از تحولات جدید در حوزه نظارت بر دور زدن تحریم‌های نفتی است."
-        ],
-        "impact": "تغییر در مسیرهای دور زدن تحریم‌های نفتی و افزایش شفافیت در مانیتورینگ محموله‌ها",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "ایران اینترنشنال",
-        "url": "https://www.iranintl.com/202612199200",
-        "clean_url": "https://www.iranintl.com/202612199200",
-        "image": "http://www.bing.com/th?id=ONUT.vPYpo3LQRmXKKYa2T7GEww&pid=News",
-        "timestamp": 1797645000.0
     }
 ]
