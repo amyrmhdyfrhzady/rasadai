@@ -36,6 +36,24 @@
         "timestamp": 1797844061.0
     },
     {
+        "id": "9aac5b69be",
+        "title_fa": "بحران انرژی؛ فروپاشی زیرساخت‌های تولید در ایران",
+        "title_en": "Dire Straits: Unpacking a Year of the Iran Energy Crisis",
+        "summary": [
+            "فرسودگی تجهیزات و نبود سرمایه‌گذاری خارجی، صنعت نفت و گاز را به نقطه بی‌بازگشت رسانده است.",
+            "ناترازی انرژی نه یک مشکل مقطعی، بلکه نتیجه سوءمدیریت ساختاری و تحریم‌های فلج‌کننده است."
+        ],
+        "impact": "کاهش درآمدهای ارزی و ناتوانی در تامین سوخت داخلی که منجر به قطعی‌های گسترده در زمستان خواهد شد.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Energy Digital",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3Y3WGt6RXhMc2RsUlQ4dkVhaWcyenNFRVJ0Z1BQR3RCSGFnV3hTbzJnSEFNdFR3TXg3VXpUdUtGZ1hJNjdRal9HYWZoTmZrckJpNTJybGRYNnFsLUN4VHZvckdzZXdfb0RfV09XZTEtaF9tMjVPLXNOeWptei1vWGo3dnoycFhfSFhqMjFDbGl5R2FhbVN4VE5aYlBMWlBRNlFpNQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN3Y3WGt6RXhMc2RsUlQ4dkVhaWcyenNFRVJ0Z1BQR3RCSGFnV3hTbzJnSEFNdFR3TXg3VXpUdUtGZ1hJNjdRal9HYWZoTmZrckJpNTJybGRYNnFsLUN4VHZvckdzZXdfb0RfV09XZTEtaF9tMjVPLXNOeWptei1vWGo3dnoycFhfSFhqMjFDbGl5R2FhbVN4VE5aYlBMWlBRNlFpNQ",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797843600.0
+    },
+    {
         "id": "d93ec0b41e",
         "title_fa": "گزارش الجزیره از حمله به دو کشتی در هرمز",
         "title_en": "Two more ships attacked in Hormuz as Iran remains defiant",
@@ -672,6 +690,24 @@
         "clean_url": "https://www.newsmax.com/politics/donald-trump-impeachment-lisa-murkowski/2026/12/20/id/1280227",
         "image": "http://www.bing.com/th?id=ONUT.XOSRMHqEzoBUEQNUhcu5Yg&pid=News",
         "timestamp": 1797794700.0
+    },
+    {
+        "id": "7fef875e1e",
+        "title_fa": "بازداشت‌های گسترده در آستانه سالگرد خیزش سراسری",
+        "title_en": "Iran Authorities Arrest 26 Ahead of Protest Anniversary",
+        "summary": [
+            "ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی با وحشت از تکرار اعتراضات، سناریوی همیشگی «شبکه تروریستی» را برای سرکوب پیش‌دستانه فعالان کلید زده است.",
+            "این بازداشت‌ها نشان‌دهنده هراس امنیتی از شکل‌گیری دوباره تجمعات در سالگرد کشته شدن مهسا امینی است."
+        ],
+        "impact": "افزایش فضای امنیتی و سرکوب شدید در شهرهای غربی برای جلوگیری از هرگونه تجمع اعتراضی.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Asharq Alawsat (English)",
+        "url": "https://www.msn.com/en-ae/news/other/iran-authorities-arrest-26-ahead-of-protest-anniversary/ar-AA2jZyLu",
+        "clean_url": "https://www.msn.com/en-ae/news/other/iran-authorities-arrest-26-ahead-of-protest-anniversary/ar-AA2jZyLu",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797793394.0
     },
     {
         "id": "1c5000b0b4",
@@ -5445,41 +5481,5 @@
         "clean_url": "https://www.iranintl.com/en/202612182715",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/d13387cb1ffe969da70a5af78cd4399039669e5a-4032x3024.jpg?w=320&h=240&q=90&fit=max&auto=format",
         "timestamp": 1797588840.0
-    },
-    {
-        "id": "67a85ef5a9",
-        "title_fa": "آتش‌سوزی دو نفتکش در تنگه هرمز با ادعای برخورد با مین",
-        "title_en": "Iran’s Army says two ‘violating’ tankers ablaze east of Hormuz Strait",
-        "summary": [
-            "نیروی دریایی ارتش ج.ا مدعی شد دو نفتکش به دلیل ورود غیرمجاز و خاموش کردن سیستم‌های ردیابی در شرق تنگه هرمز منفجر شده‌اند.",
-            "تهران هشدار داده که تردد در این آبراه حیاتی باید کاملاً با هماهنگی نیروهای مسلح انجام شود."
-        ],
-        "impact": "افزایش تنش‌های دریایی و ریسک امنیت انرژی در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Telangana Today",
-        "url": "https://telanganatoday.com/iran-says-tankers-hit-naval-mines-2",
-        "clean_url": "https://telanganatoday.com/iran-says-tankers-hit-naval-mines-2",
-        "image": "https://media.telanganatoday.com/wp-content/uploads/2022/02/cropped-android-chrome-512x512-1-267x267-2.png",
-        "timestamp": 1797588720.0
-    },
-    {
-        "id": "bd0b40de9c",
-        "title_fa": "سقوط درآمدهای نفتی؛ اقتصاد ج.ا در آستانه فروپاشی",
-        "title_en": "Iran’s battered economy braces for deeper crisis as oil income dwindles",
-        "summary": [
-            "کاهش شدید درآمدهای نفتی، ماشین اقتصادی ج.ا را که به شدت به فروش نفت وابسته است، در بن‌بست کامل قرار داده است.",
-            "با تداوم فشارها و کاهش صادرات، دولت برای تامین هزینه‌های جاری و سرکوب داخلی با بحران جدی بودجه مواجه خواهد شد."
-        ],
-        "impact": "تشدید تورم و ناتوانی دولت در پرداخت حقوق و هزینه‌های نظامی به دلیل کسری بودجه مزمن.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzMxWXprRG5EanQ0elBIREhtblpIcGhNZ2RkV0FUMGY5NkFUdDVjZUwySnUwei1NekE2c3htdlRQYXN3ZzNWbmFoek95eFZBeVdOLUYxZjJXNEtzMUFrdXR0WHdZUHgxNzB6RTFJM2xCTGtFR1J2eG80X0VqQUJ0a1ZGNTYyc0w0MVRabXVhTWVoQTlhQXFrNXNIY3ZreWRwRkJz0gGoAUFVX3lxTE1JampCazhidGQ2cnd4SzlIWTItaVU2QjROUzZoUG9TVnJJTXRNWE01QkZua1Z6QXh0UUJoejdDZzVQbVZCZUZ3bXZQTF94akhFXzczeS1jUzItdDRCSGpXR0J5T1hIZWlMNHBhN1I3Q0RwckFwbHlnZ3ZuSFlXM014RUo3czhFZTA0eUpPb2p2YVZWLWItdHRFblVZdzNWVDROZ200VXdPRw?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzMxWXprRG5EanQ0elBIREhtblpIcGhNZ2RkV0FUMGY5NkFUdDVjZUwySnUwei1NekE2c3htdlRQYXN3ZzNWbmFoek95eFZBeVdOLUYxZjJXNEtzMUFrdXR0WHdZUHgxNzB6RTFJM2xCTGtFR1J2eG80X0VqQUJ0a1ZGNTYyc0w0MVRabXVhTWVoQTlhQXFrNXNIY3ZreWRwRkJz0gGoAUFVX3lxTE1JampCazhidGQ2cnd4SzlIWTItaVU2QjROUzZoUG9TVnJJTXRNWE01QkZua1Z6QXh0UUJoejdDZzVQbVZCZUZ3bXZQTF94akhFXzczeS1jUzItdDRCSGpXR0J5T1hIZWlMNHBhN1I3Q0RwckFwbHlnZ3ZuSFlXM014RUo3czhFZTA0eUpPb2p2YVZWLWItdHRFblVZdzNWVDROZ200VXdPRw",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797588634.0
     }
 ]
