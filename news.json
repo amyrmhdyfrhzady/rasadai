@@ -311,6 +311,24 @@
         "timestamp": 1797816261.0
     },
     {
+        "id": "c03fb508e1",
+        "title_fa": "ادعای محسن رضایی درباره دور زدن تحریم‌های نفتی",
+        "title_en": "Iran denies interference in Lebanon, calls Hezbollah a source of pride",
+        "summary": [
+            "محسن رضایی مدعی شد روزانه یک میلیون بشکه نفت به پالایشگاه‌های کوچک داخلی فرستاده می‌شود.",
+            "کارشناسان تاکید می‌کنند این پالایشگاه‌ها اصلا تجهیزات لازم برای فرآوری نفت خام را ندارند و این ادعا صرفا یک بلوف اقتصادی است."
+        ],
+        "impact": "ناتوانی جدی ساختار انرژی در پالایش نفت خام بدون فناوری‌های پیشرفته",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "iranintl",
+        "url": "https://www.iranintl.com/en/202612216054",
+        "clean_url": "https://www.iranintl.com/en/202612216054",
+        "image": "http://www.bing.com/th?id=ONUT.Sx9b3AcbZEVLYiyrE_8gWw&pid=News",
+        "timestamp": 1797814380.0
+    },
+    {
         "id": "ff2ce13282",
         "title_fa": "طرح مقامات ج---مهوری اس---لامی برای مقاومت در برابر محاصره آمریکا",
         "title_en": "Iran War Day 296: Iranian Officials Discuss Plan to Withstand American Blockade",
@@ -5465,23 +5483,5 @@
         "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/25/emerging-deal-to-end-u-s--iran-war-what-we-know",
         "image": "http://www.bing.com/th?id=ONUT.5bcRXvxmlsoKCVC2xm9KDQ&pid=News",
         "timestamp": 1797587640.0
-    },
-    {
-        "id": "db95c5eb58",
-        "title_fa": "دور جدید تحریم‌های آمریکا علیه تجارت نفت و پتروشیمی ا...ی",
-        "title_en": "Sanctioning Iran’s Trade in Petroleum Products and Petrochemical Products",
-        "summary": [
-            "آمریکا اهداف جدیدی مرتبط با فروش محصولات نفتی و پتروشیمی ح...کومـت را در لیست سیاه قرار داد.",
-            "هدف از این اقدام، مسدود کردن منابع مالی غیرقانونی مورد استفاده تهران برای پیشبرد برنامه‌های منطقه‌ای است."
-        ],
-        "impact": "تنگ‌تر شدن حلقه محاصره اقتصادی و کاهش بیشتر درآمدهای ارزی ب...س ب...ر.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "U.S. Department of State",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products/",
-        "clean_url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/sanctioning-irans-trade-in-petroleum-products-and-petrochemical-products",
-        "image": "http://www.bing.com/th?id=ONUT.pTXduk7VR8pIoEazIR-w2A&pid=News",
-        "timestamp": 1797586920.0
     }
 ]
