@@ -238,6 +238,25 @@
         "timestamp": 1797845940.0
     },
     {
+        "id": "0ec749ef86",
+        "title_fa": "ترامپ: ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی در حال فروپاشی و التماس برای توافق است",
+        "title_en": "‘Iran losing badly’: Trump claims Tehran ‘desperate for deal’, accuses Democrats of obstructing defence bill",
+        "summary": [
+            "ترامپ با ادبیات تند، وضعیت فعلی تهران را شکست‌خورده توصیف کرد و مدعی شد آن‌ها برای بقا به دنبال توافق هستند.",
+            "او دموکرات‌ها را به کارشکنی در لایحه دفاعی متهم کرد و معتقد است این رفتار به نفع تهران تمام می‌شود.",
+            "تکرار خط قرمز همیشگی ترامپ؛ دستیابی به سلاح هسته‌ای برای تهران غیرممکن است."
+        ],
+        "impact": "افزایش فشار روانی بر حاکمیت و سیگنال‌دهی به بازارها مبنی بر تداوم سیاست فشار حداکثری.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/iran-losing-badly-trump-claims-tehran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-101797869653398.html",
+        "clean_url": "https://www.hindustantimes.com/world-news/iran-losing-badly-trump-claims-tehran-desperate-for-deal-accuses-democrats-of-obstructing-defence-bill-101797869653398.html",
+        "image": "http://www.bing.com/th?id=ONUT.ZJyM4LOaJRe7cRzkXsJeHg&pid=News",
+        "timestamp": 1797844920.0
+    },
+    {
         "id": "15b15f9aca",
         "title_fa": "اسرائیل هیوم: تمرکز بر چالش‌های آینده به‌جای جنگ‌های گذشته",
         "title_en": "Israel must focus on the challenges of tomorrow, not the wars of yesterday",
@@ -272,6 +291,44 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NRHlwSjVndUd4V2Ryc1d1WHYwZTFndU1FbXRId0lXME1tYkdYa1RaR29TSW81VlJiLVVpSFF4YVVOVFNSVG5ZY1U4THN5NDFUUnpsOElhNzFZYUMt",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797844061.0
+    },
+    {
+        "id": "6e99565530",
+        "title_fa": "روبیو: جنگ با تهران به این زودی‌ها تمام نمی‌شود",
+        "title_en": "Donald Trump’s Iran War Faces a New Reality as Marco Rubio Shares Hormuz Update",
+        "summary": [
+            "مارکو روبیو با رد ادعای پایان زودهنگام درگیری، وضعیت را فرسایشی و تثبیت‌شده توصیف کرد.",
+            "بازگشت ۸۰ درصدی جریان انرژی در تنگه هرمز نشان می‌دهد جهان خود را با شرایط جنگی تطبیق داده است.",
+            "تضاد در روایت‌های واشنگتن؛ در حالی که ترامپ از شکست تهران می‌گوید، وزیر خارجه بر تداوم درگیری تاکید دارد."
+        ],
+        "impact": "تثبیت وضعیت تنش در خلیج فارس به عنوان یک واقعیت جدید برای بازارهای جهانی انرژی.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/donald-trump-iran-war-faces-170810343.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/donald-trump-iran-war-faces-170810343.html",
+        "image": "http://www.bing.com/th?id=ONUT.eRwY4kLmrKJGeT64ocQsjg&pid=News",
+        "timestamp": 1797844020.0
+    },
+    {
+        "id": "12227eaaa7",
+        "title_fa": "سفر آیزنکوت به آمریکا برای هماهنگی نهایی علیه برنامه هسته‌ای",
+        "title_en": "Eisenkot heads to US for Trump summit focused on Iran's nuclear program, Gaza peace plan",
+        "summary": [
+            "دیدار فوری آیزنکوت با ترامپ در مار-آ-لاگو با هدف تدوین نقشه راه مشترک علیه فعالیت‌های هسته‌ای تهران.",
+            "تلاش اسرائیل برای هم‌راستا کردن سیاست‌های واشنگتن با طرح‌های امنیتی خود در منطقه.",
+            "تشکیل تیم جدید برای پیگیری روابط راهبردی با دولت ترامپ در شرایط حساس کنونی."
+        ],
+        "impact": "شکل‌گیری اتحاد عملیاتی جدید برای محدودسازی توان هسته‌ای و منطقه‌ای تهران.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.7,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/eisenkot-heads-us-trump-summit-170022646.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/eisenkot-heads-us-trump-summit-170022646.html",
+        "image": "http://www.bing.com/th?id=ONUT.A542L_YVRTrlANAWw2vgbg&pid=News",
+        "timestamp": 1797843600.0
     },
     {
         "id": "9aac5b69be",
@@ -5432,61 +5489,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHlkMUhxMm9oc192ZkZuZWZWSW1NSTE0LUpjZlU3T1dsNmF1U3pWTFhjRlRCTEgtUlpuMnUxbUQ5X056c05uZDQyUnlkYVlMU1d5UlE1QkFRb25OamFPUW1RYUE5Z2lDTTFBSnY5aERBT0NwbnRHX0V2UGNWd3pqQ2FsQUpSUQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797632258.0
-    },
-    {
-        "id": "fab07c4f00",
-        "title_fa": "تحقیق سنای آمریکا درباره تصمیم ترامپ برای جنگ با ایران",
-        "title_en": "Exclusive-US Senate Will Probe How Trump Took US to War in Iran, Senior Lawmaker Says",
-        "summary": [
-            "سناتورهای دموکرات به دنبال نظارت سخت‌گیرانه و بررسی دقیق روند تصمیم‌گیری دونالد ترامپ برای ورود به جنگ با ایران هستند.",
-            "رویکرد سناتور کوونز در قبال اسرائیل و تجدیدنظر در روابط دوطرف، زیر ذره‌بین ناظران سیاسی قرار گرفته است."
-        ],
-        "impact": "افزایش فشارهای سیاسی داخلی در واشنگتن بر سر تصمیمات راهبردی در قبال تهران",
-        "tag": "سیاسی",
-        "urgency": 8,
-        "sentiment": -0.3,
-        "source": "U.S. News & World Report",
-        "url": "https://www.usnews.com/news/world/articles/2026-12-19/exclusive-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says",
-        "clean_url": "https://www.usnews.com/news/world/articles/2026-12-19/exclusive-us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says",
-        "image": "http://www.bing.com/th?id=ONUT.LcbD6H7JKB_8UGDSUWm3ZQ&pid=News",
-        "timestamp": 1797631380.0
-    },
-    {
-        "id": "53528c130e",
-        "title_fa": "انفجار دو نفتکش در تنگه هرمز پس از بی‌اعتنایی به اخطارها",
-        "title_en": "Two tankers catch fire in Hormuz after ignoring Iran’s warnings",
-        "summary": [
-            "نیروی دریایی ارتش ج.ا مدعی شد دو نفتکش متخلف به دلیل ورود غیرقانونی به منطقه ممنوعه در تنگه هرمز و بی‌توجهی به اخطارها، با مین‌های دریایی برخورد کرده و آتش گرفته‌اند.",
-            "این شناورها سیستم‌های ردیابی و شناسایی خود را خاموش کرده بودند.",
-            "تهران از اواخر فوریه تردد کشتی‌های مرتبط با آمریکا و اسرائیل را در این آبراه حیاتی ممنوع و کنترل شدیدی اعمال کرده است."
-        ],
-        "impact": "افزایش شدید ریسک کشتیرانی تجاری و جهش احتمالی قیمت نفت در بازار جهانی به دلیل ناامنی در تنگه هرمز.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "The Siasat Daily",
-        "url": "https://www.siasat.com/two-tankers-catch-fire-in-hormuz-after-ignoring-irans-warnings-3604128/",
-        "clean_url": "https://www.siasat.com/two-tankers-catch-fire-in-hormuz-after-ignoring-irans-warnings-3604128",
-        "image": "http://www.bing.com/th?id=ONUT.GNiKq-xpnTScUlbIaHOhnw&pid=News",
-        "timestamp": 1797630600.0
-    },
-    {
-        "id": "925da86a47",
-        "title_fa": "چراغ سبز واشنگتن به فروش تسلیحات ۶ میلیارد دلاری به اسرائیل",
-        "title_en": "U.S. approves $6 billion in arms sales to Israel",
-        "summary": [
-            "دولت آمریکا بدون نیاز به تایید کنگره، بسته تسلیحاتی سنگین ۶ میلیارد دلاری را برای اسرائیل نهایی کرد.",
-            "منتقدان نگرانند ارسال این بمب‌های آفندی نقض آتش‌بس و تشدید تنش‌های منطقه‌ای باشد.",
-            "با وجود تغییرات سیاسی اخیر در تل‌آویو، همکاری‌های نظامی واشنگتن و ار اسرائیل با قدرت ادامه دارد."
-        ],
-        "impact": "تقویت بنیه نظامی ار اسرائیل و پتانسیل بالاتر برای درگیری‌های منطقه‌ای.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "The Hindu",
-        "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
-        "clean_url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece",
-        "image": "http://www.bing.com/th?id=ONUT.m9nlLdXe3_o1EFDRdKKnpw&pid=News",
-        "timestamp": 1797630240.0
     }
 ]
