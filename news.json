@@ -1,5 +1,24 @@
 [
     {
+        "id": "12912a2f19",
+        "title_fa": "کشته شدن افسر اطلاعاتی س-پ-ا-ه در عراق توسط پهپاد آمریکایی",
+        "title_en": "IRGC-linked outlet releases name and photo of officer killed in Iraq",
+        "summary": [
+            "رسانه‌های نزدیک به س-پ-ا-ه هویت یوسف پورسه را به عنوان افسر اطلاعاتی کشته شده در حمله پهپادی تایید کردند.",
+            "این واقعه در آستانه دیدار نتانیاهو و ترامپ، فشارها بر تهران را در کانون توجه قرار داده است.",
+            "نتانیاهو مدعی است که فرماندهان نظامی اسرائیل آمادگی برای حمله به تاسیسات اتمی را متوقف کرده‌اند."
+        ],
+        "impact": "افزایش تنش‌های نظامی در عراق و تشدید فشار سیاسی بر فرماندهان نظامی اسرائیل برای اقدام علیه تهران.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612213612",
+        "clean_url": "https://www.iranintl.com/en/202612213612",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/44e5febea0e35b89c019d2e1ae81fd1747d5ca0d-963x1162.jpg?rect=21,94,923,615&amp;w=576&amp;h=384&amp;q=90&amp;fit=max&amp;auto=format",
+        "timestamp": 1797885540.0
+    },
+    {
         "id": "dac0ee1aff",
         "title_fa": "واکنش تند ترامپ به ناکامی بودجه پنتاگون",
         "title_en": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
@@ -5470,23 +5489,5 @@
         "clean_url": "https://www.firstpost.com/world/irans-mine-claims-in-strait-of-hormuz-contradicted-by-evidence-of-strikes-report-14067798.html",
         "image": "http://www.bing.com/th?id=ONUT.9o1BLue28oM-BjyFF30DUg&pid=News",
         "timestamp": 1797650880.0
-    },
-    {
-        "id": "d3799910ab",
-        "title_fa": "فشار سنا به ج-م-ا با ابزار تحریم و انسداد دریایی",
-        "title_en": "Incoming Senate foreign relations chair plans inquiry into Iran war",
-        "summary": [
-            "سناتورهای آمریکایی به دنبال کلید زدن تحقیقات جدی درباره سناریوهای جنگ و مقابله با برنامه های ج-م-ا هستند.",
-            "کارشناسان اقتصادی داخلی اذعان دارند که علاوه بر تحریم ها، خطر انسداد مسیرهای تجاری خلیج فارس شریان های حیاتی اقتصاد را کاملاً فلج خواهد کرد."
-        ],
-        "impact": "افزایش ریسک امنیتی و خروج بیشتر سرمایه از بازارهای داخلی",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612196059",
-        "clean_url": "https://www.iranintl.com/en/202612196059",
-        "image": "http://www.bing.com/th?id=ONUT.Divhj9-c9NoWHNNgeh1j7w&pid=News",
-        "timestamp": 1797649740.0
     }
 ]
