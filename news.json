@@ -256,6 +256,24 @@
         "timestamp": 1797859125.0
     },
     {
+        "id": "c3569fe77a",
+        "title_fa": "استعفای خلبان ارتش آمریکا به دلیل مخالفت با جنگ",
+        "title_en": "Air Force Pilot Trainee Alejandro Muniz Explains Why He Left as Iran War Conscientious Objector",
+        "summary": [
+            "یک افسر جوان نیروی هوایی آمریکا به دلیل مخالفت با جنگ با ای-ران استعفا داد.",
+            "این خلبان بمباران یک مدرسه دخترانه را دلیل اصلی عذاب وجدان و جدایی از ارتش اعلام کرد."
+        ],
+        "impact": "شکاف‌های روانی و عقیدتی درون بدنه نظامی آمریکا در قبال درگیری‌ها",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "Military.com",
+        "url": "https://www.military.com/air-force-pilot-trainee-alejandro-muniz-explains-why-he-left-as-iran-war-conscientious-objector",
+        "clean_url": "https://www.military.com/air-force-pilot-trainee-alejandro-muniz-explains-why-he-left-as-iran-war-conscientious-objector",
+        "image": "http://www.bing.com/th?id=ONUT.PDVmeoIHipPMfZ343EPhMw&pid=News",
+        "timestamp": 1797858060.0
+    },
+    {
         "id": "eaa22fa7ad",
         "title_fa": "بحران اقتصادی و ضربات امنیتی پایه‌های جـمـهـوریتـ اسلامی را لرزاند",
         "title_en": "Iran's economic crisis could destabilize regime, trigger renewed conflict, expert warns",
@@ -347,6 +365,25 @@
         "clean_url": "https://www.realcleardefense.com/middle-east/links/the-middle-east-needs-a-metternich-not-an-american-babysitter-2026-12-21",
         "image": "https://www.realcleardefense.com/api/media/file/f040ba3d-14e7-44f3-be80-06134fd7a36f/1796826246510e=2147483647&v=beta&t=uVEOVlduu3i8BXd0alvLiDE0txYE3d6uRNFt3IvXYa8-800x630.jpg",
         "timestamp": 1797854400.0
+    },
+    {
+        "id": "aa76b29a39",
+        "title_fa": "هشدار تند ترامپ به دمکرات‌ها درباره جبهه ای-ران",
+        "title_en": "Donald Trump Warns Senate Democrats’ Block Will Cost Lives in Iran War",
+        "summary": [
+            "ترامپ دمکرات‌ها را به حمایت غیرمستقیم از ت-ه-ر-ا-ن به دلیل مسدود کردن لایحه دفاعی متهم کرد.",
+            "شکست لایحه دفاعی ۱.۱۵ تریلیون دلاری در سنا، واکنش تند رئیس‌جمهور آمریکا را به دنبال داشت.",
+            "به گفته ترامپ، م-ق-ا-و-م-ت ت-ه-ر-ا-ن شکننده شده و این کارشکنی‌ها به آن‌ها امید کاذب می‌دهد."
+        ],
+        "impact": "چالش سیاسی در واشنگتن بر سر بودجه نظامی و روند درگیری‌ها",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/donald-trump-warns-senate-democrats-192050398.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/donald-trump-warns-senate-democrats-192050398.html",
+        "image": "http://www.bing.com/th?id=ONUT.YrWOCLVhDKS_k4vWBjB64A&pid=News",
+        "timestamp": 1797852060.0
     },
     {
         "id": "84e941ad59",
@@ -5452,42 +5489,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797651916.0
-    },
-    {
-        "id": "0f568c5d4a",
-        "title_fa": "فشار تحریم‌ها و بن‌بست اقتصادی ج.ا",
-        "title_en": "Iran's military chief warns Americans of greater losses in another war",
-        "summary": [
-            "کارشناسان اقتصادی تاکید کردند که اقتصاد ایران زیر فشار تحریم‌ها و خطر محاصره دریایی در خلیج فارس به شدت آسیب‌پذیر است.",
-            "احیای درآمدهای نفتی و بازگشت به بازارهای جهانی بدون تغییرات بنیادی در سیاست‌های داخلی راه به جایی نمی‌برد."
-        ],
-        "impact": "تداوم این روند به فلج شدن کامل واردات قطعات صنعتی و صادرات نفت منجر خواهد شد.",
-        "tag": "اقتصاد",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612193833",
-        "clean_url": "https://www.iranintl.com/en/202612193833",
-        "image": "http://www.bing.com/th?id=ONUT.7Ha27-YACuw5t_GVLmftww&pid=News",
-        "timestamp": 1797651780.0
-    },
-    {
-        "id": "afc4b6c6a5",
-        "title_fa": "خیز ارتش اسرائیل برای کنترل مناطق جنوب رود لیتانی",
-        "title_en": "Live: Israel says it will control bridges and area south of Lebanon’s Litani River",
-        "summary": [
-            "ارتش اسرائیل اعلام کرد پل‌ها و مناطق مهم جنوب رود لیتانی در لبنان را تحت کنترل خود درمی‌آورد.",
-            "این اقدام نظامی به معنای تثبیت حضور زمینی و ایجاد منطقه حائل در خاک لبنان است.",
-            "گسترش عملیات زمینی فشار سنگینی بر حزب‌الله برای عقب‌نشینی از مرزها وارد می‌کند."
-        ],
-        "impact": "تثبیت حضور نظامی اسرائیل در جنوب لبنان و تغییر موازنه قوا در میدان جنگ.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13RHpDYlhJa043blNuUXBGanlXaU5GVHY1b3FkVVFyclpKUTBtYmpaWW1rWnNBdFdHdXVSWG5PVnNxUHh0WWZfUnJLUzBDY3dGMnJqRTR2R3otWjFBVy03QWdDWTVSdGZfSDRJaEN5OGRCbWUtZndNeXU3V05zUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13RHpDYlhJa043blNuUXBGanlXaU5GVHY1b3FkVVFyclpKUTBtYmpaWW1rWnNBdFdHdXVSWG5PVnNxUHh0WWZfUnJLUzBDY3dGMnJqRTR2R3otWjFBVy03QWdDWTVSdGZfSDRJaEN5OGRCbWUtZndNeXU3V05zUQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797651289.0
     }
 ]
