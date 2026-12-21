@@ -365,6 +365,24 @@
         "timestamp": 1797837770.0
     },
     {
+        "id": "613ef29d1d",
+        "title_fa": "بحران خاموشی در ایران؛ تعطیلی و تغییر ساعت مدارس همدان",
+        "title_en": "Iran's energy shortages keep biting. A province is moving school hours to the night due to rationing.",
+        "summary": [
+            "قطعی گسترده برق و بحران انرژی در کشور به مدارس رسیده و استان همدان کلاس‌های ابتدایی را به شیفت شب منتقل کرده است.",
+            "اقتصاد فلج‌شده، تورم سرسام‌آور و ناتوانی در تأمین برق پایدار، زندگی روزمره مردم را مختل کرده است."
+        ],
+        "impact": "فروپاشی زیرساخت‌های انرژی و مختل شدن آموزش عمومی زیر سایه ناکمدی حاکمیت.",
+        "tag": "بحران انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "International Business Times on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-s-energy-shortages-keep-biting-a-province-is-moving-school-hours-to-the-night-due-to-rationing/ar-AA2k3WsG",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-s-energy-shortages-keep-biting-a-province-is-moving-school-hours-to-the-night-due-to-rationing/ar-AA2k3WsG",
+        "image": "http://www.bing.com/th?id=ONUT.Ofzzlpfe1DW_F7wyYo1fww&pid=News",
+        "timestamp": 1797837036.0
+    },
+    {
         "id": "8cef07611c",
         "title_fa": "ادعای عراقچی درباره ایستادگی مردم در برابر فشارها",
         "title_en": "Araqchi: Iranian People Will Never Bow to Enemy Pressure",
@@ -5472,23 +5490,5 @@
         "clean_url": "https://www.newarab.com/opinion/new-middle-east-security-architecture-must-derisk-us",
         "image": "https://www.newarab.com/sites/default/files/styles/large_16_9/public/2223065282.jpeg?h=895b0cff&itok=Cef9lNMz",
         "timestamp": 1797626580.0
-    },
-    {
-        "id": "ed25ce7b1d",
-        "title_fa": "پافشاری زلنسکی بر تداوم کمک‌های نظامی آمریکا",
-        "title_en": "Zelenskiy Says he Will Continue to Push for US Support",
-        "summary": [
-            "رئیس‌جمهور اوکراین همچنان ایالات متحده را شریک راهبردی اصلی کشورش می‌داند.",
-            "کی‌یف خواستار فشار بیشتر تحریمی بر مسکو و تقویت توان دفاعی خود است."
-        ],
-        "impact": "ادامه تنش‌ها و تداوم حمایت‌های تسلیحاتی غرب از اوکراین در جنگ فرایشی.",
-        "tag": "بین‌الملل",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Asharq Al-Awsat",
-        "url": "https://www.msn.com/en-ae/news/other/zelenskiy-says-he-will-continue-to-push-for-us-support/ar-AA2jTHsL",
-        "clean_url": "https://www.msn.com/en-ae/news/other/zelenskiy-says-he-will-continue-to-push-for-us-support/ar-AA2jTHsL",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797624191.0
     }
 ]
