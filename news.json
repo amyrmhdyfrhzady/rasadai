@@ -310,6 +310,25 @@
         "timestamp": 1797869179.0
     },
     {
+        "id": "f025af8305",
+        "title_fa": "شکست سیاست فشار حداکثری ترامپ در سال ۲۰۲۶",
+        "title_en": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+        "summary": [
+            "تلاش‌های ترامپ برای نمایش قدرت در برابر ج.ا.ا و چین نتیجه معکوس داده و به انزوای متحدان آمریکا منجر شده است",
+            "سیاست خارجی ترامپ در قبال تهران به بن‌بست رسیده و هشدارهای امنیتی نادیده گرفته شده‌اند",
+            "رویکرد تقابلی کاخ سفید در سال جاری میلادی، تنش‌ها را بدون دستاورد ملموس افزایش داده است"
+        ],
+        "impact": "تضعیف جایگاه بین‌المللی آمریکا و افزایش بی‌ثباتی در پرونده‌های کلیدی سیاست خارجی",
+        "tag": "سیاست خارجی",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+        "clean_url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+        "image": "http://www.bing.com/th?id=ONUT.PSP_svc9anCnyp11jcJd9A&pid=News",
+        "timestamp": 1797867480.0
+    },
+    {
         "id": "cdd751393a",
         "title_fa": "حملات هوایی ائتلاف سعودی به مواضع حوثی‌ها در یمن",
         "title_en": "Saudi-led coalition strikes Iran-backed Houthi positions in Yemen",
@@ -5469,23 +5488,5 @@
         "clean_url": "https://nypost.com/2026/12/19/world-news/democrats-fume-over-trumps-new-7b-arms-package-to-israel",
         "image": "http://www.bing.com/th?id=ONUT.UUliNuzwa7ZGTy4r6X9JEg&pid=News",
         "timestamp": 1797664140.0
-    },
-    {
-        "id": "b0f20d9ac6",
-        "title_fa": "توافق پشت پرده در مدیریت بحران متروی نیویورک",
-        "title_en": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
-        "summary": [
-            "همکاری کمیسر پلیس با نهادهای فدرال با واکنش متفاوتی روبرو شده است.",
-            "شهردار با وجود اختلاف نظرها، دلایل محکمی برای حمایت از این روند دارد."
-        ],
-        "impact": "تغییر رویکرد مدیریت شهری در مواجهه با چالش‌های امنیتی حمل‌ونقل عمومی.",
-        "tag": "امنیت شهری",
-        "urgency": 4,
-        "sentiment": 0.1,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
-        "clean_url": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
-        "image": "http://www.bing.com/th?id=ONUT.Asx3aAjPP0XjbD01ktLIIw&pid=News",
-        "timestamp": 1797663960.0
     }
 ]
