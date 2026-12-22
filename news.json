@@ -618,6 +618,25 @@
         "timestamp": 1797885719.0
     },
     {
+        "id": "884b7538ff",
+        "title_fa": "هدف قرار گرفتن مهره‌های ج.ا در عراق توسط پهپاد آمریکایی",
+        "title_en": "Iran condemns 'US attack' in Iraq that killed three Iranians",
+        "summary": [
+            "کشته شدن سه تبعه ایرانی در حمله پهپادی در جنوب عراق، نشان‌دهنده تغییر فاز عملیاتی واشنگتن علیه نیروهای وابسته به تهران است.",
+            "محسن رضایی با تهدید به انتقام سخت، سعی در بازسازی چهره مقتدرانه برای بدنه داخلی دارد، اما این واکنش‌ها بیشتر مصرف داخلی دارد.",
+            "تلاش نخست‌وزیر عراق برای کنترل شبه‌نظامیان همسو با تهران، با این حمله وارد مرحله جدیدی از تنش شده است."
+        ],
+        "impact": "افزایش ریسک امنیتی برای عوامل ج.ا در عراق و احتمال واکنش‌های کور در منطقه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Kansas City Star",
+        "url": "https://www.kansascity.com/news/nation-world/world/article318679276.html",
+        "clean_url": "https://www.kansascity.com/news/nation-world/world/article318679276.html",
+        "image": "http://www.bing.com/th?id=ONUT.u-exkl2twxP5JWG4LPAYtQ&pid=News",
+        "timestamp": 1797885600.0
+    },
+    {
         "id": "12912a2f19",
         "title_fa": "کشته شدن افسر اطلاعاتی س-پ-ا-ه در عراق توسط پهپاد آمریکایی",
         "title_en": "IRGC-linked outlet releases name and photo of officer killed in Iraq",
@@ -5468,23 +5487,5 @@
         "clean_url": "https://ijr.com/discover/world-2026-12-16-irgc-reports-four-tankers-ablaze-near-hormuz-1c0d18d6",
         "image": "http://www.bing.com/th?id=ONUT.4bd3iGTTjDPX7l9-wkMurg&pid=News",
         "timestamp": 1797696000.0
-    },
-    {
-        "id": "04c706b0e2",
-        "title_fa": "مروری بر کارنامه سیاسی و تجاری دونالد ترامپ",
-        "title_en": "Donald Trump",
-        "summary": [
-            "ترامپ پیش از ورود به دنیای سیاست به عنوان فعال حوزه املاک و چهره تلویزیونی شناخته می شد.",
-            "او در سال ۲۰۱۶ به عنوان رئیس جمهور ایالات متحده انتخاب شد."
-        ],
-        "impact": "بازگشت احتمالی او به قدرت معادلات سیاست خارجی را دستخوش تغییر می کند.",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "irishstar",
-        "url": "https://www.irishstar.com/all-about/donald-trump",
-        "clean_url": "https://www.irishstar.com/all-about/donald-trump",
-        "image": "https://www.irishstar.com/nav-web-static/release-NAV-15775-8d8c999f0e50c5ef567dff07cc5b24c06c3c9332/public/assets/irishstar/logos/logo-irishstar-social-sharing.png",
-        "timestamp": 1797695940.0
     }
 ]
