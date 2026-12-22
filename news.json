@@ -345,6 +345,24 @@
         "timestamp": 1797877729.0
     },
     {
+        "id": "6f3fb70383",
+        "title_fa": "بحران طبیعی در افغانستان؛ جان‌باختن ۱۲ نفر بر اثر حوادث",
+        "title_en": "خبر ها",
+        "summary": [
+            "بارش برف، باران، زلزله و سیلاب در مناطق مختلف افغانستان طی ۴۸ ساعت گذشته قربانی گرفت.",
+            "علاوه بر تلفات جانی، ده‌ها خانه تخریب شده و بخش مهمی از راه‌های ارتباطی همچنان مسدود است."
+        ],
+        "impact": "افزایش فشار بر زیرساخت‌های فرسوده و بحران انسانی در مناطق آسیب‌دیده.",
+        "tag": "منطقه‌ای",
+        "urgency": 5,
+        "sentiment": -0.7,
+        "source": "Azadi Radio",
+        "url": "https://da.azadiradio.com/z/1090",
+        "clean_url": "https://da.azadiradio.com/z/1090",
+        "image": "https://da.azadiradio.com/Content/responsive/RFE/prs-AF/img/top_logo_news.png",
+        "timestamp": 1797877500.0
+    },
+    {
         "id": "117ce9f41e",
         "title_fa": "درخواست تحقیق پارلمانی درباره دستور جنجالی نتانیاهو علیه ج.ا",
         "title_en": "Eisenkot calls for parliamentary inquiry into Netanyahu’s Iran strike order",
@@ -602,6 +620,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SNHoyMEVBbEJBVWtWbDk5cFF0UXpLemY1ZDA2OFFrcDI3TV9rLU5Db1BvQ1U0VlYzRmNMbi1aQ0lmbXdmVEltd19ya0ZxQWtTcXJqVGJxaEljeDN6Q1FLak92ZDd5RjJkZlhWZVlCZzZheDAtVFZN",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797869179.0
+    },
+    {
+        "id": "c1e07f1557",
+        "title_fa": "افشای پنهان‌کاری نتانیاهو درباره طرح‌های نظامی علیه ایـرآن",
+        "title_en": "Eisenkot: Netanyahu didn’t inform me of Iran attack plans during handover",
+        "summary": [
+            "گادی آیزنکوت فاش کرد که نتانیاهو هیچ اطلاعاتی درباره برنامه‌های حمله به ایـرآن در زمان تحویل قدرت به او نداده است.",
+            "این شکاف اطلاعاتی نشان‌دهنده تصمیم‌گیری‌های محرمانه و فردی در بالاترین سطح حاکمیت تـل‌آویو است."
+        ],
+        "impact": "تشدید اختلافات درون‌حکومتی در اسرائیل بر سر نحوه مواجهه با پرونده اتمی ایـرآن.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-didnt-inform-me-of-iran-attack-plans-during-handover/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-didnt-inform-me-of-iran-attack-plans-during-handover",
+        "image": "http://www.bing.com/th?id=ONUT.U_mSdFQylKSvrltvN7vYyQ&pid=News",
+        "timestamp": 1797868800.0
     },
     {
         "id": "f025af8305",
@@ -5451,43 +5487,5 @@
         "clean_url": "https://www.longwarjournal.org/archives/2026/12/2026-attacks-on-iranian-security-personnel-and-regime-loyalists-mount-amid-renewed-unrest.php",
         "image": "http://www.bing.com/th?id=ONUT.tP5NGkSUSmh7UGCiJPqFYg&pid=News",
         "timestamp": 1797672540.0
-    },
-    {
-        "id": "996fa69539",
-        "title_fa": "گزارش المونیتور از ارتقای پهپادها و تهدید دوباره تنگه هرمز",
-        "title_en": "Iran touts AI drone upgrade as it renews threats over Strait of Hormuz",
-        "summary": [
-            "به گزارش المونیتور، ایران هم‌زمان با تجدید تهدیدهای خود درباره تنگه هرمز، بر ارتقای پهپادهایش با فناوری هوش مصنوعی مانور می‌دهد.",
-            "این گزارش بر پیوند میان برجسته‌سازی توانمندی‌های تازه پهپادی و تشدید هشدارهای لفظی پیرامون یکی از حساس‌ترین گذرگاه‌های دریایی جهان تمرکز دارد.",
-            "در خبر کوتاه منتشرشده، جزئیات فنی یا تأیید مستقلی درباره میزان کارایی این فناوری ارائه نشده و ناظران معمولاً چنین مواضعی را در کنار تحرکات بازدارنده بررسی می‌کنند."
-        ],
-        "impact": "تکرار تهدیدها درباره تنگه هرمز همراه با تبلیغ فناوری‌های جدید نظامی، توجه نهادهای امنیتی و فعالان بازار انرژی را دوباره به ریسک‌های احتمالی در این آبراه راهبردی جلب می‌کند.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "Al-Monitor",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUM3bExyejdDdWROQzRtMEJyM1N5TDdxbkQtaUNfamprdzB0SmVBV3pRQ3JfSmJ0SUYzM3JkSXJkZlUyb1pNNzZTUTQ2c3ZUX0NNTG9HV2ViLTl1akZwdG4zdUlqUXM0WENBUVQ5SlJKMjF5UWxhMjdoaHZMSTlqNGx4U0NzVDF3UnA4YVVhYS0tRVpzdkRGaGEtMS1pWEJMOTlrVmtmR3VHX2hsN3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUM3bExyejdDdWROQzRtMEJyM1N5TDdxbkQtaUNfamprdzB0SmVBV3pRQ3JfSmJ0SUYzM3JkSXJkZlUyb1pNNzZTUTQ2c3ZUX0NNTG9HV2ViLTl1akZwdG4zdUlqUXM0WENBUVQ5SlJKMjF5UWxhMjdoaHZMSTlqNGx4U0NzVDF3UnA4YVVhYS0tRVpzdkRGaGEtMS1pWEJMOTlrVmtmR3VHX2hsN3c",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797671525.0
-    },
-    {
-        "id": "5b2dad3625",
-        "title_fa": "کنگره جلوی دست‌باز تـ.ـر.امپ در پرونده ایـ.ـر.ان ایستاد",
-        "title_en": "Senate for first time approves a war powers resolution in a rebuke to Trump over Iran conflict",
-        "summary": [
-            "سنای آمریکا برای اولین بار قطعنامه اختیارات جنگی را علیه رویکرد تـ.ـر.امپ در قبال ایـ.ـر.ان تصویب کرد.",
-            "تـ.ـر.امپ این مصوبه را بی‌معنی خواند و آن را کمکی به حکومت ایـ.ـر.ان توصیف کرد.",
-            "نمایندگان نگران تصمیمات یک‌جانبه دولت و لزوم نظارت کنگره بر هرگونه درگیری نظامی هستند."
-        ],
-        "impact": "افزایش شکاف میان کنگره و کاخ سفید بر سر نحوه مهار و مواجهه با ایـ.ـر.ان",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.3,
-        "source": "Spectrum News",
-        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/06/23/senate-passes-war-powers-resolution-trump-rebuke-iran",
-        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/06/23/senate-passes-war-powers-resolution-trump-rebuke-iran",
-        "image": "https://s7d2.scene7.com/is/image/TWCNews/Thune_AP26174708148835",
-        "timestamp": 1797671520.0
     }
 ]
