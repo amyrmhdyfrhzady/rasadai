@@ -19,6 +19,25 @@
         "timestamp": 1797961427.0
     },
     {
+        "id": "da01088894",
+        "title_fa": "ترور رضا شهرابی فراهانی؛ بازگشت اسرائیل به جنگ سایه",
+        "title_en": "Iranian scientist's assassination signals possible return to Israeli shadow war",
+        "summary": [
+            "ترور مدیر صنایع شیمیایی پیمان پژوه سینا نشان‌دهنده تغییر استراتژی اسرائیل از تقابل مستقیم به عملیات‌های مخفیانه است.",
+            "ادعای هدایت برنامه تسلیحات شیمیایی توسط این فرد، لایه‌های جدیدی از تنش‌های امنیتی را آشکار می‌کند.",
+            "تهدید محسن رضایی به انتقام سخت، نشان‌دهنده ناتوانی در جلوگیری از نفوذهای امنیتی در قلب ج.ا است."
+        ],
+        "impact": "افزایش شدید تنش‌های امنیتی و احتمال تشدید حملات سایه در خاک ایران.",
+        "tag": "امنیتی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-scientists-killing-hints-return-israeli-shadow-war",
+        "clean_url": "https://www.newarab.com/news/iran-scientists-killing-hints-return-israeli-shadow-war",
+        "image": "https://www.newarab.com/sites/default/files/styles/image_345x195/public/2259398657.jpeg?h=a2bbb9fd&itok=SDM4paSs",
+        "timestamp": 1797957300.0
+    },
+    {
         "id": "fd5b4883d1",
         "title_fa": "نبرد دموکراسی با ج ۰۰۰ ری اسلامی در افق غرب",
         "title_en": "Can the West defend itself? Israel, Iran and the battle for the future of democracy",
@@ -181,6 +200,43 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORko3ZFE0QllsOEJlNVRoNnBVNlczdGQ5UWxYMS00blJrS2thWWROcFcyaW84bG5jMkFmREJVVU40TWRmUkctaUNDVF9INFZtXzF4Sjk4WHA0TlpNM0ppTjVld2RnSUdQU2NYN0x4cDk4MHpVeFlocWlwOUxxUE9PZlk0WHEtOFluZEx5Ti1yQlNLVFRHVUF0Y0R6N2d0WVlwTC1INktkS0pTUQ",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797934320.0
+    },
+    {
+        "id": "932f896ba6",
+        "title_fa": "نمایش تبلیغاتی سپاه با انتشار تصاویر پرتاب موشک",
+        "title_en": "Iran releases purported footage of missile launches at US targets",
+        "summary": [
+            "انتشار تصاویر پرتاب موشک و پهپاد، تلاشی برای بازسازی چهره مقتدر پس از ضربات امنیتی اخیر است.",
+            "این اقدامات بیشتر جنبه جنگ روانی برای مصرف داخلی و حفظ روحیه نیروهای نیابتی دارد."
+        ],
+        "impact": "تلاش برای خنثی‌سازی فشار روانی ناشی از نفوذهای امنیتی و ترورها.",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/video/watch/idRCV00GV2Y/",
+        "clean_url": "https://www.reuters.com/video/watch/idRCV00GV2Y",
+        "image": "http://www.bing.com/th?id=ONUT.WTPeTu43qwN7GIMipFG8hg&pid=News",
+        "timestamp": 1797934140.0
+    },
+    {
+        "id": "afa3c3d9dd",
+        "title_fa": "فشار کنگره آمریکا برای پاسخگویی درباره جنگ با ایران",
+        "title_en": "Democratic Sen. Jack Reed calls Hegseth to testify on Iran war",
+        "summary": [
+            "جک رید با احضار پیت هگست، به دنبال شفاف‌سازی هزینه‌ها و استراتژی جنگی است که بدون مجوز کنگره آغاز شده است.",
+            "عدم وجود مجوز قانونی برای درگیری نظامی، نقطه ضعف اصلی پنتاگون در برابر دموکرات‌هاست.",
+            "این احضاریه می‌تواند منجر به محدودیت‌های بودجه‌ای و نظارتی شدید بر عملیات‌های نظامی علیه ج.ا شود."
+        ],
+        "impact": "ایجاد چالش سیاسی و قانونی برای پنتاگون در تداوم درگیری‌های نظامی.",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/democratic-sen-jack-reed-calls-180028555.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/democratic-sen-jack-reed-calls-180028555.html",
+        "image": "http://www.bing.com/th?id=ONUT.ReLlXD17-ii1Db5IYg_qpA&pid=News",
+        "timestamp": 1797933600.0
     },
     {
         "id": "f7ca8bf3a2",
@@ -5439,59 +5495,5 @@
         "clean_url": "https://www.khaama.com/israel-iran-policy-uranium-stockpile",
         "image": "http://www.bing.com/th?id=ONUT.RoAf-AJzVO1udmnSLsGIDw&pid=News",
         "timestamp": 1797725880.0
-    },
-    {
-        "id": "5438c03b28",
-        "title_fa": "اعتراضات خیابانی هزاران نفر در تل‌آویو",
-        "title_en": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-        "summary": [
-            "هزاران نفر از شهروندان در تل‌آویو به خیابان‌ها آمده و دست به اعتراض زدند.",
-            "این تجمع اعتراضی بازتاب گسترده‌ای در رسانه‌های بین‌المللی داشته است."
-        ],
-        "impact": "افزایش فشار اجتماعی بر دولت اسرائیل در بحبوحه تنش‌های منطقه‌ای.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DcXRyUEtsRzBHeUFnMUdwSm9BV2hvc0JXa2R1eWttNFEwN2h1Q19OYVhvbzJ4MGRHWGdtVE93OHB3MzdyejZteXJvdnBmMDkyRjhMTFFvajQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DcXRyUEtsRzBHeUFnMUdwSm9BV2hvc0JXa2R1eWttNFEwN2h1Q19OYVhvbzJ4MGRHWGdtVE93OHB3MzdyejZteXJvdnBmMDkyRjhMTFFvajQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797725814.0
-    },
-    {
-        "id": "996c1f6bb1",
-        "title_fa": "بررسی احتمال حملات گسترده ترامپ به ای-ران در سال ۲۰۲۷",
-        "title_en": "Trump is considering resuming large-scale strikes on Iran in 2027 — what the decision will depend on",
-        "summary": [
-            "تیم ترامپ سناریوی بازگشت به اقدام نظامی سنگین علیه تاسیسات حکومت را روی میز گذاشته است.",
-            "عملی شدن این تصمیم مستقیماً به رفتار منطقه‌ای تهران و پرونده هسته‌ای گره خورده است."
-        ],
-        "impact": "افزایش ریسک‌های امنیتی و بازگشت سایه جنگ به معادلات منطقه در سال‌های آینده.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Українські Національні Новини (УНН)",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZi1EZ2dXcDhVT0otOGlSdkE0UXJkWGktSHpZeW4xQTFLNzhmMzZJcEx0TWthVHFRX2JZWFluSkwxX211bDE0ZjRoZ1FvdFdnc2ZsR1VfWDFWcDhMLTMxUVlwM01GRHc3c3prNWRGVWUxUTJQUXE3T2lEVURyY0U5eDQ5NXN4UEliTC1uT3Y2OENxbWMt0gGTAUFVX3lxTE9hTjlSVm5yZjlJZUdPU3RCNzhZXzJWZmRUNHRfQmZNbGhvVFJGQ0ZwOU92dm4zbkgzeXlEaGtiZHFYakZ6a1c4WG1sMXMycVZkLTdHQ2RyZkVEallyeENlMDQwQU14bUtka2JMOHJRMG9VRXF3Mm9zR0hDaUNHc25EazlOWTdINnhTdW9ZV19tWndmQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZi1EZ2dXcDhVT0otOGlSdkE0UXJkWGktSHpZeW4xQTFLNzhmMzZJcEx0TWthVHFRX2JZWFluSkwxX211bDE0ZjRoZ1FvdFdnc2ZsR1VfWDFWcDhMLTMxUVlwM01GRHc3c3prNWRGVWUxUTJQUXE3T2lEVURyY0U5eDQ5NXN4UEliTC1uT3Y2OENxbWMt0gGTAUFVX3lxTE9hTjlSVm5yZjlJZUdPU3RCNzhZXzJWZmRUNHRfQmZNbGhvVFJGQ0ZwOU92dm4zbkgzeXlEaGtiZHFYakZ6a1c4WG1sMXMycVZkLTdHQ2RyZkVEallyeENlMDQwQU14bUtka2JMOHJRMG9VRXF3Mm9zR0hDaUNHc25EazlOWTdINnhTdW9ZV19tWndmQQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797725732.0
-    },
-    {
-        "id": "12c1af2412",
-        "title_fa": "خشم اپوزیسیون از اظهارات جنجالی مقام اسرائیلی درباره یکپارچگی ایران",
-        "title_en": "Eisenkot gov’t official angers the Iranians fighting to free their country",
-        "summary": [
-            "اظهارات مقام وزارت خارجه اسرائیل مبنی بر نفی وجود ملت واحد در ایران، با موج شدیدی از خشم و اعتراض ایرانیان خارج از کشور مواجه شد.",
-            "منتقدان، این سخنان را ناشی از عدم شناخت هویت ملی ایرانیان و نادیده گرفتن خواست همگانی برای سرنگونی ر*ژیم دانستند."
-        ],
-        "impact": "ایجاد شکاف و بدبینی تند میان جریان‌های برانداز ایرانی و برخی محافل دیپلماتیک تل‌آویو.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Israel Today",
-        "url": "https://www.israeltoday.co.il/read/eisenkot-govt-official-angers-the-iranians-fighting-to-free-their-country/",
-        "clean_url": "https://www.israeltoday.co.il/read/eisenkot-govt-official-angers-the-iranians-fighting-to-free-their-country",
-        "image": "https://ogcdn.net/aff5a4ed-9017-42b1-9af9-ee50d42795b2/v5/Eisenkot%20gov%27t%20official%20angers%20the%20Iranians%20fighting%20to%20free%20their%20country/https%3A%2F%2Fwww.israeltoday.co.il%2Fwp-content%2Fuploads%2F2026%2F12%2FF261112CG126.jpeg/og.png",
-        "timestamp": 1797724800.0
     }
 ]
