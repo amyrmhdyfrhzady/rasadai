@@ -478,6 +478,24 @@
         "timestamp": 1797903600.0
     },
     {
+        "id": "2d24f37c79",
+        "title_fa": "تعطیلی سراسری در ایران به دلیل بحران شدید گاز",
+        "title_en": "Iran Shuts Down Government Offices for Third Time This Month as Gas Shortages Cause Blackouts",
+        "summary": [
+            "دولت برای سومین بار در ماه جاری ادارات دولتی و مراکز عمومی را به دلیل کمبود شدید سوخت و قطعی برق تعطیل کرد.",
+            "ناتوانی جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی در مدیریت منابع انرژی، کشور را با فلج کامل اداری و اقتصادی روبه‌رو کرده است."
+        ],
+        "impact": "فلج شدن فعالیت‌های اداری و تجاری کشور به دلیل فروپاشی زیرساخت‌های انرژی.",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Charlotte Observer",
+        "url": "https://www.charlotteobserver.com/news/nation-world/national/article318682434.html",
+        "clean_url": "https://www.charlotteobserver.com/news/nation-world/national/article318682434.html",
+        "image": "http://www.bing.com/th?id=ONUT.VXZFh1FZgbqlJVzJExRBWw&pid=News",
+        "timestamp": 1797902580.0
+    },
+    {
         "id": "1061822f65",
         "title_fa": "تهدیدات طهران؛ جنگ روانی یا آمادگی برای پاسخ؟",
         "title_en": "Are Iran's latest threats political posturing, or will they be translated to action?",
@@ -5471,23 +5489,5 @@
         "clean_url": "https://www.eurasiareview.com/20122026-irans-war-in-space-previews-a-fight-over-taiwan-analysis",
         "image": "http://www.bing.com/th?id=ONUT.IfpmlXQi4SPazoybpDcoew&pid=News",
         "timestamp": 1797708600.0
-    },
-    {
-        "id": "27803d25b3",
-        "title_fa": "آمباش ارتش لبنان برای مهار تجمع ح‌ز‌ب‌الـلـه در بیروت",
-        "title_en": "Lebanese army seeks to avoid bloodshed ahead of Iran-backed Hezbollah rally",
-        "summary": [
-            "نیروهای امنیتی و ارتش لبنان تلاش دارند از هرگونه درگیری خونین در جریان تجمع ح‌ز‌ب‌الـلـه جلوگیری کنند.",
-            "دولت لبنان تدابیر شدید امنیتی در اطراف مقر خود در بیروت اعمال کرده است."
-        ],
-        "impact": "افزایش تنش داخلی در لبنان و خطر رویارویی ارتش با حامیان ح‌ز‌ب‌الـلـه.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612207384",
-        "clean_url": "https://www.iranintl.com/en/202612207384",
-        "image": "http://www.bing.com/th?id=ONUT.8hYjRkX9M8ItzhEja5AW5g&pid=News",
-        "timestamp": 1797707880.0
     }
 ]
