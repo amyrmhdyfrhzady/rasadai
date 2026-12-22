@@ -256,6 +256,25 @@
         "timestamp": 1797875340.0
     },
     {
+        "id": "148a714b22",
+        "title_fa": "تهدید سپاه به تلافی پس از افشای حملات هوایی به تهران",
+        "title_en": "Iran threatens retaliation after ex-UAE commander claims strikes on Tehran",
+        "summary": [
+            "یک فرمانده سابق اماراتی از انجام حملات هوایی به اهدافی در داخل خاک ایران خبر داد.",
+            "سپاه پاسداران تهدید کرد به هر پایگاهی که برای حمله استفاده شود پاسخ می‌دهد.",
+            "وزارت خارجه اعلام کرد که این موضوع را از طریق شورای امنیت سازمان ملل پیگیری می‌کند."
+        ],
+        "impact": "افزایش تنش‌های نظامی در منطقه و هشدار جدی به کشورهای همسایه درباره همکاری با ایالات متحده و اسرائیل.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612227969",
+        "clean_url": "https://www.iranintl.com/en/202612227969",
+        "image": "http://www.bing.com/th?id=ONUT.5cmJycz9l9fbz53CB4XRrg&pid=News",
+        "timestamp": 1797873960.0
+    },
+    {
         "id": "072424838c",
         "title_fa": "مرگ خامنه‌ای؛ ترامپ از فرصت طلایی برای مردم ایران گفت",
         "title_en": "World leaders react cautiously to U.S. and Israeli strikes, death of Iran's Ali Khamenei",
@@ -5471,23 +5490,5 @@
         "clean_url": "https://www.bostonglobe.com/2026/12/19/business/trump-focused-on-ocean-water",
         "image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/VL37V6IIWDEKWZN6WN7WBPP36Q.jpg?auth=0dd4284215443449c9d889ed21e2271c75126782d8a81938af6c74dd8575e372&width=1440",
         "timestamp": 1797667260.0
-    },
-    {
-        "id": "01c9397c96",
-        "title_fa": "کشته شدن چهار صلح‌بان سازمان ملل در سوریه توسط اسرائیل",
-        "title_en": "UPDATES: US War on Iran, Day 296 — Israel Kills 4 UN Peacekeepers in Syria",
-        "summary": [
-            "حملات اسرائیل در خاک سوریه این بار نیروهای صلح‌بان سازمان ملل را هدف قرار داد.",
-            "این واقعه ابعاد تنش‌های منطقه‌ای را وارد فاز تازه‌ای از ریسک‌های بین‌المللی می‌کند."
-        ],
-        "impact": "افزایش فشارهای دیپلماتیک بر تل‌آویو و تشدید بی‌ثباتی در مرزهای سوریه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "EA WorldView",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2lrS1JlLU53aXhjMjlUZ3I4MkxjMldORGFFUE5qcFBwR2Y1TFRwZ08tMHFqdEhvaW9ncHR0V0dIR2lrQkRLNGNFZ3V1cVFYU0lPYmtfdGJRRWF5cmUwSVpxUjZ0a1JheDV4Nm9PaS15YTc5VGMzV200c0s1dmdyblFTU1ZPdnJUVnJULV94cEc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2lrS1JlLU53aXhjMjlUZ3I4MkxjMldORGFFUE5qcFBwR2Y1TFRwZ08tMHFqdEhvaW9ncHR0V0dIR2lrQkRLNGNFZ3V1cVFYU0lPYmtfdGJRRWF5cmUwSVpxUjZ0a1JheDV4Nm9PaS15YTc5VGMzV200c0s1dmdyblFTU1ZPdnJUVnJULV94cEc",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797666001.0
     }
 ]
