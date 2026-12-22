@@ -127,6 +127,25 @@
         "timestamp": 1797904013.0
     },
     {
+        "id": "d4ed949a68",
+        "title_fa": "ادعای حمله سپاه به پایگاه آمریکایی در کویت",
+        "title_en": "Iran claims retaliation strike on US military base in Kuwait",
+        "summary": [
+            "سپاه پاسداران مدعی شد تاسیسات دفاع هوایی آمریکا در پایگاه علی السالم کویت را هدف قرار داده است.",
+            "ارتش کویت از فعال شدن سامانه‌های دفاعی خود در پی این حملات موشکی و پهپادی خبر داد.",
+            "این تنش نظامی، زنگ خطرهای امنیتی را برای کشورهای حاشیه خلیج فارس به صدا درآورده است."
+        ],
+        "impact": "افزایش شدید التهاب امنیتی در منطقه و آماده‌باش کامل پدافندهای کشورهای خلیج فارس.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Herald Business",
+        "url": "https://biz.heraldcorp.com/article/10976665",
+        "clean_url": "https://biz.heraldcorp.com/article/10976665",
+        "image": "http://www.bing.com/th?id=ONUT.yCRuOaSadGEA-pbASPzb4Q&pid=News",
+        "timestamp": 1797900060.0
+    },
+    {
         "id": "d045973cd7",
         "title_fa": "سکوت آیزنکوت درباره حمله به ایران پیش از سفر به آمریکا",
         "title_en": "Eisenkot sidesteps question on planned Iran strike before departing for US",
@@ -5467,24 +5486,5 @@
         "clean_url": "https://iranfocus.com/economy/59564-new-us-oil-sanctions-against-irans-regime",
         "image": "http://www.bing.com/th?id=ONUT.l1OneYK7_fDmwkcpUSGAHQ&pid=News",
         "timestamp": 1797685560.0
-    },
-    {
-        "id": "2eca1d9f06",
-        "title_fa": "بحران در تنگه هرمز؛ انفجار نفت‌کش‌ها و مسدود شدن آبراه حیاتی",
-        "title_en": "Why is Strait of Hormuz closed again? Here's what Iran authorities are saying",
-        "summary": [
-            "نیروی دریایی سپاه پاسداران از آتش گرفتن و انفجار چهار نفت‌کش در تنگه هرمز خبر داد.",
-            "مقام‌های محلی هرمزگان این آبراه را به دلیل شرایط جوی طوفانی تا صبح یکشنبه بستند.",
-            "هم‌زمان حوثی‌های یمن از تهدید بنادر عربستان پس از حملات ائتلاف به بندر رأس عیسی خبر دادند."
-        ],
-        "impact": "اختلال شدید در ترانزیت انرژی منطقه و جهش احتمالی قیمت نفت در بازارهای جهانی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Indiatimes",
-        "url": "https://economictimes.indiatimes.com/world/us/why-is-strait-of-hormuz-closed-again-heres-what-iran-authorities-are-saying/articleshow/136885071.cms",
-        "clean_url": "https://economictimes.indiatimes.com/world/us/why-is-strait-of-hormuz-closed-again-heres-what-iran-authorities-are-saying/articleshow/136885071.cms",
-        "image": "http://www.bing.com/th?id=ONUT.GQghjAUNmlKCkH1nDDZgcA&pid=News",
-        "timestamp": 1797685140.0
     }
 ]
