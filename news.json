@@ -695,6 +695,24 @@
         "timestamp": 1797870555.0
     },
     {
+        "id": "c191545bea",
+        "title_fa": "تعطیلی سراسری در ایران به دلیل بحران گاز",
+        "title_en": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+        "summary": [
+            "دولت برای سومین بار دستور تعطیلی سراسری صادر کرد تا کمبود شدید گاز و قطعی‌های مکرر برق را مدیریت کند.",
+            "اسکات بسنت اولویت‌های حاکمیت را به شدت زیر سوال برد و وضعیت اسفبار انرژی را نتیجه سوءمدیریت دانست."
+        ],
+        "impact": "فلج شدن فعالیت‌های اقتصادی و نارضایتی عمیق عمومی از بحران بی‌سابقه انرژی.",
+        "tag": "بحران انرژی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Fox News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-orders-third-nationwide-shutdown-as-energy-shortages-gas-crisis-spark-blackouts/ar-AA2k5poH",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-orders-third-nationwide-shutdown-as-energy-shortages-gas-crisis-spark-blackouts/ar-AA2k5poH",
+        "image": "http://www.bing.com/th?id=ONUT.WeaRC3-oN6glxATKqtu05A&pid=News",
+        "timestamp": 1797870427.0
+    },
+    {
         "id": "05f11cccf3",
         "title_fa": "واکنش رضا پهلوی به حکم اجرای علی زارعی",
         "title_en": "Video: Reza Pahlavi voices support for injured protester on death row",
@@ -5470,23 +5488,5 @@
         "clean_url": "https://iranfocus.com/economy/59570-youth-unemployment-in-iran-increase-in-the-deprivation-of-the-educated-generation-from-employment",
         "image": "http://www.bing.com/th?id=ONUT.h_FOuLU6SrLCpNljdaHQLw&pid=News",
         "timestamp": 1797683160.0
-    },
-    {
-        "id": "9465ac54c9",
-        "title_fa": "نگرانی واشنگتن از چنددستگی و فقدان اختیار در دستگاه حاکمه تهران",
-        "title_en": "Top clerical body urges prosecution of those seeking to curb Khamenei's powers",
-        "summary": [
-            "دیدارهای محرمانه مهره‌های حاشیه‌ای با مقامات ارشد دولت آمریکا نشان می‌دهد کانال‌های موازی زیادی برای ارتباط با تهران فعال شده‌اند.",
-            "مسئله اصلی برای کاخ سفید نه پیام‌ها، بلکه این است که چه کسی در تهران واقعاً اختیار تصمیم‌گیری نهایی را دارد."
-        ],
-        "impact": "سردرگمی دیپلماتیک و بی‌ثمر شدن کانال‌های پنهان مذاکره به دلیل تناقض در ساختار قدرت.",
-        "tag": "دیپلماتیک",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612196668",
-        "clean_url": "https://www.iranintl.com/en/202612196668",
-        "image": "http://www.bing.com/th?id=ONUT.9ADiWq3shpMHX0rScrhvbQ&pid=News",
-        "timestamp": 1797682320.0
     }
 ]
