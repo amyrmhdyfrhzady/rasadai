@@ -276,6 +276,25 @@
         "timestamp": 1797942420.0
     },
     {
+        "id": "bf62924b1a",
+        "title_fa": "تمسخر بحران انرژی ایران توسط وزیر خزانه‌داری آمریکا",
+        "title_en": "Happy holidays: Bessent mocks Iran as energy crisis forces 3rd shutdown this month",
+        "summary": [
+            "اسکات بسنت، تعطیلی‌های مکرر به دلیل کمبود گاز را نشانه بن‌بست مدیریتی ج.ا دانست.",
+            "تضاد میان ادعاهای منطقه‌ای و ناتوانی در تامین سوخت داخلی، چهره واقعی ضعف اقتصادی را عیان کرد.",
+            "تعطیل کردن کشور به جای اعتراف به بحران، استراتژی جدید حاکمیت برای پنهان کردن ورشکستگی انرژی است."
+        ],
+        "impact": "تضعیف بیشتر اعتبار بین‌المللی و تشدید فشار روانی بر حاکمیت به دلیل ناکارآمدی اقتصادی.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "India Today",
+        "url": "https://www.indiatoday.in/world/story/iran-energy-crisis-scott-bessent-mocks-tehran-over-third-fuel-conservation-holiday-3067083-2026-12-23",
+        "clean_url": "https://www.indiatoday.in/world/story/iran-energy-crisis-scott-bessent-mocks-tehran-over-third-fuel-conservation-holiday-3067083-2026-12-23",
+        "image": "http://www.bing.com/th?id=ONUT.OtFcaSSf18INxaDGRHyOGw&pid=News",
+        "timestamp": 1797941880.0
+    },
+    {
         "id": "fb4e5e0689",
         "title_fa": "آماده‌سازی نظامی تل‌آویو و واشنگتن برای اقدام مشترک علیه ج.ه",
         "title_en": "Machine guns in Tehran’s streets, snipers on rooftops: Israel’s defense establishment sizes up Iran",
@@ -293,6 +312,25 @@
         "clean_url": "https://www.jpost.com/middle-east/iran-news/article-919041",
         "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742478",
         "timestamp": 1797940740.0
+    },
+    {
+        "id": "7f381f631c",
+        "title_fa": "تهدید سپاه به انتقام از آمریکا پس از حمله عراق",
+        "title_en": "Iran vows retaliation for Iraq strike as hardliners demand swift action",
+        "summary": [
+            "سپاه پاسداران در واکنش به کشته شدن ۴ نفر در حمله پهپادی در عراق، وعده پاسخ سخت داد.",
+            "ادعای سپاه مبنی بر زائر بودن کشته‌شدگان، تلاشی برای مظلوم‌نمایی در برابر افکار عمومی است.",
+            "فشار تندروها برای اقدام نظامی، حاکمیت را در موقعیت دشوار پاسخ‌دهی یا عقب‌نشینی قرار داده است."
+        ],
+        "impact": "افزایش تنش‌های نظامی در عراق و احتمال درگیری مستقیم با نیروهای آمریکایی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612221255",
+        "clean_url": "https://www.iranintl.com/en/202612221255",
+        "image": "http://www.bing.com/th?id=ONUT.8EridXHqsYhh0liESCN_EQ&pid=News",
+        "timestamp": 1797940200.0
     },
     {
         "id": "09a6faa3df",
@@ -5461,41 +5499,5 @@
         "clean_url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
         "image": "http://www.bing.com/th?id=ONUT.HPeIqepQ7Ww9nl6nSk4tQA&pid=News",
         "timestamp": 1797740880.0
-    },
-    {
-        "id": "7f2288bfc3",
-        "title_fa": "جهش نفت با ریسک حملات جدید به ایران",
-        "title_en": "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90?",
-        "summary": [
-            "احتمال حملات جدید نظامی به زیرساخت‌های نفتی ای-ران قیمت نفت وست تگزاس را تا مرز ۹۰ دلار بالا می‌کشد.",
-            "بازار جهانی انرژی به شدت نسبت به تنش‌های خاورمیانه و خطرات عرضه نفت واکنش نشان می‌دهد."
-        ],
-        "impact": "افزایش قیمت نفت خام و فشار بیشتر بر بازارهای انرژی در صورت تایید درگیری‌های نظامی.",
-        "tag": "انرژی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Forex.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTEyNGl6aG1xVEpHYnkwdG5RTm51YUg0SlY3RFdMZnNLNTZaOTB4ZENiYzNRRGEwdWs4TTljUUR3VElra0Y2WVk1eFY3dU5GSnQ5RFI4VkFwcGk0VEVuZU1sazl3TjdDTTlSRS1vSEF6TTNjNFloYVV5aEFxNGx5R3BQRVdYSmVzekhrZmh6ZGM2c0xuSEZYODVBbGJVR1pVQWdPTjVsVnZCb0VFSTltNXFYaVdjUQ?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTEyNGl6aG1xVEpHYnkwdG5RTm51YUg0SlY3RFdMZnNLNTZaOTB4ZENiYzNRRGEwdWs4TTljUUR3VElra0Y2WVk1eFY3dU5GSnQ5RFI4VkFwcGk0VEVuZU1sazl3TjdDTTlSRS1vSEF6TTNjNFloYVV5aEFxNGx5R3BQRVdYSmVzekhrZmh6ZGM2c0xuSEZYODVBbGJVR1pVQWdPTjVsVnZCb0VFSTltNXFYaVdjUQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797740707.0
-    },
-    {
-        "id": "d581996057",
-        "title_fa": "تهدید نظامی تهران علیه نیروهای آمریکایی",
-        "title_en": "'Trump's war will cost your kids': Iran’s army chief warns US soldiers against next round of war",
-        "summary": [
-            "فرمانده ارشد نظامی جمهوری اسلامی به ایالات متحده درباره پیامدهای دور جدید درگیری‌ها هشدار داد.",
-            "تهران مدعی شد حمله احتمالی بعدی، نظامیان آمریکایی را با خطرات بسیار جدی‌تری نسبت به گذشته روبه‌رو می‌کند."
-        ],
-        "impact": "افزایش تنش‌های لفظی و احتمال بالا رفتن ریسک امنیتی برای نیروهای آمریکایی در منطقه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Times of India on MSN",
-        "url": "https://www.msn.com/en-in/news/other/trump-s-war-will-cost-your-kids-iran-s-army-chief-warns-us-soldiers-against-next-round-of-war/vi-AA2jXUKr",
-        "clean_url": "https://www.msn.com/en-in/news/other/trump-s-war-will-cost-your-kids-iran-s-army-chief-warns-us-soldiers-against-next-round-of-war/vi-AA2jXUKr",
-        "image": "http://www.bing.com/th?id=ONUT.zRs47pz8SOuGG9wrRVXqlg&pid=News",
-        "timestamp": 1797739922.0
     }
 ]
