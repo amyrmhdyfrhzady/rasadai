@@ -1,5 +1,23 @@
 [
     {
+        "id": "f592960021",
+        "title_fa": "افشای ابعاد شبکه دور زدن تحریم‌های تکنولوژیک ج.ا در آمریکا",
+        "title_en": "US Justice Department details financial scale of Iran sanctions evasion case",
+        "summary": [
+            "وزارت دادگستری آمریکا جزئیات پرونده انتقال تجهیزات پیشرفته الکترونیکی و پهپادی به ایران را منتشر کرد.",
+            "یک تبعه دوتابعیتی به جرم انتقال فناوری‌های حساس نظامی به یک شرکت وابسته به سپاه پاسداران محاکمه شد."
+        ],
+        "impact": "تشدید فشار واشنگتن بر شبکه‌های پنهان تأمین قطعات نظامی برای صنایع پهپادی ج.ا.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612227716",
+        "clean_url": "https://www.iranintl.com/en/202612227716",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/9eaaa9e00b3cffc81b10fcdd501f9ff4a9ca66c7-1200x800.png?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1797913380.0
+    },
+    {
         "id": "1f5133a81c",
         "title_fa": "افت طلا و تقلا برای حفظ کانال ۳۶۰۰ دلاری",
         "title_en": "Gold hangs near three-week low; bulls trying to defend $3,600 as focus remains on US PCE",
@@ -5471,23 +5489,5 @@
         "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/06/23/senate-passes-war-powers-resolution-trump-rebuke-iran",
         "image": "https://s7d2.scene7.com/is/image/TWCNews/Thune_AP26174708148835",
         "timestamp": 1797671520.0
-    },
-    {
-        "id": "df80c0d9c4",
-        "title_fa": "یورش دولت ترامپ به حریم ساحلی کالیفرنیا",
-        "title_en": "Trump administration’s latest challenge to California’s coastal oversight amounts to ‘unprecedented’ threat, officials say",
-        "summary": [
-            "دولت آمریکا برنامه‌های جدیدی برای استخراج نفت و گاز در آب‌های آزاد کالیفرنیا کلید زده است.",
-            "این اقدام با مقاومت شدید مقام‌های محلی و مدافعان محیط زیست مواجه شده است."
-        ],
-        "impact": "آغاز نبرد حقوقی و سیاسی میان دولت فدرال و ایالت کالیفرنیا بر سر منابع انرژی.",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "The Press Democrat",
-        "url": "https://www.pressdemocrat.com/2026/12/19/trump-administration-california-coast-sonoma-county/",
-        "clean_url": "https://www.pressdemocrat.com/2026/12/19/trump-administration-california-coast-sonoma-county",
-        "image": "http://www.bing.com/th?id=ONUT.NGvob2mNSS7krsgoUgyN_A&pid=News",
-        "timestamp": 1797670860.0
     }
 ]
