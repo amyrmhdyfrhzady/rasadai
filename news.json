@@ -1,5 +1,24 @@
 [
     {
+        "id": "123cefaff5",
+        "title_fa": "سفر نخست‌وزیر اسرائیل به آمریکا برای هماهنگی با ترامپ علیه ج.ا",
+        "title_en": "New Israel PM in US to befriend Trump, talk Iran",
+        "summary": [
+            "هدف اصلی این سفر، بازسازی اتحاد استراتژیک با ترامپ برای مهار نفوذ منطقه‌ای ج.ا است.",
+            "نتانیاهو به دنبال چراغ سبز واشنگتن برای افزایش فشارها بر برنامه هسته‌ای و فعالیت‌های نیابتی است.",
+            "تغییر دولت در آمریکا، فرصتی برای اسرائیل جهت بازگشت به سیاست فشار حداکثری فراهم کرده است."
+        ],
+        "impact": "افزایش تنش‌های دیپلماتیک و احتمال بازگشت تحریم‌های شدیدتر علیه بخش‌های نفتی و نظامی ج.ا.",
+        "tag": "دیپلماتیک",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Al-Monitor",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVDBnV3JnbUktRTFGVG9DUy1ZcUJLN2ZCYVBoYm12dE1WTFZyODZGZ3A5ZmlDcERVRXRPUFBodlZLMDJHQkc4QVVrNVlLeWJkTkV4STRIMDFRaWg4VWhLWktJMFdQWEppMFdIRUo3S0k5TEduZmdxZDAwVUo4RWtSYVUxVXFRZHV1d21XdEkwRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVDBnV3JnbUktRTFGVG9DUy1ZcUJLN2ZCYVBoYm12dE1WTFZyODZGZ3A5ZmlDcERVRXRPUFBodlZLMDJHQkc4QVVrNVlLeWJkTkV4STRIMDFRaWg4VWhLWktJMFdQWEppMFdIRUo3S0k5TEduZmdxZDAwVUo4RWtSYVUxVXFRZHV1d21XdEkwRQ",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797967820.0
+    },
+    {
         "id": "f9732eacdf",
         "title_fa": "نقش میلیاردرهای روس در شبکه تسلیحاتی ج.ا و مسکو",
         "title_en": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
@@ -5476,24 +5495,5 @@
         "clean_url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
         "image": "http://www.bing.com/th?id=ONUT.FnEZ3El7BaROmoFB7L_pNw&pid=News",
         "timestamp": 1797732480.0
-    },
-    {
-        "id": "f5346d335f",
-        "title_fa": "افشای ابعاد س‌ر‌ک‌و‌ب شدید و خشونت در بازداشتگاه‌های ایران",
-        "title_en": "Daily two-hour power cuts to continue in Iran until March, lawmaker says",
-        "summary": [
-            "شهادت معترضان آزادشده از شلیک مستقیم نیروهای امنیتی و پر شدن ظرفیت زندان‌ها پرده برمی‌دارد.",
-            "تراکم بالای بازداشت‌شدگان در شهرهای کوچک نشان از ابعاد گسترده موج جلب و س‌ر‌ک‌و‌ب دارد.",
-            "تلفیق بحران‌های معیشتی نظیر قطعی مداوم برق با خشونت امنیتی، خشم عمیق جامعه را فعال نگه داشته است."
-        ],
-        "impact": "تشریک اطلاعات از درون بازداشتگاه‌ها موجب افزایش فشار رسانه‌ای و حقوق بشری بر حاکمیت می‌شود.",
-        "tag": "حقوق_بشر",
-        "urgency": 7,
-        "sentiment": -0.85,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612205442",
-        "clean_url": "https://www.iranintl.com/en/202612205442",
-        "image": "http://www.bing.com/th?id=ONUT.Nd7Cx5kL0pNNwsUOHlQUWQ&pid=News",
-        "timestamp": 1797730740.0
     }
 ]
