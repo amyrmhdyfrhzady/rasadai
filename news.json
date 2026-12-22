@@ -329,6 +329,24 @@
         "timestamp": 1797921420.0
     },
     {
+        "id": "2032bd6b0d",
+        "title_fa": "معرفی صفحه اخبار بنیامین نتانیاهو در وب‌سایت د هیل",
+        "title_en": "Benjamin Netanyahu",
+        "summary": [
+            "بر اساس متن دریافت‌شده از وب‌سایت «د هیل» (The Hill)، این مدخل تنها مربوط به صفحه گردآوری آخرین اخبار درباره بنیامین نتانیاهو است.",
+            "در این متن کوتاه هیچ گزارش، رویداد تازه یا موضع‌گیری مشخصی منتشر نشده و صرفاً معرفی پوشش خبری تیم تحریریه د هیل را در بر دارد."
+        ],
+        "impact": "با توجه به نبود محتوای خبری جدید یا جزئیات مشخص در این متن، نمی‌توان تأثیر عملیاتی یا اقتصادی خاصی برای آن در نظر گرفت.",
+        "tag": "پوشش خبری",
+        "urgency": 3,
+        "sentiment": null,
+        "source": "The Hill",
+        "url": "https://thehill.com/people/benjamin-netanyahu/",
+        "clean_url": "https://thehill.com/people/benjamin-netanyahu",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797918540.0
+    },
+    {
         "id": "d6a6004e42",
         "title_fa": "تعطیلی سراسری در ج.ا به دلیل بحران گاز و انرژی",
         "title_en": "Iran undergoes another shutdown amid energy woes, flu outbreak",
@@ -5473,23 +5491,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTZIc01ET3RWektEQ2p5aU9ZQkN0RG5wZG1LVUVVcHpFS2VkMmZtdGFPZEpxMEhVSFhZTjN3eGJPR3JpM19yRTNMRlNRMmI0V0xzMDdmVlk5REU4MlVDdFZEc0xHSzJNaFJMcnV4c3BMWFhHSFFtWHdCdWd0WDVYMmtLYU5KQmFzdXJtZjVadmpmeHVGVTc4ekpGT3dDaDVrWWgxc2FJNVJ5Mnl3MWxGUg",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797719100.0
-    },
-    {
-        "id": "dceb829122",
-        "title_fa": "انفجار دو نفتکش در تنگه هرمز و ادعای مین‌روبی",
-        "title_en": "Two oil tankers explode in Strait of Hormuz; IRGC cites naval mines",
-        "summary": [
-            "بخش دریایی سپاه پاسداران از انفجار دو نفتکش در تنگه هرمز و حضور مین‌های دریایی در منطقه خبر داد.",
-            "بازارهای جهانی انرژی و نهادهای امنیتی در بحبوحه این رخداد، نظارت خود بر مسیرهای حیاتی نفت را به شدت افزایش دادند."
-        ],
-        "impact": "شوک فوری به بازارهای جهانی انرژی و بالا رفتن ریسک تردد نفتکش‌ها در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Newspoint on MSN",
-        "url": "https://www.msn.com/en-in/news/other/two-oil-tankers-explode-in-strait-of-hormuz-irgc-cites-naval-mines/ar-AA2jXUW3",
-        "clean_url": "https://www.msn.com/en-in/news/other/two-oil-tankers-explode-in-strait-of-hormuz-irgc-cites-naval-mines/ar-AA2jXUW3",
-        "image": "http://www.bing.com/th?id=ONUT.-91IUx-ItkO8DGkUuujCnw&pid=News",
-        "timestamp": 1797718992.0
     }
 ]
