@@ -346,6 +346,24 @@
         "timestamp": 1797885000.0
     },
     {
+        "id": "687946cf76",
+        "title_fa": "شکاف عمیق بین نرخ رسمی و بازار آزاد ارز",
+        "title_en": "Iran's CBI releases official foreign exchange rates for December 22",
+        "summary": [
+            "بانک مرکزی نرخ رسمی دلار را روی رقم بسیار بالایی بسته است، در حالی که نرخ بازار آزاد در کانال‌های بالاتری معامله می‌شود.",
+            "رشد ارزش اکثر ارزها در نرخ‌های رسمی، استمرار روند تورم و بی‌ارزش شدن مداوم ریال را تأیید می‌کند."
+        ],
+        "impact": "ادامه این شکاف قیمتی رانت ایجاد کرده و ارزش دارایی‌های مردم را در بازار آزاد به شدت آب می‌کند.",
+        "tag": "ارز",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Trend News Agency",
+        "url": "https://www.trend.az/iran/4260330.html",
+        "clean_url": "https://www.trend.az/iran/4260330.html",
+        "image": "https://www.trend.az/media/2024/12/21/trend_iranmoney_3.jpg",
+        "timestamp": 1797882960.0
+    },
+    {
         "id": "dac0ee1aff",
         "title_fa": "واکنش تند ترامپ به ناکامی بودجه پنتاگون",
         "title_en": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
@@ -5469,23 +5487,5 @@
         "clean_url": "https://www.iranintl.com/en/202612194979",
         "image": "http://www.bing.com/th?id=ONUT.OUYXXxoz5fbXZph7RIZVZA&pid=News",
         "timestamp": 1797676260.0
-    },
-    {
-        "id": "54cfca23e1",
-        "title_fa": "حملات گسترده به ۱۴ شناور در خلیج فارس",
-        "title_en": "Iran expands attacks across Persian Gulf, hits 14 vessels over past week: Report",
-        "summary": [
-            "افزایش چشمگیر درگیری‌ها و تهدید امنیت ناوبری در آب‌های خلیج فارس طی یک هفته گذشته",
-            "گزارش‌ها از تشدید اقدامات تهاجمی منتسب به ج.ه در منطقه حکایت دارد"
-        ],
-        "impact": "بال رفتن هزینه‌های بیمه دریایی و ناامن شدن مسیرهای کلیدی انرژی در منطقه",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Hindustan Times",
-        "url": "https://www.hindustantimes.com/world-news/iran-expands-attacks-across-persian-gulf-hits-14-vessels-since-december-13-report-101797700651288.html",
-        "clean_url": "https://www.hindustantimes.com/world-news/iran-expands-attacks-across-persian-gulf-hits-14-vessels-since-december-13-report-101797700651288.html",
-        "image": "http://www.bing.com/th?id=ONUT.6QCoMeM9uynHqaY_pjIIfA&pid=News",
-        "timestamp": 1797675360.0
     }
 ]
