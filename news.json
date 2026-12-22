@@ -216,6 +216,25 @@
         "timestamp": 1797912540.0
     },
     {
+        "id": "ee05a41e86",
+        "title_fa": "گزارش NDTV درباره ادعای طرح نتانیاهو برای حمله به ایران",
+        "title_en": "Netanyahu Planned Iran Attack On Last Day As PM. How It Was Foiled",
+        "summary": [
+            "وب‌سایت خبری NDTV در تیتر یک گزارش به نقل از روایتی مطرح کرده که بنیامین نتانیاهو در آخرین روز نخست‌وزیری خود برای حمله به ایران برنامه‌ریزی کرده بود و این طرح متوقف شد.",
+            "متن کامل این گزارش به دلیل خطای دسترسی سرور (EdgeSuite) بارگذاری نشده است؛ بنابراین جزئیات مربوط به تاریخ دقیق، چگونگی توقف طرح و واکنش‌های احتمالی طرف‌های درگیر در این منبع در دسترس نیست.",
+            "به دلیل نبود متن اصلی، ادعای مطرح‌شده در عنوان خبر تنها بر اساس تیتر NDTV قابل استناد است و امکان بررسی شواهد یا اظهارات مقامات مرتبط از روی این داده وجود ندارد."
+        ],
+        "impact": "بدون دسترسی به متن اصلی گزارش NDTV، این عنوان تنها بازتابی از یک ادعای تاریخی است و تغییر عملیاتی جدیدی را گزارش نمی‌کند.",
+        "tag": "امنیتی",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "NDTV",
+        "url": "https://www.ndtv.com/world-news/netanyahu-planned-iran-attack-on-last-day-as-pm-how-it-was-foiled-12499135",
+        "clean_url": "https://www.ndtv.com/world-news/netanyahu-planned-iran-attack-on-last-day-as-pm-how-it-was-foiled-12499135",
+        "image": "http://www.bing.com/th?id=ONUT.YS1SsZ9xZfVUFoYA0j5WNA&pid=News",
+        "timestamp": 1797910020.0
+    },
+    {
         "id": "e6ea27d358",
         "title_fa": "فشار حداکثری ترامپ و چالش مسدودسازی اقتصادی ایران",
         "title_en": "Trump needs an exit test for his Iran blockade",
@@ -5468,23 +5487,5 @@
         "clean_url": "https://www.iranintl.com/en/liveblog/202612126297",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/676e5618a28da97005f0f80e0f818d51965d7522-1200x800.jpg?w=480&h=320&q=90&fit=max&auto=format",
         "timestamp": 1797697920.0
-    },
-    {
-        "id": "0d96f55870",
-        "title_fa": "افشای دروغ‌پردازی حوثی‌ها درباره حملات ائتلاف سعودی",
-        "title_en": "Saudi-led coalition denies claims by Iran-backed Houthis of plans to target schools",
-        "summary": [
-            "ائتلاف سعودی ادعای گروه حوثی وابسته به تـهران درباره هشدار تخلیه مدارس را رد کرد.",
-            "جنگ روانی نیابتی‌ها در یمن برای مظلوم‌نمایی بار دیگر شکست خورد."
-        ],
-        "impact": "بی‌اعتبار شدن روایت‌های دروغین نیروهای نیابتی در رسانه‌های منطقه.",
-        "tag": "نیابتی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612201037",
-        "clean_url": "https://www.iranintl.com/en/202612201037",
-        "image": "http://www.bing.com/th?id=ONUT.ZTr4179hu2qX2inhDwKABQ&pid=News",
-        "timestamp": 1797697320.0
     }
 ]
