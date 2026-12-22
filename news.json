@@ -239,6 +239,24 @@
         "timestamp": 1797950580.0
     },
     {
+        "id": "e9c9f25f0e",
+        "title_fa": "شکست اوپک و فروپاشی بازار نفت پس از جنگ",
+        "title_en": "OPEC Loses Its Grip on Oil Markets After Iran War",
+        "summary": [
+            "بسته شدن تنگه هرمز و جنگ با ای-ران کنترل بازار نفت را از دست کارتل خارج کرد.",
+            "امارات متحده عربی برای نجات منافع خود از اوپک خارج شد تا نفت خود را آزادانه بفروشد."
+        ],
+        "impact": "شوک شدید به بازار انرژی و از دست رفتن ابزار کنترل قیمت نفت توسط اوپک.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/opec-loses-grip-oil-markets-210000030.html",
+        "clean_url": "https://finance.yahoo.com/energy/articles/opec-loses-grip-oil-markets-210000030.html",
+        "image": "http://www.bing.com/th?id=ONUT.Zd8Rs5DrcYGmdzZCwu43XQ&pid=News",
+        "timestamp": 1797944400.0
+    },
+    {
         "id": "891055e63d",
         "title_fa": "ترامپ: ارتش آمریکا فقط در اطراف ایـران پرسه می‌زند",
         "title_en": "Trump Says Military ‘Hanging Around’ Iran Despite $186M Daily Price Tag",
@@ -5481,23 +5499,5 @@
         "clean_url": "https://www.dailysabah.com/business/energy/iran-appoints-new-oil-minister-amid-war-ongoing-shortages",
         "image": "http://www.bing.com/th?id=ONUT.JohkFyB7vBPa-v7ozwKdPA&pid=News",
         "timestamp": 1797741120.0
-    },
-    {
-        "id": "281ddd0bf5",
-        "title_fa": "بحران انرژی؛ تعطیلی سراسری ادارات دولتی به دلیل کمبود گاز",
-        "title_en": "Iran to shut government on Dec 22 over gas shortages",
-        "summary": [
-            "دولت به دلیل ناترازی شدید انرژی و کمبود گاز در فصل سرما، دستور تعطیلی عمومی ادارات را صادر کرد.",
-            "کشوری که روی دریایی از منابع گاز قرار دارد، از تامین سوخت گرمایشی شهروندان عاجز مانده است."
-        ],
-        "impact": "فلج شدن بخش بزرگی از فعالیت‌های اداری و آموزشی به دلیل سوءمدیریت در حوزه انرژی.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "The Straits Times",
-        "url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
-        "clean_url": "https://www.straitstimes.com/world/middle-east/iran-to-shut-government-on-dec-22-over-gas-shortages",
-        "image": "http://www.bing.com/th?id=ONUT.HPeIqepQ7Ww9nl6nSk4tQA&pid=News",
-        "timestamp": 1797740880.0
     }
 ]
