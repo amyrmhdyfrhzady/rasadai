@@ -162,6 +162,25 @@
         "timestamp": 1797925060.0
     },
     {
+        "id": "b5bf150d8a",
+        "title_fa": "پایان پول نفت ج.ا و فلج شدن مالی بخش نظامی",
+        "title_en": "Iran just got hit with a new problem: its last oil money could dry up in January, and its military depends on it",
+        "summary": [
+            "محاصره دریایی آمریکا شریان‌های اصلی درآمد نفتی سیستم را کاملاً مسدود کرده است.",
+            "بودجه جدید بدون درآمد نفت بسته شده و ماشین نظامی ج.ا با بحران تأمین مالی روبروست.",
+            "درآمدهای باقی‌مانده نفت تا ژانویه به صفر می‌رسد و این یعنی شروع فروپاشی ساختار اقتصادی نیروهای مسلح."
+        ],
+        "impact": "قطع کامل تزریق پول به بدنه نظامی و فروپاشی توان مالی حاکمیت در ماه‌های پیش رو.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-last-oil-money-could-dry-up-in-january-and-its-military-depends-on-it/ar-AA2k80Ve",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-last-oil-money-could-dry-up-in-january-and-its-military-depends-on-it/ar-AA2k80Ve",
+        "image": "http://www.bing.com/th?id=ONUT.-kLFLj_SXaH1CQ55JGdG7A&pid=News",
+        "timestamp": 1797915643.0
+    },
+    {
         "id": "c76e7f15d3",
         "title_fa": "رایزنی محرمانه اسرائیل و آمریکا درباره پرونده هسته‌ای ای-ران",
         "title_en": "Eisenkot flies to US for Iran talks as attacks on regional shipping mount",
@@ -5468,23 +5487,5 @@
         "clean_url": "https://www.ms.now/news/israel-massive-protests-eisenkot",
         "image": "http://www.bing.com/th?id=ONUT.eL678ECufbzRV2Cu-7P0JA&pid=News",
         "timestamp": 1797701520.0
-    },
-    {
-        "id": "f74b89a25f",
-        "title_fa": "تهدید نظامی تهران و انفجار نفتکش‌ها در خلیج فارس",
-        "title_en": "US-Iran war: Tehran warns Washington of greater risk on renewed conflict; oil tankers explosions rock Gulf waters",
-        "summary": [
-            "فرمانده ارشد نظامی ایران به آمریکا درباره خطر درگیری جدید و تلفات سنگین نیروهای آمریکایی هشدار داد.",
-            "سپاه پاسداران مدعی شد چهار نفتکش در پی برخورد با مین در آب‌های خلیج فارس دچار حریق شده‌اند."
-        ],
-        "impact": "افزایش ریسک امنیتی در آب‌های جنوبی و جهش احتمالی قیمت نفت در بازارهای جهانی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "ET Now on MSN",
-        "url": "https://www.msn.com/en-in/news/other/us-iran-war-tehran-warns-washington-of-greater-risk-on-renewed-conflict-oil-tankers-explosions-rock-gulf-waters/ar-AA2jXBFR",
-        "clean_url": "https://www.msn.com/en-in/news/other/us-iran-war-tehran-warns-washington-of-greater-risk-on-renewed-conflict-oil-tankers-explosions-rock-gulf-waters/ar-AA2jXBFR",
-        "image": "http://www.bing.com/th?id=ONUT.Qr1u0KmZCknrhMctqaQUZA&pid=News",
-        "timestamp": 1797701461.0
     }
 ]
