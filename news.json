@@ -145,6 +145,24 @@
         "timestamp": 1797899280.0
     },
     {
+        "id": "c06bb5ca75",
+        "title_fa": "تعطیلی سراسری ادارات ایران به دلیل بحران شدید سوخت",
+        "title_en": "Iran announces nationwide closure of government offices for third time in a month amid growing fuel shortage",
+        "summary": [
+            "دولت برای سومین بار در یک ماه گذشته ناچار به تعطیلی ادارات شد.",
+            "بحرران ناترازی انرژی و کمبود سوخت اقتصاد کشور را مختل کرده است."
+        ],
+        "impact": "فلج شدن روزمره ادارات و مراکز دولتی زیر بار فشارهای انرژی.",
+        "tag": "اقتصادی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/iran-nationwide-closure-third-time-fuel-shortage-us-iran-war-trump-tehran-israel-101797922713878.html",
+        "clean_url": "https://www.hindustantimes.com/world-news/iran-nationwide-closure-third-time-fuel-shortage-us-iran-war-trump-tehran-israel-101797922713878.html",
+        "image": "http://www.bing.com/th?id=ONUT.xVNF7bydbnqYnUQuErBa1Q&pid=News",
+        "timestamp": 1797897600.0
+    },
+    {
         "id": "f3c37c8831",
         "title_fa": "ادعای تلافی سـ.ـپـ.ـاه و حملات پهپادی در عراق و کویت",
         "title_en": "Iran war live: Rezaei vows 'painful revenge' after deadly strike in Iraq",
@@ -5469,23 +5487,5 @@
         "clean_url": "https://intpolicydigest.org/why-iraq-can-t-cut-ties-with-iran",
         "image": "http://www.bing.com/th?id=ONUT.-rP6HTE4BdILn_HiBTVHog&pid=News",
         "timestamp": 1797684600.0
-    },
-    {
-        "id": "3e1b1add82",
-        "title_fa": "اعتراض حامیان نتانیاهو به دولت جدید اسرائیل",
-        "title_en": "Thousands of Netanyahu supporters protest against new Eisenkot cabinet",
-        "summary": [
-            "هزاران نفر از هواداران حزب لیکود و بنیامین نتانیاهو در تل‌آویو علیه کابینه جدید به نخست‌وزیری گادی آیزنکوت به خیابان آمدند.",
-            "نتانیاهو طی یک پیام ویدیویی با تجمع‌کنندگان سخنرانی کرد و این تحولات نشان‌دهنده شکاف عمیق در سپهر سیاسی تل‌آویو است."
-        ],
-        "impact": "تغییرات دولت در اسرائیل و چالش‌های داخلی پیش روی کابینه جدید.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2238379",
-        "clean_url": "https://tass.com/world/2238379",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1797684300.0
     }
 ]
