@@ -1,5 +1,41 @@
 [
     {
+        "id": "50c8b62d8a",
+        "title_fa": "جهش ۷۸ درصدی بودجه نظامی جی‌-ش با در دست گرفتن منابع نفتی",
+        "title_en": "Iran's military is using the country's oil wealth to fund its war effort, increasing spending by 78%",
+        "summary": [
+            "سپاه پاسداران کنترل درآمدهای نفتی و پروژه‌های تجاری را به طور کامل قبضه کرده است.",
+            "بودجه نظامی حکومت برای پیشبرد جنگ‌افروزی و سرکوب جهشی ۷۸ درصدی داشته است."
+        ],
+        "impact": "تخلیه بیشتر سفره مردم برای تامین مالی ماشین جنگی حاکمیت",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "International Business Times",
+        "url": "https://www.msn.com/en-us/money/economy/iran-s-military-is-using-the-country-s-oil-wealth-to-fund-its-war-effort-increasing-spending-by-78/ar-AA2k77pt",
+        "clean_url": "https://www.msn.com/en-us/money/economy/iran-s-military-is-using-the-country-s-oil-wealth-to-fund-its-war-effort-increasing-spending-by-78/ar-AA2k77pt",
+        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2aiCDR.img?w=768&h=512&m=6",
+        "timestamp": 1797937982.0
+    },
+    {
+        "id": "71d82b1aa3",
+        "title_fa": "افت قیمت طلا به زیر کانال‌های کلیدی با فشار نفت و اوراق آمریکا",
+        "title_en": "Gold slips below $3,600 as rising Oil prices, elevated US yields weigh",
+        "summary": [
+            "سیاست‌های سخت‌گیرانه فدرال رزرو همچنان به بازار طلا فشار می‌آورد.",
+            "رشد بهای نفت و بازده اوراق قرضه آمریکا انگیزه خرید طلا را کاهش داده است."
+        ],
+        "impact": "کاهش ارزش فلز زرد و تغییر جریان نقدینگی در بازارهای جهانی",
+        "tag": "ارز",
+        "urgency": 4,
+        "sentiment": -0.3,
+        "source": "FXStreet",
+        "url": "https://www.fxstreet.com/news//gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
+        "clean_url": "https://www.fxstreet.com/news//gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
+        "image": "https://editorial.fxsstatic.com/images/i/discover-50_Small.png",
+        "timestamp": 1797937860.0
+    },
+    {
         "id": "88f25026bf",
         "title_fa": "شکاف در کابینه اسرائیل بر سر برنامه حمله به ایـران",
         "title_en": "Israeli PM Eisenkot says he was not aware of Netanyahu's Iran attack plan",
@@ -5450,43 +5486,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797696151.0
-    },
-    {
-        "id": "2db5091788",
-        "title_fa": "اعتراضات خونین در تل‌آویو علیه دولت جدید اسرائیل",
-        "title_en": "Dozens injured as Israel anti-government protests turn violent",
-        "summary": [
-            "هزاران نفر از هواداران جریان راست به رهبری بنیامین نتانیاهو در اعتراض به نخست‌وزیری گادی آیزنکوت به خیابان‌های تل‌آویو آمدند.",
-            "درگیری شدید معترضان با پلیس به زخمی شدن ده‌ها نفر و استفاده نیروهای امنیتی از ماشین آب‌پاش و گاز اشک‌آور منجر شد.",
-            "نتانیاهو خواستار تداوم اعتراضات خیابانی تا سقوط دولت ائتلافی جدید شده است."
-        ],
-        "impact": "تشدید بحران سیاسی داخلی در اسرائیل و افزایش تنش‌های خیابانی میان جناح راست و دولت ائتلافی.",
-        "tag": "سیاسی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "BBC",
-        "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
-        "clean_url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
-        "image": "http://www.bing.com/th?id=ONUT.uiyMTivWiSbQ90f3eK4KVg&pid=News",
-        "timestamp": 1797696000.0
-    },
-    {
-        "id": "3275450b29",
-        "title_fa": "ضرورت ائتلاف بین‌المللی برای مهار گروه‌های مسلح وابسته به ایران",
-        "title_en": "International Help Needed To Defeat Outlaw Armed Groups – OpEd",
-        "summary": [
-            "عراق، لبنان و یمن در یک نبرد موازی برای بازگرداندن حاکمیت ملی در برابر گروه‌های نیابتی تهران قرار دارند.",
-            "مقامات عراقی با تصمیم انحلال تیپ‌های وابسته به کتائب حزب‌الله به دلیل سرقت نفت، گامی جدی برای احیای اقتدار دولت برداشته‌اند.",
-            "ایجاد یک ائتلاف بین‌المللی مشابه ائتلاف ضدداعش برای پاکسازی این سه کشور از شبه‌نظامیان ضروری ارزیابی شده است."
-        ],
-        "impact": "افزایش فشار دیپلماتیک و امنیتی بر بازوهای نیابتی جمهوری اسلامی در منطقه.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Eurasia Review",
-        "url": "https://www.eurasiareview.com/20122026-international-help-needed-to-defeat-outlaw-armed-groups-oped/",
-        "clean_url": "https://www.eurasiareview.com/20122026-international-help-needed-to-defeat-outlaw-armed-groups-oped",
-        "image": "http://www.bing.com/th?id=ONUT.uW4A8kGG3bbrlTkBOJpJ2Q&pid=News",
-        "timestamp": 1797696000.0
     }
 ]
