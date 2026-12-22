@@ -182,6 +182,24 @@
         "timestamp": 1797901696.0
     },
     {
+        "id": "ebe9e3fe03",
+        "title_fa": "گزارش هوم‌لند سکیوریتی تودی از تغییر الگوی تهدیدهای امنیتی ایران",
+        "title_en": "Iran’s Evolving Threat Landscape and the Convergence of Terrorism, Organized Crime and Critical Infrastructure Threats",
+        "summary": [
+            "بر اساس گزارش نشریه «هوم‌لند سکیوریتی تودی»، بررسی رویدادهای چهار ماه گذشته به تغییر معنادار و سازمان‌یافته در ساختار تهدیدهای منتسب به جمهوری اسلامی ایران اشاره دارد.",
+            "این گزارش به هم‌گرایی میان تهدیدهای تروریستی، شبکه‌های جرائم سازمان‌یافته و تهدید علیه زیرساخت‌های حیاتی پرداخته است."
+        ],
+        "impact": "طبق ارزیابی هوم‌لند سکیوریتی تودی، این دگرگونی در ساختار تهدیدها می‌تواند بر نحوه حفاظت از زیرساخت‌های حیاتی و تدابیر امنیتی اثر بگذارد.",
+        "tag": "امنیتی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Homeland Security Today",
+        "url": "https://www.hstoday.us/subject-matter-areas/counterterrorism/irans-evolving-threat-landscape-and-the-convergence-of-terrorism/",
+        "clean_url": "https://www.hstoday.us/subject-matter-areas/counterterrorism/irans-evolving-threat-landscape-and-the-convergence-of-terrorism",
+        "image": "http://www.bing.com/th?id=ONUT.0nLPjEywjLvqOpr6DMZKqQ&pid=News",
+        "timestamp": 1797901560.0
+    },
+    {
         "id": "d4ed949a68",
         "title_fa": "ادعای حمله سپاه به پایگاه آمریکایی در کویت",
         "title_en": "Iran claims retaliation strike on US military base in Kuwait",
@@ -5470,23 +5488,5 @@
         "clean_url": "https://www.yahoo.com/news/world/articles/iran-claims-us-arming-dissidents-234432093.html",
         "image": "http://www.bing.com/th?id=ONUT.UBytPEYqwED0Qyz3eGD94g&pid=News",
         "timestamp": 1797695100.0
-    },
-    {
-        "id": "584b4bfea8",
-        "title_fa": "شجاعت دختر هوادار استقلال در ورزشگاه شهر قدس",
-        "title_en": "Iran’s vice president says Trump faces growing disgrace",
-        "summary": [
-            "یک دختر هوادار استقلال با ورود به زمین مسابقه و مقاومت در برابر ماموران امنیتی، به نماد اعتراضی جدید تبدیل شد.",
-            "این اقدام شجاعانه با حمایت شدید تماشاگران حاضر در ورزشگاه و چهره‌های هنری مواجه شد."
-        ],
-        "impact": "تقویت روحیه مقاومت مدنی و به چالش کشیدن محدودیت‌های حکومتی در فضاهای عمومی.",
-        "tag": "اجتماعی",
-        "urgency": 6,
-        "sentiment": 0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612190270",
-        "clean_url": "https://www.iranintl.com/en/202612190270",
-        "image": "http://www.bing.com/th?id=ONUT.bPhO3J55PAO7fDSSSKiNQw&pid=News",
-        "timestamp": 1797694920.0
     }
 ]
