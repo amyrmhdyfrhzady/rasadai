@@ -328,6 +328,24 @@
         "timestamp": 1798037640.0
     },
     {
+        "id": "b7d00df374",
+        "title_fa": "افت شدید روحیه نظامیان آمریکایی در جنگ با ایران",
+        "title_en": "US troops in Middle East say morale has reached new low amid Trump’s Iran war: ‘It was taking a toll’",
+        "summary": [
+            "نظامیان بازگشته از منطقه از بحران روحیه و بی‌برنامگی شدید در طول جنگ خبر دادند.",
+            "شرایط سخت زیستی و کمبود آذوقه در ناوهای جنگی نارضایتی گسترده‌ای ایجاد کرده است."
+        ],
+        "impact": "فرسایشی شدن درگیری‌ها فشار روانی سنگینی بر بدنه نظامی ایالات متحده تحمیل کرده است.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/us-troops-middle-east-morale-224611441.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/us-troops-middle-east-morale-224611441.html",
+        "image": "http://www.bing.com/th?id=ONUT.9KOS-irljOBMdR58e_PBOg&pid=News",
+        "timestamp": 1798037160.0
+    },
+    {
         "id": "83e6f94dd7",
         "title_fa": "انفجار نفتکش در تنگه هرمز؛ افزایش تنش‌های دریایی",
         "title_en": "Iran says gas carrier struck mine and caught fire in Strait of Hormuz",
@@ -363,6 +381,26 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-live-updates-3-iranians-killed-in-us-strike-in-iraq-tehran-says/ar-AA2k1Cg5",
         "image": "http://www.bing.com/th?id=ONUT.kvsQ9Tkg1N8t17Ac0hTACw&pid=News",
         "timestamp": 1798033188.0
+    },
+    {
+        "id": "20c28fd176",
+        "title_fa": "مرگ علی خامنه ای در حمله سنگین آمریکا و اسرائیل",
+        "title_en": "Iran’s supreme leader dead following major attack by U.S., Israel",
+        "summary": [
+            "رسانه های حکومتی مرگ رهبر جمهوری اسلامی را تایید کردند.",
+            "دونالد ترامپ این رویداد را بزرگترین فرصت برای پس گرفتن کشور توسط مردم دانست.",
+            "بمباران های دقیق و سنگین ایالات متحده و اسرائیل همچنان ادامه دارد.",
+            "این واقعه آینده حکومت را در هاله‌ای از ابهام و بحران قرار داده است."
+        ],
+        "impact": "سقوط مهره کلیدی حاکمیت، ساختار قدرت در تهران را در آستانه فروپاشی کامل قرار داد.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.8,
+        "source": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
+        "image": "http://www.bing.com/th?id=ONUT.3EF-ZsqxFzfkf_uwuB7RoA&pid=News",
+        "timestamp": 1798031160.0
     },
     {
         "id": "46a468c2d0",
@@ -5476,42 +5514,5 @@
         "clean_url": "https://www.citizen.co.za/business/how-the-celebrated-mtn-iran-investment-became-a-liability",
         "image": "http://www.bing.com/th?id=ONUT.vVmyR9F9S2jwfPhNsF35vg&pid=News",
         "timestamp": 1797819600.0
-    },
-    {
-        "id": "963c386a2c",
-        "title_fa": "سپاه چگونه دولت در سایه ساخت",
-        "title_en": "How Iran’s Military Became a State Within a State",
-        "summary": [
-            "نیروهای مسلح ساختاری خودکفا ایجاد کرده‌اند که انبار تسلیحات را شارژ نگه می‌دارد.",
-            "این سیستم به فرماندهان اجازه داده در تقابل با آمریکا و اسرائیل دوام بیاورند."
-        ],
-        "impact": "تثبیت قدرت نظامی ساختاری به قیمت فروپاشی اقتصادی کشور.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-        "clean_url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-        "image": "http://www.bing.com/th?id=ONUT.qxlP5UQmJXsp5swhvtKi4A&pid=News",
-        "timestamp": 1797819060.0
-    },
-    {
-        "id": "f8b836ccca",
-        "title_fa": "گزارش نیویورک تایمز از استفاده نظامی از ثروت نفتی ایران",
-        "title_en": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-        "summary": [
-            "بر اساس گزارش روزنامه نیویورک تایمز و تحلیل آن از سال‌ها هزینه‌کرد عمومی، نیروهای نظامی ایران ثروت نفتی کشور را برای تأمین مالی ماشین جنگی خود در اختیار گرفته‌اند.",
-            "به نوشته این روزنامه، فرماندهان نظامی با این منابع زرادخانه‌ای ساخته‌اند که هدف آن تضمین بقای آن‌ها به هر قیمتی توصیف شده است.",
-            "این تحلیل مطرح می‌کند که شهروندان عادی ایران هزینه چنین تخصیص منابعی را پرداخته‌اند؛ با این حال، در خلاصه ارائه‌شده از این گزارش، جزئیات آماری یا واکنش رسمی مقام‌های ایران درج نشده است."
-        ],
-        "impact": "طبق ارزیابی نیویورک تایمز، جهت‌دهی منابع نفتی به سمت هزینه‌های نظامی بار اقتصادی و اجتماعی خود را متوجه مردم عادی ایران کرده است.",
-        "tag": "اقتصادی و نظامی",
-        "urgency": 3,
-        "sentiment": null,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-        "clean_url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-        "image": "http://www.bing.com/th?id=ONUT.F1pzN9EJeTPMJBO62_bAbg&pid=News",
-        "timestamp": 1797819000.0
     }
 ]
