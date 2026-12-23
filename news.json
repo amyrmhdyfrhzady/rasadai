@@ -94,6 +94,24 @@
         "timestamp": 1798002005.0
     },
     {
+        "id": "e3bcc56ecb",
+        "title_fa": "سفر رئیس کل بانک مرکزی به مسکو برای دور زدن تحریم‌ها",
+        "title_en": "Iran’s central bank governor leads delegation to Moscow",
+        "summary": [
+            "رئیس کل بانک مرکزی به همراه یک هیئت اقتصادی راهی مسکو شد تا همکاری‌های بانکی را با کرملین تقویت کند.",
+            "تهران در تلاش است با اتکا به مسکو، اثرات خفقان‌آور تحریم‌های مالی را کاهش دهد."
+        ],
+        "impact": "تلاش جمهوری اسلامی برای ایجاد کانال‌های مالی جایگزین با روسیه جهت دور زدن فشارهای بانکی.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "iranintl",
+        "url": "https://www.iranintl.com/en/202612235014",
+        "clean_url": "https://www.iranintl.com/en/202612235014",
+        "image": "http://www.bing.com/th?id=ONUT.vXNk7_NvlPh9wA7dBHZwdQ&pid=News",
+        "timestamp": 1797993000.0
+    },
+    {
         "id": "42e68081df",
         "title_fa": "بحران سوخت در ای-ران زیر فشار جنگ و تحریم‌ها عمیق‌تر شد",
         "title_en": "Iran fuel crisis deepens amid war and sanctions",
@@ -5490,23 +5508,5 @@
         "clean_url": "https://www.jpost.com/opinion/article-918787",
         "image": "http://www.bing.com/th?id=ONUT.witT83ySRcjmbQDNqGWraw&pid=News",
         "timestamp": 1797769140.0
-    },
-    {
-        "id": "fb901e5835",
-        "title_fa": "روایت زندانیان از سرک خونین اعترا**ض**ات",
-        "title_en": "IRGC spokesman mocks US aircraft carrier deployment in Arabian Sea",
-        "summary": [
-            "حضور زندانیان سیاسی جدید با آثار شکنجه و ضرب‌وجرح شدید در زندان اسفراین",
-            "گزارش‌های میدانی از شلیک مستقیم نیروهای سرکوبگر به سمت مردم و بازداشت گسترده شهروندان"
-        ],
-        "impact": "افشای ابعاد تازه از خشونت عریان و پر شدن زندان‌ها از معترضان",
-        "tag": "سرکوب",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612208612",
-        "clean_url": "https://www.iranintl.com/en/202612208612",
-        "image": "http://www.bing.com/th?id=ONUT.k0JLNsITZCvjTaRxjZ1RJQ&pid=News",
-        "timestamp": 1797769020.0
     }
 ]
