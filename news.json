@@ -261,6 +261,24 @@
         "timestamp": 1798011000.0
     },
     {
+        "id": "d2ea2e8778",
+        "title_fa": "بحران دارو و اقلام حیاتی در سایه جنگ و تحریم",
+        "title_en": "The Iran war just crossed a point of no return no one ever thought possible: 1.6 million people faced medicine shortages in one month",
+        "summary": [
+            "کمبود شدید داروهای خاص و اقلامی مثل انسولین جان ۱.۶ میلیون بیمار را در خطر جدی قرار داده است.",
+            "فشار تحریم‌ها و جنگ اقتصادی، سیستم توزیع داروی کشور را به آستانه فروپاشی کامل رسانده است."
+        ],
+        "impact": "تشدید بحران انسانی و ناتوانی مردم در تامین نیازهای پزشکی پایه",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/the-iran-war-just-crossed-a-point-of-no-return-no-one-ever-thought-possible-16-million-people-faced-medicine-shortages-in-one-month/ar-AA2kd8pH",
+        "clean_url": "https://www.msn.com/en-us/news/other/the-iran-war-just-crossed-a-point-of-no-return-no-one-ever-thought-possible-16-million-people-faced-medicine-shortages-in-one-month/ar-AA2kd8pH",
+        "image": "http://www.bing.com/th?id=ONUT.tZr8ZNIwv5fAGwioIXNBaA&pid=News",
+        "timestamp": 1798008621.0
+    },
+    {
         "id": "1f3e13277a",
         "title_fa": "سلطه کامل امنیتی‌ها بر اقتصاد در پی قطع درآمدهای نفتی",
         "title_en": "Something strange is happening to Iran: Its security chiefs are taking over the economy as the oil money runs out",
@@ -5494,23 +5512,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjJjMTQ4VHgyVWhuR0dJZnloVVRIaUtxMGV3dUJReHJuM05tNTJ2ejdWMEFoY2NMVHNIbVd1bGp6cGxRU2xmbFpHZ0ZKYW43TE9LWlJsc2NaTWszaklSTUF2QXlwM1VqR0pvb3Y5YlhtSWJuZXd1ckJmOHBRMzE3Q2t5TVR3ZkswSjF1b1I0LVlRX3Y2RVQ4Q24wd1pvbFlMLWtKRWRRdjloeHZwWGVYRFpB",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797787903.0
-    },
-    {
-        "id": "81d6a926b5",
-        "title_fa": "نقاط کور راهبرد نظامی اسرائیل و آمریکا علیه ایران",
-        "title_en": "Israel and the US against Iran: Eisenkot’s strategy has a dangerous blind spot",
-        "summary": [
-            "تحلیلگران نظامی نسبت به وجود زوایای پنهان و خطرساز در دکترین راهبردی آیزنکوت هشدار می‌دهند.",
-            "این رویکرد ممکن است محاسبات امنیتی دو کشور را در مواجهه با شبکه نیابتی دچار خطا کند."
-        ],
-        "impact": "بازنگری احتمالی در تاکتیک‌های ضربتی علیه مواضع و مهندسی قدرت در منطقه.",
-        "tag": "راهبردی",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaUDhBekhlVkw5NWNLTS1YV1ItNWJ1QVJ3LVZfeHp4b1lLa0FtVzN1NzZnckVIV0ZJYlZob0k4R1ZRTkY2ZzhzUHdadE80ZE5BYzFhRmw0UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaUDhBekhlVkw5NWNLTS1YV1ItNWJ1QVJ3LVZfeHp4b1lLa0FtVzN1NzZnckVIV0ZJYlZob0k4R1ZRTkY2ZzhzUHdadE80ZE5BYzFhRmw0UQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797786642.0
     }
 ]
