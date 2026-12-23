@@ -166,6 +166,25 @@
         "timestamp": 1797993000.0
     },
     {
+        "id": "090fd788c8",
+        "title_fa": "جهش گردشگری چین با سیاست‌های جدید لغو روادید",
+        "title_en": "Sanya sees sharp increase in international tourist arrivals thanks to its visa-free policy",
+        "summary": [
+            "افزایش ۴۲ درصدی ورود گردشگران خارجی به سانیا در پی تسهیلات ویزایی جدید چین",
+            "رشد ۶۰ درصدی هزینه‌کرد توریست‌ها در بازار خدمات محلی نشان‌دهنده موفقیت استراتژی جذب ارز خارجی است",
+            "گسترش فهرست کشورهای معاف از ویزا به ۱۰۸ کشور، تلاشی برای تقویت اقتصاد گردشگری در برابر فشارهای بین‌المللی است"
+        ],
+        "impact": "تقویت درآمدهای ارزی چین از طریق صنعت توریسم و کاهش انزوای اقتصادی در مناطق ساحلی.",
+        "tag": "اقتصاد",
+        "urgency": 3,
+        "sentiment": 0.6,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/economy/2239885",
+        "clean_url": "https://tass.com/economy/2239885",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1797992400.0
+    },
+    {
         "id": "42e68081df",
         "title_fa": "بحران سوخت در ای-ران زیر فشار جنگ و تحریم‌ها عمیق‌تر شد",
         "title_en": "Iran fuel crisis deepens amid war and sanctions",
@@ -5489,23 +5508,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RWnJMUi00TzFmYVBQZng0dzJrbzQxbnRRbXNaSWRUMkVnalhPaHdra09lSFp4OWpaeE8wN3l6a2ZrUWRJaDdtNlNCdDVoVGQxdFFLWnRRSlc5RjlyWW50bWk1OU5aS1hhZzNiVW53",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797773400.0
-    },
-    {
-        "id": "966587b4f5",
-        "title_fa": "دستور ویژه نیروی دریایی آمریکا برای ثبت آسیب‌های جنگ با ای-ران",
-        "title_en": "Navy orders commands to fully document sailors’ injuries from the Iran war",
-        "summary": [
-            "فرماندهی نیروی دریایی آمریکا به تمامی یگان‌های شرکت‌کننده در عملیات اخیر دستور داد جزئیات کامل آسیب‌های نیروها را مستند کنند.",
-            "این دستورالعمل شامل استفاده از اسناد طبقه‌بندی‌شده برای حمایت حقوقی از کهنه‌سربازان در آینده است."
-        ],
-        "impact": "آمادگی ساختاری ارتش آمریکا برای ثبت دقیق پیامدهای انسانی درگیری‌های نظامی اخیر.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Task & Purpose",
-        "url": "https://taskandpurpose.com/news/navy-iran-war-injury-report/",
-        "clean_url": "https://taskandpurpose.com/news/navy-iran-war-injury-report",
-        "image": "http://www.bing.com/th?id=ONUT.SO317mE_lsFjXC4RNA91ag&pid=News",
-        "timestamp": 1797772980.0
     }
 ]
