@@ -18,6 +18,24 @@
         "timestamp": 1797991020.0
     },
     {
+        "id": "5bfc4c9e9b",
+        "title_fa": "ترامپ و آیزنکوت: فعلاً برنامه‌ای برای حمله نظامی به ایران نداریم",
+        "title_en": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
+        "summary": [
+            "دونالد ترامپ تأکید کرد که او و گادی آیزنکوت هیچ برنامه فوری برای اقدام نظامی جدید علیه جـمـهـور‌ی اسـلامـی ندارند.",
+            "این موضع نشان می‌دهد تمرکز فعلی روی ابزارهای غیرنظامی و فشارهای حداکثری است."
+        ],
+        "impact": "سایه جنگ مستقیم فعلاً از روی میز برداشته شده، اما فشارها ادامه دارد.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0.1,
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797990600.0
+    },
+    {
         "id": "2d9d737d29",
         "title_fa": "دستور کار جدید ترامپ؛ حمایت از اقدام نظامی علیه حماس و خروج از سوریه",
         "title_en": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
@@ -275,6 +293,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVpSbmpFT2tpWkgzTkxWM1d6T29uQWV5c0s5UE5VVFIyR0o1X0VPYmJ1Yk56SVd6aGZJalVsS2htQmNYdkFQRUsteGhQYnFkWkJMYWxrOXBJOVo0SENPazcyNFhaOTh0MzhucEd6M2RMcmdlMWo2Z2hQalRVVTFrQ21xS25GOG5yZXppTDJIZkJld01CVTNxcTJNM0FkUzkzb1hlVlRoSjdySFJQa3VueGloTHY",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797956322.0
+    },
+    {
+        "id": "d7f7b8f86a",
+        "title_fa": "جهش سه درصدی قیمت نفت در سایه درگیری‌های خاورمیانه",
+        "title_en": "Oil prices up more than 3% on escalating Middle East attacks",
+        "summary": [
+            "افزایش تنش‌ها و حملات به کشتی‌ها در تنگه هرمز، بازار جهانی انرژی را به شدت نگران کرده است.",
+            "افزایش صادرات نفت عربستان به بالاترین سطح از ماه فوریه تا حدودی جلوی جهش بیشتر قیمت‌ها را گرفت."
+        ],
+        "impact": "تنش در آبراه حیاتی خاورمیانه به سرعت به بازار انرژی شوک وارد می‌کند.",
+        "tag": "نفت",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+        "clean_url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797955440.0
     },
     {
         "id": "bf4e38d95c",
@@ -5465,42 +5501,5 @@
         "clean_url": "https://www.bloomberg.com/news/articles/2026-12-20/iran-accelerates-energy-saving-actions-as-us-blockade-bites",
         "image": "http://www.bing.com/th?id=ONUT.kb9X1bN61bqw_cx3AeVzGg&pid=News",
         "timestamp": 1797753420.0
-    },
-    {
-        "id": "a61e3c11a8",
-        "title_fa": "حمله نظامی مشترک آمریکا و اسرائیل به ایران",
-        "title_en": "Iran War",
-        "summary": [
-            "این عملیات بزرگ‌ترین اقدام نظامی در خاورمیانه طی دو دهه گذشته ارزیابی می‌شود.",
-            "شلیک پهپاد از سوی نیابتی‌های یمنی به تاسیسات گازی عربستان نشانگر گسترش ابعاد درگیری است."
-        ],
-        "impact": "افزایش شدید ریسک امنیتی در منطقه و شوک به بازارهای انرژی.",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.9,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/iran/",
-        "clean_url": "https://www.reuters.com/world/iran",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797752760.0
-    },
-    {
-        "id": "e6e55272a7",
-        "title_fa": "افت قیمت نفت خام پس از توافق هسته‌ای ایران و ۵+۱",
-        "title_en": "crude drops as iran and p51 reach historic nuclear deal 1698182015",
-        "summary": [
-            "به گزارش وب‌سایت Forex.com، قیمت نفت خام همزمان با انتشار خبر دستیابی ایران و گروه ۵+۱ به یک توافق هسته‌ای با کاهش روبه‌رو شده است.",
-            "در متن کوتاه این گزارش، جزئیاتی درباره مفاد توافق، تاریخ دقیق رویداد یا میزان افت قیمت ارائه نشده و تمرکز اصلی فقط بر واکنش اولیه بازار انرژی است.",
-            "همراه بودن عدد ۱۶۹۸۱۸۲۰۱۵ در تیتر خبر، بدون توضیح تکمیلی در متن منبع، احتمال بازنشر یک عنوان قدیمی یا مرتبط با آرشیو خبری را مطرح می‌کند که پیش از هر نتیجه‌گیری نیازمند بررسی منبع اصلی است."
-        ],
-        "impact": "بر اساس گزارش Forex.com، انتشار خبر توافق هسته‌ای میان ایران و گروه ۵+۱ به کاهش قیمت نفت خام در بازار منجر شده است.",
-        "tag": "نفت",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "Forex.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzNIMDhCQUVWVXNHc29mQlBOSGNUbDhlTG81b3dLQ3RyTnJsR0Z1UWxrbHRLbW1QRk96dTV0YnA2S2NnWTNkQ3JrSXpsMVFsc1lvVDJRUjJhbURHUldrdG5QN0lMdWllWFd0QlhZdzM4ellxU19RSXNqa2I1ZXZYNTBvVkRTNjRqd3c5eUplSWY2UnppSDZjTWI0ZjNvdzJmZ2RYWHFxa0xoYnVJdXc4Qk9Kaw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzNIMDhCQUVWVXNHc29mQlBOSGNUbDhlTG81b3dLQ3RyTnJsR0Z1UWxrbHRLbW1QRk96dTV0YnA2S2NnWTNkQ3JrSXpsMVFsc1lvVDJRUjJhbURHUldrdG5QN0lMdWllWFd0QlhZdzM4ellxU19RSXNqa2I1ZXZYNTBvVkRTNjRqd3c5eUplSWY2UnppSDZjTWI0ZjNvdzJmZ2RYWHFxa0xoYnVJdXc4Qk9Kaw",
-        "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797752051.0
     }
 ]
