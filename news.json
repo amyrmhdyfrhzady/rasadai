@@ -18,6 +18,24 @@
         "timestamp": 1798002005.0
     },
     {
+        "id": "42e68081df",
+        "title_fa": "بحران سوخت در ای-ران زیر فشار جنگ و تحریم‌ها عمیق‌تر شد",
+        "title_en": "Iran fuel crisis deepens amid war and sanctions",
+        "summary": [
+            "ترکیب مرگبار جنگ و تحریم‌های فلج‌کننده، زیرساخت‌های انرژی کشور را به لبه پرتگاه رسانده است.",
+            "کمبود سوخت به بحرانی فراگیر تبدیل شده که زندگی روزمره و اقتصاد از کار افتاده را بیشتر فلج می‌کند."
+        ],
+        "impact": "فلج شدن بیشتر بخش‌های خدماتی و اعتصابات احتمالی ناشی از کمبود انرژی.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.9,
+        "source": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUs5UENpTE0wZDRNcWxmeVR6cEk4cXJ1ZmhJT21ycG9EdFRMRXdxMEU3ZS1RUng3RFJQelZTN09ZanBtdUY5V2pFdWliZVZLenNpejc5VEt6YmFYZ2dIUEROV0xDUUZVdmp5aWdILVZfS0RKLUxHOEUxc2l0amhzTE1fTGV4TVHSAYcBQVVfeXFMTnZTUXBPQ2stQm0tdGp2TGVuLWt2V1FUdmthSzdBQy1yTlBZbi0zZzZ3VFJWejl3R2VUR2p4cFdoZmVSbWU3QVRLU3hEbUxlV09uNlFUQ25weTF0YXFfZUJ3N1J0NXJqajdUU3pGSmhKUEZ0cVdYMVVxYm1hdE5Zakh0dXdMSnNR",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1797991734.0
+    },
+    {
         "id": "ff4ccf2173",
         "title_fa": "گسترش درگیری‌ها در خلیج فارس و هدف قرار گرفتن عراق و کویت",
         "title_en": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
@@ -383,6 +401,24 @@
         "clean_url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797955440.0
+    },
+    {
+        "id": "a4df1de4bd",
+        "title_fa": "آیزنکوت: ج-مهوری ا-سلامی حیوانی زخمی است اما تغییر رژیم هدف درستی نیست",
+        "title_en": "Eisenkot: Iran is a ‘wounded animal’, but regime change is the wrong war aim",
+        "summary": [
+            "نخست‌وزیر اسرائیل پس از دیدار با دونالد ترامپ در مارالاجو، مواضع صریحی درباره تهدیدات اتمی و منطقه‌ای مطرح کرد.",
+            "او با انتقاد از ادعاهای بنیامین نتانیاهو درباره آمادگی برای حمله، ابعاد تازه‌ای از نشست خود با مقام‌های ارشد آمریکایی را رسانه‌ای کرد."
+        ],
+        "impact": "تغییر لحن تل‌آویو درباره نحوه مهار تهران و تعاملات پشت پرده با دولت جدید آمریکا.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "ynetnews",
+        "url": "https://www.ynetnews.com/article/h1311kao11mx",
+        "clean_url": "https://www.ynetnews.com/article/h1311kao11mx",
+        "image": "http://www.bing.com/th?id=ONUT.KjTOI5njXMag76GkhqUHdw&pid=News",
+        "timestamp": 1797955260.0
     },
     {
         "id": "9a146ee065",
@@ -5465,41 +5501,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0RjSHd4em1CNjF6dEprcXRHVFZSRFVORGVUZGRGOW45azJLWlk2ZDUzY0pkeXBvWmc5ZmdtWkxaLWJaWS0xN0hYNVRuRG5RdGdGcEpzeHVicU01UHZQVndBYkZSVmtIMXlTMU1xUmd1cUxCbDVhVVJyeTIyTVBENEx6WTZWYXlWWV9Xc1ZHRFFXcXRwbFR1RDZpYjBXRHl5RnNaSnNkU2tYVU0",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797758553.0
-    },
-    {
-        "id": "83835fa4cc",
-        "title_fa": "اتهام فروش تجهیزات کامپیوتری به ایران علیه مدیرعامل کالیفرنیایی",
-        "title_en": "California CEO accused of selling computer equipment to Iran, using money for mansion - ABC News",
-        "summary": [
-            "طبق گزارش شبکه ABC News، یک مدیرعامل در ایالت کالیفرنیا با اتهام فروش تجهیزات کامپیوتری به ایران روبه‌رو شده است.",
-            "بر اساس همین گزارش، این فرد متهم است که از پول حاصل از این معاملات برای یک عمارت استفاده کرده است."
-        ],
-        "impact": "این گزارش بر طرح اتهام درباره فروش تجهیزات کامپیوتری از آمریکا به ایران و مصرف شخصی درآمد حاصل از آن تمرکز دارد.",
-        "tag": "حقوقی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkhpN3lJZmpSX0Z5SWhsMzBPdVJqdHdUWUpXeEpJVDZuVHJSeGFObG1OR3ZzV01yMC1VdmpNZk5nbDA2WE15VWV1bHd1Nzc5cVRmeFZtM0NxMmVsbGZLdXdSLUtuLVR2QWxYT1ZiZmdMeEw3U2dkRmtsajk1YXNYeXJSa3VVWGhoYnJEYWtKbUJfNXRvS1JybUVyZ1d1aWk0VEdhMHZoS25wbHA0VmR0MGQxRdIBuAFBVV95cUxQT3FsT0FnT1ZGS2RoRTJIZkFhcTFuREdmVUFlTF9ldU50bk1TV0JUQjdLVktocmRmVk5zTDBoNXVmLTI0eE1UOEJIRjFGYWdCUWp0WUJYT2Vna0lpbmpIZkFrNVhkcnhzNjZqeHNzSGx6RjJPUnRZSXNhM1JqQjJ5aE5ybEwxNG1GLTVQOWpoYXhia2lncjE0RXZiVUZ5Q0hDaDkzWlkxR1ExUkdncnU3Y1R5T0xHZHBt?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkhpN3lJZmpSX0Z5SWhsMzBPdVJqdHdUWUpXeEpJVDZuVHJSeGFObG1OR3ZzV01yMC1VdmpNZk5nbDA2WE15VWV1bHd1Nzc5cVRmeFZtM0NxMmVsbGZLdXdSLUtuLVR2QWxYT1ZiZmdMeEw3U2dkRmtsajk1YXNYeXJSa3VVWGhoYnJEYWtKbUJfNXRvS1JybUVyZ1d1aWk0VEdhMHZoS25wbHA0VmR0MGQxRdIBuAFBVV95cUxQT3FsT0FnT1ZGS2RoRTJIZkFhcTFuREdmVUFlTF9ldU50bk1TV0JUQjdLVktocmRmVk5zTDBoNXVmLTI0eE1UOEJIRjFGYWdCUWp0WUJYT2Vna0lpbmpIZkFrNVhkcnhzNjZqeHNzSGx6RjJPUnRZSXNhM1JqQjJ5aE5ybEwxNG1GLTVQOWpoYXhia2lncjE0RXZiVUZ5Q0hDaDkzWlkxR1ExUkdncnU3Y1R5T0xHZHBt",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797757932.0
-    },
-    {
-        "id": "e19b0eabf6",
-        "title_fa": "جی‌دی ونس مسئول مذاکرات آمریکا با ایران؛ گزارش ABC",
-        "title_en": "JD Vance to head US negotiations with Iran: What comes next? - ABC News",
-        "summary": [
-            "شبکه خبری ABC News گزارش داده که جی‌دی ونس قرار است هدایت مذاکرات ایالات متحده با ایران را بر عهده بگیرد و پرسش اصلی را بر سر گام‌های بعدی این روند مطرح کرده است.",
-            "متن کوتاه منتشرشده از سوی ABC News شامل جزئیاتی درباره زمان، مکان یا شروط احتمالی مذاکرات نیست و تمرکز خبر صرفاً روی همین تحول دیپلماتیک و چشم‌انداز پیش روی آن است."
-        ],
-        "impact": "گزارش ABC News درباره نقش محوری جی‌دی ونس، توجه ناظران دیپلماتیک و سیاسی را به مسیر و شکل آینده گفت‌وگوهای آمریکا و ایران جلب کرده است.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": 0.0,
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcXoxbWlQaDdUZmQxWjZaQnFoajJmSmNqZUVUNW5aWGdkSXNueEE0OEZGRzlvTGF4TllZbTZlRDZqRVJSNXF3ZDM4TlVuWkZsZzNzeVUyTkxROGw1X3ZTTFJGUmdIU1NVeDc5WnlhNUx3YUl2cHRmbkdCb2VFbGh0ZGhkNjRwZUE0LVHSAY8BQVVfeXFMTmswcUFIclBxaXVZaWRreU9IcFlDMGtmRkU1LVQ1S1JpMkdMdnQ0NmpoUmMwbDFaWGVwR0JhNGk0QUprQXBPVGVwTXVFNWg5OW1PYThwLXgtc1I1UzFITlViMjdNU1JyREZQUldkb2RsMUlFNjdWVENlcDlMWTV4WXhHWkg1Q0RCQldHMWhyaHc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcXoxbWlQaDdUZmQxWjZaQnFoajJmSmNqZUVUNW5aWGdkSXNueEE0OEZGRzlvTGF4TllZbTZlRDZqRVJSNXF3ZDM4TlVuWkZsZzNzeVUyTkxROGw1X3ZTTFJGUmdIU1NVeDc5WnlhNUx3YUl2cHRmbkdCb2VFbGh0ZGhkNjRwZUE0LVHSAY8BQVVfeXFMTmswcUFIclBxaXVZaWRreU9IcFlDMGtmRkU1LVQ1S1JpMkdMdnQ0NmpoUmMwbDFaWGVwR0JhNGk0QUprQXBPVGVwTXVFNWg5OW1PYThwLXgtc1I1UzFITlViMjdNU1JyREZQUldkb2RsMUlFNjdWVENlcDlMWTV4WXhHWkg1Q0RCQldHMWhyaHc",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797757912.0
     }
 ]
