@@ -54,6 +54,25 @@
         "timestamp": 1798037640.0
     },
     {
+        "id": "83e6f94dd7",
+        "title_fa": "انفجار نفتکش در تنگه هرمز؛ افزایش تنش‌های دریایی",
+        "title_en": "Iran says gas carrier struck mine and caught fire in Strait of Hormuz",
+        "summary": [
+            "برخورد نفتکش با مین در تنگه هرمز نشان‌دهنده ناامنی شدید در شریان حیاتی انرژی جهان است",
+            "این حادثه می‌تواند جرقه درگیری‌های نظامی مستقیم در خلیج فارس را روشن کند",
+            "جمهوری اسلامی با این اتفاق در حال تست کردن واکنش‌های نظامی در منطقه است"
+        ],
+        "impact": "افزایش ناگهانی قیمت جهانی نفت و احتمال واکنش نظامی آمریکا و متحدانش در منطقه",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612236865",
+        "clean_url": "https://www.iranintl.com/en/202612236865",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/fb1c0c7d0c4ad7197e6f4f90d9c7b27099c05bb3-1454x1082.png?rect=6,0,1443,1082&w=576&h=432&q=90&fit=max&auto=format",
+        "timestamp": 1798035960.0
+    },
+    {
         "id": "8a7e241c85",
         "title_fa": "قطع ناگهانی گاز و تلفات سنگین مرغداری‌ها؛ بحران انرژی در سفره مردم",
         "title_en": "When the heat goes out on Iran's chicken farms",
@@ -5493,23 +5512,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRFRMUWpFdnNzaWFfYmJxV19aYTVMT3BmbjBhLUlLUElyNEZod2dabnJ4NEs5Y2NzQWI1OU9nTFYyMkdjWDZIMmFDNDJJczU0OG9MdDJMMWhQalI3MTIwUEhLT2JxRVFTc3oxMUtlTmlLdlBJQUdsRllONzZsUzdZbktxcw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797791417.0
-    },
-    {
-        "id": "b87b41cbc7",
-        "title_fa": "ادعای بن‌گوفیر درباره پنهان‌کاری حملات مجدد ج.ا",
-        "title_en": "Itamar Ben-Gvir alleges government cover-up of renewed Iranian attacks on Israel",
-        "summary": [
-            "ایتامار بن‌گوفیر دولت را به پنهان کردن اخبار مربوط به حملات جدید به خاک اسرائیل متهم کرد.",
-            "این افشاگری شکاف‌ها در لایه امنیتی و سیاسی تل‌آویو را بیشتر می‌کند."
-        ],
-        "impact": "افزایش فشار سیاسی بر کابینه اسرائیل برای پاسخگویی صریح به افکار عمومی.",
-        "tag": "امنیتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTDh4U2hlbjNvLS10S0tNVXdJVXpHU2YyYXFUS2hnaXYtSHlYQWd5bkg5YUktWU5GcjNtQmVzQTNvQl9PeWZoZE1Oa1dGcnl2WTd6Z0p4VGFDbFpnd0twUUxUSU5SRDBSTW5kUTZR?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTDh4U2hlbjNvLS10S0tNVXdJVXpHU2YyYXFUS2hnaXYtSHlYQWd5bkg5YUktWU5GcjNtQmVzQTNvQl9PeWZoZE1Oa1dGcnl2WTd6Z0p4VGFDbFpnd0twUUxUSU5SRDBSTW5kUTZR",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797791378.0
     }
 ]
