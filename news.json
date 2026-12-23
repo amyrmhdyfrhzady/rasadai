@@ -204,6 +204,25 @@
         "timestamp": 1798002005.0
     },
     {
+        "id": "b018155160",
+        "title_fa": "افت قیمت گاز اروپا پس از سیگنال تنش‌زدایی ترامپ",
+        "title_en": "European natural gas prices slip with Trump Iran comments, storage levels in focus",
+        "summary": [
+            "دونالد ترامپ اعلام کرد برنامه فوری برای از سرگیری حملات به ایران ندارد که همین موضع باعث کاهش ۲.۹ درصدی قیمت گاز در بازار اروپا شد.",
+            "با وجود فروکش کردن نسبی تب بازار، حملات اخیر به دو کشتی حامل گاز در تنگه هرمز همچنان زنگ خطر را برای اختلال در صادرات انرژی منطقه به صدا درآورده است.",
+            "بازار انرژی اروپا به شدت به تحولات خاورمیانه و امنیت مسیرهای انتقال گاز وابستگی دارد."
+        ],
+        "impact": "کاهش موقت قیمت حامل‌های انرژی در اروپا به دلیل فروکش کردن سایه جنگ فوری",
+        "tag": "انرژی",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/european-natural-gas-prices-slip-122732472.html",
+        "clean_url": "https://finance.yahoo.com/energy/articles/european-natural-gas-prices-slip-122732472.html",
+        "image": "http://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News",
+        "timestamp": 1798000080.0
+    },
+    {
         "id": "7ae0f142cc",
         "title_fa": "عقب‌نشینی موقت قیمت گاز با سیگنال‌های ترامپ",
         "title_en": "Why Are European Gas Prices Falling? Trump's Iran Comments Are Only Half the Story",
@@ -5493,23 +5512,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797779219.0
-    },
-    {
-        "id": "e61fda483b",
-        "title_fa": "انفجار مرگبار در حوالی ته‌ران و بوی ترور هدفمند",
-        "title_en": "Explosion near Tehran kills two in suspected assassination",
-        "summary": [
-            "وقوع یک انفجار شدید در نزدیکی پایتخت که مرگ دو نفر را رقم زد.",
-            "شواهد اولیه نشان‌دهنده یک عملیات ترور هدفمند و امنیتی است."
-        ],
-        "impact": "افزایش شدید ناامنی در لایه‌های حفاظتی و حفاظتی ارشد جـمـهوری اسـلامی",
-        "tag": "امنیتی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797778800.0
     }
 ]
