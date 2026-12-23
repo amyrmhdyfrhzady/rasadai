@@ -236,6 +236,26 @@
         "timestamp": 1798025700.0
     },
     {
+        "id": "1220a3b30c",
+        "title_fa": "توافق ترامپ و آیزنکوت بر سر خطوط قرمز نظامی علیه ج.ا",
+        "title_en": "Eisenkot and Trump Reportedly Agreed on Their Joint Red Lines on Iran. These Are Three.",
+        "summary": [
+            "ترامپ و آیزنکوت سه خط قرمز مشخص برای اقدام نظامی علیه ج.ا تعیین کردند.",
+            "تلاش برای تولید سلاح شیمیایی و غنی‌سازی ۹۰ درصدی، ماشه حمله را می‌کشد.",
+            "آیزنکوت مدعی است ج.ا فراتر از هسته‌ای، به دنبال سلاح‌های غیرمتعارف است.",
+            "اسرائیل و آمریکا برای جلوگیری از دستیابی ج.ا به توانمندی‌های تسلیحاتی جدید هم‌نظر شده‌اند."
+        ],
+        "impact": "افزایش احتمال درگیری نظامی مستقیم در صورت عبور از مرزهای غنی‌سازی یا تسلیحات شیمیایی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/eisenkot-trump-reportedly-agreed-joint-193113096.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/eisenkot-trump-reportedly-agreed-joint-193113096.html",
+        "image": "http://www.bing.com/th?id=ONUT.mL7IanOMDbPA9ydgMzQx0w&pid=News",
+        "timestamp": 1798025460.0
+    },
+    {
         "id": "1b9bf4d243",
         "title_fa": "تغییر راهبرد تل‌آویو؛ عبور از تمرکز نظامی صرف علیه تـهـران",
         "title_en": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
@@ -5492,23 +5512,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3dmenBpLTQwR2QtZW84SEliRnhXRjNkTFk2ZkczOXJVZWpDaVBoYl9VWFY3XzJSQmhVMDRUdlJFQnpGZDI4N3lOY2txV2l4ZElWczJmQXhIeEN5NWlWSGlhalE3eXh2Mmdoa3NlbXRndm1pTTg1cEZ1bVNYNUdYR0xsOFhpT3p4SUZOZUJ4VU5yQ1NWcG5JNFVkRkJmajVCWmppTjlwTDk3V2lN",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797803683.0
-    },
-    {
-        "id": "40621f242f",
-        "title_fa": "حمله پهپادی حوثی‌ها به تاسیسات گازی عربستان",
-        "title_en": "Yemen's Houthis hit Saudi gas company with drone",
-        "summary": [
-            "نیروهای نیابتی وابسته به ج-م-ه-و-ر-ی ا-س-لا-م-ی بار دیگر زیرساخت‌های انرژی در عربستان را هدف قرار دادند.",
-            "این اقدام نشان‌دهنده تداوم تهدیدات پهپادی در منطقه و بی‌رغبتی گروه‌های نیابتی به تنش‌زدایی است."
-        ],
-        "impact": "افزایش ریسک امنیتی در تاسیسات انرژی منطقه و احتمال واکنش ائتلاف به رهبری ریاض.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Japan Today",
-        "url": "https://japantoday.com/category/world/yemen's-houthis-hit-saudi-gas-company-with-drone",
-        "clean_url": "https://japantoday.com/category/world/yemen's-houthis-hit-saudi-gas-company-with-drone",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797803466.3080575
     }
 ]
