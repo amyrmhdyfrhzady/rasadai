@@ -443,6 +443,24 @@
         "timestamp": 1798023225.0
     },
     {
+        "id": "596a210a63",
+        "title_fa": "مانور تبلیغاتی رسانه‌های حکومتی روی اعتکاف و بودجه",
+        "title_en": "این بار «گر پسر نیست تفنگ پدری هست هنوز!»",
+        "summary": [
+            "دستگاه رسانه‌ای حاکمیت با انتشار روایت‌های احساسی از خانواده‌های کشته‌شدگان جنگ، تلاش می‌کند پایگاه اجتماعی خود را بازسازی کند.",
+            "آمارسازی درباره افزایش حقوق و شرکت جوانان در مراسم اعتکاف، بخشی از پازل جنگ روانی برای سرپوش گذاشتن بر بحران‌های اقتصادی است."
+        ],
+        "impact": "تلاش ناکام رسانه‌های رسمی برای عادی‌سازی شرایط بحرانی کشور از طریق پروپاگاندا.",
+        "tag": "پروپاگاندا",
+        "urgency": 3,
+        "sentiment": -0.2,
+        "source": "Mehr News Agency",
+        "url": "https://www.mehrnews.com/service/magazine",
+        "clean_url": "https://www.mehrnews.com/service/magazine",
+        "image": "https://media.mehrnews.com/d/2026/12/22/4/6311490.jpg",
+        "timestamp": 1798021560.0
+    },
+    {
         "id": "d6158bb219",
         "title_fa": "فشار واشنگتن بر اروپا برای مذاکره با مسکو درباره اوکراین",
         "title_en": "Press review: Kushner urges Europe-Moscow talks as Ukraine's EU bid divides bloc",
@@ -5499,23 +5517,5 @@
         "clean_url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait",
         "image": "http://www.bing.com/th?id=ONUT.htNdVtPAI75LDZ7tsQyWuA&pid=News",
         "timestamp": 1797812580.0
-    },
-    {
-        "id": "ff2ce13282",
-        "title_fa": "طرح مقامات ج---مهوری اس---لامی برای مقاومت در برابر محاصره آمریکا",
-        "title_en": "Iran War Day 296: Iranian Officials Discuss Plan to Withstand American Blockade",
-        "summary": [
-            "مقامات ارشد حکومتی به دنبال راهکارهایی برای دور زدن فشارها و مسدودسازی‌های دریایی و اقتصادی ایالات متحده هستند.",
-            "تداوم تحریم‌ها و فشارهای حداکثری، ساختار اقتصادی کشور را به سمت برنامه‌ریزی برای شرایط اضطراری سوق داده است."
-        ],
-        "impact": "تلاش حکومت برای خنثی‌سازی اثرات محاصره اقتصادی با تکیه بر اقتصاد مقاومتی و روش‌های دور زدن تحریم.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "The American Conservative",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQXzVSWkstZ0FuWVFVbWtGZU8yMGt5bTlHLTZOWEpqMER0Q0haU1FhTEYzNVNORkViUnZYQk11cEt1WXprUi1TeHlaVWdHN2h6aU9QYkpiR1lPYzZPb2YyUjNTd1liNTR4QzhycmRlZ1dObkstZXAyZ1ZzbWJranBpbnVjY1Q3bDA3Rjhjd1NlRmVmOFJKdlUwLTBHU0hxR2xPc1NHMFBRVnYtVUZWWHdSczZNMVlQOURDdUlZ?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQXzVSWkstZ0FuWVFVbWtGZU8yMGt5bTlHLTZOWEpqMER0Q0haU1FhTEYzNVNORkViUnZYQk11cEt1WXprUi1TeHlaVWdHN2h6aU9QYkpiR1lPYzZPb2YyUjNTd1liNTR4QzhycmRlZ1dObkstZXAyZ1ZzbWJranBpbnVjY1Q3bDA3Rjhjd1NlRmVmOFJKdlUwLTBHU0hxR2xPc1NHMFBRVnYtVUZWWHdSczZNMVlQOURDdUlZ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797810660.0
     }
 ]
