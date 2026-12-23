@@ -1,5 +1,24 @@
 [
     {
+        "id": "8a7e241c85",
+        "title_fa": "قطع ناگهانی گاز و تلفات سنگین مرغداری‌ها؛ بحران انرژی در سفره مردم",
+        "title_en": "When the heat goes out on Iran's chicken farms",
+        "summary": [
+            "قطع بدون اعلام گاز در استان‌های شمالی، باعث تلفات هزاران قطعه مرغ و ضربه سنگین به مرغداران شده است.",
+            "سهمیه‌بندی ناکافی سوخت جایگزین و ناترازی شدید انرژی، عملاً شبکه تولید مواد غذایی را تا آستانه تعطیلی برده است.",
+            "تاوان سوءمدیریت زیرساخت‌های انرژی را مرغداران از جیب می‌دهند که نتیجه مستقیم آن کمبود و موج تازه گرانی در بازار خواهد بود."
+        ],
+        "impact": "افزایش جهشی قیمت مرغ و تعمیق بحران امنیت غذایی در اثر فروپاشی زیرساخت‌های انرژی.",
+        "tag": "بحران انرژی",
+        "urgency": 6,
+        "sentiment": -0.75,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612236003",
+        "clean_url": "https://www.iranintl.com/en/202612236003",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/fb1c0c7d0c4ad7197e6f4f90d9c7b27099c05bb3-1454x1082.png?rect=6,0,1443,1082&w=576&h=432&q=90&fit=max&auto=format",
+        "timestamp": 1798027680.0
+    },
+    {
         "id": "1a6e260a9f",
         "title_fa": "بررسی رویکرد مشترک ترامپ و اسرائیل در قبال ایران",
         "title_en": "What could President Trump's relationship with Israel's new prime minister mean for the Iran War?",
@@ -5494,24 +5513,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJtLUVIZjFHWDNCYVc2UFl2RXlaNER4WmM3LUMyRHBGWnI1c1l4NlhRUnptc01UM1k2dU91SXJNc1c4NnZJMURmS01BLUJETkQ1bEx2YmZ2WnFHbEpXRnhRVFRhdUUyM1dmQkd2R3NsVHZra3RXck0zbURTXzZlcWJFcmpfQnJxNlBMZ1pnYXI5SDBESl9MQnBHdU5ubEdieUNGcENQMmgtSWhjUnFzTGVWeGPSAboBQVVfeXFMUG1tNUlycWZ6eEpIa25IcW9RV0pFMkVnOFI3bndWOFM1ejFjSXBLLTZFTEdPdUxOa2JDT1RKU3pUbFd2Q1FtZ2ZsWkkyX1NOaTJNVFByaWJGRlhBOEJ2c2pXdWpYbzZ2OUgtZmUwMU9HLW9feTdNMkV6QkF6ZERlV1YyN29QN05tNXNIQVBNWHU0TG5pN2g2OUNnaE9XeVBMYUNBbXlPd01XcTFvWGtHV28wUG9NT2Z1OEN3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797782446.0
-    },
-    {
-        "id": "88a7b14b8d",
-        "title_fa": "افشای دروغ حاکمیت درباره محاصره دارویی ایران توسط آمریکا",
-        "title_en": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
-        "summary": [
-            "ستاد فرماندهی مرکزی آمریکا اعلام کرد بیش از ۱۰۰ کشتی حامل اقلام بشردوستانه با مجوز واشنگتن از محاصره دریایی عبور کرده‌اند.",
-            "این آمار ادعاهای مکرر مقامات ج·م·ه·و·ر·ی ا·س·لا·م·ی مبنی بر قطع دارو و غذا توسط تحریم‌ها را کاملاً رسوا می‌کند.",
-            "نیروهای آمریکایی از ورود کالاهای مجاز پزشکی و غذایی به بنادر ایران با وجود اعمال محاصره آهنین جلوگیری نکرده‌اند."
-        ],
-        "impact": "فروپاشی روایت رسمی حاکمیت درباره تحریم‌های غذایی و دارویی در افکار عمومی.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/us/articles/us-lets-122-humanitarian-ships-015123904.html",
-        "clean_url": "https://www.yahoo.com/news/us/articles/us-lets-122-humanitarian-ships-015123904.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/a9e65526731cf48648862fc3fa4e0f627688a1d10bf8e388e2681c750a334857/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2F4acc657baf2706ec93c5d23bfc15374c.png",
-        "timestamp": 1797782400.0
     }
 ]
