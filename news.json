@@ -331,6 +331,24 @@
         "timestamp": 1797955440.0
     },
     {
+        "id": "2d12574390",
+        "title_fa": "ریزش قیمت نفت با عقب‌نشینی موقت تـر‌امـپ از اقدام نظامی",
+        "title_en": "Oil Prices Slip After Trump Signals No Immediate US Attack on Iran",
+        "summary": [
+            "بازار نفت پس از سیگنال تـر‌امـپ مبنی بر عدم برنامه فوری برای حمله نظامی به جـمـهـورۍ اسـلامـی آرام گرفت.",
+            "تـر‌امـپ مدعی شد پدافند تـهـران منهدم شده و تصمیم بعدی آمریکا به رفتار حکومت بستگی دارد."
+        ],
+        "impact": "کاهش نسبی قیمت نفت برنت و تخلیه بخشی از هیجان کاذب بازار انرژی",
+        "tag": "نفت",
+        "urgency": 7,
+        "sentiment": -0.2,
+        "source": "Arab Times",
+        "url": "https://www.arabtimesonline.com/news/oil-prices-slip-after-trump-signals-no-immediate-us-attack-on-iran/",
+        "clean_url": "https://www.arabtimesonline.com/news/oil-prices-slip-after-trump-signals-no-immediate-us-attack-on-iran",
+        "image": "http://www.bing.com/th?id=ONUT.9wn2nXyoFlvIPa3H2omOUA&pid=News",
+        "timestamp": 1797955260.0
+    },
+    {
         "id": "bf4e38d95c",
         "title_fa": "خط و نشان ترامپ برای ج.ا در دیدار با آیزنکوت",
         "title_en": "Trump, Eisenkot Signal Unity on Iran, Gaza After First Face-to-Face Talks",
@@ -5483,23 +5501,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOME1pY2VvSW0tV2JibWU0emRtMVBDLTJ3b28xY0FDRUU3QTZOa1JLMXE3OU56WjFNbk5DajJpVnFUNDdZR25leVMwYXlpOFNBZXdkYmRTMG5PVWdXcXl0bmR4X3hwTVpoZnVnYUxpaXRNVlg3WG1KdHFmb3ZhRVg0WExtcERuYUlheTJuaWRUTnc",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797754270.0
-    },
-    {
-        "id": "fe40b22351",
-        "title_fa": "سرکوب خونین معترضان و وضعیت وخیم زندان‌ها",
-        "title_en": "Netanyahu postpones planned statement on Iran – Israeli media",
-        "summary": [
-            "روایت دستگیرشدگان از شلیک مستقیم نیروهای امنیتی به سمت مردم در جریان اعتراضات.",
-            "پر شدن زندان‌ها از بازداشتی‌های ضرب‌وجرح شده و شرایط غیرحیوانی نگهداری آنان."
-        ],
-        "impact": "تشدید خشم عمومی و عمیق‌تر شدن شکاف میان ملت و حکومت.",
-        "tag": "اعتراضات",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612203061",
-        "clean_url": "https://www.iranintl.com/en/202612203061",
-        "image": "http://www.bing.com/th?id=ONUT.ctBY1W0gtUt53VTKv7irvQ&pid=News",
-        "timestamp": 1797754080.0
     }
 ]
