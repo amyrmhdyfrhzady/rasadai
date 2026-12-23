@@ -1,5 +1,24 @@
 [
     {
+        "id": "4d98afb263",
+        "title_fa": "جنگ حکومت با آیین‌های باستانی ایرانی",
+        "title_en": "Qatar warns of 'dangerous escalation' after Iran targets LNG carrier",
+        "summary": [
+            "حکومت سال‌هاست تلاش می‌کند با تغییر نام یا ممنوعیت جشن‌هایی مثل یلدا، چهارشنبه‌سوری و روز کوروش، هویت ملی ایرانیان را سرکوب کند.",
+            "آیین‌های باستانی به سنگر مقاومت مدنی مردم در برابر ایدئولوژی حکومتی تبدیل شده‌اند.",
+            "دستگاه امنیتی حتی پس از تغییرات اجباری، همچنان در خیابان‌ها با شادی مردم درگیر می‌شود."
+        ],
+        "impact": "شکست سیاست‌های عقیدتی حکومت در تغییر هویت تاریخی جامعه ایران",
+        "tag": "هویت ملی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612234717",
+        "clean_url": "https://www.iranintl.com/en/202612234717",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/fb1c0c7d0c4ad7197e6f4f90d9c7b27099c05bb3-1454x1082.png?rect=6,0,1443,1082&amp;w=320&amp;h=240&amp;q=90&amp;fit=max&amp;auto=format",
+        "timestamp": 1798054320.0
+    },
+    {
         "id": "bd1435877a",
         "title_fa": "جهش نفت با گره خوردن تنش‌های ونزوئلا، روسیه و تهدید تهران",
         "title_en": "Venezuela, Russia Disruptions Extend Crude Gains, As Iran Vows Revenge For IRGC Killings",
@@ -5495,23 +5514,5 @@
         "clean_url": "https://japantoday.com/category/business/behind-china's-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains2",
         "image": "https://www.bing.com/th?id=ONUT.bR19y2XjbrsYKeYDzERY1Q",
         "timestamp": 1797804665.918346
-    },
-    {
-        "id": "5f80a28168",
-        "title_fa": "بن‌بست در کنگره آمریکا بر سر لایحه دفاعی و پروندە ای-ران",
-        "title_en": "Iran conflict takes center stage as Democrats block defense bill",
-        "summary": [
-            "دموکرات‌ها در کنگره آمریکا مانع تصویب لایحه دفاعی شدند تا تنش‌ها با ج-مهوری ا-سلامی ابعاد تازه‌ای به خود بگیرد.",
-            "موضوع مواجهه با ت-ه-ران به محور اصلی درگیری‌های سیاسی بین احزاب در واشنگتن تبدیل شده است."
-        ],
-        "impact": "فلج شدن موقت روند بودجه‌ریزی نظامی آمریکا به دلیل اختلاف نظر بر سر نحوه مهار ت-ه-ران",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56VlZCV0UwbEZxLTRacXpZUlhLZEJuaml0YjJWbW92SERZWEo4YXZ6VjRCekwycDRKak51VU13OE1FLUVaS01GbTJxSzVxSnRhVnZLTWhB?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56VlZCV0UwbEZxLTRacXpZUlhLZEJuaml0YjJWbW92SERZWEo4YXZ6VjRCekwycDRKak51VU13OE1FLUVaS01GbTJxSzVxSnRhVnZLTWhB",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797804269.0
     }
 ]
