@@ -110,6 +110,24 @@
         "timestamp": 1798057500.0
     },
     {
+        "id": "b620328b41",
+        "title_fa": "ترامپ: اقدام نظامی علیه ایران فوری نیست",
+        "title_en": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+        "summary": [
+            "دیدار دونالد ترامپ با گادی آیزنکوت، رئیس پیشین ستاد ارتش اسرائیل، محور اصلی ارزیابی‌های تازه درباره پرونده ایران است.",
+            "ترامپ در گفت‌وگو با اکسیوس تأکید کرد که در شرایط کنونی، حمله نظامی به ایران در دستور کار فوری قرار ندارد."
+        ],
+        "impact": "کاهش موقت هیجان کاذب در بازارهای مالی و فروکش کردن نسبی تب تنش‌های نظامی در منطقه",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": 0.2,
+        "source": "Axios",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798056066.0
+    },
+    {
         "id": "4d98afb263",
         "title_fa": "جنگ حکومت با آیین‌های باستانی ایرانی",
         "title_en": "Qatar warns of 'dangerous escalation' after Iran targets LNG carrier",
@@ -5495,23 +5513,5 @@
         "clean_url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
         "image": "http://www.bing.com/th?id=ONUT.8kR3CjF9n5h05exlCrU_RQ&pid=News",
         "timestamp": 1797818460.0
-    },
-    {
-        "id": "57cda454e1",
-        "title_fa": "کمبود موشک و انتقال ۱۹ هزار نظامی آمریکا به خاورمیانه",
-        "title_en": "Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says",
-        "summary": [
-            "انتقال هزاران نظامی از اقیانوس آرام به منطقه تحت امر سنتکام برای مقابله با ایران.",
-            "اعتراف مقام ارشد نظامی آمریکا به کاهش ذخایر موشکی و فشار سنگین جنگ بر توان رزمی."
-        ],
-        "impact": "تنش با ایـران ظرفیت نظامی آمریکا در سایر مناطق را تحت فشار شدید قرار داده است.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Military.com",
-        "url": "https://www.military.com/iran-war-pulls-19000-pacific-troops-as-missile-stocks-run-low-top-admiral-says",
-        "clean_url": "https://www.military.com/iran-war-pulls-19000-pacific-troops-as-missile-stocks-run-low-top-admiral-says",
-        "image": "http://www.bing.com/th?id=ONUT.J25qXl2jlN9cJaLlDo0MUQ&pid=News",
-        "timestamp": 1797818400.0
     }
 ]
