@@ -1,5 +1,24 @@
 [
     {
+        "id": "2d9d737d29",
+        "title_fa": "دستور کار جدید ترامپ؛ حمایت از اقدام نظامی علیه حماس و خروج از سوریه",
+        "title_en": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+        "summary": [
+            "دونالد ترامپ در دیدار با نخست‌وزیر جدید اسرائیل تاکید کرد که در صورت امتناع حماس از خلع سلاح، از عملیات نظامی حمایت می‌کند.",
+            "واشنگتن انتظار دارد تل‌آویو اراضی اشغالی را به سوریه بازگرداند.",
+            "این دیدار نشان‌دهنده تغییر موازنه‌ها و آغاز همکاری نزدیک‌تر دولت جدید اسرائیل با سیاست‌های آمریکا در منطقه است."
+        ],
+        "impact": "تغییر معادلات نظامی در غزه و سوریه تحت فشار مستقیم کاخ سفید",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": 0.2,
+        "source": "Arab News",
+        "url": "https://www.arabnews.com/middle-east/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-3017472",
+        "clean_url": "https://www.arabnews.com/middle-east/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria-3017472",
+        "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/52d8c7a6-2aba-4bc1-94e1-e4a3dd338eb9.webp",
+        "timestamp": 1797984060.0
+    },
+    {
         "id": "a3dd31c3f1",
         "title_fa": "آغاز دیدار ترامپ و نخست‌وزیر جدید ایـ.سـ.راییـ.ل در فلوریدا",
         "title_en": "Trump, Israel's new leader begin talks, opening new chapter in ties",
@@ -348,6 +367,24 @@
         "clean_url": "https://finance.yahoo.com/energy/articles/opec-loses-grip-oil-markets-210000030.html",
         "image": "http://www.bing.com/th?id=ONUT.Zd8Rs5DrcYGmdzZCwu43XQ&pid=News",
         "timestamp": 1797944400.0
+    },
+    {
+        "id": "2e57a90ef9",
+        "title_fa": "دور زدن تحریم‌های آمریکا با میلیاردها دلار طلا",
+        "title_en": "Iran is using billions in gold to elude Trump's 'stranglehold'",
+        "summary": [
+            "دولت جـ.ـمهوری اسـ.ـلامی، نهادهای وابسته به رهبری و سپاه پاسداران از طریق واردات ۶۵ تن شمش طلا به ارزش نزدیک به ۶ میلیارد دلار تلاش کرده‌اند تحریم‌های مالی را بی‌اثر کنند.",
+            "این محموله‌های طلا به عنوان راه تنفس اقتصادی برای نهادهای تحریم‌شده از جمله بانک مرکزی مورد استفاده قرار گرفته است."
+        ],
+        "impact": "تلاش سیستماتیک حاکمیت برای دور زدن فشار حداکثری اقتصادی از طریق دارایی‌های نقدشونده",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "eKathimerini",
+        "url": "https://www.ekathimerini.com/nytimes/1325296/iran-is-using-billions-in-gold-to-elude-trumps-stranglehold/",
+        "clean_url": "https://www.ekathimerini.com/nytimes/1325296/iran-is-using-billions-in-gold-to-elude-trumps-stranglehold",
+        "image": "https://www.ekathimerini.com/wp-content/uploads/2026/12/IRAN_GOLD_3-660x370.jpg",
+        "timestamp": 1797943260.0
     },
     {
         "id": "891055e63d",
@@ -5466,41 +5503,5 @@
         "clean_url": "https://punchng.com/iran-to-shut-down-government-on-tuesday-to-conserve-fuel",
         "image": "http://www.bing.com/th?id=ONUT.qwXkH1tm1wW_AfxeuQMs8g&pid=News",
         "timestamp": 1797751080.0
-    },
-    {
-        "id": "093a569bd5",
-        "title_fa": "تحریم دو شرکت و سه مقام هندی به دلیل رابطه با ایران",
-        "title_en": "2 Indian companies, their 3 officials target of US’ Iran-related sanctions",
-        "summary": [
-            "ایالات متحده در ادامه فشارها بر شبکه تجاری مرتبط با ایران، شرکت‌ها و افراد هندی را هدف قرار داد.",
-            "واشنگتن با این اقدام به شرکت‌های آسیایی هشدار داد که دور زدن محدودیت‌های مالی هزینه سنگینی دارد."
-        ],
-        "impact": "افزایش ریسک همکاری‌های تجاری بین‌المللی با تهران و تنگ‌تر شدن حلقه محدودیت‌ها",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The Hitavada",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSDhMWV9xc1RpWVoxNnZSc3lGdERXUGE4RXhOa1JGM1o3eVc0dndBSkdpall0Qm5OaEx4cEJtM2Z6RUtINnV2bF80SFpKMHREX0RvcjAwTWpSVEFENzk3Mi0xaXRBVjdpdE93ZnBMUTIyMVZGZFF1TUs4MEtaQmJOcTgzekRUM2RUWmNrdVZhRFdrTkhCV3BaZGl2b252ek03WTd5THNfZmJXOHJLdUZYT0xPYWw4Q1hpUGhNOWxROTE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSDhMWV9xc1RpWVoxNnZSc3lGdERXUGE4RXhOa1JGM1o3eVc0dndBSkdpall0Qm5OaEx4cEJtM2Z6RUtINnV2bF80SFpKMHREX0RvcjAwTWpSVEFENzk3Mi0xaXRBVjdpdE93ZnBMUTIyMVZGZFF1TUs4MEtaQmJOcTgzekRUM2RUWmNrdVZhRFdrTkhCV3BaZGl2b252ek03WTd5THNfZmJXOHJLdUZYT0xPYWw4Q1hpUGhNOWxROTE",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797749967.0
-    },
-    {
-        "id": "47d2be1bdc",
-        "title_fa": "خط و نشان مجلس خبرگان برای منتقدان خ-ام-ن-ه-ای",
-        "title_en": "Iran’s Assembly of Experts threatens Khamenei critics after former president calls for reform",
-        "summary": [
-            "مجلس خبرگان با تهدید منتقدان، عملاً هرگونه بحث درباره اصلاحات ساختاری را خط قرمز امنیتی اعلام کرد.",
-            "خاتمی با طرح بحث اصلاحات، شکاف در بدنه حاکمیت را عیان کرد اما خبرگان با تکیه بر اصل ۱۷۷، راه هرگونه تغییر قانونی را مسدود می‌داند."
-        ],
-        "impact": "افزایش فشار امنیتی بر چهره‌های سیاسی و بستن فضای نقد درون‌حاکمیتی.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.8,
-        "source": "The Jerusalem Post on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-s-assembly-of-experts-threatens-khamenei-critics-after-former-president-calls-for-reform/ar-AA2jZntS",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-s-assembly-of-experts-threatens-khamenei-critics-after-former-president-calls-for-reform/ar-AA2jZntS",
-        "image": "http://www.bing.com/th?id=ONUT.XUWyqFlaxDyM4zgBifQq1A&pid=News",
-        "timestamp": 1797749576.0
     }
 ]
