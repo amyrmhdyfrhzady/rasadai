@@ -186,6 +186,24 @@
         "timestamp": 1798011000.0
     },
     {
+        "id": "9fbeab6d81",
+        "title_fa": "ترور دانشمند ارشد و ضربه سنگین به پروژه شیمیایی ج.ا",
+        "title_en": "Iran didn’t see this coming at all: A car bomb killed the scientist who reportedly led its chemical weapons project",
+        "summary": [
+            "انفجار خودروی بمب‌گذاری شده در نزدیکی تهران، یکی از مهره‌های کلیدی پروژه‌های تسلیحاتی را حذف کرد.",
+            "مقامات نظامی و امنیتی تهران از وعده انتقام سخت گفته‌اند، در حالی که این رویداد نشان‌دهنده نفوذ عمیق امنیتی است."
+        ],
+        "impact": "آسیب جدی به بخش تسلیحاتی و افزایش بی‌سابقه ترس امنیتی در بدنه نظامی حاکمیت.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-didn-t-see-this-coming-at-all-a-car-bomb-killed-the-scientist-who-reportedly-led-its-chemical-weapons-project/ar-AA2kceIl",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-didn-t-see-this-coming-at-all-a-car-bomb-killed-the-scientist-who-reportedly-led-its-chemical-weapons-project/ar-AA2kceIl",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798002587.0
+    },
+    {
         "id": "e55da245ab",
         "title_fa": "توافق آمریکا و اسرائیل برای مهار تسلیحاتی ج.ا",
         "title_en": "Eisenkot, Trump agree to block Iran's chemical weapons development, expand security cooperation",
@@ -202,6 +220,24 @@
         "clean_url": "https://www.msn.com/en-ca/news/other/eisenkot-trump-agree-to-block-iran-s-chemical-weapons-development-expand-security-cooperation/ar-AA2kb4eD",
         "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kaqnr.img?w=768&h=432&m=6&x=176&y=114&s=716&d=284",
         "timestamp": 1798002005.0
+    },
+    {
+        "id": "6e47ab32af",
+        "title_fa": "سازمان ملل: تشدید سرکوب داخلی با بهانه تنش‌های منطقه‌ای",
+        "title_en": "Iran: Repression intensifies a year after protest crackdown",
+        "summary": [
+            "هیئت حقیقت‌یاب سازمان ملل هشدار داد حاکمیت از درگیری‌ها با آمریکا و اسرائیل به عنوان پوششی برای اعدام‌ها و سرکوب بیشتر استفاده می‌کند.",
+            "مصونیت آمران سرکوب و بسته‌شدن مسیر دادخواهی، چرخه خشونت را در جامعه عمیق‌تر کرده است."
+        ],
+        "impact": "افزایش فشارهای حقوق بشری بین‌المللی بر ج.ا همزمان با بحران‌های داخلی.",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "UN News",
+        "url": "https://news.un.org/en/story/2026/12/1169062",
+        "clean_url": "https://news.un.org/en/story/2026/12/1169062",
+        "image": "http://www.bing.com/th?id=ONUT.8rNBFamyYcUrdIBI2DBqig&pid=News",
+        "timestamp": 1798001400.0
     },
     {
         "id": "b018155160",
@@ -5476,41 +5512,5 @@
         "clean_url": "https://www.azernews.az/region/269583.html",
         "image": "http://www.bing.com/th?id=ONUT.JN_saj5Kz8ufSLLHh0gkoQ&pid=News",
         "timestamp": 1797781260.0
-    },
-    {
-        "id": "509f6b57c7",
-        "title_fa": "ممنوعیت انتشار بازی جی‌تی‌ای ۶ در داخل کشور",
-        "title_en": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-        "summary": [
-            "حکومت با ۳۰ میلیون گیمر فعال در ایران، از گسترش فرهنگ مدرن و آزاد وحشت دارد.",
-            "بهانه همیشگی خشونت و جرایم، این بار برای سانسور یک بازی ویدیویی پرطرفدار استفاده شد."
-        ],
-        "impact": "تشدید فاصله عمیق میان نسلی و شکست قطعی سانسورهای دیجیتال",
-        "tag": "اجتماعی",
-        "urgency": 4,
-        "sentiment": -0.5,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-        "clean_url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-        "image": "http://www.bing.com/th?id=ONUT.MjhoYmBT6eP3bbYyNb-dHA&pid=News",
-        "timestamp": 1797781140.0
-    },
-    {
-        "id": "c3ec35931e",
-        "title_fa": "بازتاب جنگ ای-ران در مرور مهم‌ترین رویدادهای سال وال‌استریت ژورنال",
-        "title_en": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-        "summary": [
-            "نشریه معتبر وال‌استریت ژورنال بحران و جنگ مربوط به ای-ران را در کنار هوش مصنوعی به عنوان اخبار کلیدی سال معرفی کرد.",
-            "قرار گرفتن تنش‌های نظامی با ای-ران در صدر اخبار جهان، گویای عمق بحران‌های امنیتی شکل گرفته در منطقه است."
-        ],
-        "impact": "تثبیت جایگاه بحران ای-ران به عنوان کانون اصلی تمرکز رسانه‌های اقتصادی و سیاسی جهان.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXZFanFiZUZ1UVNsSXZTOHgtT0w0V3l4SEo0aDhxcjE0QkZLOTl6QUdWZVBZdkNzSnRYdkpleGNxSTBSTTd0bXNHYmhjTHZWT3pocjRUQ2V5SDVYXzRCcTkwcXN6WWkwMGF5UE1QTWJ2NUlZMWZQZHY0UkFVSUhmMktrdGZJeXFEaV9VME15bXlaOVNZX1JUcjZJeDQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797779219.0
     }
 ]
