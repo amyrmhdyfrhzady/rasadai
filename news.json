@@ -1,5 +1,25 @@
 [
     {
+        "id": "d6158bb219",
+        "title_fa": "فشار واشنگتن بر اروپا برای مذاکره با مسکو درباره اوکراین",
+        "title_en": "Press review: Kushner urges Europe-Moscow talks as Ukraine's EU bid divides bloc",
+        "summary": [
+            "خبرگزاری تاس به نقل از رسانه‌های آمریکایی و جرد کوشنر، فرستاده ویژه ترامپ، گزارش داد که واشنگتن ارائه تضمین امنیتی به کی‌یف را به توافق مستقیم بروکسل و مسکو مشروط کرده است.",
+            "سفارت آلمان در روسیه به روزنامه ایزوستیا اعلام کرد که مشارکت کشورهای اروپایی در مذاکرات چندجانبه اوکراین به موافقت و تماس طرف روسی بستگی دارد.",
+            "بر اساس مرور مطبوعات روسیه توسط تاس، چشم‌انداز عضویت اوکراین در اتحادیه اروپا، اختلافات درون این اتحادیه بر سر گسترش و پذیرش اعضای جدید را تشدید کرده است.",
+            "در بخش دیگری از این گزارش‌ها آمده است که افزایش تولید نفت آمریکا، صادرات نفت روسیه در سال ۲۰۲۷ را با تهدید روبه‌رو می‌کند."
+        ],
+        "impact": "بر اساس گزارش تاس، شرط‌گذاری واشنگتن می‌تواند روند تضمین‌های امنیتی اوکراین را به گفتگوی مستقیم اروپا و روسیه وابسته کرده و شکاف‌های اتحادیه اروپا را پررنگ‌تر کند.",
+        "tag": "دیپلماسی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/pressreview/2239747",
+        "clean_url": "https://tass.com/pressreview/2239747",
+        "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261223/1497101.jpg",
+        "timestamp": 1798020000.0
+    },
+    {
         "id": "30a3bd0826",
         "title_fa": "تحسین آیزنکوت توسط ترامپ پس از مذاکرات خاورمیانه",
         "title_en": "Trump praises Eisenkot after talks on Syria withdrawal, Saudi normalization, Iran",
@@ -5488,23 +5508,5 @@
         "clean_url": "https://www.iranintl.com/en/202612208612",
         "image": "http://www.bing.com/th?id=ONUT.k0JLNsITZCvjTaRxjZ1RJQ&pid=News",
         "timestamp": 1797769020.0
-    },
-    {
-        "id": "c26d422bad",
-        "title_fa": "رایزنی‌های فشرده درباره روابط واشنگتن، تل‌آویو و تهدیدات تهران",
-        "title_en": "Huckabee talks US-Israel ties, Iran, Eisenkot’s visit, Holy Land Christians and more",
-        "summary": [
-            "مایک هاکبی در گفت‌وگو با فاکس نیوز ابعاد تازه‌ای از روابط استراتژیک آمریکا و اسرائیل را بررسی کرد.",
-            "پرونده تهدیدات ج.ا و تحولات امنیتی منطقه از محورهای اصلی این گفت‌وگو بود."
-        ],
-        "impact": "تقویت هماهنگی‌های دیپلماتیک و امنیتی میان متحدان غربی و منطقه‌ای علیه تهران.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OZDZ2UDlTWDlRNXBIRDRRd3c1NTJ2ZzRVbWpwUWRPc1dYNmZ5R1hQYm9KRFJaaXJGaEJQOE5STFJGam9PWTBoWTJlOXNNaWFfcGlOU0Vn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OZDZ2UDlTWDlRNXBIRDRRd3c1NTJ2ZzRVbWpwUWRPc1dYNmZ5R1hQYm9KRFJaaXJGaEJQOE5STFJGam9PWTBoWTJlOXNNaWFfcGlOU0Vn",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797767602.0
     }
 ]
