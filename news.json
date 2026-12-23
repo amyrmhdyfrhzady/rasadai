@@ -366,6 +366,24 @@
         "timestamp": 1797961320.0
     },
     {
+        "id": "d74a62d3d1",
+        "title_fa": "دیدار ترامپ و آیزنکوت در مارآلاگو درباره غزه و ایران",
+        "title_en": "Trump, Eisenkot Meet at Mar-a-Lago: What They Said about Gaza and Iran",
+        "summary": [
+            "دونالد ترامپ در دیدار با گادی آیزنکوت چراغ سبز نشان داد تا حملات به غزه شدت بگیرد.",
+            "هیچ برنامه فوری و نظامی جدیدی علیه جـمـهـورۍ اسـلامـۍ در دستور کار ترامپ قرار نگرفته است."
+        ],
+        "impact": "تغییر احتمالی شدت درگیری‌ها در غزه و رویکرد فعلاً احتیاط‌آمیز ترامپ در قبال تهران.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.3,
+        "source": "Palestine Chronicle",
+        "url": "https://www.palestinechronicle.com/trump-eisenkot-meet-at-mar-a-lago-what-they-said-about-gaza-and-iran/",
+        "clean_url": "https://www.palestinechronicle.com/trump-eisenkot-meet-at-mar-a-lago-what-they-said-about-gaza-and-iran",
+        "image": "https://www.palestinechronicle.com/wp-content/uploads/2026/12/Trump_Eisenkot_Mar-a-Lago_video.png",
+        "timestamp": 1797958320.0
+    },
+    {
         "id": "da01088894",
         "title_fa": "ترور رضا شهرابی فراهانی؛ بازگشت اسرائیل به جنگ سایه",
         "title_en": "Iranian scientist's assassination signals possible return to Israeli shadow war",
@@ -5481,24 +5499,5 @@
         "clean_url": "https://www.iranintl.com/en/202612201277",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/e247bbedd422e916598a0469271e417cb751d918-7935x5290.jpg?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1797760920.0
-    },
-    {
-        "id": "d92699d193",
-        "title_fa": "ترور مشکوک متخصص ارشد نظامی در غرب تهران",
-        "title_en": "Deadly explosions near Tehran: Iran reports targeted killing of senior expert",
-        "summary": [
-            "انفجار خودرو در صفادشت تهران، یک متخصص حوزه ارتباطات و هوافضا را به کام مرگ کشاند.",
-            "تضاد در گزارش‌های رسانه‌های حکومتی درباره هویت قربانی، نشان‌دهنده سردرگمی امنیتی در لایه‌های حفاظتی ج.ا است.",
-            "این عملیات دقیق، نفوذ اطلاعاتی به پروژه‌های حساس ماهواره‌ای و ارتباطی را بیش از پیش عیان کرد."
-        ],
-        "impact": "ضربه حیثیتی به پروژه‌های هوافضای ج.ا و اثبات نفوذ امنیتی در قلب پایتخت.",
-        "tag": "امنیتی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Israel National News",
-        "url": "https://www.israelnationalnews.com/news/439103",
-        "clean_url": "https://www.israelnationalnews.com/news/439103",
-        "image": "http://www.bing.com/th?id=ONUT.7Zel2YApM51yv9zELwNREw&pid=News",
-        "timestamp": 1797759600.0
     }
 ]
