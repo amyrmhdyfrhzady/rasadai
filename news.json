@@ -500,6 +500,25 @@
         "timestamp": 1797965700.0
     },
     {
+        "id": "a2970d9302",
+        "title_fa": "تشدید بحران معیشتی در ایران یک سال پس از ا.ع.ت.ر.ا.ض.ا.ت",
+        "title_en": "Iran’s Cost-of-Living Crisis Deepens a Year After Protests",
+        "summary": [
+            "به گزارش دکن کرونیکل، یک سال پس از اعتصاب کسبه پاساژ علاءالدین در ۲۸ دسامبر ۲۰۲۵ بر سر سقوط ارزش ریال، سینا عبدالولی از فروشندگان بازار بزرگ تهران وضعیت اقتصادی کنونی را «فاجعه‌بار» توصیف کرده است.",
+            "بر اساس این گزارش، ا.ع.ت.ر.ا.ض.ا.ت سراسری در روزهای ۸ و ۹ ژانویه به اوج رسید؛ مقامات ایرانی آمار کشته‌شدگان ناآرامی‌ها را دست‌کم ۳ هزار نفر اعلام کرده‌اند، در حالی که گروه‌های حقوق بشری خارج از کشور تلفات ناشی از س.ر.ک.و.ب را بسیار بیشتر برآورد می‌کنند.",
+            "دکن کرونیکل همچنین می‌نویسد که پس از فروکش کردن ناآرامی‌ها، حملات گسترده آمریکا و اسرائیل به جنگی منطقه‌ای انجامید که بحران ایران را عمیق‌تر کرد و برخی در داخل کشور ح.ک.و.م.ت را عامل مشکلات خود می‌دانند."
+        ],
+        "impact": "تورم لجام‌گسیخته، افت ارزش ریال و تبعات جنگ منطقه‌ای، فشار معیشتی سنگینی بر بازار و شهروندان وارد کرده است.",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com/west-asia/irans-cost-of-living-crisis-deepens-a-year-after-protests-2016742",
+        "clean_url": "https://www.deccanchronicle.com/west-asia/irans-cost-of-living-crisis-deepens-a-year-after-protests-2016742",
+        "image": "http://www.bing.com/th?id=ONUT.sDEfuR0y392_ag4vMehP2g&pid=News",
+        "timestamp": 1797965460.0
+    },
+    {
         "id": "2902002039",
         "title_fa": "فلج‌شدن کامل شبکه انرژی جـمـهـورۍ اسـلا‌مـی و تعطیلی کشور",
         "title_en": "Iran's military says US not capable of approaching Iranian waters",
@@ -5490,23 +5509,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kVGVvY25NYlZySHlsU2t0Z1RuYmE5RHhmclRMazliUUNGaGU2LUlMWFpoSUFBMTl2N1pN",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797770032.0
-    },
-    {
-        "id": "903ef0d26b",
-        "title_fa": "یادآوری کشتار ۱۸ دی و قدرت مزارها در اعتراضات",
-        "title_en": "The one place Iran’s mullahs can’t bury the uprising is the cemetery – opinion",
-        "summary": [
-            "سالگرد کشتار جوانان وطن‌پرست در ۱۸ دی نزدیک است و یاد و خاطره جان‌باختگان راه آزادی زنده نگه داشته می‌شود.",
-            "حکومت سال‌ها پیش از انقلاب از مراسم سوگواری برای سازماندهی نیروهای مخالف استفاده کرد و اکنون این تاکتیک علیه خودشان به کار می‌رود."
-        ],
-        "impact": "مراسم‌های چهلم و تجمع در آرامستان‌ها به کانون‌های اصلی بازگشت اعتراضات و چالش امنیتی برای حکومت تبدیل شده‌اند.",
-        "tag": "اعتراضات",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "The Jerusalem Post",
-        "url": "https://www.jpost.com/opinion/article-918787",
-        "clean_url": "https://www.jpost.com/opinion/article-918787",
-        "image": "http://www.bing.com/th?id=ONUT.witT83ySRcjmbQDNqGWraw&pid=News",
-        "timestamp": 1797769140.0
     }
 ]
