@@ -1,5 +1,23 @@
 [
     {
+        "id": "d8188ca986",
+        "title_fa": "توقیف رمزارزهای مرتبط با سپاه و نیابتی‌ها توسط اسرائیل",
+        "title_en": "Israel seizes cryptocurrency wallets linked to Iran's IRGC and proxies",
+        "summary": [
+            "طبق گزارش یاهو، اسرائیل کیف‌پول‌های ارز دیجیتال متصل به سپاه پاسداران و گروه‌های نیابتی ایران را توقیف کرده است.",
+            "این عملیات با هدف مسدود کردن کانال‌های مالی غیررسمی و جلوگیری از جابه‌جایی سرمایه خارج از شبکه بانکی بین‌المللی انجام شده است."
+        ],
+        "impact": "محدود شدن یکی از مسیرهای غیربانکی انتقال پول برای سپاه و گروه‌های نیابتی.",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRks3enVwZFY4RzNWU2NWSDN4RVhaV0hub2ZwZk54SmZ6LVByeF9xb19VZjRwd2FwemFhRkFfamRBMVBmeHVpMlZudHU5ZHB5MDc1c0xLSjBqRnk4M1BRbGR5aGpVanZRMjc2alhnY1pPZE04QW53ZnNhNXhvTExxRnBJV1UwNk80T0J2SWk0dDZuV3NZRFUzUXpFR0Z1b3QxTXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRks3enVwZFY4RzNWU2NWSDN4RVhaV0hub2ZwZk54SmZ6LVByeF9xb19VZjRwd2FwemFhRkFfamRBMVBmeHVpMlZudHU5ZHB5MDc1c0xLSjBqRnk4M1BRbGR5aGpVanZRMjc2alhnY1pPZE04QW53ZnNhNXhvTExxRnBJV1UwNk80T0J2SWk0dDZuV3NZRFUzUXpFR0Z1b3QxTXc",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798107516.0
+    },
+    {
         "id": "db454e34f3",
         "title_fa": "اسرائیل نشنال نیوز: کشته شدن دانشمند ضربه‌ای سه‌گانه به ایران زد",
         "title_en": "Scientist’s killing deals Iran triple blow",
@@ -5505,23 +5523,5 @@
         "clean_url": "https://en.irna.ir/news/86356157/Iran-seeks-to-expand-private-sector-role-in-nuclear-technology",
         "image": "http://www.bing.com/th?id=ONUT.YBkZ4CSC9H2NgJwbELMeHw&pid=News",
         "timestamp": 1797850860.0
-    },
-    {
-        "id": "7cf807e5fd",
-        "title_fa": "دروغ بزرگ محسن رضایی درباره دور زدن تحریم‌های نفتی",
-        "title_en": "Iranian death toll in Iraq car explosion rises to three",
-        "summary": [
-            "محسن رضایی مدعی شده با انتقال نفت به پالایشگاه‌های کوچک می‌توان ارزش صادرات را ۵۰ درصد بالا برد.",
-            "کارشناسان حوزه انرژی تاکید می‌کنند این پالایشگاه‌ها اصلا تجهیزات لازم برای فرآوری نفت خام را ندارند و طرح رضایی غیرقابل اجراست."
-        ],
-        "impact": "ناتوانی جدی ساختار انرژی در جبران کسری صادرات نفت زیر ضرب تحریم‌ها.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612217769",
-        "clean_url": "https://www.iranintl.com/en/202612217769",
-        "image": "http://www.bing.com/th?id=ONUT.KSUqqBZVdFf0WL7AHiPoGg&pid=News",
-        "timestamp": 1797850260.0
     }
 ]
