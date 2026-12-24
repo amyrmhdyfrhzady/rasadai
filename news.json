@@ -1,5 +1,23 @@
 [
     {
+        "id": "e5754f94e6",
+        "title_fa": "تداوم اکتشافات نفتی روسیه؛ تثبیت صددرصدی ذخایر",
+        "title_en": "Russian ministry expects 100% oil reserve replacement this year",
+        "summary": [
+            "وزارت منابع طبیعی روسیه از تحقق کامل هدف جایگزینی ذخایر نفتی تا پایان سال خبر داد.",
+            "مسکو با وجود فشارهای تحریمی، توانسته روند حفظ و توسعه منابع انرژی خود را طبق برنامه حفظ کند."
+        ],
+        "impact": "تثبیت توانمندی‌های صادراتی انرژی روسیه در بازارهای جهانی علیرغم تحریم‌ها",
+        "tag": "انرژی",
+        "urgency": 4,
+        "sentiment": 0.3,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/economy/2240363",
+        "clean_url": "https://tass.com/economy/2240363",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798094400.0
+    },
+    {
         "id": "5087f52291",
         "title_fa": "کشته شدن یک غیرنظامی در حمله پهپادی به بریانسک",
         "title_en": "Elderly homeowner killed in enemy drone attack on village in Russia's Bryansk Region",
@@ -5497,24 +5515,5 @@
         "clean_url": "https://www.iranintl.com/en/202612211671",
         "image": "http://www.bing.com/th?id=ONUT.ER8Wbyq6ZhBem1b0Uni4YA&pid=News",
         "timestamp": 1797841440.0
-    },
-    {
-        "id": "42b3a49809",
-        "title_fa": "خط و نشان ترامپ برای تاسیسات زیرزمینی نطنز",
-        "title_en": "Trump Hints at Further Strike on 'Pickaxe Mountain'... Iran: 'Touch Even a Straw and You'll Face a Response You'll Regret'",
-        "summary": [
-            "ترامپ با اشاره مستقیم به تاسیسات زیرزمینی کوه کلنگ، احتمال حملات جدید را زنده نگه داشته است.",
-            "سخنگوی وزارت خارجه ج.ا در واکنشی عصبی، هرگونه تعرض به این سایت را با پاسخ پشیمان‌کننده تهدید کرد.",
-            "این تقابل لفظی نشان‌دهنده ورود به فاز جدیدی از تهدیدات مستقیم علیه زیرساخت‌های هسته‌ای است."
-        ],
-        "impact": "افزایش ریسک امنیتی و احتمال حملات هدفمند به سایت‌های هسته‌ای در آینده نزدیک.",
-        "tag": "هسته‌ای",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "en.fnnews.com",
-        "url": "https://en.fnnews.com/news/202612212214362236",
-        "clean_url": "https://en.fnnews.com/news/202612212214362236",
-        "image": "https://image.fnnews.com/resource/media/image/2026/11/30/202611302300009801_l.jpg",
-        "timestamp": 1797841260.0
     }
 ]
