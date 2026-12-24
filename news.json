@@ -1,5 +1,24 @@
 [
     {
+        "id": "8b41b36b90",
+        "title_fa": "چراغ سبز تهران به حزب‌الله برای تشدید فشارها در لبنان",
+        "title_en": "Iran greenlit Hezbollah protests in Lebanon, pledged support against Israel",
+        "summary": [
+            "تهران با حمایت مستقیم از تحرکات جدید حزب‌الله، تلاش می‌کند جایگاه سیاسی و عملیاتی این گروه را در ساختار لبنان حفظ کند.",
+            "این اقدام پیامی مستقیم به تل‌آویو است تا نشان دهد جبهه شمالی همچنان فعال نگه داشته می‌شود.",
+            "حاکمیت ایران علیرغم تمام فشارهای بین‌المللی، حفظ توازن نیروهای نیابتی را خط قرمز خود می‌داند."
+        ],
+        "impact": "عمق یافتن انسداد سیاسی در بیروت و بالا رفتن ریسک درگیری‌های منطقه‌ای.",
+        "tag": "نیابتی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9udnJ5YzlRVnR4aWNxbzFQSDFybVZodFVvZHhfcVViSUVQOFpLNGh0TWRRd05HYXdWdXQ3YU9kM2FrRnc3Z1hSSkNWcXlpcWZmTnhfb09KeUNURVg0?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9udnJ5YzlRVnR4aWNxbzFQSDFybVZodFVvZHhfcVViSUVQOFpLNGh0TWRRd05HYXdWdXQ3YU9kM2FrRnc3Z1hSSkNWcXlpcWZmTnhfb09KeUNURVg0",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798100204.0
+    },
+    {
         "id": "6b9bc116c4",
         "title_fa": "ادعای سپاه درباره انهدام پهپاد آمریکایی",
         "title_en": "IRGC says it shot down 60th US MQ-9 drone over southern Iran",
@@ -5499,23 +5518,5 @@
         "clean_url": "https://www.yahoo.com/news/politics/articles/donald-trump-iran-war-faces-170810343.html",
         "image": "http://www.bing.com/th?id=ONUT.eRwY4kLmrKJGeT64ocQsjg&pid=News",
         "timestamp": 1797844020.0
-    },
-    {
-        "id": "76b4616d9f",
-        "title_fa": "سایه تهدید نظامی ترامپ بر سر کوبا و تردید مقامات",
-        "title_en": "As Trump floats invading Cuba, caution flags go up — including from Rubio",
-        "summary": [
-            "دولت ترامپ پس از ونزوئلا، این بار تهدیدات نظامی برای تغییر حکومت کوبا را مطرح کرده است.",
-            "برخی سناتورهای ارشد و مقامات داخلی دولت نسبت به پیامد این رویکرد هشدار داده‌اند."
-        ],
-        "impact": "افزایش تنش‌های واشنگتن با کشورهای منطقه کارائیب گمانه‌زنی‌ها درباره عملیات ویژه را بالا برده است.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.3,
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/21/politics/marco-rubio-cuba-caution",
-        "clean_url": "https://www.cnn.com/2026/12/21/politics/marco-rubio-cuba-caution",
-        "image": "http://www.bing.com/th?id=ONUT.hYKHCM-E5rtfLkhNJ_kyHA&pid=News",
-        "timestamp": 1797843660.0
     }
 ]
