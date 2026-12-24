@@ -36,6 +36,24 @@
         "timestamp": 1798091269.0
     },
     {
+        "id": "0d22afdff8",
+        "title_fa": "حمله پهپادی شبانه به Rostov و تلفات غیرنظامی",
+        "title_en": "Ukrainian overnight attack on south Russia's Rostov Region kills one, injures six",
+        "summary": [
+            "حمله شبانه به منطقه روستوف در جنوب روسیه یک کشته و شش مجروح برجای گذاشت.",
+            "مقام‌های محلی این اقدام را حمله به غیرنظامیان توصیف کردند و امدادرسانی ادامه دارد."
+        ],
+        "impact": "افزایش تنش‌های مرزی و آسیب به زیرساخت‌های غیرنظامی در مناطق جنوبی روسیه.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/politics/2240349",
+        "clean_url": "https://tass.com/politics/2240349",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798089720.0
+    },
+    {
         "id": "c8282294a4",
         "title_fa": "ترامپ: آیزنکوت و نتانیاهو در قبال تـهـران هم‌نظرند",
         "title_en": "'They Are Like Twins On Iran': Trump Says Eisenkot Shares Netanyahu's Tough Stance - Report",
@@ -89,6 +107,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GRjA5YnBwNVZUTlVwSFcyQ1lMMnI2UEpfSU1ISEtxZjdINGNYYlR1d19DVGRXX2I3TGZ4VElpR2lZaWhSbGVoM2FLYUZGX1dwZk1uZ29CTk9adw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798083612.0
+    },
+    {
+        "id": "9afe0a8a09",
+        "title_fa": "ادعای مسکو درباره پایان توان تهاجمی ارتش اوکراین",
+        "title_en": "Ukrainian forces' offensive potential exhausted due to losses — Russian lawmaker",
+        "summary": [
+            "یک نماینده پارلمان روسیه مدعی شد توان تهاجمی ارتش اوکراین به دلیل تلفات سنگین تخلیه شده است.",
+            "ادامه مقاومت کی‌یف کاملاً به تجهیزات و نیروی انسانی اررسانی‌شده از سوی غرب وابسته است."
+        ],
+        "impact": "تلاش رسانه‌ای مسکو برای تضعیف روحیه حامیان غربی اوکراین.",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/politics/2240335",
+        "clean_url": "https://tass.com/politics/2240335",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798082760.0
     },
     {
         "id": "842d7b8555",
@@ -5479,41 +5515,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3FoT01mSXZvaHk1d3lfYlo3SEJpWE9RREZKdlZVSU00bXhJSzdkUWROVmJsVVNyM2Njay1NQ1ZENE4tVVgtYXhseUdHcWZ4eDFPYVBXTUh5LWJ4c2hyaFJPN3BqaUtfS1lnN09qVlhEejMxcTZCQzVlNkxSMExUSTFDdHhLNUV0aWFiVG1QenY3WWkwZW5fbXpiTkJwUTBQS0hKbG4yTlF5ODZUdzdxWnBiLWZDN0pHeFlCbk9nWTFpal93UElhM3pKWm9mOGZyMXhzQw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797838955.0
-    },
-    {
-        "id": "c5aea50938",
-        "title_fa": "ادعای سپاه درباره شکستن محاصره دریایی",
-        "title_en": "Iran Ready to Break Naval Blockade, IRGC General Says",
-        "summary": [
-            "فرماندهان سـپـاه در لافی جدید از آمادگی برای مقابله با هرگونه محاصره دریایی خبر دادند.",
-            "این اظهارات مصرف داخلی داشته و تلاشی برای سرپوش گذاشتن بر آسیب‌پذیری‌های نظامی است."
-        ],
-        "impact": "افزایش تنش‌های لفظی در آب‌های خلیج فارس و دریای عمان.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "WANA News Agency",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04X0tBbUlGNDlncXhRYXdsOE5wS3JXNUctRWk3QjBtZWRWV3BvN1JwZko4MTA3NFl0dFpYdVNqQXF2TDd5YnBYRDZJUlkzV3FmblJ2cTlwZFVSTUVfQ3RJUTY0SFZ6UVVxbjBCTzhIUGF2bmk0b2h2R2hlWWM?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04X0tBbUlGNDlncXhRYXdsOE5wS3JXNUctRWk3QjBtZWRWV3BvN1JwZko4MTA3NFl0dFpYdVNqQXF2TDd5YnBYRDZJUlkzV3FmblJ2cTlwZFVSTUVfQ3RJUTY0SFZ6UVVxbjBCTzhIUGF2bmk0b2h2R2hlWWM",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797838698.0
-    },
-    {
-        "id": "45fcbabcee",
-        "title_fa": "ترامپ: دموکرات‌ها با مسدود کردن بودجه نظامی به رژیم ایران «گواهی امید» دادند",
-        "title_en": "Trump: Democrats gave Iran 'hope certificate' by blocking NDAA",
-        "summary": [
-            "ترامپ صراحتاً اعلام کرد که هرگونه تعلل در تقویت بنیه نظامی آمریکا، چراغ سبزی به تهران برای ادامه ماجراجویی‌هاست.",
-            "او معتقد است دموکرات‌ها با سیاسی‌کاری در تصویب بودجه دفاعی، عملاً در جبهه مقابل فشار حداکثری قرار گرفته‌اند و باعث جسورتر شدن ج*هوری اس*لامی می‌شوند."
-        ],
-        "impact": "فشار سیاسی برای تصویب بودجه‌های نظامی سنگین‌تر با هدف مهار تهدیدات منطقه‌ای رژیم ایران.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "The Hill on MSN",
-        "url": "https://www.msn.com/en-us/news/politics/trump-democrats-gave-iran-hope-certificate-by-blocking-ndaa/ar-AA2k3HHv",
-        "clean_url": "https://www.msn.com/en-us/news/politics/trump-democrats-gave-iran-hope-certificate-by-blocking-ndaa/ar-AA2k3HHv",
-        "image": "http://www.bing.com/th?id=ONUT.Z2r8nLzJ6fwka8YN4jLjcg&pid=News",
-        "timestamp": 1797838461.0
     }
 ]
