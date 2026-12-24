@@ -1,5 +1,42 @@
 [
     {
+        "id": "8bf3ea6a89",
+        "title_fa": "هشدار مکرون به پزشکیان درباره اقدامات هک و خرابکاری",
+        "title_en": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
+        "summary": [
+            "امانوئل مکرون در تماس تلفنی با مسعود پزشکیان خواستار توقف فوری تحرکات خصمانه ج.ا علیه فرانسه شد.",
+            "پاریس تهران را به دست داشتن در حملات سایبری گسترده به سیستم‌های سرمایشی فروشگاه‌های زنجیره‌ای متهم کرد.",
+            "مقام‌های تهران ادعاهای دولت فرانسه را بی‌اساس خواندند اما فشار اروپا روی فعالیت‌های سایبری سپاه افزایش یافته است."
+        ],
+        "impact": "افزایش تنش‌های دیپلماتیک میان پاریس و تهران و احتمال وضع تحریم‌های جدید اروپایی علیه نهادهای سایبری.",
+        "tag": "سایبری",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/world/macron-says-he-asked-iranian-president-stop-hostile-actions-against-france-6736476",
+        "clean_url": "https://www.channelnewsasia.com/world/macron-says-he-asked-iranian-president-stop-hostile-actions-against-france-6736476",
+        "image": "https://www.bing.com/th?id=ONUT.trd5ZvgTGg8QHLnFahiWKw",
+        "timestamp": 1798145466.3153982
+    },
+    {
+        "id": "68019063b4",
+        "title_fa": "ترامپ: هیچ برنامه‌ای برای حمله نظامی به ایران وجود ندارد",
+        "title_en": "Trump says there's no plan to strike Iran after meeting with new Israeli prime minister",
+        "summary": [
+            "دونالد ترامپ پس از دیدار با نخست‌وزیر جدید اسرائیل اعلام کرد که فعلاً هیچ طرحی برای حمله نظامی به ج.ا روی میز نیست.",
+            "این موضع‌گیری نشان‌دهنده ترجیح رویکرد فشار حداکثری و تحریم‌های فلج‌کننده به جای درگیری مستقیم نظامی است."
+        ],
+        "impact": "کاهش التهاب مقطعی بازارهای مالی و ارزی پس از فروکش کردن احتمالات جنگی.",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "The National Desk",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFRfQmNDdG16ZmE1SlUxT3pFaFFRQ1ZRdWJtWFZwWGVoZVhlb1hzQ0ZEdDItRzl6TjV5bl8yUUdueU9lUU5IRHE2UW1lenFabldzOVNJODloakJ2a1hsM1hmczlqNGlCekJhdzRBUV9UWUNrSHlLZXZlTUZzdjVrOXN6OHZBVkdEYUh1YVFLUGZUMlZidTU1QkRLMGI1cXJIWW1kSDk5T1haOEJ3b0Y3N0JWT0U0ZUljRTNMdWlWbVRsU09OcmJyV3gxZlVoYzB6WDFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFRfQmNDdG16ZmE1SlUxT3pFaFFRQ1ZRdWJtWFZwWGVoZVhlb1hzQ0ZEdDItRzl6TjV5bl8yUUdueU9lUU5IRHE2UW1lenFabldzOVNJODloakJ2a1hsM1hmczlqNGlCekJhdzRBUV9UWUNrSHlLZXZlTUZzdjVrOXN6OHZBVkdEYUh1YVFLUGZUMlZidTU1QkRLMGI1cXJIWW1kSDk5T1haOEJ3b0Y3N0JWT0U0ZUljRTNMdWlWbVRsU09OcmJyV3gxZlVoYzB6WDFB",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798141511.0
+    },
+    {
         "id": "9c9a035b5d",
         "title_fa": "ادعای مین‌گذاری در تنگه هرمز در سایه بحران انرژی",
         "title_en": "Iran Claims More Hormuz Mine Strikes Amid Power Cuts And Russia Banking Push",
@@ -5477,42 +5514,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVejRoSFc4YlNSLXFGTFhOOWpHWVRaV0FJUjZOME9fRVY3MVFEVkh0YnZDdEtpZmJTdG5pLVAyMmQwMm1IUmtDbGwzcnBKaFY4RVNPZlhYMm5FUQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797899280.0
-    },
-    {
-        "id": "c5f23d2870",
-        "title_fa": "حمله مستقیم س-پ-ا-ه به کویت و تنش بی‌سابقه منطقه‌ای",
-        "title_en": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-        "summary": [
-            "هدف قرار دادن پایگاه هوایی علی‌السالم توسط س-پ-ا-ه، کویت را به طور مستقیم وارد دایره آتش درگیری‌های منطقه‌ای کرد.",
-            "ادعای حمله به سامانه پاتریوت آمریکا، نشان‌دهنده تغییر استراتژی س-پ-ا-ه از جنگ نیابتی به درگیری مستقیم با زیرساخت‌های نظامی آمریکا در کشورهای همسایه است.",
-            "بیانیه شدیداللحن وزارت خارجه کویت، شکاف عمیق دیپلماتیک و امنیتی میان تهران و کشورهای حاشیه خلیج‌فارس را به اوج رسانده است."
-        ],
-        "impact": "افزایش ریسک امنیتی در خلیج‌فارس و احتمال واکنش نظامی مستقیم آمریکا علیه مواضع س-پ-ا-ه.",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.9,
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-        "clean_url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-        "image": "http://www.bing.com/th?id=ONUT.I48bLiFn5Uh0kokSRqHD1A&pid=News",
-        "timestamp": 1797898440.0
-    },
-    {
-        "id": "c06bb5ca75",
-        "title_fa": "تعطیلی سراسری ادارات ایران به دلیل بحران شدید سوخت",
-        "title_en": "Iran announces nationwide closure of government offices for third time in a month amid growing fuel shortage",
-        "summary": [
-            "دولت برای سومین بار در یک ماه گذشته ناچار به تعطیلی ادارات شد.",
-            "بحرران ناترازی انرژی و کمبود سوخت اقتصاد کشور را مختل کرده است."
-        ],
-        "impact": "فلج شدن روزمره ادارات و مراکز دولتی زیر بار فشارهای انرژی.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Hindustan Times",
-        "url": "https://www.hindustantimes.com/world-news/iran-nationwide-closure-third-time-fuel-shortage-us-iran-war-trump-tehran-israel-101797922713878.html",
-        "clean_url": "https://www.hindustantimes.com/world-news/iran-nationwide-closure-third-time-fuel-shortage-us-iran-war-trump-tehran-israel-101797922713878.html",
-        "image": "http://www.bing.com/th?id=ONUT.xVNF7bydbnqYnUQuErBa1Q&pid=News",
-        "timestamp": 1797897600.0
     }
 ]
