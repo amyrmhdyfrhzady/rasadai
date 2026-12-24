@@ -38,6 +38,25 @@
         "timestamp": 1798077244.0
     },
     {
+        "id": "aa914782c0",
+        "title_fa": "محدودیت جدی اسپیس‌ایکس روی اینترنت استارلینک پهپادهای اوکراینی",
+        "title_en": "SpaceX reports widespread unauthorized use of Starlink by Ukrainian UAVs",
+        "summary": [
+            "شرکت اسپیس‌ایکس از استفاده گسترده و غیرمجاز از شبکه استارلینک برای هدایت پهپادهای جنگی در اوکراین خبر داد.",
+            "برای متوقف کردن این روند، سرعت پایانه‌های استارلینک در اوکراین به ۸۰ مایل بر ساعت محدود شد.",
+            "بخش عمده‌ای از این دسترسی‌های غیرمجاز از طریق نسخه‌های تجاری مینی خریداری‌شده از فروشگاه‌ها انجام شده است."
+        ],
+        "impact": "مختل شدن عملیات‌های پهپادی اوکراین و ایجاد چالش جدی در لجستیک ارتباطی میدان جنگ.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2240333",
+        "clean_url": "https://tass.com/world/2240333",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798077240.0
+    },
+    {
         "id": "266d48ce1b",
         "title_fa": "بحران گاز و تعطیلی صنایع در زمستان",
         "title_en": "Iran must cut household gas use to save factories, state media says",
@@ -5497,24 +5516,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdzZFazZXWUQxZm16QW5wUXIzVjB3dFpDWjA0Yzk3NVFISmpfMmtyNzNCN2puU29FbklVV1lpVTFYOUdBSHAwRktHWEd0Qlk5X20wdFlIb2t2Y2xwdUdOY3ZTWEVWUTJ4QmhCcnVSRnlRNnRXQzRLQlJ4Nm91Rnh5d3ctVk9tQUN1azF2UVlUeDYycUhoZzJGWXQzMUlNYXpWaWc",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797833506.0
-    },
-    {
-        "id": "24b65e58b2",
-        "title_fa": "دیدار گادی آیزنکوت و دونالد ترامپ در فلوریدا",
-        "title_en": "Gadi Eisenkot to meet Donald Trump in Florida as both sides seek a reset",
-        "summary": [
-            "نخست‌وزیر جدید اسرائیل برای مذاکره درباره پرونده ایران راهی اقامتگاه ترامپ شد.",
-            "مسائل مربوط به غزه، لبنان و عادی‌سازی روابط با عربستان در دستور کار این دیدار قرار دارد.",
-            "آیزنکوت این نشست را کوتاه و متمرکز بر منافع امنیتی اسرائیل توصیف کرد."
-        ],
-        "impact": "این دیدار می‌تواند راهبرد مشترک واشنگتن و تل‌آویو را در قبال تحولات منطقه‌ای و پرونده ایران شکل دهد.",
-        "tag": "دیپلماسی",
-        "urgency": 7,
-        "sentiment": 0.2,
-        "source": "The Irish Times",
-        "url": "https://www.irishtimes.com/world/middle-east/2026/12/21/gadi-eisenkot-to-meet-donald-trump-in-florida-as-both-sides-seek-a-reset/",
-        "clean_url": "https://www.irishtimes.com/world/middle-east/2026/12/21/gadi-eisenkot-to-meet-donald-trump-in-florida-as-both-sides-seek-a-reset",
-        "image": "https://www.irishtimes.com/resizer/v2/XKV2KHFNAJVCZOTWXCLLAMNOPI.jpg?auth=21597380c9b7ed542d340f3ef8f74ffe0363f57c40c3b43f2656b88dd668ee98&smart=true&width=800&height=533",
-        "timestamp": 1797832800.0
     }
 ]
