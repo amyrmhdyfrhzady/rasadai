@@ -1,5 +1,23 @@
 [
     {
+        "id": "db454e34f3",
+        "title_fa": "اسرائیل نشنال نیوز: کشته شدن دانشمند ضربه‌ای سه‌گانه به ایران زد",
+        "title_en": "Scientist’s killing deals Iran triple blow",
+        "summary": [
+            "رسانه اسرائیل نشنال نیوز در تیتر خبر خود مدعی شده است که کشته شدن یک دانشمند، ضربه‌ای سه‌گانه به ایران وارد کرده است.",
+            "در متن ارائه‌شده از این منبع، جزئیات بیشتری درباره هویت این دانشمند، زمان و مکان حادثه یا جزئیات این ضربه سه‌گانه ذکر نشده است."
+        ],
+        "impact": "بر اساس گزارش اسرائیل نشنال نیوز، این رویداد به عنوان یک ضربه سه‌گانه علیه ایران توصیف شده است.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "Israel National News",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KZEZueVAwb2w0Y25BemcwMU1IT3pvMFhiT3pGZTJHS1BTaXFsRkMtaktsQkFHSnBMa2ZRdkNZYjlDbk1TLS12aVBYOHZhSDFxbHJmRVFDalQ5Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KZEZueVAwb2w0Y25BemcwMU1IT3pvMFhiT3pGZTJHS1BTaXFsRkMtaktsQkFHSnBMa2ZRdkNZYjlDbk1TLS12aVBYOHZhSDFxbHJmRVFDalQ5Zw",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798105800.0
+    },
+    {
         "id": "ce21d12295",
         "title_fa": "گزارش تایمز آو اسرائیل از رویکرد ترامپ درباره آیزنکوت",
         "title_en": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern",
@@ -1104,6 +1122,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3hWTGRHcTVjOVZjLW5GWHFSb1otMlJLckxjXzRpR1R1YTVhZUx6ay1YWnBscmlabXpqSTdwazFJUEhKMVNmWVpWRVFKUzU5OWYtYWpiY3Z6TTZqenU3OHprb3dDRVJIcUpIQ0p2U1VYY2tMMUxFR1g2ajhIVXNZNjNWQU16LTFud2VSV3Nxang0Z3p0X3JhS0xSWlNTdlFBN2MtdjUtLXhFc1FqZWNLVjE4UkpFLWh5am9ZZG9lWngxY0UyWFZkUnZLNA",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798051005.0
+    },
+    {
+        "id": "c74c9e2a1a",
+        "title_fa": "ایران اینترنشنال: ترامپ برنامه فوری برای حمله به ایران ندارد",
+        "title_en": "Trump says he has no immediate plans to attack Iran",
+        "summary": [
+            "بر اساس تیتر منتشرشده در ایران اینترنشنال، دونالد ترامپ گفته است که برنامه فوری برای حمله به ایران ندارد.",
+            "متن همراه این خبر در ایران اینترنشنال به موضوع سنت‌های ملی ایران مانند یلدا، نوروز، چهارشنبه‌سوری و روز کوروش و چالش‌های پیشین بر سر برگزاری آن‌ها در برابر ایدئولوژی رسمی حکومت می‌پردازد.",
+            "به گزارش ایران اینترنشنال، پس از درگیری ۱۲ روزه ژوئن ۲۰۲۵ با اسرائیل و آمریکا، مقامات در ایران بیش از گذشته تلاش کرده‌اند از میراث باستانی و نام کوروش استقبال کنند."
+        ],
+        "impact": "طبق گزارش ایران اینترنشنال، مواضع ترامپ درباره نبود برنامه فوری حمله هم‌زمان با گزارش‌هایی از تغییر رویکرد مقامات ایران نسبت به نمادهای ملی منتشر شده است.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612237337",
+        "clean_url": "https://www.iranintl.com/en/202612237337",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/253a4018f0fbf2cb7f8656ebfc3348f9d8ff434c-4864x3240.jpg?rect=2,0,4860,3240&amp;w=576&amp;h=384&amp;q=90&amp;fit=max&amp;auto=format",
+        "timestamp": 1798050300.0
     },
     {
         "id": "c626395b04",
@@ -5484,41 +5521,5 @@
         "clean_url": "https://www.iranintl.com/en/202612210089",
         "image": "http://www.bing.com/th?id=ONUT.KSUqqBZVdFf0WL7AHiPoGg&pid=News",
         "timestamp": 1797849660.0
-    },
-    {
-        "id": "39ae67347d",
-        "title_fa": "افشای تناقض در دستورات نظامی تل‌آویو درباره حمله به ایران",
-        "title_en": "Report: IDF never received formal order to prepare for imminent Iran strike, despite Netanyahu’s claim",
-        "summary": [
-            "ارتش هیچ دستور رسمی برای آمادگی جهت حمله به ایران دریافت نکرده است",
-            "ادعای نتانیاهو درباره دستورات نظامی با واقعیت‌های میدانی و گزارش‌های ارتش همخوانی ندارد"
-        ],
-        "impact": "افزایش شکاف‌های سیاسی درون حاکمیت اسرائیل درباره نحوه برخورد با پرونده هسته‌ای ایـران.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/report-idf-never-received-formal-order-to-prepare-for-imminent-iran-strike-despite-netanyahus-claim/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/report-idf-never-received-formal-order-to-prepare-for-imminent-iran-strike-despite-netanyahus-claim",
-        "image": "http://www.bing.com/th?id=ONUT.y5FjzUvALhxeDj6M8DQ2pw&pid=News",
-        "timestamp": 1797848220.0
-    },
-    {
-        "id": "68b60233a1",
-        "title_fa": "چرخش لفظی دونالد ترامپ درباره وضعیت جنگ با ایران",
-        "title_en": "Trump Now Says US Is ‘About to Win’ Iran War — After Having Repeatedly Declared ‘We’ve Already Won’",
-        "summary": [
-            "ترامپ برخلاف ادعاهای قبلی خود گفت ایالات متحده در آستانه پیروزی قرار دارد.",
-            "او دموکرات‌ها را به دلیل تلاش برای متوقف کردن بودجه نظامی مورد انتقاد قرار داد."
-        ],
-        "impact": "تشدید چالش‌های سیاسی در واشنگتن بر سر بودجه نظامی جنگ",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": 0.2,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/trump-now-says-us-win-180358296.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-now-says-us-win-180358296.html",
-        "image": "http://www.bing.com/th?id=ONUT.WT9Bz6D9pM0xptUqEZtHRA&pid=News",
-        "timestamp": 1797847320.0
     }
 ]
