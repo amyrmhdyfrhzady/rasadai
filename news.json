@@ -1179,6 +1179,26 @@
         "timestamp": 1798045547.0
     },
     {
+        "id": "3c7fb3e372",
+        "title_fa": "سقوط ریال به سه میلیون و بحران در بازار تهران",
+        "title_en": "Iran says four tankers hit mines in Hormuz, US drone downed",
+        "summary": [
+            "بر اساس گزارش العربی الجدید به نقل از خبرگزاری فرانسه، یک سال پس از موج اعتراضات نسبت به افزایش قیمت‌ها، برخی کسبه بازار بزرگ تهران وضعیت کنونی اقتصاد را «فاجعه‌بار» توصیف می‌کنند.",
+            "سینا عبدولی، فروشنده ۲۶ ساله پوشاک در بازار تهران، به خبرگزاری فرانسه گفته است بهای پارچه به ریال بیش از سه برابر سال گذشته شده و با وجود شلوغی بازار، قدرت خرید مردم کاهش یافته است.",
+            "ارزش ریال از دسامبر ۲۰۲۵ روند کاهشی خود را ادامه داده و به کف تاریخی حدود سه میلیون ریال در برابر یک دلار آمریکا رسیده که فشار مستقیمی بر تامین کالاهای روزمره وارد کرده است.",
+            "تیتر این گزارش به ادعای ایران درباره برخورد چهار نفتکش با مین در تنگه هرمز و سرنگونی یک پهپاد آمریکایی اشاره دارد، هرچند متن منتشرشده تنها به بحران اقتصادی و وضعیت بازار می‌پردازد."
+        ],
+        "impact": "افت ارزش ریال به حدود سه میلیون در برابر دلار و رشد سه‌برابری قیمت‌ها، توان خرید شهروندان و تداوم فعالیت کسب‌وکارهای کوچک را با فشار شدید روبه‌رو کرده است.",
+        "tag": "ارز",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "The New Arab",
+        "url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+        "clean_url": "https://www.newarab.com/news/iran-says-four-tankers-hit-mines-hormuz-us-drone-downed",
+        "image": "https://www.newarab.com/sites/default/files/styles/image_345x195/public/2310571719.jpeg?h=5e574388&itok=lgGofJVI",
+        "timestamp": 1798045200.0
+    },
+    {
         "id": "b024d37f56",
         "title_fa": "فشار آمریکا بر تـهـران، بغداد را در تنگنای امنیتی گذاشت",
         "title_en": "Iraq feels the squeeze as American pressure on Iran builds",
@@ -5503,23 +5523,5 @@
         "clean_url": "https://www.iranintl.com/en/202612217769",
         "image": "http://www.bing.com/th?id=ONUT.KSUqqBZVdFf0WL7AHiPoGg&pid=News",
         "timestamp": 1797850260.0
-    },
-    {
-        "id": "9094ecbc0b",
-        "title_fa": "طرح پالایش نفت محسن رضایی و چالش‌های فنی پنهان",
-        "title_en": "Iran’s regime cannot be ousted by airstrikes, Eisenkot’s office says",
-        "summary": [
-            "محسن رضایی ادعا کرده با هدایت نفت به سمت پالایشگاه‌های کوچک ارزش افزوده ایجاد می‌شود.",
-            "کارشناسان تاکید می‌کنند بخش عمده‌ای از این پالایشگاه‌ها فاقد تجهیزات استاندارد برای فرآورش نفت خام هستند."
-        ],
-        "impact": "طرح‌های کاغذی برای دورزدن تحریم‌های نفتی بدون پشتوانه فنی راه به جایی نمی‌برد.",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612210089",
-        "clean_url": "https://www.iranintl.com/en/202612210089",
-        "image": "http://www.bing.com/th?id=ONUT.KSUqqBZVdFf0WL7AHiPoGg&pid=News",
-        "timestamp": 1797849660.0
     }
 ]
