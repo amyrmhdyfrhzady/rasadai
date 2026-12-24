@@ -866,6 +866,24 @@
         "timestamp": 1798031160.0
     },
     {
+        "id": "859b062d16",
+        "title_fa": "مرگ مرموز یک محقق ای... در حوالی ت...ان",
+        "title_en": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+        "summary": [
+            "انفجار مرگبار و مشکوک یک پژوهشگر وابسته به ب...ه ج... در نزدیکی پایتخت، پرونده سلاح‌های کشتار جمعی ت...ان را دوباره به سرخط اخبار واشنگتن و تل‌آویو کشاند.",
+            "دونالد ترامپ و مقامات ارشد اس...ئیل در دیدار اخیر خود توافق کردند که مانع دسترسی این ر...یم به سلاح‌های شیمیایی و اتمی شوند."
+        ],
+        "impact": "افزایش شدید فشارهای امنیتی و اطلاعاتی بر پروژه‌های تسلیحاتی غیرمتعارف ج... اس...ی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
+        "clean_url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
+        "image": "http://www.bing.com/th?id=ONUT.yQl3F3izIdDFfwkZnqY-0A&pid=News",
+        "timestamp": 1798030500.0
+    },
+    {
         "id": "46a468c2d0",
         "title_fa": "خیز زیدی برای قبضه قدرت در عراق میان تنش تهران-واشنگتن",
         "title_en": "How Iraq’s new strongman is gaining from America’s war with Iran",
@@ -5497,24 +5515,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-s-energy-shortages-keep-biting-a-province-is-moving-school-hours-to-the-night-due-to-rationing/ar-AA2k3WsG",
         "image": "http://www.bing.com/th?id=ONUT.Ofzzlpfe1DW_F7wyYo1fww&pid=News",
         "timestamp": 1797837036.0
-    },
-    {
-        "id": "8cef07611c",
-        "title_fa": "ادعای عراقچی درباره ایستادگی مردم در برابر فشارها",
-        "title_en": "Araqchi: Iranian People Will Never Bow to Enemy Pressure",
-        "summary": [
-            "عراقچی با تکرار شعارهای همیشگی، مدعی شد مردم در برابر فشارهای خارجی تسلیم نمی‌شوند.",
-            "این اظهارات در حالی مطرح می‌شود که وضعیت معیشتی و تورم، فشار بی‌سابقه‌ای بر جامعه وارد کرده است.",
-            "تلاش برای بازسازی چهره حاکمیت در آستانه فشارهای جدید بین‌المللی با استفاده از ادبیات حماسی."
-        ],
-        "impact": "این سخنان تغییری در واقعیت‌های اقتصادی ایجاد نمی‌کند و صرفاً مصرف داخلی دارد.",
-        "tag": "سیاسی",
-        "urgency": 3,
-        "sentiment": -0.2,
-        "source": "Tasnim",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkxaeWRoWlRRcUtfM010Mk9qUXNJSGtMSUp0MC1rVF9MM05vSFpOclFzVVQ0eEl5ZWhCRmMwN253eDN3am1PTjZ3UUxDZ1A0a2h5T1JHZUQ0di1FRFhWSXJtUjkzaVk3N3Q0YWcwUVZpWEN2U3U0M1htV2FZLWI3eng1ZkdoMW5JdTNQbk00QVZuRXA4cE1wLUgxa29ldFU3bHR5TnpIRVY1ZWc50gGyAUFVX3lxTFBfOG1EZ0Y1QUhzZkVXOXRmSEg1NUoxemdqd1FsSFhmVGpzOFZPR2RQWkMyQTdTNXJfNFQzWV9OTzRQZU1aSDdfSEQ2YTExaDBHZkYwRlM1XzI4Ti1faHR3N1Y4T0VhU0RDejRIbThPd3N6d2s2U1M1d0gxUEJTTzdpZ1NlM2RyN2RpZ1JLNG0tdnhvdUY4UDY3YlZUMEFvYjdYaTNHME9vVG03Y1BaQnFodGc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkxaeWRoWlRRcUtfM010Mk9qUXNJSGtMSUp0MC1rVF9MM05vSFpOclFzVVQ0eEl5ZWhCRmMwN253eDN3am1PTjZ3UUxDZ1A0a2h5T1JHZUQ0di1FRFhWSXJtUjkzaVk3N3Q0YWcwUVZpWEN2U3U0M1htV2FZLWI3eng1ZkdoMW5JdTNQbk00QVZuRXA4cE1wLUgxa29ldFU3bHR5TnpIRVY1ZWc50gGyAUFVX3lxTFBfOG1EZ0Y1QUhzZkVXOXRmSEg1NUoxemdqd1FsSFhmVGpzOFZPR2RQWkMyQTdTNXJfNFQzWV9OTzRQZU1aSDdfSEQ2YTExaDBHZkYwRlM1XzI4Ti1faHR3N1Y4T0VhU0RDejRIbThPd3N6d2s2U1M1d0gxUEJTTzdpZ1NlM2RyN2RpZ1JLNG0tdnhvdUY4UDY3YlZUMEFvYjdYaTNHME9vVG03Y1BaQnFodGc",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797836692.0
     }
 ]
