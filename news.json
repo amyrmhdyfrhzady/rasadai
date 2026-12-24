@@ -1,5 +1,23 @@
 [
     {
+        "id": "5087f52291",
+        "title_fa": "کشته شدن یک غیرنظامی در حمله پهپادی به بریانسک",
+        "title_en": "Elderly homeowner killed in enemy drone attack on village in Russia's Bryansk Region",
+        "summary": [
+            "حمله پهپادی اوکراین به روستایی در منطقه مرزی بریانسک در روسیه قربانی گرفت.",
+            "فرماندار محلی اعلام کرد یک پیرمرد ۷۷ ساله در اثر برخورد این پرنده هدایت‌پذیر از راه دور جان باخته است."
+        ],
+        "impact": "تداوم درگیری‌ها در مناطق مرزی روسیه و افزایش تلفات انسانی.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.8,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/politics/2240355",
+        "clean_url": "https://tass.com/politics/2240355",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798093320.0
+    },
+    {
         "id": "86085806f8",
         "title_fa": "تغییر رویکرد آیزنکوت در قبال برنامه اتمی ایران",
         "title_en": "Eisenkot shifts approach on Iran to align with Trump",
@@ -5498,23 +5516,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BbVlfMTNsRWZmYXpPalA5WXVVMGdDeVNoSVJ1R1R3ajVQTVNCNHFHQnk5TXAzZjFvNXdOa2Jxa1FRSGlva0xyS1NmaURoM0VFNTVJTURDUnBsWmhxRy0wZ0RHRkxDcnp5",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797840008.0
-    },
-    {
-        "id": "8c240786c8",
-        "title_fa": "ادعای محسن رضایی درباره دور زدن تحریم‌های نفتی با پالایشگاه‌های کوچک",
-        "title_en": "Iran central bank chief rebuts Bessent’s collapse warning despite 10.8% slump",
-        "summary": [
-            "محسن رضایی مدعی شده که ج. ا می‌تواند روزانه یک میلیون بشکه نفت را به پالایشگاه‌های کوچک داخلی بفرستد.",
-            "کارشناسان فنی تاکید می‌کنند این پالایشگاه‌ها اصلا تجهیزات لازم برای فرآوری نفت خام را ندارند و این ادعا بیشتر مصرف داخلی و تبلیغاتی دارد."
-        ],
-        "impact": "ناتوانی ساختاری در پالایش نفت خام، چالش فروش نفت را دوچندان می‌کند.",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612219525",
-        "clean_url": "https://www.iranintl.com/en/202612219525",
-        "image": "http://www.bing.com/th?id=ONUT.ER8Wbyq6ZhBem1b0Uni4YA&pid=News",
-        "timestamp": 1797839700.0
     }
 ]
