@@ -402,6 +402,24 @@
         "timestamp": 1798041720.0
     },
     {
+        "id": "a61e3c11a8",
+        "title_fa": "فروپاشی اقتصادی ج.ا در راه است؟",
+        "title_en": "Iran War",
+        "summary": [
+            "اقتصاد ایران با وجود ماه‌ها جنگ و محاصره دریایی آمریکا دوام آورده، اما پول حاصل از فروش‌های قبلی نفت رو به اتمام است.",
+            "اوایل سال آینده میلادی، زمان امتحان اصلی حکومت برای تامین هزینه‌های داخلی و بحران ارزی خواهد بود."
+        ],
+        "impact": "با قطع شدن درآمدهای نفتی پنهان، فنر نرخ ارز دوباره در اقتصاد کشور در خواهد رفت.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/iran/",
+        "clean_url": "https://www.reuters.com/world/iran",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798041600.0
+    },
+    {
         "id": "9d8127fcfc",
         "title_fa": "بودجه بدون نفت؛ فروپاشی درآمدهای نفتی زیر فشار تحریم‌ها",
         "title_en": "From $4 billion to $300 million: Iran prepares for ‘zero oil revenues’ as US blockade cripples exports",
@@ -5496,24 +5514,5 @@
         "clean_url": "https://www.baltimoresun.com/2026/12/21/trump-extends-deadline-for-group-investigating-alleged-election-interference",
         "image": "http://www.bing.com/th?id=ONUT.oNUBmA-IYvOVo3NBmh9z9g&pid=News",
         "timestamp": 1797830820.0
-    },
-    {
-        "id": "738c0aa656",
-        "title_fa": "ترور یک دانشمند دیگر در ایران؛ نشانه نفوذ عمیق اطلاعاتی",
-        "title_en": "Israel suspected in Iranian scientist assassination",
-        "summary": [
-            "گمانه‌زنی‌ها درباره نقش اسرائیل در حذف فیزیکی این فرد، بار دیگر حفره‌های بزرگ در ساختار حفاظت اطلاعات را برملا کرد.",
-            "تداوم حذف هدفمند مهره‌های کلیدی، استراتژی فلج‌سازی برنامه‌های حساس از طریق ضربات ساختاری را وارد فاز جدیدی کرده است.",
-            "ناکارآمدی نهادهای امنیتی در حفظ سرمایه‌های حساس، فضای رعب و بی‌اعتمادی را در بدنه مدیریتی بالا برده است."
-        ],
-        "impact": "تکانه‌های شدید امنیتی در داخل و احتمال بالا رفتن ریسک مواجهه مستقیم نظامی.",
-        "tag": "امنیتی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVEwS1lSdWc3Y3lpY2dWVDZOVUt1SVkxS09yS3VLUWo3R2QxRUlpOEQ0aGM3QnBVLXNxNDRnbW1IY0xoTUZKUlYwaGRCUU1RbVE3UnVEWDN3Vm9IWS1hUHprMWhvWlFvOFFINmlwc1NLaHBnNVp5SzhpM3VlVElwd0lvN3RMajBTWDZPajBWeGp6MUFzaV9wdll0R2VBbWpqM3dibnNR0gGrAUFVX3lxTE01V0pnZ3hKQjlMbDNSUkhRTlpCVWJYaG0wWmFCZ2c5TlJKZlVBVGdGR2pTb2lqclRkb2o5MTVwRVJkVDE3cDVuSjRHNDVpY2w1czhYa0xoSEtGMXRnWkQwREZBTkx5cUsyYTkzQ0FYR01PVzBUc3dSbU02MjdRT3FhLTJLMHJqbGtwTGQ1RVZYNXNLWWx1SlJ2S3RhUGRzVGdyUy1YRmRoaFFHcw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVEwS1lSdWc3Y3lpY2dWVDZOVUt1SVkxS09yS3VLUWo3R2QxRUlpOEQ0aGM3QnBVLXNxNDRnbW1IY0xoTUZKUlYwaGRCUU1RbVE3UnVEWDN3Vm9IWS1hUHprMWhvWlFvOFFINmlwc1NLaHBnNVp5SzhpM3VlVElwd0lvN3RMajBTWDZPajBWeGp6MUFzaV9wdll0R2VBbWpqM3dibnNR0gGrAUFVX3lxTE01V0pnZ3hKQjlMbDNSUkhRTlpCVWJYaG0wWmFCZ2c5TlJKZlVBVGdGR2pTb2lqclRkb2o5MTVwRVJkVDE3cDVuSjRHNDVpY2w1czhYa0xoSEtGMXRnWkQwREZBTkx5cUsyYTkzQ0FYR01PVzBUc3dSbU02MjdRT3FhLTJLMHJqbGtwTGQ1RVZYNXNLWWx1SlJ2S3RhUGRzVGdyUy1YRmRoaFFHcw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797829452.0
     }
 ]
