@@ -416,6 +416,25 @@
         "timestamp": 1798110009.0
     },
     {
+        "id": "8e2c9799dd",
+        "title_fa": "لیبرمان: هر کاری که لازم باشد انجام می‌دهیم",
+        "title_en": "After Iran's weapons chief killed, Liberman demurs, says we will do what needs to be done",
+        "summary": [
+            "حذف مسئول ارشد تسلیحاتی ایران زنگ خطری جدی برای شبکه قاچاق تجهیزات نظامی به شمار می‌رود.",
+            "پیشنهاد استقرار نیروهای صلح‌بان بین‌المللی در مرز لبنان و سوریه برای قطع کردن شریان‌های حیاتی تسلیحاتی مطرح شده است.",
+            "اسرائیل قصد دارد مانع از تکرار تجربه‌های ناکارآمد نیروهای یونیفیل در لبنان شود."
+        ],
+        "impact": "تغییر موازنه امنیتی در مرزهای شمالی و قطع دسترسی‌های لجستیکی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The Jerusalem Post on MSN",
+        "url": "https://www.msn.com/en-us/news/other/after-irans-weapons-chief-killed-liberman-demurs-says-we-will-do-what-needs-to-be-done/ar-AA2khXwV",
+        "clean_url": "https://www.msn.com/en-us/news/other/after-irans-weapons-chief-killed-liberman-demurs-says-we-will-do-what-needs-to-be-done/ar-AA2khXwV",
+        "image": "http://www.bing.com/th?id=ONUT.QtGb6lsgiTn95fM8QUAbrA&pid=News",
+        "timestamp": 1798108305.0
+    },
+    {
         "id": "520ad74241",
         "title_fa": "آمادگی کابینه امنیت برای همراهی با محاصره دریایی ا...",
         "title_en": "Eisenkot convenes security cabinet, reportedly putting together military campaign to support US blockade on Iran",
@@ -5493,23 +5512,5 @@
         "clean_url": "https://www.reuters.com/world/middle-east/kuwaits-army-says-it-is-responding-hostile-drone-missile-threats-2026-12-21",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797893760.0
-    },
-    {
-        "id": "7b8316d691",
-        "title_fa": "آیزانکوت: ایران محور اصلی گفت‌وگوها با ترامپ",
-        "title_en": "US-Iran War Live Updates: Eisenkot says Iran will be ‘the main issue’ in his talks with Trump",
-        "summary": [
-            "پرونده ایران در صدر رایزنی‌های مقامات ارشد امنیتی با تیم دونالد ترامپ قرار گرفته است.",
-            "فشارها بر سر نفت و امنیت تنگه هرمز وارد فاز تازه‌ای از هماهنگی‌های بین‌المللی شده است."
-        ],
-        "impact": "افزایش احتمالی فشارهای دیپلماتیک و اقتصادی بر تهران در پی رایزنی‌های واشنگتن.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "The Indian Express",
-        "url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-tehran-attacks-us-patriot-system-kuwait-airbase-gulf-strike-trump-hormuz-shipping-indian-oil-prices-today-11015723/",
-        "clean_url": "https://indianexpress.com/article/world/us-israel-iran-war-live-updates-tehran-attacks-us-patriot-system-kuwait-airbase-gulf-strike-trump-hormuz-shipping-indian-oil-prices-today-11015723",
-        "image": "http://www.bing.com/th?id=ONUT.hnHh3dWlkQek46ADzCBhnQ&pid=News",
-        "timestamp": 1797892440.0
     }
 ]
