@@ -585,6 +585,24 @@
         "timestamp": 1798091269.0
     },
     {
+        "id": "4a1549a0d7",
+        "title_fa": "فرار صنایع آلمان به دلیل بحران شدید قیمت انرژی",
+        "title_en": "German companies moving production to other countries due to high energy costs",
+        "summary": [
+            "قیمت گاز در آلمان شش برابر ایالات متحده است و صنعت این کشور توان رقابت را از دست داده است.",
+            "هزاران شغل صنعتی هر ماه از بین می‌روند و روند خاموش شدن موتور اقتصادی اروپا سرعت گرفته است."
+        ],
+        "impact": "تضعیف پایه‌های صنعتی آلمان و خروج سرمایه، اقتصاد این کشور را با چالش جدی مواجه می‌کند.",
+        "tag": "اقتصاد",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/economy/2240637",
+        "clean_url": "https://tass.com/economy/2240637",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798091160.0
+    },
+    {
         "id": "0d22afdff8",
         "title_fa": "حمله پهپادی شبانه به Rostov و تلفات غیرنظامی",
         "title_en": "Ukrainian overnight attack on south Russia's Rostov Region kills one, injures six",
@@ -601,6 +619,24 @@
         "clean_url": "https://tass.com/politics/2240349",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1798089720.0
+    },
+    {
+        "id": "8ab402b0c4",
+        "title_fa": "مجهول بودن مکان اورانیوم غنی‌شده ج-م-ه-و-ر-ی ا-س-لا-م-ی و چالش جدید ترامپ",
+        "title_en": "Trump just got hit with a new problem: Nobody outside Iran knows for sure where its 970 pounds of enriched uranium is",
+        "summary": [
+            "مکان دقیق ذخایر سنگین اورانیوم غنی‌شده به یک معمای بزرگ امنیتی برای واشنگتن تبدیل شده است.",
+            "فشارها بر تهران برای تسلیم یا پذیرش شرایط سخت افزایش یافته و تصمیمات آتی کاخ سفید به این موضوع گره خورده است."
+        ],
+        "impact": "سرنوشت پرونده هسته‌ای و تصمیمات نظامی آمریکا به شدت به تعیین تکلیف این محموله وابسته است.",
+        "tag": "هسته‌ای",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-nobody-outside-iran-knows-for-sure-where-its-970-pounds-of-enriched-uranium-is/ar-AA2khjZ0",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-nobody-outside-iran-knows-for-sure-where-its-970-pounds-of-enriched-uranium-is/ar-AA2khjZ0",
+        "image": "http://www.bing.com/th?id=ONUT.MVJ7asdxGTyUGYuSu4XAHQ&pid=News",
+        "timestamp": 1798089698.0
     },
     {
         "id": "260481965e",
@@ -5482,41 +5518,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SNHoyMEVBbEJBVWtWbDk5cFF0UXpLemY1ZDA2OFFrcDI3TV9rLU5Db1BvQ1U0VlYzRmNMbi1aQ0lmbXdmVEltd19ya0ZxQWtTcXJqVGJxaEljeDN6Q1FLak92ZDd5RjJkZlhWZVlCZzZheDAtVFZN",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797869179.0
-    },
-    {
-        "id": "e0858d191b",
-        "title_fa": "وعده انتقام سخت م-ح-س-ن ر-ض-ا-یی پس از ترورها",
-        "title_en": "Iran’s security chief promises revenge for ‘hasty assassinations’",
-        "summary": [
-            "ر-ض-ا-یی با ادبیات تکراری از انتقام دردناک می‌گوید، در حالی که توان بازدارندگی ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی به شدت زیر سوال رفته است.",
-            "این تهدیدها بیشتر مصرف داخلی برای حفظ روحیه نیروهای وفادار دارد تا یک برنامه عملیاتی واقعی برای تقابل مستقیم."
-        ],
-        "impact": "افزایش تنش‌های لفظی که عملاً تغییری در موازنه قوا ایجاد نمی‌کند.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.6,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/irans-security-chief-promises-revenge-for-hasty-assassinations/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/irans-security-chief-promises-revenge-for-hasty-assassinations",
-        "image": "http://www.bing.com/th?id=ONUT.Kq4IA4KGBheC7mjenD7Ryw&pid=News",
-        "timestamp": 1797868800.0
-    },
-    {
-        "id": "7bc22161e0",
-        "title_fa": "تهدید محسن رضایی به انتقام سخت پس از ترورهای اخیر",
-        "title_en": "Iran vows 'painful revenge' as slain scientist reportedly led chemical weapons project",
-        "summary": [
-            "دبیر شورای عالی امنیت ملی جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی از انتقام دردناک به دنبال ترور یک دانشمند در نزدیکی تهران و حمله در عراق خبر داد.",
-            "رسانه‌ها تایید کرده‌اند که دانشمند کشته شده در تهران، رهبری پروژه تسلیحات شیمیایی را بر عهده داشته است."
-        ],
-        "impact": "افزایش شدید تنش‌های امنیتی و احتمال تحرکات متقابل نیابتی در منطقه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "ynetnews",
-        "url": "https://www.ynetnews.com/article/hjmkmipbml",
-        "clean_url": "https://www.ynetnews.com/article/hjmkmipbml",
-        "image": "http://www.bing.com/th?id=ONUT.YVI9FA80kF5TswAhahe7sA&pid=News",
-        "timestamp": 1797868800.0
     }
 ]
