@@ -939,6 +939,25 @@
         "timestamp": 1798051980.0
     },
     {
+        "id": "bcf29e989a",
+        "title_fa": "ادعای سپاه درباره انهدام پهپاد و شناور آمریکایی در هرمز",
+        "title_en": "Iran says it destroyed U.S. sea, aerial drones in Hormuz Strait",
+        "summary": [
+            "خبرگزاری شینهوا به نقل از سپاه نیوز گزارش داد که نیروهای سپاه یک شناور شناسایی بدون سرنشین آمریکا را در تنگه هرمز و یک پهپاد MQ-9 را بر فراز شهرستان جاسک هدف قرار داده‌اند.",
+            "سپاه در بیانیه خود مدعی شد که این چهارمین شناور آمریکایی منهدم یا توقیف‌شده و شصتمین پهپاد MQ-9 سرنگون‌شده در ماه‌های اخیر است؛ آماری که هنوز از سوی منابع مستقل یا مقامات آمریکایی تایید نشده است.",
+            "بر اساس اعلام شینهوا، این عملیات با سامانه‌های پدافند هوایی بومی انجام شده و سپاه با ادعای کنترل عملیاتی و اطلاعاتی بر تنگه هرمز، به مالکان و خدمه شناورها هشدار داده است."
+        ],
+        "impact": "تشدید اصطکاک نظامی و افزایش ریسک عملیات‌های شناسایی و تردد دریایی در تنگه هرمز در پی انتشار این ادعاها.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Xinhua",
+        "url": "https://english.news.cn/20261224/941aa76b2c2a459bb444f7af25c3e916/c.html",
+        "clean_url": "https://english.news.cn/20261224/941aa76b2c2a459bb444f7af25c3e916/c.html",
+        "image": "https://english.news.cn/2021newxl/images/20210928_rightShareFb_v1.png",
+        "timestamp": 1798051260.0
+    },
+    {
         "id": "8ede92c69d",
         "title_fa": "هدف‌گذاری مشترک آمریکا و اسرائیل برای خنثی‌سازی تسلیحات شیمیایی ج.ا",
         "title_en": "US And Israel Make Thwarting Iranian Chemical Weapons A Strategic Goal",
@@ -5499,23 +5518,5 @@
         "clean_url": "https://www.iranintl.com/en/202612210342",
         "image": "http://www.bing.com/th?id=ONUT.KeYL5pFNLfksZM8ypGm7mg&pid=News",
         "timestamp": 1797844500.0
-    },
-    {
-        "id": "15b15f9aca",
-        "title_fa": "اسرائیل هیوم: تمرکز بر چالش‌های آینده به‌جای جنگ‌های گذشته",
-        "title_en": "Israel must focus on the challenges of tomorrow, not the wars of yesterday",
-        "summary": [
-            "روزنامه اسرائیل هیوم در تیتری عنوان کرده که اسرائیل باید به جای جنگ‌های گذشته، بر چالش‌های پیش رو تمرکز کند.",
-            "از آنجا که متن کامل این مطلب ارائه نشده است، تنها همین دیدگاه مطرح‌شده در تیتر قابل استناد است و جزئیات یا استدلال‌های آن در دسترس نیست."
-        ],
-        "impact": "این تیتر اسرائیل هیوم بازتاب‌دهنده بخشی از بحث‌های مطرح درباره اولویت‌های امنیتی و سیاسی آینده اسرائیل است، هرچند داده‌ای از اثر عملی آن موجود نیست.",
-        "tag": "سیاست",
-        "urgency": 3,
-        "sentiment": 0.0,
-        "source": "Israel Hayom",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm91NUdPM0hNWVZOTm40enhRNHdHRDVaTW1YTGYtNHZyMnZ2SDRfckx3Q0l6RHNDVlcyMG1vX3RfZWZpUVUzSGVTWU9rUjRmM2dNRzBhMndGalU2T21ncXBsNU9iSy1fQllsYzZhOEhpUTBTdDBBdGtULThBR3ZnTlZSWDN1alFrNXc5TTR0SDN6MjU4V1BuVy1ad3dRWC0xRk9WVU1pM2NmNVZWNGMxQlUyOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm91NUdPM0hNWVZOTm40enhRNHdHRDVaTW1YTGYtNHZyMnZ2SDRfckx3Q0l6RHNDVlcyMG1vX3RfZWZpUVUzSGVTWU9rUjRmM2dNRzBhMndGalU2T21ncXBsNU9iSy1fQllsYzZhOEhpUTBTdDBBdGtULThBR3ZnTlZSWDN1alFrNXc5TTR0SDN6MjU4V1BuVy1ad3dRWC0xRk9WVU1pM2NmNVZWNGMxQlUyOA",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797844089.0
     }
 ]
