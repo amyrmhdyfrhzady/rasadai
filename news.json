@@ -56,6 +56,24 @@
         "timestamp": 1798097410.0
     },
     {
+        "id": "804ba51567",
+        "title_fa": "ویتنام کلاهبردار رمزارزی روس را تحویل مسکو داد",
+        "title_en": "Vietnam extradites Russian man accused of $95,455 cryptocurrency-related fraud",
+        "summary": [
+            "پلیس ویتنام با هماهنگی اینترپل، شهروند روس متهم به اختلاس ۷.۹ میلیون روبل (حدود ۹۵ هزار و ۴۵۵ دلار) را اخراج و همراه ماموران وزارت کشور روسیه به مسکو برگرداند.",
+            "این فرد از سال ۲۰۲۲ تا ۲۰۲۵ برای ترید در یک صرافی رمزارز از دیگران پول قرض گرفته بود، اما بی‌آنکه قصدی برای تسویه داشته باشد، پول‌ها را بالا کشید و فراری شد تا اینکه همین ماه نامش در فهرست تحت تعقیب بین‌المللی ثبت شد."
+        ],
+        "impact": "فعال ماندن کانال اینترپل بین مسکو و هانوی حتی برای پرونده‌های مالی متوسط، حاشیه امن فراریان اقتصادی روس در جنوب شرق آسیا را تنگ‌تر می‌کند.",
+        "tag": "رمزارز",
+        "urgency": 2,
+        "sentiment": -0.2,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/society/2240377",
+        "clean_url": "https://tass.com/society/2240377",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798097040.0
+    },
+    {
         "id": "505f2053dc",
         "title_fa": "چرخش ترامپ؛ چراغ سبز به دیپلماسی منطقه‌ای و توقف حمله به ج.ا",
         "title_en": "Trump Signals No Iran Strikes for Now, Pursues Regional Diplomacy in Talks with Israel’s New Leader",
@@ -5499,24 +5517,5 @@
         "clean_url": "https://www.cnn.com/2026/12/21/politics/marco-rubio-cuba-caution",
         "image": "http://www.bing.com/th?id=ONUT.hYKHCM-E5rtfLkhNJ_kyHA&pid=News",
         "timestamp": 1797843660.0
-    },
-    {
-        "id": "12227eaaa7",
-        "title_fa": "سفر آیزنکوت به آمریکا برای هماهنگی نهایی علیه برنامه هسته‌ای",
-        "title_en": "Eisenkot heads to US for Trump summit focused on Iran's nuclear program, Gaza peace plan",
-        "summary": [
-            "دیدار فوری آیزنکوت با ترامپ در مار-آ-لاگو با هدف تدوین نقشه راه مشترک علیه فعالیت‌های هسته‌ای تهران.",
-            "تلاش اسرائیل برای هم‌راستا کردن سیاست‌های واشنگتن با طرح‌های امنیتی خود در منطقه.",
-            "تشکیل تیم جدید برای پیگیری روابط راهبردی با دولت ترامپ در شرایط حساس کنونی."
-        ],
-        "impact": "شکل‌گیری اتحاد عملیاتی جدید برای محدودسازی توان هسته‌ای و منطقه‌ای تهران.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/politics/articles/eisenkot-heads-us-trump-summit-170022646.html",
-        "clean_url": "https://www.yahoo.com/news/politics/articles/eisenkot-heads-us-trump-summit-170022646.html",
-        "image": "http://www.bing.com/th?id=ONUT.A542L_YVRTrlANAWw2vgbg&pid=News",
-        "timestamp": 1797843600.0
     }
 ]
