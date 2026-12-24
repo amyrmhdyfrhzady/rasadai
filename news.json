@@ -1,5 +1,23 @@
 [
     {
+        "id": "d067ffcde5",
+        "title_fa": "دلایل تعویق حمله اسـراییل به ایـران",
+        "title_en": "Why Israel postponed its strike on Iran",
+        "summary": [
+            "خطای امنیتی سرور منبع خبری مانع از دسترسی به جزئیات دقیق این تصمیم شده است.",
+            "تعویق عملیات‌های نظامی معمولاً ناشی از هماهنگی‌های فشرده اطلاعاتی یا فشارهای دیپلماتیک است."
+        ],
+        "impact": "این وقفه نشان‌دهنده پیچیدگی‌های پشت پرده و چانه‌زنی‌های استراتژیک در سطح منطقه است.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "JNS",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaHdIMEduUFJ1TkFTT2VVQXNPemhkTlVmTkNsU21mWTV3dkd0RDZKRWJmYnlEMC02MlRUNV9vWFN6UFpvb21QNjJpdWw0LXp2WVFTb1RPbW1McDQ5RWhJbUMtRzRZLVhGLXM4cFdYM0RaRHVRUXBuU1R6ZFdRX2I5ZkRWQUo?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaHdIMEduUFJ1TkFTT2VVQXNPemhkTlVmTkNsU21mWTV3dkd0RDZKRWJmYnlEMC02MlRUNV9vWFN6UFpvb21QNjJpdWw0LXp2WVFTb1RPbW1McDQ5RWhJbUMtRzRZLVhGLXM4cFdYM0RaRHVRUXBuU1R6ZFdRX2I5ZkRWQUo",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798135339.0
+    },
+    {
         "id": "4a9e9ad77c",
         "title_fa": "بندبازی دیپلماتیک اسرائیل در واشنگتن؛ موازنه میان دموکرات‌ها و ای‌پک",
         "title_en": "Walking a Tightrope in Washington: Israel, Democrats, AIPAC & Gadi Eisenkot",
@@ -5492,24 +5510,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmFsRWZubk9QWl8xZDBIOXQtSzBpQm1TWGQwSXpqMDdWb2s1a0ZNSDl1X1FCZEFvRXdJMXhfaWlkeVB3ZjVsR2pZME5uNzNKbVhvMFpMbFp2UXNPaEN1UFJCMUdEbWdqb2pWam9FRldpdFFJVVhjcHlKMWwtVHAzY0p5ZElZVXBuY29XYTRwLWpUaUc0cmVvbGRvRkg1N0VROVdmTHpWZ2Vjel80NU9xNw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797890080.0
-    },
-    {
-        "id": "bc0347e258",
-        "title_fa": "ادعای حمله موشکی سپاه به پایگاه آمریکایی در کویت",
-        "title_en": "Iran claims missile, drone strike on US Patriot system at Kuwait's Ali Al Salem airbase",
-        "summary": [
-            "س-پ-ا-ه مسئولیت حمله موشکی و پهپادی به پایگاه هوایی علی السالم در کویت را بر عهده گرفت.",
-            "این اقدام به بهانه پاسخ به تجاوز ادعایی آمریکا به حریم هوایی ایران انجام شده است.",
-            "ارتش کویت با تایید این تهدیدات اعلام کرد که پدافند هوایی در حال مقابله با اهداف متخاصم است."
-        ],
-        "impact": "گسترش درگیری‌های منطقه‌ای به خاک کشورهای همسایه و افزایش شدید تنش نظامی در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.9,
-        "source": "WION",
-        "url": "https://www.wionews.com/world/iran-claims-missile-drone-strike-on-us-patriot-system-at-kuwait-s-ali-al-salem-airbase-1797916308514",
-        "clean_url": "https://www.wionews.com/world/iran-claims-missile-drone-strike-on-us-patriot-system-at-kuwait-s-ali-al-salem-airbase-1797916308514",
-        "image": "http://www.bing.com/th?id=ONUT.tvFW7r4Q_74QZYGaHikvDg&pid=News",
-        "timestamp": 1797888420.0
     }
 ]
