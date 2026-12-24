@@ -453,6 +453,24 @@
         "timestamp": 1798101261.0
     },
     {
+        "id": "e25b5b1c02",
+        "title_fa": "پوتین: هیچ خاک اوکراینی در دونباس وجود ندارد",
+        "title_en": "No Ukrainian territory in Donbass, Novorossiya — Putin",
+        "summary": [
+            "ولادیمیر پوتین در مصاحبه با رسانه روسی تاکید کرد مناطق دونباس و نوروسیه هرگز خاک اوکراین محسوب نمی‌شوند.",
+            "اشاره پوتین به منشور سازمان ملل برای توجیه مواضع مسکو و رد درخواست خروج نیروهای نظامی از مناطق اشغالی انجام شد."
+        ],
+        "impact": "تداوم مواضع سرسختانه مسکو و رد هرگونه عقب‌نشینی ارضی در جنگ اوکراین",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/politics/2240781",
+        "clean_url": "https://tass.com/politics/2240781",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798100400.0
+    },
+    {
         "id": "8b41b36b90",
         "title_fa": "چراغ سبز تهران به حزب‌الله برای تشدید فشارها در لبنان",
         "title_en": "Iran greenlit Hezbollah protests in Lebanon, pledged support against Israel",
@@ -488,6 +506,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnZNNUROZ3BfSklwQ2wxd2VfVUlaUXFUMHZMQUZfZFhpbTNRY0Z6TkNmVk9ERy01cWhScVZsMGwwSXZuT1Q4X2hmM21kU1RNZHFyZENlcXBWcGY2dGlaUUxjUVpwLTJOcVpXVFo0ZkJyS0d4TXl6YmVtRlRjSEx3M1ZyQl8",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798099145.0
+    },
+    {
+        "id": "2319d0753e",
+        "title_fa": "جهش بیش از ۷ درصدی بیت‌کوین در بازار رمزارز",
+        "title_en": "Bitcoin gained more than 7% — Binance",
+        "summary": [
+            "بیت‌کوین با ثبت رشد ۷.۲۴ درصدی به آستانه ۵۰ هزار دلار نزدیک شد.",
+            "ارزش کل بازار رمزارزها به ۱.۸ تریلیون دلار رسید که سهم عمده آن همچنان متعلق به بیت‌کوین است."
+        ],
+        "impact": "افزایش اقبال سرمایه‌گذاران به بازار کریپتو و صعود ارزش بیت‌کوین و اتریوم",
+        "tag": "ارز",
+        "urgency": 5,
+        "sentiment": 0.8,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/economy/2240707",
+        "clean_url": "https://tass.com/economy/2240707",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798098780.0
     },
     {
         "id": "c04ed15ac9",
@@ -5478,42 +5514,5 @@
         "clean_url": "https://www.iranintl.com/en/202612213612",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/44e5febea0e35b89c019d2e1ae81fd1747d5ca0d-963x1162.jpg?rect=21,94,923,615&amp;w=576&amp;h=384&amp;q=90&amp;fit=max&amp;auto=format",
         "timestamp": 1797885540.0
-    },
-    {
-        "id": "cb472f9b70",
-        "title_fa": "ترور دو دانشمند اتمی و ناامنی در تنگه هرمز",
-        "title_en": "UPDATES: US War on Iran, Day 298 — 2 Iranian Scientists Assassinated Near Tehran",
-        "summary": [
-            "دو تن از چهره‌های کلیدی پروژه‌های تسلیحاتی جـمـهـورۍ اسـلا‌مـی در نزدیکی تهران طی یک انفجار هدف قرار گرفتند.",
-            "نیروی دریایی سپاه به آتش کشیده شدن چهار شناور تجاری و نفتکش را در تنگه هرمز تایید کرد.",
-            "منابع آگاه هدف این عملیات را فلج کردن بخش‌های کلیدی تحقیقات نظامی و قاچاق نفت اعلام کردند."
-        ],
-        "impact": "افزایش شدید تنش‌های نظامی و مختل شدن امنیت تردد نفتکش‌ها در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.9,
-        "source": "EA WorldView",
-        "url": "https://eaworldview.com/2026/12/us-war-on-iran-scientists-assassinated/",
-        "clean_url": "https://eaworldview.com/2026/12/us-war-on-iran-scientists-assassinated",
-        "image": "http://www.bing.com/th?id=ONUT.clCpUO2AZjx57OYWNn9-oA&pid=News",
-        "timestamp": 1797885480.0
-    },
-    {
-        "id": "f82e839595",
-        "title_fa": "طرح سناریوی جدید در برابر جـ.ـمـ.ـهـ.ـوـرـی اـسـ.ـلاـمـ.ـی در دیدار با ترامپ",
-        "title_en": "Israel’s PM Eisenkot to pitch Trump on new ‘approach’ to Iran war in first summit since Netanyahu’s defeat",
-        "summary": [
-            "آیزنکوت با دست پر به دیدار ترامپ می‌رود تا راهبرد تازه تل‌آویو را روی میز بگذارد.",
-            "تغییرات سیاسی در اسرائیل معادلات مواجهه با تهران را وارد فاز تازه ای کرده است."
-        ],
-        "impact": "این دیدار می‌تواند محاسبات واشنگتن را به سمت رویکردهای سخت‌گیرانه‌تر هدایت کند.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "New York Post",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbTRIM1JpXzhZQW10M05ZMGUtelU0ZGZlQTJMV1JuajJqMC1GUEdnMHhOZm0tcmlaaGZuTkhsR01LTjJweTVGN2k0c3FZRy16SVB0TFRzZExidnhKdjluRkFDT2J6ZnZBRjl5QTMzWHU5bG9icjJzQ2t0b09XN0ZQaHBpSFZJSDN0NGc5NUoxZUJyb0ZJOFFSRFpxdHhsZEY5NzEtQ2tNME5DMS0xbWVZZDhhekY0TW4xaF83ZGxJcjUtb0FKRnBmVjdkZFZuRWNxdUEwZ2kyNEQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbTRIM1JpXzhZQW10M05ZMGUtelU0ZGZlQTJMV1JuajJqMC1GUEdnMHhOZm0tcmlaaGZuTkhsR01LTjJweTVGN2k0c3FZRy16SVB0TFRzZExidnhKdjluRkFDT2J6ZnZBRjl5QTMzWHU5bG9icjJzQ2t0b09XN0ZQaHBpSFZJSDN0NGc5NUoxZUJyb0ZJOFFSRFpxdHhsZEY5NzEtQ2tNME5DMS0xbWVZZDhhekY0TW4xaF83ZGxJcjUtb0FKRnBmVjdkZFZuRWNxdUEwZ2kyNEQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797885000.0
     }
 ]
