@@ -605,6 +605,24 @@
         "timestamp": 1798087800.0
     },
     {
+        "id": "bbed15b24a",
+        "title_fa": "هشدار پیونگ‌یانگ درباره خطر اتمی شدن توکیو",
+        "title_en": "North Korea warns that Japan's acquisition of nuclear weapons is fraught with catastrophe",
+        "summary": [
+            "وزارت خارجه کره شمالی با انتشار یادداشتی رسمی، دستیابی ژاپن به تسلیحات هسته‌ای را فاجعه‌ای برای بشریت خواند.",
+            "پیونگ‌یانگ توکیو را به تلاش برای توسعه قابلیت حمله پیشگیرانه و تقویت همکاری‌های نظامی با آمریکا و کره جنوبی متهم کرد."
+        ],
+        "impact": "افزایش تنش‌های تسلیحاتی در شرق آسیا و هشدار جدی محور کمونیستی به اتحاد نظامی توکیو و واشنگتن.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2240595",
+        "clean_url": "https://tass.com/world/2240595",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798087380.0
+    },
+    {
         "id": "c8282294a4",
         "title_fa": "ترامپ: آیزنکوت و نتانیاهو در قبال تـهـران هم‌نظرند",
         "title_en": "'They Are Like Twins On Iran': Trump Says Eisenkot Shares Netanyahu's Tough Stance - Report",
@@ -5501,23 +5519,5 @@
         "clean_url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
         "image": "http://www.bing.com/th?id=ONUT.PSP_svc9anCnyp11jcJd9A&pid=News",
         "timestamp": 1797867480.0
-    },
-    {
-        "id": "cdd751393a",
-        "title_fa": "حملات هوایی ائتلاف سعودی به مواضع حوثی‌ها در یمن",
-        "title_en": "Saudi-led coalition strikes Iran-backed Houthi positions in Yemen",
-        "summary": [
-            "ائتلاف تحت رهبری عربستان مواضع تدارکاتی و تجمع نیروهای وابسته به تهران در تعز را بمباران کرد.",
-            "این حملات ضربه مستقیم به خطوط لجستیکی نیابتی‌های منطقه است."
-        ],
-        "impact": "تضعیف توان عملیاتی نیروهای نیابتی در یمن و افزایش تنش‌های منطقه‌ای",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612218753",
-        "clean_url": "https://www.iranintl.com/en/202612218753",
-        "image": "http://www.bing.com/th?id=ONUT.g1nSML_77UrrBOQZnfb_eQ&pid=News",
-        "timestamp": 1797867240.0
     }
 ]
