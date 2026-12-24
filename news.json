@@ -202,6 +202,25 @@
         "timestamp": 1798097040.0
     },
     {
+        "id": "a6ea468aa9",
+        "title_fa": "تاس به نقل از پژوهشگر روس: ثبات سایبری بانک‌های روسیه",
+        "title_en": "Banking cybersecurity situation more stable in Russia than in Europe — expert",
+        "summary": [
+            "خبرگزاری تاس به نقل از آندری چچولین، رئیس مرکز بین‌المللی جرم‌شناسی دیجیتال در مرکز تحقیقات فدرال سن‌پترزبورگ، گزارش داده که امنیت سایبری شبکه بانکی روسیه اکنون از اروپا باثبات‌تر است.",
+            "این پژوهشگر گفته است در حالی که بانک‌های اروپایی با رشد حملات سایبری مواجه‌اند، روسیه اوج این تهدیدها را پشت سر گذاشته و یک سامانه حفاظتی یکپارچه راه‌اندازی کرده است.",
+            "چچولین همچنین مدعی کاهش حجم پول‌های سرقت‌شده و تراکنش‌های بدون رضایت مشتریان در روسیه شده و گفته شهروندان به اختلال احتمالی خدمات عادت کرده‌اند؛ این ارزیابی‌ها فقط از سوی همین کارشناس و رسانه روسی مطرح شده‌اند و در متن خبر دیدگاه منابع مستقل یا نهادهای اروپایی نیامده است."
+        ],
+        "impact": "بر اساس این گزارش، منابع روسی بر تاب‌آوری سامانه بانکی خود در برابر تهدیدهای سایبری تاکید دارند، اما مقایسه دقیق میان روسیه و اروپا نیازمند داده‌های مستقل است.",
+        "tag": "امنیت سایبری",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/economy/2240373",
+        "clean_url": "https://tass.com/economy/2240373",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798096620.0
+    },
+    {
         "id": "505f2053dc",
         "title_fa": "چرخش ترامپ؛ چراغ سبز به دیپلماسی منطقه‌ای و توقف حمله به ج.ا",
         "title_en": "Trump Signals No Iran Strikes for Now, Pursues Regional Diplomacy in Talks with Israel’s New Leader",
@@ -5499,24 +5518,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWk5SazdkYW5UaGdPeW4yQ3FKNXJLOW9SUzBPZ1RCb3RxZWNmNExtQmxpSGl3cWRnUlRDaE5UZk1zS1VxRlllRlhOSUs3UWFpNy13elJJNXR0SXJGS3hBS0dGZnJGbGZ4M1FyYmFvd2dhQkhsR3pOSjNuXzBVekhDcU45SjZLUjMxRGx5dkxJSEU5VWlIcW1qLVdn",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797846691.0
-    },
-    {
-        "id": "dbba0933e8",
-        "title_fa": "واقعیت‌های جنگ و تداوم بحران در خاورمیانه",
-        "title_en": "2026 Was The Year The Iran War Changed The Middle East Without Settling It",
-        "summary": [
-            "سال ۲۰۲۶ با حملات سنگین و محاصره اقتصادی علیه جـمـهـورۍ اسـلا‌مـۍ به پایان رسید اما ساختار قدرت دست‌نخورده ماند.",
-            "تلاش‌ها برای براندازی حکومت از درون و بیرون با شکست روبه‌رو شد و تهران همچنان بر تنگه هرمز اعمال نفوذ می‌کند.",
-            "کارشناسان سیاسی محاسبات اشتباهی درباره سرعت سقوط حاکمیت داشتند و سال ۲۰۲۷ آبستن چالش‌های تازه‌تری خواهد بود."
-        ],
-        "impact": "تداوم تنش‌ها در خلیج فارس و بی‌ثباتی پایدار در بازارهای جهانی انرژی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Forbes",
-        "url": "https://www.forbes.com/sites/guneyyildiz/2026/12/21/2026-was-the-year-the-iran-war-changed-the-middle-east-without-settling-it/",
-        "clean_url": "https://www.forbes.com/sites/guneyyildiz/2026/12/21/2026-was-the-year-the-iran-war-changed-the-middle-east-without-settling-it",
-        "image": "http://www.bing.com/th?id=ONUT.T57ua00WtWf4Hz_h487iLQ&pid=News",
-        "timestamp": 1797846420.0
     }
 ]
