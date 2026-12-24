@@ -970,6 +970,24 @@
         "timestamp": 1798077600.0
     },
     {
+        "id": "fbd73d7209",
+        "title_fa": "گزارش نیویورک‌تایمز درباره احتمال تغییر موضع ترامپ در قبال ایران",
+        "title_en": "Trump May Have to Eat Crow on Iran",
+        "summary": [
+            "روزنامه نیویورک‌تایمز در تحلیلی به قلم توماس فریدمن، ستون‌نویس این نشریه، مطرح کرده که دونالد ترامپ ممکن است در پرونده ایران ناچار به پذیرش اشتباه یا عقب‌نشینی از مواضع پیشین خود شود.",
+            "فریدمن این ارزیابی را بر پایه یافته‌ها و مشاهدات سفر اخیرش به منطقه خلیج فارس ارائه کرده، هرچند در خلاصه منتشرشده جزئیات بیشتری از محتوای این گزارش نیامده است."
+        ],
+        "impact": "این گزارش در نیویورک‌تایمز، بحث احتمال بازبینی در رویکرد دونالد ترامپ نسبت به ایران را بر اساس تحولات خلیج فارس مطرح می‌کند.",
+        "tag": "دیپلماسی",
+        "urgency": 4,
+        "sentiment": 0.0,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html",
+        "clean_url": "https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html",
+        "image": "http://www.bing.com/th?id=ONUT.gUjkQJT2HFZqO4Yb9D8d2A&pid=News",
+        "timestamp": 1798077300.0
+    },
+    {
         "id": "cb18e0dba4",
         "title_fa": "تداوم تقابل ترامپ و ج.ا در سال جدید میلادی",
         "title_en": "Trump's war with Iran poised to slog into the new year",
@@ -5500,24 +5518,5 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-didnt-inform-me-of-iran-attack-plans-during-handover",
         "image": "http://www.bing.com/th?id=ONUT.U_mSdFQylKSvrltvN7vYyQ&pid=News",
         "timestamp": 1797868800.0
-    },
-    {
-        "id": "f025af8305",
-        "title_fa": "شکست سیاست فشار حداکثری ترامپ در سال ۲۰۲۶",
-        "title_en": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-        "summary": [
-            "تلاش‌های ترامپ برای نمایش قدرت در برابر ج.ا.ا و چین نتیجه معکوس داده و به انزوای متحدان آمریکا منجر شده است",
-            "سیاست خارجی ترامپ در قبال تهران به بن‌بست رسیده و هشدارهای امنیتی نادیده گرفته شده‌اند",
-            "رویکرد تقابلی کاخ سفید در سال جاری میلادی، تنش‌ها را بدون دستاورد ملموس افزایش داده است"
-        ],
-        "impact": "تضعیف جایگاه بین‌المللی آمریکا و افزایش بی‌ثباتی در پرونده‌های کلیدی سیاست خارجی",
-        "tag": "سیاست خارجی",
-        "urgency": 6,
-        "sentiment": -0.7,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-        "clean_url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-        "image": "http://www.bing.com/th?id=ONUT.PSP_svc9anCnyp11jcJd9A&pid=News",
-        "timestamp": 1797867480.0
     }
 ]
