@@ -366,6 +366,24 @@
         "timestamp": 1798096096.0
     },
     {
+        "id": "b04db69c0f",
+        "title_fa": "خرید سنگین یوان توسط بانک مرکزی روسیه",
+        "title_en": "Bank of Russia purchases yuan worth 7.4 bln rubles with settlement on December 23",
+        "summary": [
+            "بانک مرکزی روسیه معادل هفت و چهار دهم میلیارد روبل یوان در بازار داخلی خرید.",
+            "مسکو برای دور زدن تحریم‌ها و کاهش وابستگی به دلار، تسویه‌های ارزی خود را بیشتر به سمت ارز چین می‌برد."
+        ],
+        "impact": "تلاش مستمر مسکو برای تقویت ذخایر ارزی با ارزهای جایگزین دلار در سایه تحریم‌های غرب.",
+        "tag": "ارز",
+        "urgency": 4,
+        "sentiment": 0.1,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/economy/2240507",
+        "clean_url": "https://tass.com/economy/2240507",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798095900.0
+    },
+    {
         "id": "07702255fa",
         "title_fa": "حمله حوثی‌ها به تاسیسات گازی عربستان و سرکوب وکلا",
         "title_en": "Iran-backed Houthis say attack on Saudi gas plant sparked major fires",
@@ -5499,23 +5517,5 @@
         "clean_url": "https://www.newarab.com/news/despite-harsh-us-sanctions-iran-doubles-down",
         "image": "https://www.newarab.com/sites/default/files/styles/image_345x195/public/2310158365.jpeg?h=199d8c1f&itok=NzOZS9s9",
         "timestamp": 1797860520.0
-    },
-    {
-        "id": "d054ede079",
-        "title_fa": "افشای اختلاف نتانیاهو و آیزنکوت بر سر حمله به ایران",
-        "title_en": "Netanyahu Claims Eisenkot Nixed Iran Strike He Ordered Day Before Ouster",
-        "summary": [
-            "بنیامین نتانیاهو مدعی شد گادی آیزنکوت در روزهای پایانی مسئولیتش مانع اجرای دستور حمله به ایران شده است",
-            "این ادعا عمق شکاف‌های درون حاکمیتی اسرائیل درباره زمان‌بندی و نحوه تقابل نظامی با جمهوری اسلامی را نمایان می‌کند"
-        ],
-        "impact": "تشدید تنش‌های سیاسی در تل‌آویو همزمان با بالا گرفتن احتمال درگیری‌های منطقه‌ای",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Haaretz",
-        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797859800.0
     }
 ]
