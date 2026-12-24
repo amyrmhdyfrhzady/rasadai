@@ -587,6 +587,24 @@
         "timestamp": 1798083612.0
     },
     {
+        "id": "da579838df",
+        "title_fa": "چشم‌انداز اقتصادی ۲۰۲۷؛ کندی رشد و تورم",
+        "title_en": "A Brief Look At 2027: The U.S. Economy And Stock / Bond Market Expectations",
+        "summary": [
+            "پیش‌بینی می‌شود رشد اقتصادی آمریکا در سال ۲۰۲۷ به دلیل کاهش تب هوش مصنوعی کند شود",
+            "بازار سهام با چالش‌های ساختاری و تغییرات در منحنی بازدهی اوراق قرضه مواجه است"
+        ],
+        "impact": "احتمال نوسانات شدید در بازارهای مالی جهانی",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Seeking Alpha",
+        "url": "https://seekingalpha.com/article/4980100-brief-look-at-2027-us-economy-stock-bond-market-expectations",
+        "clean_url": "https://seekingalpha.com/article/4980100-brief-look-at-2027-us-economy-stock-bond-market-expectations",
+        "image": "http://www.bing.com/th?id=ONUT.gIa5QvHo5YeO47oYi8qwXw&pid=News",
+        "timestamp": 1798082940.0
+    },
+    {
         "id": "9afe0a8a09",
         "title_fa": "ادعای مسکو درباره پایان توان تهاجمی ارتش اوکراین",
         "title_en": "Ukrainian forces' offensive potential exhausted due to losses — Russian lawmaker",
@@ -605,6 +623,24 @@
         "timestamp": 1798082760.0
     },
     {
+        "id": "2ad6826cdb",
+        "title_fa": "طرح ترامپ برای تغییر رژیم در کوبا",
+        "title_en": "Trump’s staggering plot against Cuba after election disaster revealed",
+        "summary": [
+            "ترامپ پس از شکست در انتخابات میان‌دوره‌ای به دنبال یک پیروزی نمادین در سیاست خارجی است",
+            "تمرکز دولت ترامپ بر فشار حداکثری برای تغییر ساختار سیاسی در کوبا معطوف شده است"
+        ],
+        "impact": "تنش‌های جدید در حیاط خلوت آمریکا و احتمال تحریم‌های سختگیرانه",
+        "tag": "تحریم",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "The Daily Beast on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-s-staggering-plot-against-cuba-after-election-disaster-revealed/ar-AA2kgK2G",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-s-staggering-plot-against-cuba-after-election-disaster-revealed/ar-AA2kgK2G",
+        "image": "http://www.bing.com/th?id=ONUT.G7jGcE1bWFIahjbO2rEkxg&pid=News",
+        "timestamp": 1798082393.0
+    },
+    {
         "id": "6028f9700a",
         "title_fa": "محکومیت زوج جاسوس آیـ.ـرانی در اسـ.ـراییل",
         "title_en": "Lod couple convicted of spying for Iran, record jail term sought",
@@ -621,6 +657,60 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/lod-couple-convicted-of-spying-for-iran-record-jail-term-sought",
         "image": "http://www.bing.com/th?id=ONUT.nQeL9YuOBpqam22gHOIzkw&pid=News",
         "timestamp": 1798081620.0
+    },
+    {
+        "id": "9bf38782b0",
+        "title_fa": "سایه وحشت و شوک بر کشورهای حاشیه خلیج فارس",
+        "title_en": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
+        "summary": [
+            "کشورهای عربی منطقه با نوعی اضطراب عمیق نسبت به تحولات امنیتی دست‌وپنج نرم می‌کنند",
+            "فضای حاکم بر منطقه خلیج فارس ترکیبی از ناامنی روانی و پیش‌بینی بحران‌های پیش‌رو است"
+        ],
+        "impact": "افزایش ریسک سرمایه‌گذاری و بی‌ثباتی در بازارهای انرژی منطقه",
+        "tag": "منطقه",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
+        "clean_url": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798081200.0
+    },
+    {
+        "id": "a397db5156",
+        "title_fa": "شایعه حضور ربات‌های نظامی در غزه",
+        "title_en": "Does Eric Trump-backed startup plan to send humanoid robots to Gaza?",
+        "summary": [
+            "گزارش‌ها درباره مذاکره شرکت وابسته به خانواده ترامپ برای ارسال ربات‌های انسان‌نما به غزه تکذیب شد",
+            "شرکت مذکور با وجود بازاریابی برای اهداف نظامی، فعلاً قرارداد عملیاتی با اسرائیل ندارد"
+        ],
+        "impact": "افزایش حساسیت‌های عمومی پیرامون استفاده از هوش مصنوعی در جنگ",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "Snopes",
+        "url": "https://www.snopes.com/articles/474672/eric-trump-humanoid-robots-gaza/",
+        "clean_url": "https://www.snopes.com/articles/474672/eric-trump-humanoid-robots-gaza",
+        "image": "http://www.bing.com/th?id=ONUT.tuIlZ00CzD1WLzfPF0kUrw&pid=News",
+        "timestamp": 1798081200.0
+    },
+    {
+        "id": "d9eaf15461",
+        "title_fa": "فشار معیشتی بر خانواده‌های آمریکایی به دلیل جنگ",
+        "title_en": "Republicans’ SNAP cuts are forcing families to cut back on Christmas",
+        "summary": [
+            "افزایش قیمت سوخت ناشی از جنگ در ایران، هزینه‌های گرمایشی و معیشتی را برای مردم آمریکا جهش داده است",
+            "کاهش حمایت‌های دولتی همزمان با تورم، قدرت خرید طبقه متوسط را به شدت کاهش داده است"
+        ],
+        "impact": "افزایش نارضایتی اجتماعی و فشار بر سیاست‌گذاران برای پایان دادن به درگیری‌ها",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "ms",
+        "url": "https://www.ms.now/opinion/trump-snap-benefits-food-insecurity-in-the-us-christmas-2026",
+        "clean_url": "https://www.ms.now/opinion/trump-snap-benefits-food-insecurity-in-the-us-christmas-2026",
+        "image": "http://www.bing.com/th?id=ONUT.X_bS8pbgzweEvfmmibVwgQ&pid=News",
+        "timestamp": 1798081200.0
     },
     {
         "id": "842d7b8555",
@@ -642,6 +732,24 @@
         "timestamp": 1798079760.0
     },
     {
+        "id": "aa99ff1f5b",
+        "title_fa": "نمایش دیپلماتیک ترامپ و شی؛ بدون دستاورد واقعی",
+        "title_en": "Trump and Xi brought hugs and handshakes, but little of substance, across a year of diplomacy",
+        "summary": [
+            "دیدارهای مکرر ترامپ و شی جین‌پینگ تنها در سطح تشریفات و خوش‌وبش باقی مانده است",
+            "شکاف‌های استراتژیک میان واشنگتن و پکن همچنان لاینحل باقی مانده و دیپلماسی به بن‌بست رسیده است"
+        ],
+        "impact": "تداوم رقابت‌های ژئوپلیتیک و عدم تغییر در موازنه قدرت جهانی",
+        "tag": "دیپلماسی",
+        "urgency": 4,
+        "sentiment": -0.2,
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/world/asia/trump-xi-brought-hugs-handshakes-little-substance-year-diplomacy-rcna615933",
+        "clean_url": "https://www.nbcnews.com/world/asia/trump-xi-brought-hugs-handshakes-little-substance-year-diplomacy-rcna615933",
+        "image": "http://www.bing.com/th?id=ONUT.Kx-hqtVrS8xhMsRX6qHGQw&pid=News",
+        "timestamp": 1798078860.0
+    },
+    {
         "id": "50a0de5d19",
         "title_fa": "اعتراف نماینده مجلس به فلج شدن اقتصاد و فشار تحریم‌ها",
         "title_en": "Iran MP calls for protecting livelihoods as sanctions cripple economy",
@@ -659,6 +767,42 @@
         "clean_url": "https://www.iranintl.com/en/202612245748",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/79c2edb3c57d957b7447c0fed62b71f9e81fd167-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1798078200.0
+    },
+    {
+        "id": "785bd57d76",
+        "title_fa": "بازگشت ترامپ به قدرت پس از حواشی حقوقی",
+        "title_en": "Donald Trump Finally Paid for His Sins in 2026",
+        "summary": [
+            "ترامپ با عبور از پرونده‌های قضایی و سوءقصدها، با رویکردی تهاجمی‌تر به کاخ سفید بازگشت",
+            "دوره دوم ریاست‌جمهوری او با عبور از هنجارهای سنتی و تمرکز بر قدرت مطلق همراه است"
+        ],
+        "impact": "تغییر رادیکال در سیاست داخلی و خارجی آمریکا",
+        "tag": "سیاست",
+        "urgency": 7,
+        "sentiment": 0.0,
+        "source": "New York Magazine",
+        "url": "https://nymag.com/intelligencer/article/donald-trump-finally-paid-for-his-sins-in-2026.html",
+        "clean_url": "https://nymag.com/intelligencer/article/donald-trump-finally-paid-for-his-sins-in-2026.html",
+        "image": "http://www.bing.com/th?id=ONUT.-ZWKOL6zVWWK9fwn4J4LNQ&pid=News",
+        "timestamp": 1798077600.0
+    },
+    {
+        "id": "10f5995e3b",
+        "title_fa": "شکست‌ناپذیری کدهای مرموز رادیویی در عصر هوش مصنوعی",
+        "title_en": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "summary": [
+            "ایستگاه‌های رادیویی دوران جنگ سرد همچنان پیام‌های عددی غیرقابل رمزگشایی مخابره می‌کنند",
+            "هوش مصنوعی تاکنون در شکستن این کدهای قدیمی ناکام مانده است"
+        ],
+        "impact": "ابهام در امنیت ارتباطات سنتی و چالش‌های نوین رمزنگاری",
+        "tag": "امنیت",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+        "clean_url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+        "image": "http://www.bing.com/th?id=ONUT.oiuplZDeHtXJNDRlPIbftQ&pid=News",
+        "timestamp": 1798077600.0
     },
     {
         "id": "a9c3f01a05",
@@ -808,6 +952,42 @@
         "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6U3hiYi02a3RvNFR4Y2xzbDZZX3ludEhxV1lLdl8yU2Ytb3V1bm9NSUNudFdFc2VTS1RxdmhlSVQtQWxMLS00Z2hBLVN3dkJzazZySEwzb3FhYjJndDFoN1Fha1RlQUxRWGxEUU5yb2dic0lHMHpPZQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798073586.0
+    },
+    {
+        "id": "787d83c075",
+        "title_fa": "کاهش قیمت گازوئیل در آمریکا با افزایش عرضه",
+        "title_en": "Diesel falls below $5 a gallon for the first time in months",
+        "summary": [
+            "قیمت گازوئیل پس از ماه‌ها به زیر ۵ دلار رسید که تنفسی برای صنایع حمل‌ونقل است",
+            "افزایش صادرات نفت از خاورمیانه از طریق خطوط لوله، عامل اصلی این کاهش قیمت است"
+        ],
+        "impact": "کاهش فشارهای تورمی بر بخش لجستیک و کشاورزی آمریکا",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": 0.5,
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+        "clean_url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+        "image": "http://www.bing.com/th?id=ONUT.LuiCcDxVe_n5ckpimJmJcg&pid=News",
+        "timestamp": 1798072980.0
+    },
+    {
+        "id": "f8b88a31e6",
+        "title_fa": "سقوط قیمت نفت با کاهش تنش‌های خاورمیانه",
+        "title_en": "Oil extends losses as Middle East supply concerns ease",
+        "summary": [
+            "قیمت نفت برنت به دلیل فروکش کردن نگرانی‌ها از درگیری مستقیم در منطقه کاهش یافت",
+            "افزایش غیرمنتظره ذخایر نفت خام آمریکا نیز بر کاهش قیمت‌ها دامن زده است"
+        ],
+        "impact": "کاهش درآمدهای نفتی جمهوری اسلامی و فشار بر بودجه دولت",
+        "tag": "ارز",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "The Wall Street Journal on MSN",
+        "url": "https://www.msn.com/en-us/money/economy/oil-extends-losses-as-middle-east-supply-concerns-ease/ar-AA2kfiIH",
+        "clean_url": "https://www.msn.com/en-us/money/economy/oil-extends-losses-as-middle-east-supply-concerns-ease/ar-AA2kfiIH",
+        "image": "http://www.bing.com/th?id=ONUT.WhhLlbgTiKS8reJ9NYpNsQ&pid=News",
+        "timestamp": 1798069980.0
     },
     {
         "id": "c15323804e",
@@ -5337,189 +5517,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNYWE1OFVCOExRVUVQV2dhZUtzUFdJU1dySnhUTUlFM3pCeG1WYk91OE43ZjBoYU83dDFvOHBLalRMWW9GdnhyMVgxR2E0QTh4QUQ3VjdBZG0wRTBaSkZ4MHdDYUVDT29UdC13WkJHaDJfR041bklmbzZXTU1nSFVnd2FNcDcydHJoMXNRbXc1emsyNVl5Q0Jwa2dBRkJoVDhHQ1cwODVlUDJMR09mMUo4bG9Pb1RJdXRoYk1ZR3NqZHhVYnFvT2pFRlpmYVQ1SjZkTDZvR3dtYjVVZ2xFWU1mQUlhTVFHejM2OEtKTFlIejcxdEtWbDJGQk1rNVc3Z29wdG1iTDZRNEhMZFVFbXFoLVA3RlgwMk42OXFpSzFpN3I",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797859800.0
-    },
-    {
-        "id": "4beb1771b1",
-        "title_fa": "تشدید فشار بر ناوگان نفتی ج.ا با تحریم‌های جدید آمریکا",
-        "title_en": "US imposes new Iran-related sanctions and delists nine tankers",
-        "summary": [
-            "واشنگتن با هدف قرار دادن شبکه حمل‌ونقل دریایی، حلقه محاصره فروش نفت را تنگ‌تر کرد.",
-            "خروج ۹ نفت‌کش از لیست تحریم‌ها نشان‌دهنده تلاش آمریکا برای مدیریت دقیق‌تر و هدفمندتر جریان‌های مالی است.",
-            "این اقدام پیامی روشن به خریداران نفت است که ریسک همکاری با شبکه غیرقانونی ج.ا به شدت افزایش یافته است."
-        ],
-        "impact": "کاهش توان صادراتی و افزایش هزینه‌های بیمه و حمل‌ونقل برای نفت ج.ا",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "safety4sea",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNHNWb0Y5TmdGeThGUnNTdk5fSkVWOUM1OTBweFIyNmVyaDRJZ2JGaVkxNUhPZlJFcnVsX2VTTngtOEE1ZWRPZ0k3d2E4UTcweXJFLXhKRHlnSGdfZE9JUUN2OHVsWUE4SXZoMl9UX0xvejlmQW1nU3hUVUFoYXBsX2RoY2dHc0pnUkRqd3Rnbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNHNWb0Y5TmdGeThGUnNTdk5fSkVWOUM1OTBweFIyNmVyaDRJZ2JGaVkxNUhPZlJFcnVsX2VTTngtOEE1ZWRPZ0k3d2E4UTcweXJFLXhKRHlnSGdfZE9JUUN2OHVsWUE4SXZoMl9UX0xvejlmQW1nU3hUVUFoYXBsX2RoY2dHc0pnUkRqd3Rnbw",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797859125.0
-    },
-    {
-        "id": "e605688507",
-        "title_fa": "انفجار مرگبار خودرو در غرب تهران؛ ابهام در ترور هدفمند",
-        "title_en": "Iran Investigates Deadly Vehicle Explosion Near Tehran as Assassination Reports Remain Unconfirmed",
-        "summary": [
-            "مقام‌های محلی در صفادشت ادعا می‌کنند انفجار وانت نیسان گازسوز امنیتی نبوده و قربانیان شهروند عادی بوده‌اند.",
-            "تناقض‌گویی میان خبرگزاری‌های تسنیم و فارس درباره جزئیات صحنه انفجار، ابهامات درباره این حادثه را بیشتر کرده است."
-        ],
-        "impact": "افزایش فضای امنیتی و گمانه‌زنی درباره تسویه حساب‌های داخلی یا امنیتی در اطراف تهران.",
-        "tag": "امنیتی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "The Media Line",
-        "url": "https://themedialine.org/headlines/iran-investigates-deadly-vehicle-explosion-near-tehran-as-assassination-reports-remain-unconfirmed/",
-        "clean_url": "https://themedialine.org/headlines/iran-investigates-deadly-vehicle-explosion-near-tehran-as-assassination-reports-remain-unconfirmed",
-        "image": "http://www.bing.com/th?id=ONUT.yTylB1eD1lUoKnUYYK866Q&pid=News",
-        "timestamp": 1797858720.0
-    },
-    {
-        "id": "c3569fe77a",
-        "title_fa": "استعفای خلبان ارتش آمریکا به دلیل مخالفت با جنگ",
-        "title_en": "Air Force Pilot Trainee Alejandro Muniz Explains Why He Left as Iran War Conscientious Objector",
-        "summary": [
-            "یک افسر جوان نیروی هوایی آمریکا به دلیل مخالفت با جنگ با ای-ران استعفا داد.",
-            "این خلبان بمباران یک مدرسه دخترانه را دلیل اصلی عذاب وجدان و جدایی از ارتش اعلام کرد."
-        ],
-        "impact": "شکاف‌های روانی و عقیدتی درون بدنه نظامی آمریکا در قبال درگیری‌ها",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "Military.com",
-        "url": "https://www.military.com/air-force-pilot-trainee-alejandro-muniz-explains-why-he-left-as-iran-war-conscientious-objector",
-        "clean_url": "https://www.military.com/air-force-pilot-trainee-alejandro-muniz-explains-why-he-left-as-iran-war-conscientious-objector",
-        "image": "http://www.bing.com/th?id=ONUT.PDVmeoIHipPMfZ343EPhMw&pid=News",
-        "timestamp": 1797858060.0
-    },
-    {
-        "id": "ecd2bed309",
-        "title_fa": "درگیری فیزیکی میان هواداران پادشاهی و مجاهدین در فرانکفورت",
-        "title_en": "Monarchists Attack Demonstration of NCRI Supporters in Frankfurt",
-        "summary": [
-            "دفتر نمایندگی شورای ملی مقاومت در آلمان از حمله سازمان‌یافته به تجمع این گروه در فرانکفورت خبر داد.",
-            "این درگیری‌ها در حاشیه تجمعات اعتراضی ایرانیان خارج از کشور رخ داده است."
-        ],
-        "impact": "تشدید تنش‌ها و اختلافات درون‌گروهی میان جریان‌های مختلف اپوزیسیون خارج از کشور.",
-        "tag": "اپوزیسیون",
-        "urgency": 5,
-        "sentiment": -0.7,
-        "source": "Iran Focus",
-        "url": "https://iranfocus.com/iran/59585-monarchists-attack-demonstration-of-ncri-supporters-in-frankfurt/",
-        "clean_url": "https://iranfocus.com/iran/59585-monarchists-attack-demonstration-of-ncri-supporters-in-frankfurt",
-        "image": "http://www.bing.com/th?id=ONUT.NUEFIXVZ4ER76kIgYy8ZPg&pid=News",
-        "timestamp": 1797857580.0
-    },
-    {
-        "id": "c8e02a21eb",
-        "title_fa": "آماده‌باش و تخلیه تدریجی پایگاه آمریکایی در قطر همزمان با تهدید ترامپ",
-        "title_en": "Some personnel at key U.S. base in Qatar advised to evacuate as Iran official brings up earlier attack",
-        "summary": [
-            "دونالد ترامپ با اشاره به سرکوب اعتراضات مردمی در ایـرآن، درباره احتمال اقدام نظامی هشدار داد.",
-            "برخی پرسنل پایگاه هوایی العدید در قطر برای احتیاط دستور تخلیه دریافت کردند.",
-            "تهران تهدیدات نظامی قبلی علیه منافع آمریکا در منطقه را دوباره زنده کرده است."
-        ],
-        "impact": "بالارفتن شدید ریسک درگیری نظامی و آماده‌باش نیروهای آمریکایی در خلیج فارس.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Spectrum News",
-        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/01/14/iran-protests-crackdown-trump-warnings",
-        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/01/14/iran-protests-crackdown-trump-warnings",
-        "image": "http://www.bing.com/th?id=ONUT.7YfVe1yZ-1YQ-uMxDLAVVQ&pid=News",
-        "timestamp": 1797856740.0
-    },
-    {
-        "id": "eaa22fa7ad",
-        "title_fa": "بحران اقتصادی و ضربات امنیتی پایه‌های جـمـهـوریتـ اسلامی را لرزاند",
-        "title_en": "Iran's economic crisis could destabilize regime, trigger renewed conflict, expert warns",
-        "summary": [
-            "فروپاشی اقتصاد داخلی و تورم سرسام‌آور پتانسیل بالایی برای ایجاد دور تازه‌ای از اعتراضات و آشوب‌های اجتماعی دارد.",
-            "ترورهای هدفمند در بدنه نظامی و برنامه‌های موشکی نشان‌دهنده شکاف‌های عمیق امنیتی در ساختار قدرت است."
-        ],
-        "impact": "ترکیب فشار اقتصادی و ناامنی در بخش نظامی، رژیم را در مارپیچ بحران بقا قرار داده است.",
-        "tag": "بحران",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Jerusalem Post on MSN",
-        "url": "https://www.msn.com/en-us/money/general/iran-s-economic-crisis-could-destabilize-regime-trigger-renewed-conflict-expert-warns/ar-AA2k4daG",
-        "clean_url": "https://www.msn.com/en-us/money/general/iran-s-economic-crisis-could-destabilize-regime-trigger-renewed-conflict-expert-warns/ar-AA2k4daG",
-        "image": "http://www.bing.com/th?id=ONUT.28v0nGPyMjmpVCHkd07Eug&pid=News",
-        "timestamp": 1797855751.0
-    },
-    {
-        "id": "b7e29dca0c",
-        "title_fa": "پیام رضا پهلوی به مناسبت شب یلدا و ادامه مبارزه",
-        "title_en": "Pahlavi: Struggle against Islamic Republic will bring victory",
-        "summary": [
-            "رضا پهلوی در پیامی بر لزوم همبستگی ملی برای عبور از شرایط فعلی و رسیدن به آینده‌ای آزاد تأکید کرد.",
-            "او مبارزه با حکومت را ادامه مسیر تاریخی ملت ایران در برابر تاریکی و نابودی توصیف کرد."
-        ],
-        "impact": "تقویت رو1یه اعتراضی و امیدواری جریان‌های مخالف حکومت برای تداوم مسیر گذار.",
-        "tag": "اپوزیسیون",
-        "urgency": 6,
-        "sentiment": 0.7,
-        "source": "AzerNews",
-        "url": "https://www.azernews.az/region/269640.html",
-        "clean_url": "https://www.azernews.az/region/269640.html",
-        "image": "http://www.bing.com/th?id=ONUT.kTwpiTHFI-mf7q6iWAlhLg&pid=News",
-        "timestamp": 1797855480.0
-    },
-    {
-        "id": "2f8fa14567",
-        "title_fa": "پاسخ تند توماس مسی به تمسخر ترامپ",
-        "title_en": "Republican Representative Thomas Massie fires back at Donald Trump for mocking his primary election loss, reminding the president of his own defeat over the Epstein files bill ...",
-        "summary": [
-            "توماس مسی در واکنش به طعنه ترامپ، شکست او در وتوی پرونده‌های اپستین را یادآوری کرد.",
-            "نماینده منتقد جمهوری‌خواه با اشاره به رای قاطع کنگره، پاسخ تندی به رئیس‌جمهور داد."
-        ],
-        "impact": "شکاف میان چهره‌های تندروی جمهوری‌خواه و حامیان ترامپ همچنان عمیق باقی مانده است.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "Wonderwall",
-        "url": "https://www.wonderwall.com/news/thomas-massie-turns-tables-on-donald-trump-after-his-dig-at-the-primary-defeat/",
-        "clean_url": "https://www.wonderwall.com/news/thomas-massie-turns-tables-on-donald-trump-after-his-dig-at-the-primary-defeat",
-        "image": "http://www.bing.com/th?id=ONUT.rEAe02g6GG13tvV0irBENQ&pid=News",
-        "timestamp": 1797854640.0
-    },
-    {
-        "id": "f59277a432",
-        "title_fa": "فشار حداکثری روبیو بر ج.ا با اهرم فروپاشی اقتصادی",
-        "title_en": "Iran Is in Deep Trouble Now: Its Currency Is Falling, Energy Is Short and Inflation Is High, but It Still Hasn’t Returned to Talk",
-        "summary": [
-            "مارکو روبیو با نادیده گرفتن تهدیدهای تنگه هرمز، عملاً آن را برای بازارهای جهانی بی‌اثر می‌داند.",
-            "ج.ا در محاصره تورم افسارگسیخته و بحران انرژی، همچنان از بازگشت به میز مذاکره طفره می‌رود.",
-            "استراتژی جدید آمریکا بر تداوم فشار اقتصادی تا زمان تسلیم کامل متمرکز است."
-        ],
-        "impact": "تداوم انزوای اقتصادی و کاهش توان مالی ج.ا برای تامین هزینه‌های نظامی و نیابتی.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "National Security Journal on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-is-in-deep-trouble-now-its-currency-is-falling-energy-is-short-and-inflation-is-high-but-it-still-hasn-t-returned-to-talk/ar-AA2k4d1c",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-is-in-deep-trouble-now-its-currency-is-falling-energy-is-short-and-inflation-is-high-but-it-still-hasn-t-returned-to-talk/ar-AA2k4d1c",
-        "image": "http://www.bing.com/th?id=ONUT.5qmnxcoDq9iB5d0c5BDpjw&pid=News",
-        "timestamp": 1797854531.0
-    },
-    {
-        "id": "742bf31910",
-        "title_fa": "پافشاری ترامپ بر سیاست تک‌روزی در خاورمیانه",
-        "title_en": "What President Donald Trump has gotten wrong about unilateralism in foreign policy",
-        "summary": [
-            "سیاست خارجی یک‌جانبه‌گرایی ترامپ و دخالت‌های نظامی هزینه‌های سنگینی بر اقتصاد آمریکا تحمیل کرده است.",
-            "افزایش قیمت سوخت و کالاهای اساسی ناشی از جنگ، محبوبیت جمهوری‌خواهان را در انتخابات میادین کاهش داد.",
-            "با وجود شکست‌های انتخاباتی، هیچ نشانه‌ای از تغییر رویکرد ترامپ در منطقه دیده نمی‌شود."
-        ],
-        "impact": "تداوم تنش‌های منطقه‌ای به قیمت فشار اقتصادی بر شهروندان آمریکایی تمام می‌شود.",
-        "tag": "سیاست خارجی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "The Philadelphia Inquirer",
-        "url": "https://www.inquirer.com/news/nation-world/iran-donald-trump-unilateralism-monroe-doctrine-george-hw-bush-mexico-theodore-roosevelt-soviet-union-iran-war-20261221.html",
-        "clean_url": "https://www.inquirer.com/news/nation-world/iran-donald-trump-unilateralism-monroe-doctrine-george-hw-bush-mexico-theodore-roosevelt-soviet-union-iran-war-20261221.html",
-        "image": "https://www.inquirer.com/resizer/v2/GVUZATSL3SZBCSEW26CMPKUGHQ.jpg?auth=24104f42d78be1e19d570b43175ee17e54377dd9f8e76ade0880d4ac06e153de&width=760&height=507&smart=true",
-        "timestamp": 1797854460.0
     }
 ]
