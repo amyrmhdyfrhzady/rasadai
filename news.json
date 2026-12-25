@@ -679,6 +679,24 @@
         "timestamp": 1798152474.0
     },
     {
+        "id": "c31c1a9a32",
+        "title_fa": "رایزنی آیزنکوت با ترامپ در فلوریدا با محوریت غزه",
+        "title_en": "Trump and Eisenkot hit it off in Florida",
+        "summary": [
+            "گادی آیزنکوت با اهدای نمادی ساخته‌شده از بقایای راکت‌های غزه به ترامپ، تلاش کرد هزینه‌های جنگ و ابعاد انسانی آن را برای رئیس‌جمهور منتخب آمریکا ملموس کند.",
+            "اگرچه ارتباط شخصی مثبتی در مار-ا-لاگو شکل گرفته، اما شواهد نشان می‌دهد این گرمی روابط لزوماً به معنای انطباق کامل دیدگاه‌ها در تمامی پرونده‌های منطقه‌ای نیست."
+        ],
+        "impact": "تقویت هماهنگی شخصی میان چهره‌های ارشد اسرائیل و تیم ترامپ برای تاثیرگذاری بر تصمیمات آتی واشنگتن.",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.2,
+        "source": "jpost.com",
+        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919306",
+        "clean_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919306",
+        "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752250",
+        "timestamp": 1798152180.0
+    },
+    {
         "id": "76f2518e8d",
         "title_fa": "دستورات مکتوب مجتبی خامنه‌ای و قدرت‌گیری سپاه پاسداران",
         "title_en": "Trump says Nvidia chips in Iran's drones 'aren't very good'",
@@ -5496,23 +5514,5 @@
         "clean_url": "https://www.newarab.com/news/iran-scientists-killing-hints-return-israeli-shadow-war",
         "image": "https://www.newarab.com/sites/default/files/styles/image_345x195/public/2259398657.jpeg?h=a2bbb9fd&itok=SDM4paSs",
         "timestamp": 1797957300.0
-    },
-    {
-        "id": "fd5b4883d1",
-        "title_fa": "نبرد دموکراسی با ج ۰۰۰ ری اسلامی در افق غرب",
-        "title_en": "Can the West defend itself? Israel, Iran and the battle for the future of democracy",
-        "summary": [
-            "بنیاد دفاع از دموکراسی‌ها ابعاد چالش‌های امنیتی غرب در تقابل با ت ۰۰۰ ر ایران را بررسی می‌کند.",
-            "پرونده ایران و اسرائیل به عنوان نقطه عطف آینده آزادی و امنیت در جهان آزاد مطرح شده است."
-        ],
-        "impact": "افزایش تمرکز نهادهای پژوهشی غرب بر ضرورت مقابله با تهدیدهای ر ۰۰۰ یم.",
-        "tag": "ژئوپلیتیک",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "The Foundation for Defense of Democracies",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVpSbmpFT2tpWkgzTkxWM1d6T29uQWV5c0s5UE5VVFIyR0o1X0VPYmJ1Yk56SVd6aGZJalVsS2htQmNYdkFQRUsteGhQYnFkWkJMYWxrOXBJOVo0SENPazcyNFhaOTh0MzhucEd6M2RMcmdlMWo2Z2hQalRVVTFrQ21xS25GOG5yZXppTDJIZkJld01CVTNxcTJNM0FkUzkzb1hlVlRoSjdySFJQa3VueGloTHY?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVpSbmpFT2tpWkgzTkxWM1d6T29uQWV5c0s5UE5VVFIyR0o1X0VPYmJ1Yk56SVd6aGZJalVsS2htQmNYdkFQRUsteGhQYnFkWkJMYWxrOXBJOVo0SENPazcyNFhaOTh0MzhucEd6M2RMcmdlMWo2Z2hQalRVVTFrQ21xS25GOG5yZXppTDJIZkJld01CVTNxcTJNM0FkUzkzb1hlVlRoSjdySFJQa3VueGloTHY",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797956322.0
     }
 ]
