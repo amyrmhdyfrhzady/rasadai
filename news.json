@@ -73,6 +73,24 @@
         "timestamp": 1798153860.0
     },
     {
+        "id": "5943252dbe",
+        "title_fa": "افزایش هزینه‌های انرژی در خاورمیانه به دلیل جنگ‌های ج.ا",
+        "title_en": "Iran’s War Is Raising the Cost of Keeping the Lights On across the Middle East",
+        "summary": [
+            "تنش‌آفرینی‌های منطقه‌ای هزینه‌های تأمین انرژی را در سراسر خاورمیانه به‌شدت بالا برده است.",
+            "سیاست‌های جنگ‌طلبانه هزینه زندگی و اداره زیرساخت‌ها را برای مردم منطقه سنگین‌تر کرده است."
+        ],
+        "impact": "تشدید بحران‌های اقتصادی و افزایش فشارهای مالی بر دوش شهروندان کشورهای منطقه.",
+        "tag": "اقتصادی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "Middle East Forum",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYldaZnU2UmdjUk1SSXJCM1V1THN2SnZOSXAtdzJCRkx0bEVWa0tYdHJSdTVfc3E1Wk5SenNCaC14Ync4YnJESE1MOU5mVS1jenlSWGFWYVVNeS1fcWxRdWQ1dm5nYU5xTVg5bUtudE5Ub2xpNU1IOVk5cTlwd3NMNFN2Mm1qdmNBRFBtR1Ewa3MxWUlnTGRCZ0xmVlE0OGZPQWJWdF8zaGIwRUVwQkdVb3B3?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYldaZnU2UmdjUk1SSXJCM1V1THN2SnZOSXAtdzJCRkx0bEVWa0tYdHJSdTVfc3E1Wk5SenNCaC14Ync4YnJESE1MOU5mVS1jenlSWGFWYVVNeS1fcWxRdWQ1dm5nYU5xTVg5bUtudE5Ub2xpNU1IOVk5cTlwd3NMNFN2Mm1qdmNBRFBtR1Ewa3MxWUlnTGRCZ0xmVlE0OGZPQWJWdF8zaGIwRUVwQkdVb3B3",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798153362.0
+    },
+    {
         "id": "76f2518e8d",
         "title_fa": "دستورات مکتوب مجتبی خامنه‌ای و قدرت‌گیری سپاه پاسداران",
         "title_en": "Trump says Nvidia chips in Iran's drones 'aren't very good'",
@@ -5495,23 +5513,5 @@
         "clean_url": "https://www.yahoo.com/news/politics/articles/hegseth-summoned-testify-senate-over-143608156.html",
         "image": "http://www.bing.com/th?id=ONUT.nS170FNcKhPLEoSeI82eXQ&pid=News",
         "timestamp": 1797921420.0
-    },
-    {
-        "id": "2032bd6b0d",
-        "title_fa": "معرفی صفحه اخبار بنیامین نتانیاهو در وب‌سایت د هیل",
-        "title_en": "Benjamin Netanyahu",
-        "summary": [
-            "بر اساس متن دریافت‌شده از وب‌سایت «د هیل» (The Hill)، این مدخل تنها مربوط به صفحه گردآوری آخرین اخبار درباره بنیامین نتانیاهو است.",
-            "در این متن کوتاه هیچ گزارش، رویداد تازه یا موضع‌گیری مشخصی منتشر نشده و صرفاً معرفی پوشش خبری تیم تحریریه د هیل را در بر دارد."
-        ],
-        "impact": "با توجه به نبود محتوای خبری جدید یا جزئیات مشخص در این متن، نمی‌توان تأثیر عملیاتی یا اقتصادی خاصی برای آن در نظر گرفت.",
-        "tag": "پوشش خبری",
-        "urgency": 3,
-        "sentiment": null,
-        "source": "The Hill",
-        "url": "https://thehill.com/people/benjamin-netanyahu/",
-        "clean_url": "https://thehill.com/people/benjamin-netanyahu",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797918540.0
     }
 ]
