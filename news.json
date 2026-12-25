@@ -1,5 +1,23 @@
 [
     {
+        "id": "86b8579e23",
+        "title_fa": "ابهام در جانشینی و قدرت‌نمایی پنهان سپاه",
+        "title_en": "US envoy warns against misattributing deadly incident involving Iran-backed militia",
+        "summary": [
+            "مجتبی خامنه‌ای پس از کشته شدن پدرش در حملات هوایی، همچنان غایب است و فرامین خود را به صورت مکتوب ابلاغ می‌کند.",
+            "سـ.ـپـ.ـاه به یک الگو و نهاد همه‌جانبه تبدیل شده که فراتر از یک سازمان نظامی، تمام ارکان سیاسی و اقتصادی را قبضه کرده است."
+        ],
+        "impact": "تثبیت حاکمیت امنیتی و نظامی بدون پاسخگویی به نهادهای انتخابی.",
+        "tag": "سیاسی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612243764",
+        "clean_url": "https://www.iranintl.com/en/202612243764",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/0f0f805bc5c45260e397b9e50debdbaafb8ce2da-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798155180.0
+    },
+    {
         "id": "bc141b13bc",
         "title_fa": "هزینه جنگ ایران در برابر درآمدهای ونزوئلا ناچیز است",
         "title_en": "Trump says cost of Iran war is 'peanuts' compared to Venezuela revenues",
@@ -365,6 +383,24 @@
         "clean_url": "https://nypost.com/2026/12/24/us-news/trump-issues-chilling-christmas-eve-warning-to-iran",
         "image": "http://www.bing.com/th?id=ONUT.z4S9TBFm0NxOs4oDOfL4Kw&pid=News",
         "timestamp": 1798128420.0
+    },
+    {
+        "id": "c247c17b34",
+        "title_fa": "ادعای سرنگونی پهپاد آمریکایی در جنوب قشم",
+        "title_en": "Iran Claims It Shot Down US Drone Near Qeshm Island",
+        "summary": [
+            "ارتش جـ.ـهـ.ـوری اسـ.ـلامـ.ـی مدعی شد یک فروند پهپاد جاسوسی را در نزدیکی جزیره قشم ساقط کرده است.",
+            "این ادعا در حالی مطرح شده که مقامات آمریکایی و منابع مستقل هنوز آن را تایید نکرده‌اند."
+        ],
+        "impact": "افزایش تنش‌های نظامی و روانی در آب‌های استراتژیک خلیج فارس و تنگه هرمز.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Arab Times",
+        "url": "https://www.arabtimesonline.com/news/iran-claims-it-shot-down-us-drone-near-qeshm-island/",
+        "clean_url": "https://www.arabtimesonline.com/news/iran-claims-it-shot-down-us-drone-near-qeshm-island",
+        "image": "http://www.bing.com/th?id=ONUT.Cr33cb2SrvopAh9n20ChSQ&pid=News",
+        "timestamp": 1798128000.0
     },
     {
         "id": "e088967f43",
@@ -5480,42 +5516,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-last-oil-money-could-dry-up-in-january-and-its-military-depends-on-it/ar-AA2k80Ve",
         "image": "http://www.bing.com/th?id=ONUT.-kLFLj_SXaH1CQ55JGdG7A&pid=News",
         "timestamp": 1797915643.0
-    },
-    {
-        "id": "74a526ac96",
-        "title_fa": "کنگره آمریکا پنتاگون را درباره جنگ با ای-ران احضار کرد",
-        "title_en": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
-        "summary": [
-            "سناتورهای دموکرات خواستار برگزاری جلسات علنی برای بازخواست مقامات نظامی آمریکا شدند.",
-            "فشارها بر وزیر دفاع برای پاسخگویی درباره هزینه‌ها و اهداف جنگ افزایش یافته است."
-        ],
-        "impact": "تشدید فشار سیاسی بر دولت آمریکا برای شفاف‌سازی درباره هزینه‌های جنگ.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Newsday",
-        "url": "https://www.newsday.com/news/nation/hegseth-iran-war-congress-hearings-democrats-e49099",
-        "clean_url": "https://www.newsday.com/news/nation/hegseth-iran-war-congress-hearings-democrats-e49099",
-        "image": "http://www.bing.com/th?id=ONUT.FvXgYnVRLWKqulYJxnH-4w&pid=News",
-        "timestamp": 1797915600.0
-    },
-    {
-        "id": "c76e7f15d3",
-        "title_fa": "رایزنی محرمانه اسرائیل و آمریکا درباره پرونده هسته‌ای ای-ران",
-        "title_en": "Eisenkot flies to US for Iran talks as attacks on regional shipping mount",
-        "summary": [
-            "گادی آیزنکوت برای نخستین دیدار با دونالد ترامپ با محوریت مهار برنامه هسته‌ای حکومت وارد آمریکا شد.",
-            "مقام‌های صهیونیستی معتقدند حملات هوایی به تنهایی برای سرنگونی ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی کافی نیست و انهدام اورانیوم غنی‌شده باید در اولویت باشد.",
-            "این سفر همزمان با افزایش تنش‌ها و حملات به کشتی‌های تجاری در آب‌های عراق و امارات انجام گرفته است."
-        ],
-        "impact": "دیدار ترامپ و آیزنکوت می‌تواند مسیر فشارهای نظامی و دیپلماتیک علیه تهران را وارد فاز تازه‌ای کند.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612220134",
-        "clean_url": "https://www.iranintl.com/en/202612220134",
-        "image": "http://www.bing.com/th?id=ONUT.cRNxioSDbbjYw-JZRi1bUQ&pid=News",
-        "timestamp": 1797914460.0
     }
 ]
