@@ -767,6 +767,25 @@
         "timestamp": 1798185480.0
     },
     {
+        "id": "a026b76abf",
+        "title_fa": "ادعای حمله گروه نیابتی به پایگاه آمریکا در کویت",
+        "title_en": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+        "summary": [
+            "گروه کتائب حزب‌الله مدعی حمله موشکی به پایگاه نظامی آمریکا در کویت شد.",
+            "این ادعا در واکنش به حملات اخیر هوایی آمریکا در خاک عراق مطرح شده است.",
+            "مقام‌های نظامی هنوز این ادعا را به طور رسمی تایید نکرده‌اند."
+        ],
+        "impact": "افزایش تنش‌های نظامی در منطقه و بالاتر رفتن سطح هوشیاری نیروهای آمریکایی در خلیج فارس.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Newsday",
+        "url": "https://www.newsday.com/news/nation/christmas-mideast-gaza-25-december-2026-m04818",
+        "clean_url": "https://www.newsday.com/news/nation/christmas-mideast-gaza-25-december-2026-m04818",
+        "image": "https://cdn.newsday.com/ace/c:NjVmNTE0YjMtODBlNC00:MjM4MDQ4MGItMGY0Ni00/square/770",
+        "timestamp": 1798184460.0
+    },
+    {
         "id": "cff9c20ea7",
         "title_fa": "گزارش محرمانه آیزنکوت به کابینه امنیتی درباره رایزنی با تیم ترامپ",
         "title_en": "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans",
@@ -5486,23 +5505,5 @@
         "clean_url": "https://www.kansascity.com/news/nation-world/world/article318702070.html",
         "image": "https://www.mcclatchy-wires.com/public/incoming/qvz3vo/picture318701759/alternates/LANDSCAPE_1200/f0ed9e0f-3778-4365-afae-43782ffa0b00",
         "timestamp": 1798017720.0
-    },
-    {
-        "id": "30a3bd0826",
-        "title_fa": "تحسین آیزنکوت توسط ترامپ پس از مذاکرات خاورمیانه",
-        "title_en": "Trump praises Eisenkot after talks on Syria withdrawal, Saudi normalization, Iran",
-        "summary": [
-            "دونالد ترامپ پس از دیدار با گادی آیزنکوت، از او تمجید کرد.",
-            "محور اصلی این گفت‌وگوها خروج از سوریه، عادی‌سازی روابط با عربستان و پرونده جـمـهـورۍ اسـلامـۍ بوده است."
-        ],
-        "impact": "این دیدار و تمجیدها مسیر جدیدی را در معادلات منطقه‌ای و فشار بر تهران ترسیم می‌کند.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": 0.4,
-        "source": "The Forward",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXljcVF0ZjZjTUc0OUdPTlJkQ1dNb1pnc3ZjQmY4aU1xRWl6UGU0NS1sS09fZ3hULW1pY2RrWmhmUllqb0lZNGJjMTlFV2x3Z0F4THhVMk1iQi1KbG9FMFozc1I5VUtsLVEyS2x0MEszZ3JwbnRseHNvNDhRY00yQlctVHZ0T1h4ZHJwOEQ0SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXljcVF0ZjZjTUc0OUdPTlJkQ1dNb1pnc3ZjQmY4aU1xRWl6UGU0NS1sS09fZ3hULW1pY2RrWmhmUllqb0lZNGJjMTlFV2x3Z0F4THhVMk1iQi1KbG9FMFozc1I5VUtsLVEyS2x0MEszZ3JwbnRseHNvNDhRY00yQlctVHZ0T1h4ZHJwOEQ0SQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798017147.0
     }
 ]
