@@ -1023,6 +1023,25 @@
         "timestamp": 1798123440.0
     },
     {
+        "id": "2e006beb02",
+        "title_fa": "نامه بی‌سابقه سپاه به مردم آمریکا با چاشنی تهدید نفتی",
+        "title_en": "Iran’s Sends Explosive Christmas Message Directly To U.S. Citizens | Watch",
+        "summary": [
+            "سپاه پاسداران در پیامی پنج‌صفحه‌ای به مناسبت کریسمس، مردم آمریکا را مخاطب قرار داد و دولت ایالات متحده را عامل اصلی جنگ‌ها معرفی کرد.",
+            "در این نامه ضمن تهدید به ناامن‌سازی جریان نفت و گاز خاورمیانه، ناوهای آمریکایی به زندان‌های شناور تشبیه شدند.",
+            "ادعاهای بی‌اساس درباره ارتباط موساد با پرونده جفری اپستین از دیگر بخش‌های این پیام غیرمتعارف بود."
+        ],
+        "impact": "افزایش جنگ روانی تهران علیه واشنگتن و تهدید بازار انرژی در صورت بروز درگیری نظامی.",
+        "tag": "نیابتی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/videos/international/irans-sends-explosive-christmas-message-directly-to-u-s-citizens-watch/videoshow/137034717.cms",
+        "clean_url": "https://timesofindia.indiatimes.com/videos/international/irans-sends-explosive-christmas-message-directly-to-u-s-citizens-watch/videoshow/137034717.cms",
+        "image": "http://www.bing.com/th?id=ONUT.3ZHOdQl7MsD4NP8UlmdJwA&pid=News",
+        "timestamp": 1798122420.0
+    },
+    {
         "id": "270e6fd328",
         "title_fa": "انتخاب ادعاهای ترامپ درباره جنگ با ایـران به عنوان دروغ سال",
         "title_en": "PolitiFact Readers’ Choice for Lie of the Year: Trump claims about Iran war",
@@ -5492,23 +5511,5 @@
         "clean_url": "https://www.wonderwall.com/politics/andrew-clyde-president-donald-trump-iran-war-victory-claims",
         "image": "http://www.bing.com/th?id=ONUT.L2Cfm6eRVexjOiWvdydtsA&pid=News",
         "timestamp": 1797938700.0
-    },
-    {
-        "id": "50c8b62d8a",
-        "title_fa": "جهش ۷۸ درصدی بودجه نظامی جی‌-ش با در دست گرفتن منابع نفتی",
-        "title_en": "Iran's military is using the country's oil wealth to fund its war effort, increasing spending by 78%",
-        "summary": [
-            "سپاه پاسداران کنترل درآمدهای نفتی و پروژه‌های تجاری را به طور کامل قبضه کرده است.",
-            "بودجه نظامی حکومت برای پیشبرد جنگ‌افروزی و سرکوب جهشی ۷۸ درصدی داشته است."
-        ],
-        "impact": "تخلیه بیشتر سفره مردم برای تامین مالی ماشین جنگی حاکمیت",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "International Business Times",
-        "url": "https://www.msn.com/en-us/money/economy/iran-s-military-is-using-the-country-s-oil-wealth-to-fund-its-war-effort-increasing-spending-by-78/ar-AA2k77pt",
-        "clean_url": "https://www.msn.com/en-us/money/economy/iran-s-military-is-using-the-country-s-oil-wealth-to-fund-its-war-effort-increasing-spending-by-78/ar-AA2k77pt",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2aiCDR.img?w=768&h=512&m=6",
-        "timestamp": 1797937982.0
     }
 ]
