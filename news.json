@@ -421,6 +421,24 @@
         "timestamp": 1798137120.0
     },
     {
+        "id": "002a628629",
+        "title_fa": "ثبات نرخ برابری ریال یمن در بازارهای مالی",
+        "title_en": "Yemeni rial",
+        "summary": [
+            "نرخ تبدیل ریال یمن به دلار آمریکا روی رقم ثابت بدون تغییر ماند.",
+            "نوسانات ارزی در مناطق تحت کنترل یمن موقتاً آرام گرفته است."
+        ],
+        "impact": "ثبات موقت قیمت ارز در یمن بدون تغییر خاصی در وضعیت معیشتی.",
+        "tag": "ارز",
+        "urgency": 2,
+        "sentiment": 0.0,
+        "source": "Business Insider",
+        "url": "https://www.businessinsider.com/markets/currencies/yer-usd",
+        "clean_url": "https://www.businessinsider.com/markets/currencies/yer-usd",
+        "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+        "timestamp": 1798136820.0
+    },
+    {
         "id": "85052238e3",
         "title_fa": "ضربه سنگین به برنامه شیمیایی جـ.هـ با ترور دانشمند هسته‌ای",
         "title_en": "Iran chemical program dealt 'significant damage' by scientist's assassination",
@@ -5495,23 +5513,5 @@
         "clean_url": "https://www.yahoo.com/news/politics/articles/rep-mccormick-newsmax-hope-not-173147789.html",
         "image": "http://www.bing.com/th?id=ONUT.zM9GIwMFbKWIXON0Rhp31A&pid=News",
         "timestamp": 1797931860.0
-    },
-    {
-        "id": "05f4890513",
-        "title_fa": "فشار تل‌آویو به واشنگتن؛ نتانیاهو خواستار اقدام فوری علیه ای-ران شد",
-        "title_en": "Netanyahu warns time is running out to attack Iran ahead of Trump-Eisenkot meeting",
-        "summary": [
-            "بنیامین نتانیاهو پیش از دیدار با دونالد ترامپ تاکید کرد زمان برای ضربه نظامی به تاسیسات ا-ت-م-ی به سرعت در حال از دست رفتن است.",
-            "رایزنی‌های فشرده میان مقام‌های سابق و کنونی اسرائیل با کاخ سفید وارد مرحله حساسی شده است."
-        ],
-        "impact": "افزایش احتمال هماهنگی نظامی میان واشنگتن و تل‌آویو برای اقدام ضربتی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.7,
-        "source": "Washington Examiner on MSN",
-        "url": "https://www.msn.com/en-us/news/other/netanyahu-warns-time-is-running-out-to-attack-iran-ahead-of-trump-eisenkot-meeting/ar-AA2k9dSH",
-        "clean_url": "https://www.msn.com/en-us/news/other/netanyahu-warns-time-is-running-out-to-attack-iran-ahead-of-trump-eisenkot-meeting/ar-AA2k9dSH",
-        "image": "http://www.bing.com/th?id=ONUT.xulbNXYVuUkqjSRrYtOS0g&pid=News",
-        "timestamp": 1797931359.0
     }
 ]
