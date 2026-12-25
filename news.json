@@ -368,6 +368,25 @@
         "timestamp": 1798166040.0
     },
     {
+        "id": "d5f839dfcc",
+        "title_fa": "ضربت پهپادی به فرماندهان قدس در عراق و خط‌ونشان نفتی تهران",
+        "title_en": "New strikes on Iran would halt regional oil and gas output, MP says",
+        "summary": [
+            "حمله مستقیم آمریکا به مواضع کتائب حزب‌الله و کشته‌شدن نیروهای قدس، خط قرمزی جدی علیه نفوذ منطقه‌ای ایران رسم کرد.",
+            "تهران میان حفظ دولت مستقر در بغداد و حمایت از گروه‌های نیابتی دچار تناقض ساختاری و ناامنی عملیاتی شده است.",
+            "هشدار درباره فلج‌کردن صادرات نفت و گاز منطقه، ابزار فشار روانی برای جلوگیری از تسری حملات به داخل خاک ایران است."
+        ],
+        "impact": "افزایش آنی ریسک در خطوط انتقال انرژی خلیج فارس و تعمیق شکاف امنیتی میان بغداد و گروه‌های نیابتی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612258358",
+        "clean_url": "https://www.iranintl.com/en/202612258358",
+        "image": "http://www.bing.com/th?id=ONUT.fU6aQL_V14WkGKzD_mWq1Q&pid=News",
+        "timestamp": 1798165140.0
+    },
+    {
         "id": "cda6c5fd9d",
         "title_fa": "تردید ترامپ درباره مواضع ایرانِ جان مک‌انتی",
         "title_en": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
@@ -5495,23 +5514,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVpSbmpFT2tpWkgzTkxWM1d6T29uQWV5c0s5UE5VVFIyR0o1X0VPYmJ1Yk56SVd6aGZJalVsS2htQmNYdkFQRUsteGhQYnFkWkJMYWxrOXBJOVo0SENPazcyNFhaOTh0MzhucEd6M2RMcmdlMWo2Z2hQalRVVTFrQ21xS25GOG5yZXppTDJIZkJld01CVTNxcTJNM0FkUzkzb1hlVlRoSjdySFJQa3VueGloTHY",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797956322.0
-    },
-    {
-        "id": "d7f7b8f86a",
-        "title_fa": "جهش سه درصدی قیمت نفت در سایه درگیری‌های خاورمیانه",
-        "title_en": "Oil prices up more than 3% on escalating Middle East attacks",
-        "summary": [
-            "افزایش تنش‌ها و حملات به کشتی‌ها در تنگه هرمز، بازار جهانی انرژی را به شدت نگران کرده است.",
-            "افزایش صادرات نفت عربستان به بالاترین سطح از ماه فوریه تا حدودی جلوی جهش بیشتر قیمت‌ها را گرفت."
-        ],
-        "impact": "تنش در آبراه حیاتی خاورمیانه به سرعت به بازار انرژی شوک وارد می‌کند.",
-        "tag": "نفت",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
-        "clean_url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797955440.0
     }
 ]
