@@ -400,6 +400,25 @@
         "timestamp": 1798189832.0
     },
     {
+        "id": "4bdc0252a0",
+        "title_fa": "پیام کریسمس سـپـاه با چاشنی تهدید و جنگ روانی",
+        "title_en": "Iran's Christmas message to America: threats, conspiracy theories and psychological warfare",
+        "summary": [
+            "سـپـاه پاسـداران در بیانیه‌ای طولانی به مناسبت کریسمس، مواضع تهاجمی و ادعاهای پروپاگاندایی خود را علیه غرب منتشر کرد.",
+            "این سند پنج‌صفحه‌ای فراتر از یک پیام ساده، نماد جنگ روانی همزمان برای افکار عمومی آمریکا و داخل ایران است.",
+            "بررسی این متن نشان می‌دهد حاکمیت از چه سناریوهایی هراس دارد و چگونه قصد دارد در برابر فشارهای ترامپ و اسرائیل مقاومت کند."
+        ],
+        "impact": "تشدید جنگ روانی و آشکار شدن ترس‌های امنیتی ساختار حاکم در برابر تهدیدات خارجی.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "ynetnews",
+        "url": "https://www.ynetnews.com/article/by09ex211me",
+        "clean_url": "https://www.ynetnews.com/article/by09ex211me",
+        "image": "http://www.bing.com/th?id=ONUT.qKd4s90NV7AbwFyeyqAqHw&pid=News",
+        "timestamp": 1798189380.0
+    },
+    {
         "id": "33406cda38",
         "title_fa": "آیا تهدیدات نظامی ترامپ و اسرائیل علیه ایران بلوف است؟",
         "title_en": "Are Trump and Eisenkot bluffing on Iran? A Saudi paper thinks they might be",
@@ -5486,24 +5505,5 @@
         "clean_url": "https://www.arabnews.com/middle-east/2026-year-in-review-how-khameneis-assassination-ushered-in-a-new-era-of-uncertainty-for-iran-3017513",
         "image": "http://www.bing.com/th?id=ONUT.r9nWumxJVXF_srJW2tvHgg&pid=News",
         "timestamp": 1798000860.0
-    },
-    {
-        "id": "b018155160",
-        "title_fa": "افت قیمت گاز اروپا پس از سیگنال تنش‌زدایی ترامپ",
-        "title_en": "European natural gas prices slip with Trump Iran comments, storage levels in focus",
-        "summary": [
-            "دونالد ترامپ اعلام کرد برنامه فوری برای از سرگیری حملات به ایران ندارد که همین موضع باعث کاهش ۲.۹ درصدی قیمت گاز در بازار اروپا شد.",
-            "با وجود فروکش کردن نسبی تب بازار، حملات اخیر به دو کشتی حامل گاز در تنگه هرمز همچنان زنگ خطر را برای اختلال در صادرات انرژی منطقه به صدا درآورده است.",
-            "بازار انرژی اروپا به شدت به تحولات خاورمیانه و امنیت مسیرهای انتقال گاز وابستگی دارد."
-        ],
-        "impact": "کاهش موقت قیمت حامل‌های انرژی در اروپا به دلیل فروکش کردن سایه جنگ فوری",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/energy/articles/european-natural-gas-prices-slip-122732472.html",
-        "clean_url": "https://finance.yahoo.com/energy/articles/european-natural-gas-prices-slip-122732472.html",
-        "image": "http://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News",
-        "timestamp": 1798000080.0
     }
 ]
