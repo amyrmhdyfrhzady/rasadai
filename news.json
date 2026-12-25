@@ -54,6 +54,24 @@
         "timestamp": 1798177263.1297786
     },
     {
+        "id": "c5eaad2d41",
+        "title_fa": "سپاه پاسداران: قدرت پنهان و ساختار ناکام حاکمیت",
+        "title_en": "US says Iran fears truth after arrest and beating of activist",
+        "summary": [
+            "ساختار نظامی و اقتصادی سپاه به نهاد اصلی تصمیم‌گیر در کشور تبدیل شده است.",
+            "مراکز قدرت موازی و نظارت استصوابی، راه را بر هرگونه تغییر مسالمت‌آمیز بسته‌اند."
+        ],
+        "impact": "تثبیت حاکمیت نهادهای نظامی بر ارکان اقتصادی و سیاسی کشور.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612253140",
+        "clean_url": "https://www.iranintl.com/en/202612253140",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/868aa3724f42a31b22573e34287722b3657d8f06-5500x3667.jpg?w=480&h=320&q=90&fit=max&auto=format",
+        "timestamp": 1798175940.0
+    },
+    {
         "id": "8af95afca0",
         "title_fa": "ادعای رئیس‌جمهور درباره بن‌بست دیپلماسی و فشار تحریم‌ها",
         "title_en": "Threats, Sanctions Undermine Diplomacy: Iranian President",
@@ -786,6 +804,25 @@
         "timestamp": 1798128420.0
     },
     {
+        "id": "edb147a6f1",
+        "title_fa": "تهدید مقام ارشد جـمـهـوری اسـلامـی علیه پنتاگون",
+        "title_en": "Iran claims US Pentagon compromised, unveils drone production site",
+        "summary": [
+            "عباس عراقچی مدعی شد وزارت دفاع آمریکا دستورات اسرائیل را اجرا می‌کند.",
+            "او با اشاره به دادگاه نورنبرگ، به نظامیان آمریکایی درباره اجرای دستورات جنگی هشدار داد.",
+            "تهران خواستار محکومیت حمله پهپادی آمریکا در عراق در شورای امنیت شد."
+        ],
+        "impact": "افزایش جنگ روانی و تنش لفظی میان تهران و واشنگتن بر سر تحولات منطقه.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Daily Post Nigeria",
+        "url": "https://dailypost.ng/2026/12/25/iran-claims-us-pentagon-compromised-unveils-drone-production-site/",
+        "clean_url": "https://dailypost.ng/2026/12/25/iran-claims-us-pentagon-compromised-unveils-drone-production-site",
+        "image": "http://www.bing.com/th?id=ONUT.VAOOk-_kN774B_xuILRusg&pid=News",
+        "timestamp": 1798128000.0
+    },
+    {
         "id": "c247c17b34",
         "title_fa": "ادعای سرنگونی پهپاد آمریکایی در جنوب قشم",
         "title_en": "Iran Claims It Shot Down US Drone Near Qeshm Island",
@@ -839,6 +876,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6dmR3OTI4MU51RXpxeTdEYkczVFBxRHM3bzh3TzBFQW10d2RCbE14Qk5Yamgtcm9WcTV6LTl4aUh2RHl2OUV5ZUI0UHVpNTBpN2x2a29R",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798127989.0
+    },
+    {
+        "id": "792f92d4b6",
+        "title_fa": "هشدار صریح ترامپ به تهران در سخنرانی کریسمس",
+        "title_en": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran better behave",
+        "summary": [
+            "دونالد ترامپ در سخنرانی خود به تندی به موضوعات سیاست خارجی پرداخت.",
+            "او به تهرانی‌ها هشدار داد که باید رفتار خود را تغییر دهند."
+        ],
+        "impact": "افزایش فشار روانی بر روی کارگزاران حکومت ایران در آستانه تغییرات سیاسی.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "Fox News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-weighs-in-on-iran-cuba-during-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave/ar-AA2khQTY",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-weighs-in-on-iran-cuba-during-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave/ar-AA2khQTY",
+        "image": "http://www.bing.com/th?id=ONUT.ajodiwbmHY5HQsjV_3q7lg&pid=News",
+        "timestamp": 1798127945.0
     },
     {
         "id": "162b9c6e7a",
@@ -5455,61 +5510,5 @@
         "clean_url": "https://www.fxstreet.com/news//gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
         "image": "https://editorial.fxsstatic.com/images/i/discover-50_Small.png",
         "timestamp": 1797937860.0
-    },
-    {
-        "id": "8f85857d95",
-        "title_fa": "شکاف در کابینه اسرائیل بر سر نحوه پاسخ به ج.ا",
-        "title_en": "Israel’s air defenses face renewed Iran threat amid dispute over Netanyahu’s strike order",
-        "summary": [
-            "اختلاف نظر شدید میان نتانیاهو، آیزنکوت و لیبرمن درباره نحوه مواجهه با تهدیدات ج.ا، توان بازدارندگی اسرائیل را در برابر حملات احتمالی تضعیف کرده است.",
-            "این چندصدایی در سطوح عالی امنیتی، عملاً باعث سردرگمی در فرماندهی عملیاتی و تأخیر در اتخاذ تصمیمات ضربتی شده است."
-        ],
-        "impact": "عدم هماهنگی سیاسی، ریسک آسیب‌پذیری پدافندی اسرائیل در برابر حملات احتمالی را افزایش داده است.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "The Jerusalem Post on MSN",
-        "url": "https://www.msn.com/en-ca/news/other/israel-s-air-defenses-face-renewed-iran-threat-amid-dispute-over-netanyahu-s-strike-order/ar-AA2k8S0E?ocid=BingNewsVerp",
-        "clean_url": "https://www.msn.com/en-ca/news/other/israel-s-air-defenses-face-renewed-iran-threat-amid-dispute-over-netanyahu-s-strike-order/ar-AA2k8S0E",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797937800.0
-    },
-    {
-        "id": "6057bb1c4c",
-        "title_fa": "ترور طراح برنامه تسلیحات شیمیایی ج.ا در حومه تهران",
-        "title_en": "Iranian chemical weapons program leader reportedly killed in Tehran-area bombing",
-        "summary": [
-            "رضا شهرابی فراهانی، از مهره‌های کلیدی برنامه تسلیحات شیمیایی، در انفجار خودرو در صفادشت کشته شد.",
-            "این فرد مدیرعامل شرکتی بود که مواد شیمیایی با کاربرد دوگانه از جمله پیش‌سازهای گازهای اعصاب تولید می‌کرد.",
-            "سایه سنگین موساد روی این عملیات هدفمند در حالی است که هیچ گروهی رسماً مسئولیت آن را نپذیرفته است."
-        ],
-        "impact": "ضربه امنیتی سنگین به زیرساخت‌های تسلیحاتی پنهان ج.ا در قلب کشور",
-        "tag": "امنیتی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "allisraelnews",
-        "url": "https://allisraelnews.com/iranian-chemical-weapons-program-leader-reportedly-killed-in-tehran-area-bombing",
-        "clean_url": "https://allisraelnews.com/iranian-chemical-weapons-program-leader-reportedly-killed-in-tehran-area-bombing",
-        "image": "https://cdn.allisraelnews.com/s3/containers/digitalocean/80ca0926-219d-4d24-a235-0f3e28346f34-(1).jpeg/ab3260eb2bf81c094116b9f24e677323/80ca0926-219d-4d24-a235-0f3e28346f34-(1).jpg",
-        "timestamp": 1797937800.0
-    },
-    {
-        "id": "7abe76068b",
-        "title_fa": "تهدید تلافی‌جویانه یکی از بنیان‌گذاران سـپـاه پـاسـداران",
-        "title_en": "IRGC Co-Founder Issues Warning After Targeting of Iranian Figures: We Do Not Carry Out Assassinations But Do Retaliate",
-        "summary": [
-            "محسن رفیق‌دوست ادعا کرده این نهاد ترور انجام نمی‌دهد اما انتقام می‌گیرد.",
-            "این موضع‌گیری پس از هلاکت مهندس شیمی نظامی و افسران قدس در عراق مطرح شد.",
-            "تهدیدات مقامات ارشد نظامی نشان‌دهنده تلاش برای بازدارندگی در برابر ضربات اطلاعاتی است."
-        ],
-        "impact": "افزایش ریسک درگیری‌های پنهان و پاسخ‌های متقابل در منطقه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/world/articles/irgc-co-founder-issues-warning-190539448.html",
-        "clean_url": "https://www.yahoo.com/news/world/articles/irgc-co-founder-issues-warning-190539448.html",
-        "image": "https://s.yimg.com/lo/mysterio/api/1583626d29f90719ea5e358a038ee2a5da00dd90512194781c3fb826c735bc5e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2F4d15f2c96dbfb13af5865a17e541e721.jpg",
-        "timestamp": 1797937500.0
     }
 ]
