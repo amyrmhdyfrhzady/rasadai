@@ -1,5 +1,23 @@
 [
     {
+        "id": "a48e3ebe7d",
+        "title_fa": "خط و نشان فرمانده سپاه برای پاسخ بدون مرز به حملات احتمالی",
+        "title_en": "IRGC Chief: Any Attack Will Meet Response 'Without Geographic Limits'",
+        "summary": [
+            "فرمانده سپاه تهدید کرده که هرگونه تجاوز با واکنشی فراتر از مرزهای جغرافیایی روبه‌رو خواهد شد.",
+            "این لفاظی‌ها مصرف داخلی داشته و معمولاً برای پوشش ضعف‌های امنیتی و بازدارندگی از دست رفته مطرح می‌شود."
+        ],
+        "impact": "افزایش تنش‌های لفظی میان مقامات نظامی و طرف‌های مقابل در منطقه.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Kurdistan24",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzNGcS1LRnc3TVZzVWRCV3YxVXQ5ZkhtQkJpNjltRWdGNF9ma2xYOGczdURNVjJMdFJqNGtIUllPX3h5cVg3MEJDd1RMZDhlOVBHZnpERzZZa0wzVGdoa0JaYTMzdkt1d3l0M2c3bG43eWZTQ2djM3NEUnBSQnQzQWctdl9sWDRNM1J5Qm93dHdvdkxvSWpPZy16cU1WbF9QeEc3UWJYVUhvME5oZllr?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzNGcS1LRnc3TVZzVWRCV3YxVXQ5ZkhtQkJpNjltRWdGNF9ma2xYOGczdURNVjJMdFJqNGtIUllPX3h5cVg3MEJDd1RMZDhlOVBHZnpERzZZa0wzVGdoa0JaYTMzdkt1d3l0M2c3bG43eWZTQ2djM3NEUnBSQnQzQWctdl9sWDRNM1J5Qm93dHdvdkxvSWpPZy16cU1WbF9QeEc3UWJYVUhvME5oZllr",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798205668.0
+    },
+    {
         "id": "837a8c8200",
         "title_fa": "ادعای سپاه پاسداران درباره شکست آمریکا در برابر ایران",
         "title_en": "IRGC: US Has Failed to Defeat Iran Through War or Sanctions",
@@ -403,6 +421,42 @@
         "clean_url": "https://www.iranintl.com/en/202612253140",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/868aa3724f42a31b22573e34287722b3657d8f06-5500x3667.jpg?w=480&h=320&q=90&fit=max&auto=format",
         "timestamp": 1798175940.0
+    },
+    {
+        "id": "15d4c5dc74",
+        "title_fa": "فلج شدن صادرات نفت؛ قطع شریان‌های مالی رژیم تا ژانویه",
+        "title_en": "Iran just got hit with a new problem: its last big oil payments could stop by mid-January, and the lights are already going out",
+        "summary": [
+            "درآمدهای نفتی ماهانه چهار میلیارد دلاری جمهوری اسلامی در آستانه قطع کامل قرار دارد.",
+            "محاصره دریایی آمریکا باعث رسوب ۴۳ میلیون بشکه نفت روی آب شده و بحران انرژی را تشدید کرده است."
+        ],
+        "impact": "خفه شدن منابع مالی حکومت و فروپاشی توان تامین هزینه‌های داخلی و نیابتی.",
+        "tag": "ارز",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-last-big-oil-payments-could-stop-by-mid-january-and-the-lights-are-already-going-out/ar-AA2kkAXc",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-just-got-hit-with-a-new-problem-its-last-big-oil-payments-could-stop-by-mid-january-and-the-lights-are-already-going-out/ar-AA2kkAXc",
+        "image": "http://www.bing.com/th?id=ONUT.zFmb-a7RPvZLBX8TO0mwfw&pid=News",
+        "timestamp": 1798175482.0
+    },
+    {
+        "id": "513c98bf8e",
+        "title_fa": "دور زدن تحریم‌ها از خزر؛ نفت‌کش‌ها مسیر تجارت را عوض کردند",
+        "title_en": "Donald Trump is playing whack-a-mole with Iran: He blocked the Persian Gulf, and trade popped up on the Caspian Sea",
+        "summary": [
+            "بسته شدن خلیج فارس توسط نیروی دریایی آمریکا، حکومت را ناچار به استفاده از مسیرهای جایگزین کرده است.",
+            "آمار پهلوگیری کشتی‌ها در سواحل خزر برای ورود اقلام خوراکی بیش از دو برابر افزایش یافته است."
+        ],
+        "impact": "تلاش درمانده حاکمیت برای تنفس اقتصادی از طریق شمال کشور در سایه تحریم‌های شدید.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "National Security Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/donald-trump-is-playing-whack-a-mole-with-iran-he-blocked-the-persian-gulf-and-trade-popped-up-on-the-caspian-sea/ar-AA2kjSe1",
+        "clean_url": "https://www.msn.com/en-us/news/other/donald-trump-is-playing-whack-a-mole-with-iran-he-blocked-the-persian-gulf-and-trade-popped-up-on-the-caspian-sea/ar-AA2kjSe1",
+        "image": "http://www.bing.com/th?id=ONUT.oZWOHGBx2Yx28SxaQveUCA&pid=News",
+        "timestamp": 1798174505.0
     },
     {
         "id": "8af95afca0",
@@ -5459,61 +5513,5 @@
         "clean_url": "https://www.miamiherald.com/news/business/article318698606.html",
         "image": "http://www.bing.com/th?id=ONUT.STcZ2B1QM-_rDHPJQ2UX3w&pid=News",
         "timestamp": 1797979620.0
-    },
-    {
-        "id": "20720fbd72",
-        "title_fa": "فشار حداکثری ترامپ؛ صادرات نفت ج.ا به صفر رسید",
-        "title_en": "Trump just got hit with a new problem: His Iran blockade is working so well that Tehran may start a bigger fight to escape it",
-        "summary": [
-            "قطع کامل درآمدهای نفتی، ج.ا را در بن‌بست مالی بی‌سابقه‌ای قرار داده است.",
-            "توقف جریان پول، احتمال دست زدن به تنش‌های نظامی بزرگتر برای خروج از این وضعیت را افزایش داده است."
-        ],
-        "impact": "فروپاشی درآمدهای ارزی، ج.ا را به سمت ماجراجویی‌های نظامی برای بقا سوق می‌دهد.",
-        "tag": "تحریم",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "National Security Journal",
-        "url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-his-iran-blockade-is-working-so-well-that-tehran-may-start-a-bigger-fight-to-escape-it/ar-AA2k9R1M",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-his-iran-blockade-is-working-so-well-that-tehran-may-start-a-bigger-fight-to-escape-it/ar-AA2k9R1M",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hj4TM.img?w=768&h=432&m=6",
-        "timestamp": 1797978819.0
-    },
-    {
-        "id": "a3dd31c3f1",
-        "title_fa": "آغاز دیدار ترامپ و نخست‌وزیر جدید ایـ.سـ.راییـ.ل در فلوریدا",
-        "title_en": "Trump, Israel's new leader begin talks, opening new chapter in ties",
-        "summary": [
-            "دونالد ترامپ میزبان گادی آیزنکوت، نخست‌وزیر جدید ایـ.سـ.راییـ.ل در اقامتگاه مارالاجو شد.",
-            "این دیدار صفحه تازه‌ای در روابط واشنگتن و تل‌آویو پس از کنار رفتن نتانیاهو باز می‌کند.",
-            "فشار بر روی پرونده هـ.سـ.تـ.ه‌ای ایـ.ران و تحولات منطقه محور اصلی این گفتگوهاست."
-        ],
-        "impact": "تغییر رهبری در تل‌آویو مسیر همکاری‌های منطقه‌ای و فشار حداکثری علیه جـ.مـ.هـ.ووری اسـ.لا‌می را هموارتر می‌کند.",
-        "tag": "دیپلماسی",
-        "urgency": 7,
-        "sentiment": 0.4,
-        "source": "Al-Monitor",
-        "url": "https://www.al-monitor.com/originals/2026/12/trump-israels-new-leader-begin-talks-opening-new-chapter-ties",
-        "clean_url": "https://www.al-monitor.com/originals/2026/12/trump-israels-new-leader-begin-talks-opening-new-chapter-ties",
-        "image": "https://www.al-monitor.com/sites/default/files/styles/article_hero_medium/public/2026-12/2026-12-22T061458Z_3_LYNXMPEMBL0AL_RTROPTP_3_ISRAEL-EISENKOT-CABINET.JPG?h=c9f93661&itok=9mynuQr0",
-        "timestamp": 1797978600.0
-    },
-    {
-        "id": "a702c93de2",
-        "title_fa": "دیدار ترامپ و آیزنکوت پس از حذف نِت‌انیاهو",
-        "title_en": "Trump has first face-to-face meeting with new Israeli PM Eisenkot since his coalition ousted Netanyahu - ABC News",
-        "summary": [
-            "دونالد ترامپ برای اولین بار با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل دیدار کرد.",
-            "این دیدار پس از آن انجام شد که ائتلاف متبوع آیزنکوت توانست دولت بـنیامین نِت‌انیاهو را کنار بزند.",
-            "تغییر مهره‌های سیاسی در تل‌آویو می‌تواند معادلات واشنگتن در قبال خاورمیانه و پرونده ایرٱن را وارد فاز تازه‌ای کند."
-        ],
-        "impact": "آغاز تعاملات جدید میان کاخ سفید و تیم مدیریتی جدید اسرائیل با رویکردی متفاوت نسبت به گذشته.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": 0.2,
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGtjMk1KLXBOdHNXVWdwSUpvT0l1OEV3RmY0LTlPQ2RWYU5aWWZ4VXFYOXJ5SF9xMl9jdXlIaHVqeERIcHdZal92ZGpxdExIUWd0WS1oOGRNWkNjZFhRbFRPZy1QZm9YREd1eFdxN21nYlVNNC1CdEVFenFUTVRhTUhQTmZhcU1HZlE0WUNqR0dmYndZaUVJNElTVdIBoAFBVV95cUxOVVRLZXpDOVhRQXRZTUsyZ25FVEVIYTlWZlhjOUdlckV2OWhZdm5ZdDlwTWg5aThQdFZyaEJlc2J6OU12cXBOemg2TERiSDVrNXpfTl9WMVEwSWJqMWdfZjcwcXB0TzRpN0E3MGVNTEdpZjhIbXlBckxQQ1BFSFl0WHExbEpkM2xvaHJiZVI3M1FzWW5yNV9DZkJ1R2ltODVM?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGtjMk1KLXBOdHNXVWdwSUpvT0l1OEV3RmY0LTlPQ2RWYU5aWWZ4VXFYOXJ5SF9xMl9jdXlIaHVqeERIcHdZal92ZGpxdExIUWd0WS1oOGRNWkNjZFhRbFRPZy1QZm9YREd1eFdxN21nYlVNNC1CdEVFenFUTVRhTUhQTmZhcU1HZlE0WUNqR0dmYndZaUVJNElTVdIBoAFBVV95cUxOVVRLZXpDOVhRQXRZTUsyZ25FVEVIYTlWZlhjOUdlckV2OWhZdm5ZdDlwTWg5aThQdFZyaEJlc2J6OU12cXBOemg2TERiSDVrNXpfTl9WMVEwSWJqMWdfZjcwcXB0TzRpN0E3MGVNTEdpZjhIbXlBckxQQ1BFSFl0WHExbEpkM2xvaHJiZVI3M1FzWW5yNV9DZkJ1R2ltODVM",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1797977563.0
     }
 ]
