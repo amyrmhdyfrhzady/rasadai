@@ -1,5 +1,24 @@
 [
     {
+        "id": "bc141b13bc",
+        "title_fa": "هزینه جنگ ایران در برابر درآمدهای ونزوئلا ناچیز است",
+        "title_en": "Trump says cost of Iran war is 'peanuts' compared to Venezuela revenues",
+        "summary": [
+            "موجتبی خـ.ـامنه‌ای پس از حملات مرگبار به پدرش در انظار عمومی دیده نشده است.",
+            "سـ.ـپاه پاسداران به نهاد مسلط اقتصادی، امنیتی و سیاسی ایران تبدیل شده است.",
+            "ساختار قدرت در ایران میان نهادهای غیرپاسخگو تقسیم شده است."
+        ],
+        "impact": "تغییر موازنه قدرت داخلی و فلج شدن تصمیم‌گیری‌های سیاسی",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612249361",
+        "clean_url": "https://www.iranintl.com/en/202612249361",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/0f0f805bc5c45260e397b9e50debdbaafb8ce2da-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798154640.0
+    },
+    {
         "id": "6f0fddc496",
         "title_fa": "تهدید سپـاه به فلج کردن انرژی منطقه در پیامی به آمریکایی‌ها",
         "title_en": "IRGC threatens to cripple Middle East energy production in Christmas message to Americans",
@@ -311,6 +330,44 @@
         "timestamp": 1798129560.0
     },
     {
+        "id": "9e415636df",
+        "title_fa": "هشدار صریح ترامپ به تهران: رفتار نکنید نابود می‌شوید",
+        "title_en": "Trump issues chilling Christmas Eve warning to Iran: ‘They won’t be around very long’",
+        "summary": [
+            "دونالد ترامپ در پیامی صریح تهدید کرد که جـ.ـمهوری اسـ.ـلامی دوام زیادی نخواهد آورد.",
+            "ترامپ کنترل کامل نفت و تنگه هرمز را در اختیار ایالات متحده دانست.",
+            "رئیس‌جمهور آمریکا بر لزوم کسب پیروزی قاطع و تغییر رفتار حکومت تأکید کرد."
+        ],
+        "impact": "بالاتر رفتن احتمال درگیری نظامی همه‌جانبه و فروپاشی اقتصادی",
+        "tag": "تحریم",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/24/us-news/trump-issues-chilling-christmas-eve-warning-to-iran/",
+        "clean_url": "https://nypost.com/2026/12/24/us-news/trump-issues-chilling-christmas-eve-warning-to-iran",
+        "image": "http://www.bing.com/th?id=ONUT.z4S9TBFm0NxOs4oDOfL4Kw&pid=News",
+        "timestamp": 1798128420.0
+    },
+    {
+        "id": "e088967f43",
+        "title_fa": "آمریکا ادعای برخورد نفت‌کش‌ها با مین در هرمز را رد کرد",
+        "title_en": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+        "summary": [
+            "ارتش جـ.ـمهوری اسـ.ـلامی از آتش‌سوزی دو نفت‌کش دیگر در شرق تنگه هرمز خبر داد.",
+            "وزیر خزانه‌داری آمریکا اتهامات مربوط به برخورد با مین را دروغ‌پردازی سـ.ـپاه دانست.",
+            "وزارت خارجه هند از حمله به یک نفت‌کش با خدمه هندی و زخمی و مفقود شدن چند ملوان خبر داد."
+        ],
+        "impact": "افزایش شدید ریسک کشتیرانی در خلیج فارس و جهش قیمت انرژی",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+        "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+        "image": "http://www.bing.com/th?id=ONUT._D5OJW1ftCxVVT4sVyQzZA&pid=News",
+        "timestamp": 1798128000.0
+    },
+    {
         "id": "f500d4df8e",
         "title_fa": "دیدار آیزنکوت با نتانیاهو درباره مذاکرات با ترامپ",
         "title_en": "Eisenkot to brief Netanyahu on Trump talks amid mounting anti-government protests",
@@ -345,6 +402,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZ1hKTGsydnhMdW9pYUprUC1rRVF3eC1ibi1YaFljR3YxelpudnBRTjdqaTh3NjdMQnhRb1FLSXB2bV9rbmhjV1VNY0E4Tm0zVEIxRHpLZm5jLUpSV2JhZmJjdEk4aWt5aWVicnNIbEdCVnFNNGFFa19ZTS1yNVNSNVMwaWw0RzN6bEdhM1pZTlJqQm9HZGtHdXRxWnpLcF8zWldKTkx1cnNMbzJjUlZkRTBDLXRCT3kwUk94VnVlNDFCOWE4dkZabVFDMWVyN1BEc3FUQURYbURCbkplUjFpTXMybVlMTnhiUFZVSW1MY19PNWF5RkQzNGxJdFZHNTdzYURYUnFHY2RYcnZ5VTEzNFE1Wm5DUkVCbTFqY0FIcw",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798127040.0
+    },
+    {
+        "id": "5421524c0a",
+        "title_fa": "گفتگوی کریسمس ترامپ با نظامیان مستقر در جنگ با ایران",
+        "title_en": "Trump Tells Troops Deployed in Iran War They’re ‘Loving Every Moment of It’",
+        "summary": [
+            "دونالد ترامپ در پیامی به مناسبت کریسمس با نیروهای نظامی آمریکایی گفتگو کرد.",
+            "ترامپ مدعی شد نظامیان از حضور در ماموریت‌های مرتبط با ایران لذت می‌برند.",
+            "رئیس‌جمهور آمریکا بر دستیابی به صلح و اقتدار تاکید کرد."
+        ],
+        "impact": "تقویت روحیه نیروهای نظامی آمریکا و ارسال پالس آمادگی رزمی",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": 0.4,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-tells-troops-deployed-iran-233456619.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-tells-troops-deployed-iran-233456619.html",
+        "image": "http://www.bing.com/th?id=ONUT.To8Dw9cXymqjpIpJcRqlhg&pid=News",
+        "timestamp": 1798126500.0
     },
     {
         "id": "9bccb6fe94",
@@ -5441,78 +5517,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CaEJRUy04ckRyVFQzTVBqNUZKQkFsQ1pmeUJyU0pZdmJMTkhyLXpYVGx2aHFFaXlnREdGVWl4bHI2WmhucVRlZVZpdFNYVl9tTUduenZMc3BPanM",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797913442.0
-    },
-    {
-        "id": "f592960021",
-        "title_fa": "افشای ابعاد شبکه دور زدن تحریم‌های تکنولوژیک ج.ا در آمریکا",
-        "title_en": "US Justice Department details financial scale of Iran sanctions evasion case",
-        "summary": [
-            "وزارت دادگستری آمریکا جزئیات پرونده انتقال تجهیزات پیشرفته الکترونیکی و پهپادی به ایران را منتشر کرد.",
-            "یک تبعه دوتابعیتی به جرم انتقال فناوری‌های حساس نظامی به یک شرکت وابسته به سپاه پاسداران محاکمه شد."
-        ],
-        "impact": "تشدید فشار واشنگتن بر شبکه‌های پنهان تأمین قطعات نظامی برای صنایع پهپادی ج.ا.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612227716",
-        "clean_url": "https://www.iranintl.com/en/202612227716",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/9eaaa9e00b3cffc81b10fcdd501f9ff4a9ca66c7-1200x800.png?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1797913380.0
-    },
-    {
-        "id": "1f5133a81c",
-        "title_fa": "افت طلا و تقلا برای حفظ کانال ۳۶۰۰ دلاری",
-        "title_en": "Gold hangs near three-week low; bulls trying to defend $3,600 as focus remains on US PCE",
-        "summary": [
-            "قیمت طلا به کف سه هفته اخیر نزدیک شده و فشار فروش در بازار سنگین است.",
-            "معامله‌گران منتظر انتشار آمارهای تورمی آمریکا موسوم به PCE هستند تا مسیر بعدی بازار مشخص شود."
-        ],
-        "impact": "بازار طلا در آستانه انتشار داده‌های اقتصادی آمریکا در حالت تعلیق و نوسان شدید قرار دارد.",
-        "tag": "ارز",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "FXStreet",
-        "url": "https://www.fxstreet.com/news//gold-hangs-near-three-week-low-bulls-trying-to-defend-3-600-as-focus-remains-on-us-pce-202612220409",
-        "clean_url": "https://www.fxstreet.com/news//gold-hangs-near-three-week-low-bulls-trying-to-defend-3-600-as-focus-remains-on-us-pce-202612220409",
-        "image": "https://editorial.fxsstatic.com/images/i/gold-01.jpg",
-        "timestamp": 1797912540.0
-    },
-    {
-        "id": "db086d93b1",
-        "title_fa": "تراپ: دموکرات‌ها با رد لایحه دفاعی به ج ا امتیاز دادند",
-        "title_en": "Trump blames Democrats after defense bill fails in Senate, claiming Iran got a lifeline",
-        "summary": [
-            "رئیس‌جمهور آمریکا شکست لایحه بودجه دفاعی در سنا را بازی در زمین ج ا دانست.",
-            "او دموکرات‌ها را متهم کرد که با این اقدام، راه تنفس اقتصادی و نظامی برای حکومت ایران باز کرده‌اند."
-        ],
-        "impact": "تشدید فشار سیاسی در واشنگتن بر سر رویکرد در قبال تهران",
-        "tag": "آمریکا",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Idaho Learning News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/trump-blames-democrats-after-defense-bill-fails-in-senate-claiming-iran-got-a-lifeline/ar-AA2k7La8",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-blames-democrats-after-defense-bill-fails-in-senate-claiming-iran-got-a-lifeline/ar-AA2k7La8",
-        "image": "http://www.bing.com/th?id=ONUT.96RiaUcHXZHurLktgA8lqQ&pid=News",
-        "timestamp": 1797912336.0
-    },
-    {
-        "id": "ee05a41e86",
-        "title_fa": "گزارش NDTV درباره ادعای طرح نتانیاهو برای حمله به ایران",
-        "title_en": "Netanyahu Planned Iran Attack On Last Day As PM. How It Was Foiled",
-        "summary": [
-            "وب‌سایت خبری NDTV در تیتر یک گزارش به نقل از روایتی مطرح کرده که بنیامین نتانیاهو در آخرین روز نخست‌وزیری خود برای حمله به ایران برنامه‌ریزی کرده بود و این طرح متوقف شد.",
-            "متن کامل این گزارش به دلیل خطای دسترسی سرور (EdgeSuite) بارگذاری نشده است؛ بنابراین جزئیات مربوط به تاریخ دقیق، چگونگی توقف طرح و واکنش‌های احتمالی طرف‌های درگیر در این منبع در دسترس نیست.",
-            "به دلیل نبود متن اصلی، ادعای مطرح‌شده در عنوان خبر تنها بر اساس تیتر NDTV قابل استناد است و امکان بررسی شواهد یا اظهارات مقامات مرتبط از روی این داده وجود ندارد."
-        ],
-        "impact": "بدون دسترسی به متن اصلی گزارش NDTV، این عنوان تنها بازتابی از یک ادعای تاریخی است و تغییر عملیاتی جدیدی را گزارش نمی‌کند.",
-        "tag": "امنیتی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "NDTV",
-        "url": "https://www.ndtv.com/world-news/netanyahu-planned-iran-attack-on-last-day-as-pm-how-it-was-foiled-12499135",
-        "clean_url": "https://www.ndtv.com/world-news/netanyahu-planned-iran-attack-on-last-day-as-pm-how-it-was-foiled-12499135",
-        "image": "http://www.bing.com/th?id=ONUT.YS1SsZ9xZfVUFoYA0j5WNA&pid=News",
-        "timestamp": 1797910020.0
     }
 ]
