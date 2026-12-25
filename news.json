@@ -362,6 +362,25 @@
         "timestamp": 1798203780.0
     },
     {
+        "id": "a60ab70852",
+        "title_fa": "انفجار مین در خلیج فارس و ناامنی جدید برای نفتکش‌ها",
+        "title_en": "Iran's IRGC says two more tankers hit mines in Persian Gulf",
+        "summary": [
+            "حملات مکرر به نفتکش‌ها در آب‌های عراق نشان‌دهنده واکنش نیروهای وابسته به ج.ه به فشارهای بغداد است.",
+            "اقدامات اخیر نخست‌وزیر عراق علیه شبه‌نظامیان هم‌پیمان تهران، خشم محافل تندرو را به دنبال داشته است.",
+            "تغییر رویکرد نسبت به شناورهای حامل نفت عراق، ابزاری برای اعمال فشار سیاسی و امنیتی در منطقه است."
+        ],
+        "impact": "افزایش ریسک کشتیرانی در خلیج فارس و تشدید تنش‌های امنیتی میان تهران و بغداد.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612257651",
+        "clean_url": "https://www.iranintl.com/en/202612257651",
+        "image": "http://www.bing.com/th?id=ONUT.CSM8sKzhTgh4bI0QcmAzdg&pid=News",
+        "timestamp": 1798203600.0
+    },
+    {
         "id": "169427a967",
         "title_fa": "گزارش اسرائیل: انهدام پنج تونل حزب‌الله در جنوب لبنان",
         "title_en": "Israel says it destroyed five Hezbollah tunnels in southern Lebanon",
@@ -5485,25 +5504,5 @@
         "clean_url": "https://nypost.com/2026/12/23/us-news/eisenkot-reveals-plan-to-stop-iran-chemical-weapons-program-while-trump-suggests-israel-may-have-to-hit-hamas-again",
         "image": "http://www.bing.com/th?id=ONUT.D4aJT6hKurfiFQZjnvgioA&pid=News",
         "timestamp": 1798021080.0
-    },
-    {
-        "id": "d6158bb219",
-        "title_fa": "فشار واشنگتن بر اروپا برای مذاکره با مسکو درباره اوکراین",
-        "title_en": "Press review: Kushner urges Europe-Moscow talks as Ukraine's EU bid divides bloc",
-        "summary": [
-            "خبرگزاری تاس به نقل از رسانه‌های آمریکایی و جرد کوشنر، فرستاده ویژه ترامپ، گزارش داد که واشنگتن ارائه تضمین امنیتی به کی‌یف را به توافق مستقیم بروکسل و مسکو مشروط کرده است.",
-            "سفارت آلمان در روسیه به روزنامه ایزوستیا اعلام کرد که مشارکت کشورهای اروپایی در مذاکرات چندجانبه اوکراین به موافقت و تماس طرف روسی بستگی دارد.",
-            "بر اساس مرور مطبوعات روسیه توسط تاس، چشم‌انداز عضویت اوکراین در اتحادیه اروپا، اختلافات درون این اتحادیه بر سر گسترش و پذیرش اعضای جدید را تشدید کرده است.",
-            "در بخش دیگری از این گزارش‌ها آمده است که افزایش تولید نفت آمریکا، صادرات نفت روسیه در سال ۲۰۲۷ را با تهدید روبه‌رو می‌کند."
-        ],
-        "impact": "بر اساس گزارش تاس، شرط‌گذاری واشنگتن می‌تواند روند تضمین‌های امنیتی اوکراین را به گفتگوی مستقیم اروپا و روسیه وابسته کرده و شکاف‌های اتحادیه اروپا را پررنگ‌تر کند.",
-        "tag": "دیپلماسی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/pressreview/2239747",
-        "clean_url": "https://tass.com/pressreview/2239747",
-        "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261223/1497101.jpg",
-        "timestamp": 1798020000.0
     }
 ]
