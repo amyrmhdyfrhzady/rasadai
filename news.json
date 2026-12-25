@@ -350,6 +350,43 @@
         "timestamp": 1798177263.1297786
     },
     {
+        "id": "bbee8b3694",
+        "title_fa": "هشدار شاباک؛ بهره‌برداری امنیتی از بحران داخلی تل‌آویو",
+        "title_en": "Iran exploits Israel's political chaos! Shin Bet warns of online incitement and street violence",
+        "summary": [
+            "سازمان امنیت داخلی اسرائیل نسبت به تلاش‌های سایبری و امنیتی نهادهای امنیتی ا.ی.ر.ا.ن برای دامن زدن به آشوب‌های خیابانی هشدار داد.",
+            "دستگاه‌های اطلاعاتی مطلع شدند که سناریوهای نفوذ دیجیتال با هدف عمق‌بخشی به شکاف‌های سیاسی در اراضی اشغالی فعال شده است."
+        ],
+        "impact": "افزایش هوشیاری نهادهای امنیتی اسرائیل در برابر عملیات روانی و سایبری مخرب.",
+        "tag": "امنیتی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Mid-Day on MSN",
+        "url": "https://www.msn.com/en-in/news/other/iran-exploits-israel-s-political-chaos-shin-bet-warns-of-online-incitement-and-street-violence/vi-AA2kjDE6",
+        "clean_url": "https://www.msn.com/en-in/news/other/iran-exploits-israel-s-political-chaos-shin-bet-warns-of-online-incitement-and-street-violence/vi-AA2kjDE6",
+        "image": "http://www.bing.com/th?id=ONUT.22lA7ABv8rLu7fNi99rJTw&pid=News",
+        "timestamp": 1798176720.0
+    },
+    {
+        "id": "6f182e9c33",
+        "title_fa": "کشتار ۷۰۰۰ نفری در دی ۱۴۰۴؛ سند جنایت ابعاد جدیدی یافت",
+        "title_en": "Iran: Victims without justice one year after protests",
+        "summary": [
+            "اعتراضات سراسری دی ۱۴۰۴ با محوریت معیشت و ناکارآمدی ساختاری از بازار تهران کلید خورد و به دانشگاه‌ها کشیده شد.",
+            "گزارش نهادهای حقوق بشری از کشتار خونین بیش از ۷۰۰۰ نفر در ۵۰ روز نخست اعتراضات پرده برمی‌دارد.",
+            "سرکوب عریان حکومت شامل کشتار صدها کودک و شهروند بی‌گناه، شکاف میان ملت و ج.ا را به نقطه بی‌بازگشت رساند."
+        ],
+        "impact": "ثبت مستند جنایات سیستماتیک سرکوبگران، مشروعیت باقی‌مانده حاکمیت را در سطح بین‌المللی کاملاً نابود کرد.",
+        "tag": "حقوق بشر",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "DW",
+        "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+        "clean_url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+        "image": "http://www.bing.com/th?id=ONUT._6YaMbeWGHlPgP12DCee-A&pid=News",
+        "timestamp": 1798176000.0
+    },
+    {
         "id": "c5eaad2d41",
         "title_fa": "سپاه پاسداران: قدرت پنهان و ساختار ناکام حاکمیت",
         "title_en": "US says Iran fears truth after arrest and beating of activist",
@@ -5478,41 +5515,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGtjMk1KLXBOdHNXVWdwSUpvT0l1OEV3RmY0LTlPQ2RWYU5aWWZ4VXFYOXJ5SF9xMl9jdXlIaHVqeERIcHdZal92ZGpxdExIUWd0WS1oOGRNWkNjZFhRbFRPZy1QZm9YREd1eFdxN21nYlVNNC1CdEVFenFUTVRhTUhQTmZhcU1HZlE0WUNqR0dmYndZaUVJNElTVdIBoAFBVV95cUxOVVRLZXpDOVhRQXRZTUsyZ25FVEVIYTlWZlhjOUdlckV2OWhZdm5ZdDlwTWg5aThQdFZyaEJlc2J6OU12cXBOemg2TERiSDVrNXpfTl9WMVEwSWJqMWdfZjcwcXB0TzRpN0E3MGVNTEdpZjhIbXlBckxQQ1BFSFl0WHExbEpkM2xvaHJiZVI3M1FzWW5yNV9DZkJ1R2ltODVM",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1797977563.0
-    },
-    {
-        "id": "097a37c0d6",
-        "title_fa": "استراتژی مشترک آمریکا و اسرائیل علیه ج.ا",
-        "title_en": "US and Israel agree to set up joint strategic group on Iran, Eisenkot says",
-        "summary": [
-            "واشنگتن و تل‌آویو کارگروه راهبردی مشترکی برای مهار پروژه هسته‌ای و منطقه‌ای تهران تشکیل داده‌اند.",
-            "تلاش‌های حکومتی برای مصادره آیین‌های باستانی مانند شب یلدا و کوروش کبیر پس از شکست‌های نظامی اخیر ناکام مانده است."
-        ],
-        "impact": "تقویت هماهنگی‌های امنیتی میان متحدان غربی و عبری برای افزایش فشار همه‌جانبه.",
-        "tag": "راهبردی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612235019",
-        "clean_url": "https://www.iranintl.com/en/202612235019",
-        "image": "http://www.bing.com/th?id=ONUT.g-72tibMAwhUNWUQrixSOA&pid=News",
-        "timestamp": 1797975240.0
-    },
-    {
-        "id": "89bd051a2e",
-        "title_fa": "تهدید آمریکا توسط سـپـاه به تلافی کشته‌شدگان عـراق",
-        "title_en": "IRGC says all four killed in Iraq strike were Iranians, vows retaliation",
-        "summary": [
-            "سـپـاه تایید کرد چهار ایرانی کشته شده در حمله پهپادی عـراق نیروی خودشان بوده‌اند، نه زائر ساده.",
-            "فرماندهان نظامی جمهوری اسلامی آمریکا را تهدید به پاسخ قاطع کرده و خواستار اخراج فوری نیروهای آمریکایی از منطقه شدند."
-        ],
-        "impact": "افزایش تنش‌های نظامی در منطقه و بال رفتن ریسک امنیتی برای نیروهای آمریکایی در عـراق",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612225534",
-        "clean_url": "https://www.iranintl.com/en/202612225534",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/87ba32c42c2724ba9a9f4e812ef102ef6b47a56c-768x512.jpg?rect=1,0,767,512&w=640&h=427&q=90&fit=max&auto=format",
-        "timestamp": 1797970680.0
     }
 ]
