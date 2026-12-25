@@ -18,6 +18,26 @@
         "timestamp": 1798183258.0
     },
     {
+        "id": "04f474c979",
+        "title_fa": "گزارش ایران اینترنشنال از وضعیت مجتبی خامنه‌ای و نقش سپاه",
+        "title_en": "Khamenei adviser says Iran won't be fooled by Trump and Eisenkot",
+        "summary": [
+            "ایران اینترنشنال گزارش داد مجتبی خامنه‌ای از زمان حملات ۲۸ فوریه آمریکا و اسرائیل که به کشته شدن علی خامنه‌ای انجامید، در انظار عمومی دیده یا شنیده نشده و تصمیم‌هایش از طریق پیام‌های مکتوب خوانده می‌شود.",
+            "بر اساس تیتر این گزارش، یکی از مشاوران خامنه‌ای گفته است ایران فریب دونالد ترامپ و آیزنکوت را نخواهد خورد.",
+            "این رسانه می‌نویسد سپاه پاسداران طی چهار دهه به نهادی نظامی، اقتصادی، اطلاعاتی، سیاسی و عقیدتی تبدیل شده که توان بالایی در شکل‌دهی به رویدادها و محدود کردن گزینه‌های سیاسی دارد، اما لزوماً مرجع نهایی قدرت نیست.",
+            "به نوشته ایران اینترنشنال، قدرت در ایران میان مراکز هم‌پوشان تقسیم شده و با وجود رئیس‌جمهور و مجلس منتخب، صلاحیت نامزدها توسط شورایی مرتبط با رهبر تایید می‌شود و قدرتمندترین نهادها به رأی‌دهندگان پاسخگو نیستند."
+        ],
+        "impact": "بر اساس این گزارش، غیبت عمومی مجتبی خامنه‌ای هم‌زمان با پررنگ شدن نقش سپاه، نحوه تقسیم قدرت و تصمیم‌گیری در ساختار حاکمیتی ایران را تحت تاثیر قرار داده است.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.3,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612251581",
+        "clean_url": "https://www.iranintl.com/en/202612251581",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/b486100c0d8cfb2e70ed0f9e093f64a8005dae90-4960x3694.jpg?rect=18,0,4925,3694&w=320&h=240&q=90&fit=max&auto=format",
+        "timestamp": 1798181760.0
+    },
+    {
         "id": "dec45e99ce",
         "title_fa": "شکایت بی‌بی‌سی به سازمان ملل از تهدید خبرنگاران",
         "title_en": "‘BBC’ appeals to UN after Iran threatens journalists as ‘military targets’",
@@ -5490,24 +5510,5 @@
         "clean_url": "https://www.tribuneindia.com/news/usa-news/us-urges-heightened-vigilance-for-americans-in-middle-east-amid-tensions",
         "image": "http://www.bing.com/th?id=ONUT.yONOchM3WPNKIQdMD9kGrQ&pid=News",
         "timestamp": 1797942420.0
-    },
-    {
-        "id": "bf62924b1a",
-        "title_fa": "تمسخر بحران انرژی ایران توسط وزیر خزانه‌داری آمریکا",
-        "title_en": "Happy holidays: Bessent mocks Iran as energy crisis forces 3rd shutdown this month",
-        "summary": [
-            "اسکات بسنت، تعطیلی‌های مکرر به دلیل کمبود گاز را نشانه بن‌بست مدیریتی ج.ا دانست.",
-            "تضاد میان ادعاهای منطقه‌ای و ناتوانی در تامین سوخت داخلی، چهره واقعی ضعف اقتصادی را عیان کرد.",
-            "تعطیل کردن کشور به جای اعتراف به بحران، استراتژی جدید حاکمیت برای پنهان کردن ورشکستگی انرژی است."
-        ],
-        "impact": "تضعیف بیشتر اعتبار بین‌المللی و تشدید فشار روانی بر حاکمیت به دلیل ناکارآمدی اقتصادی.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "India Today",
-        "url": "https://www.indiatoday.in/world/story/iran-energy-crisis-scott-bessent-mocks-tehran-over-third-fuel-conservation-holiday-3067083-2026-12-23",
-        "clean_url": "https://www.indiatoday.in/world/story/iran-energy-crisis-scott-bessent-mocks-tehran-over-third-fuel-conservation-holiday-3067083-2026-12-23",
-        "image": "http://www.bing.com/th?id=ONUT.OtFcaSSf18INxaDGRHyOGw&pid=News",
-        "timestamp": 1797941880.0
     }
 ]
