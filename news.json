@@ -198,6 +198,25 @@
         "timestamp": 1798204490.0
     },
     {
+        "id": "d475895fa2",
+        "title_fa": "افزایش تنش‌ها و حمله به مواضع کتائب حزب‌الله در عراق",
+        "title_en": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks",
+        "summary": [
+            "کشته شدن پنج نفر در حمله پهپادی به خودروهای وابسته به کتائب حزب‌الله در جنوب بغداد.",
+            "هم‌زمانی این حملات با هدف قرار گرفتن نفتکش‌های عراقی و تهدید درآمد اصلی این کشور.",
+            "احتمال دست داشتن ایـرآن در حملات به نفتکش‌ها بر اساس ارزیابی کارشناسان کشتیرانی."
+        ],
+        "impact": "تشدید ناامنی در عراق و افزایش فشار بر نیابتی‌های منطقه‌ای",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612255901",
+        "clean_url": "https://www.iranintl.com/en/202612255901",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/a7312584b7c3836bcb3bfdeb37f7ae5d25ec39ba-1080x720.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798203780.0
+    },
+    {
         "id": "169427a967",
         "title_fa": "گزارش اسرائیل: انهدام پنج تونل حزب‌الله در جنوب لبنان",
         "title_en": "Israel says it destroyed five Hezbollah tunnels in southern Lebanon",
@@ -5486,24 +5505,5 @@
         "clean_url": "https://www.iranintl.com/en/202612235014",
         "image": "http://www.bing.com/th?id=ONUT.vXNk7_NvlPh9wA7dBHZwdQ&pid=News",
         "timestamp": 1797993000.0
-    },
-    {
-        "id": "090fd788c8",
-        "title_fa": "جهش گردشگری چین با سیاست‌های جدید لغو روادید",
-        "title_en": "Sanya sees sharp increase in international tourist arrivals thanks to its visa-free policy",
-        "summary": [
-            "افزایش ۴۲ درصدی ورود گردشگران خارجی به سانیا در پی تسهیلات ویزایی جدید چین",
-            "رشد ۶۰ درصدی هزینه‌کرد توریست‌ها در بازار خدمات محلی نشان‌دهنده موفقیت استراتژی جذب ارز خارجی است",
-            "گسترش فهرست کشورهای معاف از ویزا به ۱۰۸ کشور، تلاشی برای تقویت اقتصاد گردشگری در برابر فشارهای بین‌المللی است"
-        ],
-        "impact": "تقویت درآمدهای ارزی چین از طریق صنعت توریسم و کاهش انزوای اقتصادی در مناطق ساحلی.",
-        "tag": "اقتصاد",
-        "urgency": 3,
-        "sentiment": 0.6,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/economy/2239885",
-        "clean_url": "https://tass.com/economy/2239885",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1797992400.0
     }
 ]
