@@ -382,6 +382,25 @@
         "timestamp": 1798193040.0
     },
     {
+        "id": "e2041e46dc",
+        "title_fa": "تهدید جدید سپاه به بزرگترین حمله تاریخ",
+        "title_en": "Iran warns of 'biggest attack yet' in horror new WW3 threat",
+        "summary": [
+            "فرماندهان سـپـاه در لفاظی‌های تازه خود از احتمال انجام بزرگترین حمله نظامی علیه مواضع دشمنان خبر دادند.",
+            "تهدیدات اخیر همزمان با افزایش تنش‌ها در منطقه و ادعای حمله موشکی به یک کشتی در نزدیکی دبی مطرح شده است.",
+            "مقام‌های نظامی جـمـهـوری اسـلامـی کشورهای میزبان پایگاه‌های آمریکایی را به پیامدهای سنگین خطای محاسباتی هشدار دادند."
+        ],
+        "impact": "افزایش ریسک امنیتی در آب‌های خلیج فارس و تشدید جنگ روانی علیه کشورهای همسایه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Daily Express",
+        "url": "https://www.express.co.uk/news/world/2277066/iran-warns-biggest-attack-yet",
+        "clean_url": "https://www.express.co.uk/news/world/2277066/iran-warns-biggest-attack-yet",
+        "image": "https://cdn.images.express.co.uk/img/dynamic/78/1200x630/7288420.jpg",
+        "timestamp": 1798192320.0
+    },
+    {
         "id": "6d657ff872",
         "title_fa": "موضع‌گیری عراقچی درباره تحریم‌ها و پیامدهای اقتصادی آن",
         "title_en": "Araghchi: US Sanctions Hurt Iranians and Neighbors but Will Not Break Iran's Will",
@@ -5486,23 +5505,5 @@
         "clean_url": "https://www.msn.com/en-ca/news/other/eisenkot-trump-agree-to-block-iran-s-chemical-weapons-development-expand-security-cooperation/ar-AA2kb4eD",
         "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kaqnr.img?w=768&h=432&m=6&x=176&y=114&s=716&d=284",
         "timestamp": 1798002005.0
-    },
-    {
-        "id": "6e47ab32af",
-        "title_fa": "سازمان ملل: تشدید سرکوب داخلی با بهانه تنش‌های منطقه‌ای",
-        "title_en": "Iran: Repression intensifies a year after protest crackdown",
-        "summary": [
-            "هیئت حقیقت‌یاب سازمان ملل هشدار داد حاکمیت از درگیری‌ها با آمریکا و اسرائیل به عنوان پوششی برای اعدام‌ها و سرکوب بیشتر استفاده می‌کند.",
-            "مصونیت آمران سرکوب و بسته‌شدن مسیر دادخواهی، چرخه خشونت را در جامعه عمیق‌تر کرده است."
-        ],
-        "impact": "افزایش فشارهای حقوق بشری بین‌المللی بر ج.ا همزمان با بحران‌های داخلی.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "UN News",
-        "url": "https://news.un.org/en/story/2026/12/1169062",
-        "clean_url": "https://news.un.org/en/story/2026/12/1169062",
-        "image": "http://www.bing.com/th?id=ONUT.8rNBFamyYcUrdIBI2DBqig&pid=News",
-        "timestamp": 1798001400.0
     }
 ]
