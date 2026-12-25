@@ -896,6 +896,24 @@
         "timestamp": 1798127945.0
     },
     {
+        "id": "922bc4950e",
+        "title_fa": "پیشرفت غیرمنتظره روس‌اتم در پروژه هسته‌ای مجارستان",
+        "title_en": "Hungarian customer accepted Rosatom's work at Paks 2 nuclear plant",
+        "summary": [
+            "روسیه با تکمیل زودهنگام عملیات بتن‌ریزی نیروگاه پاکس ۲، عملاً تحریم‌های غرب را در حوزه تکنولوژی هسته‌ای دور می‌زند.",
+            "مجارستان با پرداخت کامل هزینه‌ها، تعهد خود را به همکاری استراتژیک با مسکو حتی در میانه فشارهای اتحادیه اروپا نشان داد."
+        ],
+        "impact": "تقویت نفوذ انرژی روسیه در قلب اروپا و شکست تلاش‌های غرب برای انزوای تکنولوژیک مسکو.",
+        "tag": "انرژی",
+        "urgency": 5,
+        "sentiment": 0.4,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/economy/2240713",
+        "clean_url": "https://tass.com/economy/2240713",
+        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
+        "timestamp": 1798127880.0
+    },
+    {
         "id": "162b9c6e7a",
         "title_fa": "محکومیت زوج اسرائیلی به جرم جاسوسی برای تـ.ـهـ.ـران",
         "title_en": "Israeli Couple Convicted of Spying for Iran, Could Have Citizenship Revoked",
@@ -5492,23 +5510,5 @@
         "clean_url": "https://www.msn.com/en-us/money/economy/iran-s-military-is-using-the-country-s-oil-wealth-to-fund-its-war-effort-increasing-spending-by-78/ar-AA2k77pt",
         "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2aiCDR.img?w=768&h=512&m=6",
         "timestamp": 1797937982.0
-    },
-    {
-        "id": "71d82b1aa3",
-        "title_fa": "افت قیمت طلا به زیر کانال‌های کلیدی با فشار نفت و اوراق آمریکا",
-        "title_en": "Gold slips below $3,600 as rising Oil prices, elevated US yields weigh",
-        "summary": [
-            "سیاست‌های سخت‌گیرانه فدرال رزرو همچنان به بازار طلا فشار می‌آورد.",
-            "رشد بهای نفت و بازده اوراق قرضه آمریکا انگیزه خرید طلا را کاهش داده است."
-        ],
-        "impact": "کاهش ارزش فلز زرد و تغییر جریان نقدینگی در بازارهای جهانی",
-        "tag": "ارز",
-        "urgency": 4,
-        "sentiment": -0.3,
-        "source": "FXStreet",
-        "url": "https://www.fxstreet.com/news//gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
-        "clean_url": "https://www.fxstreet.com/news//gold-slips-below-3-600-as-rising-oil-prices-elevated-us-yields-weigh-202612221112",
-        "image": "https://editorial.fxsstatic.com/images/i/discover-50_Small.png",
-        "timestamp": 1797937860.0
     }
 ]
