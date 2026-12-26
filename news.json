@@ -127,6 +127,24 @@
         "timestamp": 1798232400.0
     },
     {
+        "id": "978223dac4",
+        "title_fa": "چالش‌های ساختاری دموکراسی اسرائیل در میان بحران‌های منطقه‌ای",
+        "title_en": "La democracia israelí, ante su mayor peligro",
+        "summary": [
+            "سیستم انتخاباتی پیچیده و ائتلاف‌های شکننده، ثبات سیاسی اسرائیل را در شرایط جنگی تهدید می‌کند.",
+            "تنوع جمعیتی و لزوم کسب اکثریت پارلمانی، دولت این کشور را در اجرای تصمیمات قاطع محدود ساخته است."
+        ],
+        "impact": "افزایش آسیب‌پذیری سیاسی تل‌آویو در رویارویی با تهدیدات خارجی.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Vozpópuli",
+        "url": "https://www.vozpopuli.com/opinion/la-democracia-israeli-ante-su-mayor-peligro.html",
+        "clean_url": "https://www.vozpopuli.com/opinion/la-democracia-israeli-ante-su-mayor-peligro.html",
+        "image": "http://www.bing.com/th?id=ONUT.AGW0eTIWQFl925njlMWlkA&pid=News",
+        "timestamp": 1798227840.0
+    },
+    {
         "id": "77c540eec6",
         "title_fa": "تهدید سایبری ج.ا به زیرساخت‌های هوش مصنوعی آمریکا",
         "title_en": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
@@ -311,6 +329,24 @@
         "timestamp": 1798214040.0
     },
     {
+        "id": "fbeac5e913",
+        "title_fa": "هفت هزار جان‌باختە در سرکوب اعتراضات پیش از جنگ",
+        "title_en": "Unas 7.068 personas murieron durante las protestas en Irán previo a la guerra, según informe",
+        "summary": [
+            "گزارش نهاد حقوق بشری از مرگ بیش از هفت هزار نفر در جریان اعتراضات مردمی پرده برداشت.",
+            "این آمار ابعاد تازه خشونت سیستماتیک حکومت در سرکوب خیابانی را روشن می‌کند."
+        ],
+        "impact": "ثبت یکی از خونین‌ترین سرکوب‌های تاریخ معاصر ایـران توسط نهادهای نظارتی.",
+        "tag": "حقوق بشر",
+        "urgency": 7,
+        "sentiment": -0.9,
+        "source": "BioBioChile on MSN",
+        "url": "https://www.msn.com/es-cl/noticias/other/unas-7-068-personas-murieron-durante-las-protestas-en-ir%C3%A1n-previo-a-la-guerra-seg%C3%BAn-informe/ar-AA2kltWj",
+        "clean_url": "https://www.msn.com/es-cl/noticias/other/unas-7-068-personas-murieron-durante-las-protestas-en-ir%C3%A1n-previo-a-la-guerra-seg%C3%BAn-informe/ar-AA2kltWj",
+        "image": "http://www.bing.com/th?id=ONUT.LpWqDIrTyIawJYtJIsYAWg&pid=News",
+        "timestamp": 1798212799.0
+    },
+    {
         "id": "443ab2c047",
         "title_fa": "فشار جنگ و تحریم‌ها بر اقتصاد آمریکا",
         "title_en": "Iran war, tariffs may make this December priciest in 20 years: economist",
@@ -363,6 +399,42 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRzktQXFFTHVNakVYU2p5dFRpRlhiN2JDdVFXOXRQU25MZVZQSHhFYTZyWFEtSTJGeTB0dTIzcjRsZEptSXlkdkE1NEZ4SjNKVVNLUTNIeUdFZEhrVk53aUEweG1UbTJWYkRCR0RpajRrb2o2SzRjd2tPS1p0Y0JsNU9MYkRrZThSX1AydV9vTkV0NW5GSTZ2T1dieXp6VDFySjhla0dCc2xKZw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798209830.0
+    },
+    {
+        "id": "a233fdad8f",
+        "title_fa": "آتش‌سوزی چهار نفتکش در تنگه هرمز و تشدید بحران منطقه",
+        "title_en": "Irán informa de cuatro petroleros incendiados en el estrecho de Ormuz solo este viernes",
+        "summary": [
+            "گزارش‌ها از آتش گرفتن چهار فروند نفتکش در آب‌های راهبردی تنگه هرمز حکایت دارند.",
+            "مقامات تهران همزمان تهدید کردند تولید نفت و گاز منطقه را در صورت تکرار حملات فلج خواهند کرد."
+        ],
+        "impact": "اختلال جدی در امنیت انرژی و ترانزیت نفت خاورمیانه.",
+        "tag": "انرژی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "laSexta",
+        "url": "https://www.lasexta.com/noticias/internacional/guerra-iran-directo-eisenkot-felicita-navidad-cristianos-tierra-santa-sois-parte-integral-historia-israeli_202612256b2e2709a7447d0a78c9caaf.html",
+        "clean_url": "https://www.lasexta.com/noticias/internacional/guerra-iran-directo-eisenkot-felicita-navidad-cristianos-tierra-santa-sois-parte-integral-historia-israeli_202612256b2e2709a7447d0a78c9caaf.html",
+        "image": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/25/0A9B07D7-CC11-4AC9-A68D-A7A4F5A62B76/guerra-iran-directo-estrecho-ormuz-vuelve-arder-dia-mas-iran-cifra-cuatro-petroleros-incendiados-este-viernes_98.jpg?crop=191:100&width=1600&height=838&optimize=low&format=webply",
+        "timestamp": 1798208820.0
+    },
+    {
+        "id": "439518f22a",
+        "title_fa": "تهدید اتمی و سایبری جـمـهـورۍ اسـلا‌مـۍ علیه زیرساخت‌های آمریکا",
+        "title_en": "Irán amenazó con destruir infraestructura de inteligencia artificial de EEUU en Medio Oriente",
+        "summary": [
+            "سپاه پاسداران تهدید کرد مراکز فناوری و هوش مصنوعی آمریکا در منطقه را نابود می‌کند.",
+            "این موضع‌گیری در واکنش به احتمال حمله نظامی ایالات متحده به خاک ایـران مطرح شده است."
+        ],
+        "impact": "افزایش ریسک امنیتی برای سرمایه‌گذاری‌های کلان فناوری در خاورمیانه.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "La Derecha Diario",
+        "url": "https://derechadiario.com.ar/estados-unidos/politica/iran-amenazo-destruir-infraestructura-inteligencia-artificial-eeuu-en-medio-oriente",
+        "clean_url": "https://derechadiario.com.ar/estados-unidos/politica/iran-amenazo-destruir-infraestructura-inteligencia-artificial-eeuu-en-medio-oriente",
+        "image": "https://d59jb5sy46ag5.cloudfront.net/imagenes_notas/PORTADAWEB-Irn-CentrosIA-EEUUjpg_126922831a93.webp",
+        "timestamp": 1798207200.0
     },
     {
         "id": "ddc2766a90",
@@ -5425,81 +5497,5 @@
         "clean_url": "https://www.iranintl.com/en/202612231594",
         "image": "http://www.bing.com/th?id=ONUT.wk9jwMY2sLFlm_j6PFuDRg&pid=News",
         "timestamp": 1798037100.0
-    },
-    {
-        "id": "83e6f94dd7",
-        "title_fa": "انفجار نفتکش در تنگه هرمز؛ افزایش تنش‌های دریایی",
-        "title_en": "Iran says gas carrier struck mine and caught fire in Strait of Hormuz",
-        "summary": [
-            "برخورد نفتکش با مین در تنگه هرمز نشان‌دهنده ناامنی شدید در شریان حیاتی انرژی جهان است",
-            "این حادثه می‌تواند جرقه درگیری‌های نظامی مستقیم در خلیج فارس را روشن کند",
-            "جمهوری اسلامی با این اتفاق در حال تست کردن واکنش‌های نظامی در منطقه است"
-        ],
-        "impact": "افزایش ناگهانی قیمت جهانی نفت و احتمال واکنش نظامی آمریکا و متحدانش در منطقه",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612236865",
-        "clean_url": "https://www.iranintl.com/en/202612236865",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/fb1c0c7d0c4ad7197e6f4f90d9c7b27099c05bb3-1454x1082.png?rect=6,0,1443,1082&w=576&h=432&q=90&fit=max&auto=format",
-        "timestamp": 1798035960.0
-    },
-    {
-        "id": "b80f7c08bc",
-        "title_fa": "ترامپ: عجله‌ای برای اقدام نظامی جدید علیه تهران نداریم",
-        "title_en": "Trump says he is in no rush to decide on resuming operations against Iran — Axios",
-        "summary": [
-            "دونالد ترامپ در گفتگو با آکسیوس تایید کرد که بررسی گزینه نظامی روی میز است اما هیچ اقدام فوری در دستور کار نیست.",
-            "دیدار ترامپ با مقامات اسرائیلی در فلوریدا روی مهار برنامه‌های تسلیحاتی حکومت تمرکز داشت.",
-            "واشنگتن و تل‌آویو توافق کردند گفتگوی راهبردی خود را برای جلوگیری از دستیابی به تسلیحات کشتار جمعی از سر بگیرند."
-        ],
-        "impact": "سایه تهدید نظامی همچنان باقیست اما فعلا اولویت با فشار راهبردی است.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.2,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2240315",
-        "clean_url": "https://tass.com/world/2240315",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798033380.0
-    },
-    {
-        "id": "b5dc74108a",
-        "title_fa": "تهدید بازگشت ترامپ به گزینه نظامی علیه تهران",
-        "title_en": "Iran live updates: Trump says he's thinking about resuming Iran war, report says",
-        "summary": [
-            "ترامپ در اظهاراتی تازه احتمال آغاز دوباره درگیری‌ها با ج.ه.ا را مطرح کرده است.",
-            "این موضع‌گیری تناقض آشکاری با حرف‌های قبلی او درباره نداشتن برنامه نظامی دارد."
-        ],
-        "impact": "افزایش فوری ریسک‌های امنیتی و نوسان در بازارهای مالی داخلی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "ABC News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-live-updates-3-iranians-killed-in-us-strike-in-iraq-tehran-says/ar-AA2k1Cg5",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-live-updates-3-iranians-killed-in-us-strike-in-iraq-tehran-says/ar-AA2k1Cg5",
-        "image": "http://www.bing.com/th?id=ONUT.kvsQ9Tkg1N8t17Ac0hTACw&pid=News",
-        "timestamp": 1798033188.0
-    },
-    {
-        "id": "20c28fd176",
-        "title_fa": "مرگ علی خامنه ای در حمله سنگین آمریکا و اسرائیل",
-        "title_en": "Iran’s supreme leader dead following major attack by U.S., Israel",
-        "summary": [
-            "رسانه های حکومتی مرگ رهبر جمهوری اسلامی را تایید کردند.",
-            "دونالد ترامپ این رویداد را بزرگترین فرصت برای پس گرفتن کشور توسط مردم دانست.",
-            "بمباران های دقیق و سنگین ایالات متحده و اسرائیل همچنان ادامه دارد.",
-            "این واقعه آینده حکومت را در هاله‌ای از ابهام و بحران قرار داده است."
-        ],
-        "impact": "سقوط مهره کلیدی حاکمیت، ساختار قدرت در تهران را در آستانه فروپاشی کامل قرار داد.",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.8,
-        "source": "Spectrum News",
-        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
-        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
-        "image": "http://www.bing.com/th?id=ONUT.3EF-ZsqxFzfkf_uwuB7RoA&pid=News",
-        "timestamp": 1798031160.0
     }
 ]
