@@ -1,5 +1,23 @@
 [
     {
+        "id": "7e329bf545",
+        "title_fa": "انتصاب فرمانده سابق سپاه قدس به عنوان سفیر در عراق",
+        "title_en": "Iran names former IRGC Quds Force commander as ambassador to Iraq",
+        "summary": [
+            "ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی با فرستادن یک چهره نظامی به بغداد، عملاً مدیریت پرونده عراق را به دست سپاه سپرده است.",
+            "این انتصاب پیامی روشن برای تثبیت نفوذ نظامی و امنیتی در عراق و دور زدن دیپلماسی رسمی است."
+        ],
+        "impact": "تقویت بازوی امنیتی سپاه در عراق و افزایش فشار بر جریان‌های مخالف نفوذ ایران در بغداد.",
+        "tag": "نیابتی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612268735",
+        "clean_url": "https://www.iranintl.com/en/202612268735",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/8655c61bdb606250c203bf332a76f07e34d2db79-800x557.jpg?rect=6,0,743,557&w=320&h=240&q=90&fit=max&auto=format",
+        "timestamp": 1798317360.0
+    },
+    {
         "id": "7cc1a77f38",
         "title_fa": "جنگ پنهان تـ.ـهـ.ـران در سایه تحولات منطقه‌ای",
         "title_en": "Iran’s war beneath the war | EDITORIAL",
@@ -52,6 +70,24 @@
         "clean_url": "https://www.iranintl.com/en/202612261288",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/7378a10910d79964dd1f07c8af86690ff3a7e0b1-1100x732.jpg?rect=49,34,1049,698&w=320&h=213&q=90&fit=max&auto=format",
         "timestamp": 1798316040.0
+    },
+    {
+        "id": "acd8a66bbb",
+        "title_fa": "حمله اسرائیل به حومه بیروت؛ هدف‌گیری فرمانده ارشد حزب‌الله",
+        "title_en": "Israel targets Hezbollah military official, the first strike near Lebanese capital in months",
+        "summary": [
+            "اسرائیل با شکستن سکوت چند ماهه، مستقیماً به نزدیکی پایتخت لبنان حمله کرد.",
+            "این اقدام نشان‌دهنده تغییر استراتژی اسرائیل از درگیری‌های مرزی به حذف مستقیم مهره‌های کلیدی در عمق خاک لبنان است."
+        ],
+        "impact": "افزایش شدید تنش‌ها و احتمال واکنش تلافی‌جویانه حزب‌الله در عمق خاک اسرائیل.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Politico",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONERibE9HaThPeUtOSWNRLWVFVjAxVEY2dkowREYzV3JRbEFDQUlHY0Zsd3RXNjQ4NWo3WjFYQWE3VUlycU1hXzM1TUM5WU9uTkg4a01venRzNzN3QmVvZUZ0eV9yN0huRnR5cm56Y25EUHRLZ2hfSjd4Q3IydzYtQnVxWERPY2EyYkdBNnVqRlBKT3EyQmY0WVZYZTJWaUdzbkluNkNnZktQM1dBRTE0LWtCYmVWckZMOXRxdlRBZEFNMUdpMlJyWXlxaDZYTXRtYkdvanowa2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONERibE9HaThPeUtOSWNRLWVFVjAxVEY2dkowREYzV3JRbEFDQUlHY0Zsd3RXNjQ4NWo3WjFYQWE3VUlycU1hXzM1TUM5WU9uTkg4a01venRzNzN3QmVvZUZ0eV9yN0huRnR5cm56Y25EUHRLZ2hfSjd4Q3IydzYtQnVxWERPY2EyYkdBNnVqRlBKT3EyQmY0WVZYZTJWaUdzbkluNkNnZktQM1dBRTE0LWtCYmVWckZMOXRxdlRBZEFNMUdpMlJyWXlxaDZYTXRtYkdvanowa2c",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798315980.0
     },
     {
         "id": "65c8d9ab9a",
@@ -5448,42 +5484,5 @@
         "clean_url": "https://tass.com/economy/2240507",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1798095900.0
-    },
-    {
-        "id": "07702255fa",
-        "title_fa": "حمله حوثی‌ها به تاسیسات گازی عربستان و سرکوب وکلا",
-        "title_en": "Iran-backed Houthis say attack on Saudi gas plant sparked major fires",
-        "summary": [
-            "حوثی‌های تحت حمایت ج.ا با حمله به تاسیسات نفتی عربستان، تنش منطقه‌ای را تشدید کردند.",
-            "گزارش سازمان ملل تایید می‌کند که ج.ا با بازداشت وکلای مستقل، حق دفاع متهمان را کاملاً از بین برده است.",
-            "بازداشت وکلایی مانند امیرسالار داوودی بخشی از پروژه حذف صدای منتقدان در دادگاه‌هاست."
-        ],
-        "impact": "تشدید تنش‌های نیابتی در منطقه و انزوای بیشتر قضایی ج.ا در مجامع بین‌المللی.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612240885",
-        "clean_url": "https://www.iranintl.com/en/202612240885",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/9c13aa3153b9f39c7f0266063ba4e64a06bb8cd5-1280x850.jpg?rect=2,0,1277,850&amp;w=320&amp;h=213&amp;q=90&amp;fit=max&amp;auto=format",
-        "timestamp": 1798095660.0
-    },
-    {
-        "id": "f84030b7d5",
-        "title_fa": "چالش وزیر دفاع آمریکا بر سر هزینه‌های سرسام‌آور جنگ با ایران",
-        "title_en": "Ro Khanna BLASTS Hegseth After He Can’t Say How Much Iran War Costs | Iran War VIDEO",
-        "summary": [
-            "نماینده کنگره آمریکا، وزیر دفاع را به دلیل ناتوانی در اعلام هزینه جنگ به چالش کشید.",
-            "این درگیری لفظی شفافیت مالی و پاسخگویی دولت ترامپ را زیر سوال برد."
-        ],
-        "impact": "افزایش فشار سیاسی بر دولت برای ارائه گزارش مالی هزینه‌های جنگ.",
-        "tag": "اقتصادی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Oneindia",
-        "url": "https://www.oneindia.com/videos/ro-khanna-blasts-hegseth-after-he-can-t-say-how-much-iran-war-costs-iran-war-video-4331704.html",
-        "clean_url": "https://www.oneindia.com/videos/ro-khanna-blasts-hegseth-after-he-can-t-say-how-much-iran-war-costs-iran-war-video-4331704.html",
-        "image": "http://www.bing.com/th?id=ONUT.h9b57N9ivq-FbtHXdNn2QA&pid=News",
-        "timestamp": 1798095360.0
     }
 ]
