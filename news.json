@@ -273,6 +273,25 @@
         "timestamp": 1798279043.0
     },
     {
+        "id": "f2f1cd306f",
+        "title_fa": "نزدیکی واشنگتن و تهران به توافق نهایی بر سر تنگه هرمز",
+        "title_en": "What we know and don't know about the emerging deal to end the Iran war",
+        "summary": [
+            "دونالد ترامپ از روند رو به جلو و مثبت مذاکرات برای پایان دادن به درگیری‌ها خبر داده است.",
+            "محمدباقر قالیباف برای پیشبرد این گفت‌وگوها راهی قطر شده است.",
+            "مقام‌های ایرانی و آمریکایی از پیشرفت در بخش عمده‌ای از موارد اختلاف خبر داده‌اند اما جزئیات نهایی هنوز قطعی نشده است."
+        ],
+        "impact": "باز شدن احتمالی تنگه هرمز و کاهش تنش‌های نظامی در منطقه",
+        "tag": "دیپلماسی",
+        "urgency": 8,
+        "sentiment": 0.4,
+        "source": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/25/emerging-deal-to-end-u-s--iran-war-what-we-know",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/25/emerging-deal-to-end-u-s--iran-war-what-we-know",
+        "image": "https://s7d2.scene7.com/is/image/TWCNews/Iran_AP_26144654269716_NAT_0525",
+        "timestamp": 1798278840.0
+    },
+    {
         "id": "1b75b8c0b3",
         "title_fa": "تنش با ج.ا.ایران و فروپاشی توافق نفتی ریاض و مسکو",
         "title_en": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso",
@@ -397,6 +416,24 @@
         "clean_url": "https://www.msn.com/en-us/news/other/trump-tells-iran-to-behave-after-new-israeli-pm-s-first-white-house-style-visit/ar-AA2knFnY",
         "image": "http://www.bing.com/th?id=ONUT.NaACfDC_t9SpeC7v-Q-bFg&pid=News",
         "timestamp": 1798273459.0
+    },
+    {
+        "id": "b1841902fd",
+        "title_fa": "صفر شدن صادرات نفت ج.ا با اعمال محاصره دریایی ترامپ",
+        "title_en": "Iran’s oil exports have fallen to zero under Trump’s blockade, and one analyst sees a risk of another war",
+        "summary": [
+            "فشار حداکثری دولت ترامپ صادرات نفت ایران را به صفر رسانده است.",
+            "کارشناسان امنیتی نسبت به تبعات اقتصادی شدید این بحران و خطر بروز درگیری‌های جدید هشدار می‌دهند."
+        ],
+        "impact": "فلج شدن کامل درآمدهای ارزی و تشدید بحران اقتصادی داخلی",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Arkansas Public Advocate on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-s-oil-exports-have-fallen-to-zero-under-trump-s-blockade-and-one-analyst-sees-a-risk-of-another-war/ar-AA2knPwh",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-s-oil-exports-have-fallen-to-zero-under-trump-s-blockade-and-one-analyst-sees-a-risk-of-another-war/ar-AA2knPwh",
+        "image": "http://www.bing.com/th?id=ONUT.xU6PMiSuEIMmhmG_5-q0ew&pid=News",
+        "timestamp": 1798272940.0
     },
     {
         "id": "17dcffc1cf",
@@ -5449,41 +5486,5 @@
         "clean_url": "https://redstate.com/wardclark/2026/12/24/report-irans-slain-chemical-weapons-scientist-apparently-had-a-nuclear-sideline-n2210857",
         "image": "http://www.bing.com/th?id=ONUT.9fFBvu90rzrCe7a2siKtBw&pid=News",
         "timestamp": 1798090860.0
-    },
-    {
-        "id": "0d22afdff8",
-        "title_fa": "حمله پهپادی شبانه به Rostov و تلفات غیرنظامی",
-        "title_en": "Ukrainian overnight attack on south Russia's Rostov Region kills one, injures six",
-        "summary": [
-            "حمله شبانه به منطقه روستوف در جنوب روسیه یک کشته و شش مجروح برجای گذاشت.",
-            "مقام‌های محلی این اقدام را حمله به غیرنظامیان توصیف کردند و امدادرسانی ادامه دارد."
-        ],
-        "impact": "افزایش تنش‌های مرزی و آسیب به زیرساخت‌های غیرنظامی در مناطق جنوبی روسیه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/politics/2240349",
-        "clean_url": "https://tass.com/politics/2240349",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798089720.0
-    },
-    {
-        "id": "8ab402b0c4",
-        "title_fa": "مجهول بودن مکان اورانیوم غنی‌شده ج-م-ه-و-ر-ی ا-س-لا-م-ی و چالش جدید ترامپ",
-        "title_en": "Trump just got hit with a new problem: Nobody outside Iran knows for sure where its 970 pounds of enriched uranium is",
-        "summary": [
-            "مکان دقیق ذخایر سنگین اورانیوم غنی‌شده به یک معمای بزرگ امنیتی برای واشنگتن تبدیل شده است.",
-            "فشارها بر تهران برای تسلیم یا پذیرش شرایط سخت افزایش یافته و تصمیمات آتی کاخ سفید به این موضوع گره خورده است."
-        ],
-        "impact": "سرنوشت پرونده هسته‌ای و تصمیمات نظامی آمریکا به شدت به تعیین تکلیف این محموله وابسته است.",
-        "tag": "هسته‌ای",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "National Security Journal on MSN",
-        "url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-nobody-outside-iran-knows-for-sure-where-its-970-pounds-of-enriched-uranium-is/ar-AA2khjZ0",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-nobody-outside-iran-knows-for-sure-where-its-970-pounds-of-enriched-uranium-is/ar-AA2khjZ0",
-        "image": "http://www.bing.com/th?id=ONUT.MVJ7asdxGTyUGYuSu4XAHQ&pid=News",
-        "timestamp": 1798089698.0
     }
 ]
