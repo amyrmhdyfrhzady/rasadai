@@ -1,5 +1,23 @@
 [
     {
+        "id": "168cc23a52",
+        "title_fa": "واکنش سوریه به تحرکات حوثی‌های وابسته به ت-ه-ر-ا-ن",
+        "title_en": "Syria condemns deadly attacks by Iran-backed Houthis on Saudi Arabia",
+        "summary": [
+            "دمشق حملات مرگبار حوثی‌های تحت حمایت حکومت ایران به عربستان سعودی را محکوم کرد.",
+            "این موضع‌گیری شکاف‌های جدیدی را در ائتلاف‌های منطقه‌ای گروه‌های نیابتی آشکار می‌کند."
+        ],
+        "impact": "افزایش فشار دیپلماتیک بر شبکه نیابتی جمهوری اسلامی در منطقه.",
+        "tag": "نیابتی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612260626",
+        "clean_url": "https://www.iranintl.com/en/202612260626",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/75945811a30c538e9517da9a81ff372386566833-1024x576.jpg?w=480&h=270&q=90&fit=max&auto=format",
+        "timestamp": 1798326780.0
+    },
+    {
         "id": "4ad3e44d61",
         "title_fa": "تاکید وزارت خارجه جـ.ـهـ.ـو‌ر‌ی ا‌سـ.ـلا‌مـ.ـی بر ثبات سیاست هسته‌ای",
         "title_en": "Iran’s nuclear policy remains unchanged: Foreign minister",
@@ -5466,24 +5484,5 @@
         "clean_url": "https://tass.com/society/2240377",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1798097040.0
-    },
-    {
-        "id": "a6ea468aa9",
-        "title_fa": "تاس به نقل از پژوهشگر روس: ثبات سایبری بانک‌های روسیه",
-        "title_en": "Banking cybersecurity situation more stable in Russia than in Europe — expert",
-        "summary": [
-            "خبرگزاری تاس به نقل از آندری چچولین، رئیس مرکز بین‌المللی جرم‌شناسی دیجیتال در مرکز تحقیقات فدرال سن‌پترزبورگ، گزارش داده که امنیت سایبری شبکه بانکی روسیه اکنون از اروپا باثبات‌تر است.",
-            "این پژوهشگر گفته است در حالی که بانک‌های اروپایی با رشد حملات سایبری مواجه‌اند، روسیه اوج این تهدیدها را پشت سر گذاشته و یک سامانه حفاظتی یکپارچه راه‌اندازی کرده است.",
-            "چچولین همچنین مدعی کاهش حجم پول‌های سرقت‌شده و تراکنش‌های بدون رضایت مشتریان در روسیه شده و گفته شهروندان به اختلال احتمالی خدمات عادت کرده‌اند؛ این ارزیابی‌ها فقط از سوی همین کارشناس و رسانه روسی مطرح شده‌اند و در متن خبر دیدگاه منابع مستقل یا نهادهای اروپایی نیامده است."
-        ],
-        "impact": "بر اساس این گزارش، منابع روسی بر تاب‌آوری سامانه بانکی خود در برابر تهدیدهای سایبری تاکید دارند، اما مقایسه دقیق میان روسیه و اروپا نیازمند داده‌های مستقل است.",
-        "tag": "امنیت سایبری",
-        "urgency": 2,
-        "sentiment": 0.0,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/economy/2240373",
-        "clean_url": "https://tass.com/economy/2240373",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798096620.0
     }
 ]
