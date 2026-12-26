@@ -309,6 +309,24 @@
         "timestamp": 1798266438.0
     },
     {
+        "id": "b8dff5677b",
+        "title_fa": "تهدید ترامپ و واکنش جوموری اسلامی به زیرساخت‌های هوش مصنوعی",
+        "title_en": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+        "summary": [
+            "دونالد ترامپ از احتمال حملات جدید علیه جـمـهوری اسـلامی در آستانه ماه دهم جنگ خبر داد.",
+            "تهران در پاسخ تهدید کرده است که زیرساخت‌های هوش مصنوعی آمـریکا را خاکستر خواهد کرد."
+        ],
+        "impact": "افزایش شدید تنش‌های سایبری و نظامی میان واشنگتن و تهران.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Hill",
+        "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+        "clean_url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure",
+        "image": "http://www.bing.com/th?id=ONUT.ETt2kETGlj43Ct9D3TZIDA&pid=News",
+        "timestamp": 1798266240.0
+    },
+    {
         "id": "7cdf9d5bd3",
         "title_fa": "خط و نشان دولت عراق برای گروههای وابسته به تهران",
         "title_en": "Iraqi authorities vow to respond ‘with iron fist’ after Iran-backed group threatens US embassy",
@@ -5471,24 +5489,6 @@
         "url": "https://www.snopes.com/articles/474672/eric-trump-humanoid-robots-gaza/",
         "clean_url": "https://www.snopes.com/articles/474672/eric-trump-humanoid-robots-gaza",
         "image": "http://www.bing.com/th?id=ONUT.tuIlZ00CzD1WLzfPF0kUrw&pid=News",
-        "timestamp": 1798081200.0
-    },
-    {
-        "id": "d9eaf15461",
-        "title_fa": "فشار معیشتی بر خانواده‌های آمریکایی به دلیل جنگ",
-        "title_en": "Republicans’ SNAP cuts are forcing families to cut back on Christmas",
-        "summary": [
-            "افزایش قیمت سوخت ناشی از جنگ در ایران، هزینه‌های گرمایشی و معیشتی را برای مردم آمریکا جهش داده است",
-            "کاهش حمایت‌های دولتی همزمان با تورم، قدرت خرید طبقه متوسط را به شدت کاهش داده است"
-        ],
-        "impact": "افزایش نارضایتی اجتماعی و فشار بر سیاست‌گذاران برای پایان دادن به درگیری‌ها",
-        "tag": "اقتصاد",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "ms",
-        "url": "https://www.ms.now/opinion/trump-snap-benefits-food-insecurity-in-the-us-christmas-2026",
-        "clean_url": "https://www.ms.now/opinion/trump-snap-benefits-food-insecurity-in-the-us-christmas-2026",
-        "image": "http://www.bing.com/th?id=ONUT.X_bS8pbgzweEvfmmibVwgQ&pid=News",
         "timestamp": 1798081200.0
     }
 ]
