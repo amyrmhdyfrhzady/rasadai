@@ -748,6 +748,24 @@
         "timestamp": 1798194180.0
     },
     {
+        "id": "2ea2207fd3",
+        "title_fa": "مرگ یک نظامی اسیر اسرائیل در بمباران خودی",
+        "title_en": "Soldado de Israel habría muerto por ataques israelíes en Gaza y otras noticias de Oriente Medio",
+        "summary": [
+            "ارتش اسرائیل اعلام کرد یکی از نظامیانی که در هفتم اکتبر به گروگان گرفته شده بود، احتمالا بر اثر حملات خود ارتش در غزه کشته شده است.",
+            "این اعتراف ابعاد جدیدی از تلفات سنگین ناشی از شدت بمباران‌های غزه را عیان می‌کند."
+        ],
+        "impact": "افزایش فشار افکار عمومی بر کابینه اسرائیل برای توقف عملیات کور و نجات باقی‌مانده اسرا.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Associated Press News",
+        "url": "https://apnews.com/article/oriente-medio-navidad-gaza-israel-arabia-saudi-yemen-iran-5deab6fe53cf7e6774a1995caf9b9a44",
+        "clean_url": "https://apnews.com/article/oriente-medio-navidad-gaza-israel-arabia-saudi-yemen-iran-5deab6fe53cf7e6774a1995caf9b9a44",
+        "image": "http://www.bing.com/th?id=ONUT.0bGOZYxTzUn0DaByHyjQLA&pid=News",
+        "timestamp": 1798194060.0
+    },
+    {
         "id": "94090b84e1",
         "title_fa": "آیزنکوت در دیدار با ترامپ: حمله هوایی رژیم را ساقط نمی‌کند",
         "title_en": "Airstrikes Cannot Birth Peace: The Truth Eisenkot Spoke In Florida",
@@ -5486,23 +5504,5 @@
         "clean_url": "https://www.yahoo.com/news/politics/articles/eisenkot-trump-reportedly-agreed-joint-193113096.html",
         "image": "http://www.bing.com/th?id=ONUT.mL7IanOMDbPA9ydgMzQx0w&pid=News",
         "timestamp": 1798025460.0
-    },
-    {
-        "id": "1b9bf4d243",
-        "title_fa": "تغییر راهبرد تل‌آویو؛ عبور از تمرکز نظامی صرف علیه تـهـران",
-        "title_en": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
-        "summary": [
-            "مشاور ارشد امنیت ملی نخست‌وزیر جدید اسرائیل اعلام کرد که استراتژی سه سال گذشته علیه تـهـران بیش از حد روی میدان جنگ تمرکز داشته است.",
-            "راهبرد جدید شامل ترکیب فشار اقتصادی، دیپلماسی، اتحادهای منطقه‌ای و ایجاد مسیرهای تجاری جایگزین برای دور زدن تنگه هرمز است."
-        ],
-        "impact": "تلاش اسرائیل برای ضربه زدن به منافع اقتصادی جـمـهـوری اسـلامـی از طریق ابزارهای غیرنظامی و تجاری.",
-        "tag": "منطقه‌ای",
-        "urgency": 7,
-        "sentiment": 0.2,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
-        "clean_url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
-        "image": "http://www.bing.com/th?id=ONUT.MbieplglcYD0pMetZSsPiQ&pid=News",
-        "timestamp": 1798024680.0
     }
 ]
