@@ -437,6 +437,24 @@
         "timestamp": 1798217444.0
     },
     {
+        "id": "b03d605401",
+        "title_fa": "تداوم کاهش قیمت سوخت در کره جنوبی",
+        "title_en": "Fuel prices in Korea fall for 32nd straight week",
+        "summary": [
+            "قیمت بنزین در کره جنوبی برای سی و دومین هفته متوالی روند نزولی داشته است.",
+            "دولت سئول همچنان سقف قیمتی سوخت را برای کنترل بازار حفظ کرده است."
+        ],
+        "impact": "کاهش فشار تورمی بر مصرف‌کنندگان کره‌ای و ثبات نسبی در هزینه‌های انرژی.",
+        "tag": "اقتصاد",
+        "urgency": 3,
+        "sentiment": 0.5,
+        "source": "The Korea Herald",
+        "url": "https://www.koreaherald.com/article/10980577",
+        "clean_url": "https://www.koreaherald.com/article/10980577",
+        "image": "http://www.bing.com/th?id=ONUT.XXRsh7ttUfRMJ8bHbQcqBA&pid=News",
+        "timestamp": 1798217280.0
+    },
+    {
         "id": "a55f083913",
         "title_fa": "یادبود چهره‌های تاثیرگذار درگذشته در سال ۲۰۲۶",
         "title_en": "Remembering notable figures of 2026: Influencers, leaders and trailblazers who died",
@@ -615,6 +633,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRzktQXFFTHVNakVYU2p5dFRpRlhiN2JDdVFXOXRQU25MZVZQSHhFYTZyWFEtSTJGeTB0dTIzcjRsZEptSXlkdkE1NEZ4SjNKVVNLUTNIeUdFZEhrVk53aUEweG1UbTJWYkRCR0RpajRrb2o2SzRjd2tPS1p0Y0JsNU9MYkRrZThSX1AydV9vTkV0NW5GSTZ2T1dieXp6VDFySjhla0dCc2xKZw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798209830.0
+    },
+    {
+        "id": "6cc98d55f8",
+        "title_fa": "کره جنوبی در مسیر ساخت زیردریایی اتمی",
+        "title_en": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+        "summary": [
+            "لی جائه میونگ از آغاز پروژه ساخت زیردریایی با سوخت هسته‌ای خبر داد.",
+            "سئول برای تامین سوخت مورد نیاز این زیردریایی در حال چانه‌زنی با واشنگتن است.",
+            "این اقدام نشان‌دهنده تغییر دکترین دفاعی کره جنوبی برای مقابله با تهدیدات منطقه‌ای است."
+        ],
+        "impact": "تغییر موازنه قدرت در شرق آسیا و افزایش تنش‌های هسته‌ای در شبه‌جزیره کره.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": 0.2,
+        "source": "Fort Worth Star-Telegram",
+        "url": "https://www.star-telegram.com/news/nation-world/world/article318734708.html",
+        "clean_url": "https://www.star-telegram.com/news/nation-world/world/article318734708.html",
+        "image": "http://www.bing.com/th?id=ONUT.NlfsivaT9fxno6otWA8qrA&pid=News",
+        "timestamp": 1798209060.0
     },
     {
         "id": "623f8890eb",
@@ -5455,42 +5492,5 @@
         "clean_url": "https://english.news.cn/20261224/941aa76b2c2a459bb444f7af25c3e916/c.html",
         "image": "https://english.news.cn/2021newxl/images/20210928_rightShareFb_v1.png",
         "timestamp": 1798051260.0
-    },
-    {
-        "id": "8ede92c69d",
-        "title_fa": "هدف‌گذاری مشترک آمریکا و اسرائیل برای خنثی‌سازی تسلیحات شیمیایی ج.ا",
-        "title_en": "US And Israel Make Thwarting Iranian Chemical Weapons A Strategic Goal",
-        "summary": [
-            "واشنگتن و تل‌آویو مقابله با برنامه تسلیحات شیمیایی حکومت ایران را در صدر دستورکار امنیتی خود قرار دادند.",
-            "این تصمیم نشان‌دهنده افزایش سطح تهدیدات تسلیحاتی منطقه و ضرورت اقدام پیشگیرانه است."
-        ],
-        "impact": "افزایش فشارهای امنیتی و اطلاعاتی بر ساختار نظامی و تسلیحاتی جمهوری اسلامی",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "i24NEWS",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3hWTGRHcTVjOVZjLW5GWHFSb1otMlJLckxjXzRpR1R1YTVhZUx6ay1YWnBscmlabXpqSTdwazFJUEhKMVNmWVpWRVFKUzU5OWYtYWpiY3Z6TTZqenU3OHprb3dDRVJIcUpIQ0p2U1VYY2tMMUxFR1g2ajhIVXNZNjNWQU16LTFud2VSV3Nxang0Z3p0X3JhS0xSWlNTdlFBN2MtdjUtLXhFc1FqZWNLVjE4UkpFLWh5am9ZZG9lWngxY0UyWFZkUnZLNA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3hWTGRHcTVjOVZjLW5GWHFSb1otMlJLckxjXzRpR1R1YTVhZUx6ay1YWnBscmlabXpqSTdwazFJUEhKMVNmWVpWRVFKUzU5OWYtYWpiY3Z6TTZqenU3OHprb3dDRVJIcUpIQ0p2U1VYY2tMMUxFR1g2ajhIVXNZNjNWQU16LTFud2VSV3Nxang0Z3p0X3JhS0xSWlNTdlFBN2MtdjUtLXhFc1FqZWNLVjE4UkpFLWh5am9ZZG9lWngxY0UyWFZkUnZLNA",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798051005.0
-    },
-    {
-        "id": "c74c9e2a1a",
-        "title_fa": "ایران اینترنشنال: ترامپ برنامه فوری برای حمله به ایران ندارد",
-        "title_en": "Trump says he has no immediate plans to attack Iran",
-        "summary": [
-            "بر اساس تیتر منتشرشده در ایران اینترنشنال، دونالد ترامپ گفته است که برنامه فوری برای حمله به ایران ندارد.",
-            "متن همراه این خبر در ایران اینترنشنال به موضوع سنت‌های ملی ایران مانند یلدا، نوروز، چهارشنبه‌سوری و روز کوروش و چالش‌های پیشین بر سر برگزاری آن‌ها در برابر ایدئولوژی رسمی حکومت می‌پردازد.",
-            "به گزارش ایران اینترنشنال، پس از درگیری ۱۲ روزه ژوئن ۲۰۲۵ با اسرائیل و آمریکا، مقامات در ایران بیش از گذشته تلاش کرده‌اند از میراث باستانی و نام کوروش استقبال کنند."
-        ],
-        "impact": "طبق گزارش ایران اینترنشنال، مواضع ترامپ درباره نبود برنامه فوری حمله هم‌زمان با گزارش‌هایی از تغییر رویکرد مقامات ایران نسبت به نمادهای ملی منتشر شده است.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612237337",
-        "clean_url": "https://www.iranintl.com/en/202612237337",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/253a4018f0fbf2cb7f8656ebfc3348f9d8ff434c-4864x3240.jpg?rect=2,0,4860,3240&amp;w=576&amp;h=384&amp;q=90&amp;fit=max&amp;auto=format",
-        "timestamp": 1798050300.0
     }
 ]
