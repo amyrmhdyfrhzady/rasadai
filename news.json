@@ -621,6 +621,25 @@
         "timestamp": 1798239780.0
     },
     {
+        "id": "e0a89943d3",
+        "title_fa": "هشدار شبه‌نظامیان وابسته به ایران به ساکنان اطراف سفارت آمریکا",
+        "title_en": "Iraqi militia warns residents near US embassy in Baghdad to leave",
+        "summary": [
+            "گروه مسلح کتائب حزب‌الله به ساکنان و کاسبان اطراف سفارت آمریکا در بغداد هشدار داد محل را ترک کنند.",
+            "نخست‌وزیر عراق تلاش می‌کند بازوی گروه‌های مسلح وابسته به تهران را کوتاه کند و قدرت دولت مرکزی را بالا ببرد.",
+            "وزارت کشور عراق دستور استقرار فوری نیروهای امنیتی در پایتخت را صادر کرد تا جلوی هرگونه آشوب را بگیرد."
+        ],
+        "impact": "بالرفتن سطح تنش‌های امنیتی در بغداد و آماده‌باش نیروهای دولتی در برابر تحرکات گروه‌های نیابتی.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The Straits Times",
+        "url": "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
+        "clean_url": "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
+        "image": "http://www.bing.com/th?id=ONUT.c2E5MZBdmDiuC6pAYKgIPQ&pid=News",
+        "timestamp": 1798239000.0
+    },
+    {
         "id": "fc4c4f882f",
         "title_fa": "سرکوب داخلی؛ جبهه اصلی حکومت در برابر مردم",
         "title_en": "Iran's other war is being fought against its own citizens",
@@ -5470,24 +5489,6 @@
         "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
         "clean_url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
         "image": "http://www.bing.com/th?id=ONUT.oiuplZDeHtXJNDRlPIbftQ&pid=News",
-        "timestamp": 1798077600.0
-    },
-    {
-        "id": "a9c3f01a05",
-        "title_fa": "دستور ویژه نیروی دریایی آمریکا درباره ثبت جراحات مرتبط با ایران",
-        "title_en": "Navy Orders Commands to Detail Every Iran War Injury in Records That Could Back Future VA Claims",
-        "summary": [
-            "نیروی دریایی آمریکا به تمامی یگان‌ها دستور داد جزئیات دقیق جراحات نیروها در درگیری‌های مرتبط با ای-ران را ثبت کنند.",
-            "این گزارش‌ها حتی شامل اسناد طبقه‌بندی شده و محرمانه نیز می‌شود تا در آینده برای پرونده‌های حمایتی کهنه‌سربازان استفاده شود."
-        ],
-        "impact": "آمادگی ساختاری پنتاگون برای مستندسازی پیامدهای نظامی درگیری‌ها.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Military.com",
-        "url": "https://www.military.com/navy-orders-commands-to-detail-every-iran-war-injury-in-records-that-could-back-future-va-claims",
-        "clean_url": "https://www.military.com/navy-orders-commands-to-detail-every-iran-war-injury-in-records-that-could-back-future-va-claims",
-        "image": "http://www.bing.com/th?id=ONUT.zoxyzdcTDh25Do_GRl1kug&pid=News",
         "timestamp": 1798077600.0
     }
 ]
