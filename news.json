@@ -309,6 +309,24 @@
         "timestamp": 1798277160.0
     },
     {
+        "id": "895b965495",
+        "title_fa": "تنش در تنگه هرمز و اقدام متقابل علیه استرالیا",
+        "title_en": "Iran Declares Australian Navy ‘Terrorist Organization’, Four Tankers Hit Mines in Hormuz",
+        "summary": [
+            "نیروی دریایی استرالیا در پاسخ به قرار گرفتن سپاه در لیست سیاه، تروریستی اعلام شد.",
+            "برخورد چهار تانکر نفت‌کش با مین در تنگه هرمز، امنیت آبراه حیاتی انرژی را به شدت مختل کرد."
+        ],
+        "impact": "افزایش ریسک دریانوردی در خلیج فارس و جهش قیمت نفت در بازارهای جهانی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "Palestine Chronicle",
+        "url": "https://www.palestinechronicle.com/iran-declares-australian-navy-terrorist-organization-four-tankers-hit-mines-in-hormuz/",
+        "clean_url": "https://www.palestinechronicle.com/iran-declares-australian-navy-terrorist-organization-four-tankers-hit-mines-in-hormuz",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798276080.0
+    },
+    {
         "id": "ac1b800f2f",
         "title_fa": "اختلاف نظر ترامپ و مشاوران سابقش درباره نقشه راه مقابل ایران",
         "title_en": "Trump, ex-aide at odds on Iran",
@@ -506,6 +524,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVpNZ2ctTnRJOTl1ZTY2YnUyYXNwTHYzNnkwWVFCUVh3amNyQVFKR1VBX3R4SUFWRVBoYjZNTkNDcWd2Nkk3dXNUbXFoamZNMHlNYUdiWWZ1blR5UndWaFRoT0kxYTZyNGpPZXBMNFRQcDVKZW12blpYNDV4TktfbHJhblBjcmdFX09tUWh4UXV4YWpwRzJLM2xkNWI4NnRNeW5wS0RBV3ViSWlyV3VGOA",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798268498.0
+    },
+    {
+        "id": "a61e3c11a8",
+        "title_fa": "فروپاشی اقتصادی جـ.ـهـ.ـوری اسـ.ـلـ.ـامـ.ـی در راه است",
+        "title_en": "Iran War",
+        "summary": [
+            "اقتصاد کشور ۱۰ ماه جنگ و تحریم دریایی آمریکا را دوام آورده اما فنر دررفتنی است.",
+            "اوایل سال آینده میلادی با قطع شدن ورودی پول نفت‌های فروخته شده، بحران ارز و کالا به اوج می‌رسد."
+        ],
+        "impact": "تخلیه کامل منابع ارزی و سقوط مرگبار ارزش پـ.ـول مـ.ـلـ.ـی در آینده نزدیک.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/iran/",
+        "clean_url": "https://www.reuters.com/world/iran",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798268280.0
     },
     {
         "id": "cb0d3ae647",
@@ -5449,42 +5485,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/trump-just-got-hit-with-a-new-problem-nobody-outside-iran-knows-for-sure-where-its-970-pounds-of-enriched-uranium-is/ar-AA2khjZ0",
         "image": "http://www.bing.com/th?id=ONUT.MVJ7asdxGTyUGYuSu4XAHQ&pid=News",
         "timestamp": 1798089698.0
-    },
-    {
-        "id": "260481965e",
-        "title_fa": "مسکو: برلین از اتهامات واهی برای توجیه نظامی‌گری استفاده می‌کند",
-        "title_en": "Russia says Germany manipulates political landscape to justify militarization",
-        "summary": [
-            "مسکو ادعاهای آلمان درباره جنگ ترکیبی را کاملاً بی‌اساس و ساختگی خواند.",
-            "هدف اصلی برلین از این جوسازی‌ها، توجیه افزایش بودجه دفاعی و تحکیم اتحادهای نظامی علیه روسیه اعلام شد."
-        ],
-        "impact": "تشدید جنگ لفظی و دیپلماتیک میان مسکو و پایتخت‌های اروپایی بر سر بودجه‌های نظامی.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/politics/2240607",
-        "clean_url": "https://tass.com/politics/2240607",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798088940.0
-    },
-    {
-        "id": "634f68851a",
-        "title_fa": "فشار واشنگتن بر بغداد برای بستن مسیر قاچاق نفت",
-        "title_en": "The U.S. Wants to Keep Choking Off Iran’s Oil Exports. It’s Now Targeting Smuggling Through Iraq.",
-        "summary": [
-            "آمریکا عراق را تحت فشار گذاشته تا جلوی منافذ قاچاق نفت به بیرون از مرزها را بگیرد.",
-            "گروه‌های وابسته به سپـ.ـاه پاسـ.ـداران نقش اصلی را در این شبکه قاچاق دو میلیارد دلاری دارند.",
-            "دونالد ترامپ مدعی شده راهبرد فشار حداکثری به شدت تهران را در تنگنا قرار داده است."
-        ],
-        "impact": "مسدود شدن مسیرهای تنفس اقتصادی و افزایش بحران شدید انرژی در داخل کشور.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "International Business Times",
-        "url": "https://www.ibtimes.com/us-pressures-iraq-halt-iranian-oil-smuggling-3811280",
-        "clean_url": "https://www.ibtimes.com/us-pressures-iraq-halt-iranian-oil-smuggling-3811280",
-        "image": "http://www.bing.com/th?id=ONUT.ksDoBSJQ3okEuQv8kzPVXA&pid=News",
-        "timestamp": 1798088400.0
     }
 ]
