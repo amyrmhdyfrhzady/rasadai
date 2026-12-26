@@ -234,6 +234,24 @@
         "timestamp": 1798258622.0
     },
     {
+        "id": "bd728334a7",
+        "title_fa": "طرح جدید برای عبور از بن‌بست تهران و واشنگتن",
+        "title_en": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
+        "summary": [
+            "کشورهای حاشیه خلیج فارس به دنبال توافق مستقل با ایران و آمریکا هستند.",
+            "این فرمول دوگانه می‌تواند منافع اقتصادی و امنیتی هر دو طرف را تامین کند."
+        ],
+        "impact": "کاهش تنش‌های منطقه‌ای با میانجیگری کشورهای اسلامی قابل دسترس است.",
+        "tag": "دیپلماسی",
+        "urgency": 5,
+        "sentiment": 0.4,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html",
+        "clean_url": "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html",
+        "image": "http://www.bing.com/th?id=ONUT.963VoifpZcaXhJA3td0-Ig&pid=News",
+        "timestamp": 1798257600.0
+    },
+    {
         "id": "8b8d54809f",
         "title_fa": "تایمز آو اسرائیل: سفر هیئت عراقی به تهران برای رایزنی درباره نفتکش‌ها و گروه‌های مسلح",
         "title_en": "Iraqi delegation in Tehran to discuss tanker attacks, disarming Iran-backed militias, source says",
@@ -5476,23 +5494,5 @@
         "clean_url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
         "image": "http://www.bing.com/th?id=ONUT.LuiCcDxVe_n5ckpimJmJcg&pid=News",
         "timestamp": 1798072980.0
-    },
-    {
-        "id": "f8b88a31e6",
-        "title_fa": "سقوط قیمت نفت با کاهش تنش‌های خاورمیانه",
-        "title_en": "Oil extends losses as Middle East supply concerns ease",
-        "summary": [
-            "قیمت نفت برنت به دلیل فروکش کردن نگرانی‌ها از درگیری مستقیم در منطقه کاهش یافت",
-            "افزایش غیرمنتظره ذخایر نفت خام آمریکا نیز بر کاهش قیمت‌ها دامن زده است"
-        ],
-        "impact": "کاهش درآمدهای نفتی جمهوری اسلامی و فشار بر بودجه دولت",
-        "tag": "ارز",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "The Wall Street Journal on MSN",
-        "url": "https://www.msn.com/en-us/money/economy/oil-extends-losses-as-middle-east-supply-concerns-ease/ar-AA2kfiIH",
-        "clean_url": "https://www.msn.com/en-us/money/economy/oil-extends-losses-as-middle-east-supply-concerns-ease/ar-AA2kfiIH",
-        "image": "http://www.bing.com/th?id=ONUT.WhhLlbgTiKS8reJ9NYpNsQ&pid=News",
-        "timestamp": 1798069980.0
     }
 ]
