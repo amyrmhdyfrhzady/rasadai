@@ -18,6 +18,24 @@
         "timestamp": 1798316497.0
     },
     {
+        "id": "fc7fc50d22",
+        "title_fa": "پایان راه بهرام بیضایی در تبعید",
+        "title_en": "Iraqi delegation meets Iran's security chief, returns to Baghdad",
+        "summary": [
+            "بهرام بیضایی، چهره برجسته سینما و تئاتر ایران، در سن ۸۷ سالگی در کالیفرنیا درگذشت.",
+            "او از سال ۲۰۱۰ و پس از سال‌ها خلق آثار ماندگار، ایران را به مقصد دانشگاه استنففورد ترک کرده بود."
+        ],
+        "impact": "از دست رفتن یکی از بزرگترین استوانه‌های فرهنگ و هنر معاصر ایران.",
+        "tag": "فرهنگی",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612261288",
+        "clean_url": "https://www.iranintl.com/en/202612261288",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/7378a10910d79964dd1f07c8af86690ff3a7e0b1-1100x732.jpg?rect=49,34,1049,698&w=320&h=213&q=90&fit=max&auto=format",
+        "timestamp": 1798316040.0
+    },
+    {
         "id": "65c8d9ab9a",
         "title_fa": "تلاش اسرائیل برای ترور فرمانده ارشد ه-ز-ب-ا-ل-ل-ا-ه در لبنان",
         "title_en": "Israel Attempts to Assassinate Hezbollah's Military Chief Deep Inside Lebanon",
@@ -5468,23 +5486,5 @@
         "clean_url": "https://www.iranintl.com/en/202612246287",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/1885790171447f78996b3b665e94cb8d8a391639-1080x810.jpg?rect=0,189,1080,608&w=576&h=324&q=90&fit=max&auto=format",
         "timestamp": 1798093440.0
-    },
-    {
-        "id": "5087f52291",
-        "title_fa": "کشته شدن یک غیرنظامی در حمله پهپادی به بریانسک",
-        "title_en": "Elderly homeowner killed in enemy drone attack on village in Russia's Bryansk Region",
-        "summary": [
-            "حمله پهپادی اوکراین به روستایی در منطقه مرزی بریانسک در روسیه قربانی گرفت.",
-            "فرماندار محلی اعلام کرد یک پیرمرد ۷۷ ساله در اثر برخورد این پرنده هدایت‌پذیر از راه دور جان باخته است."
-        ],
-        "impact": "تداوم درگیری‌ها در مناطق مرزی روسیه و افزایش تلفات انسانی.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.8,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/politics/2240355",
-        "clean_url": "https://tass.com/politics/2240355",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798093320.0
     }
 ]
