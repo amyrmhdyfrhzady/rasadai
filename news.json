@@ -234,6 +234,24 @@
         "timestamp": 1798260540.0
     },
     {
+        "id": "ab6bd2a027",
+        "title_fa": "تهدید سفارت آمریکا توسط گروهک کتائب حزب‌الله در عراق",
+        "title_en": "Iraqi pro-Iran militia Kataeb Hezbollah threatens US embassy, Washington-backed prime minister",
+        "summary": [
+            "شبه‌نظامیان وابسته به ایران در بغداد به مردم دستور دادند از اطراف سفارت آمریکا دور شوند.",
+            "این گروهک مسلح همچنین بانک حامی نخست‌وزیر متبوع آمریکا در عراق را تهدید به حمله کرد."
+        ],
+        "impact": "افزایش شدید ریسک امنیتی و احتمال درگیری‌های مسلحانه در قلب بغداد علیه منافع غربی.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "The Times of Israel on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iraqi-pro-iran-militia-kataeb-hezbollah-threatens-us-embassy-washington-backed-prime-minister/ar-AA2kmtKY",
+        "clean_url": "https://www.msn.com/en-us/news/other/iraqi-pro-iran-militia-kataeb-hezbollah-threatens-us-embassy-washington-backed-prime-minister/ar-AA2kmtKY",
+        "image": "http://www.bing.com/th?id=ONUT.4MBTA9OVT8mz4BWHbBmTEQ&pid=News",
+        "timestamp": 1798260258.0
+    },
+    {
         "id": "181b5e4cc9",
         "title_fa": "پیام کریسمس سپاه پاسداران به شهروندان آمریکایی",
         "title_en": "'Your vote showed you are repulsed by Zionists': IRGC Christmas message to Americans",
@@ -5471,24 +5489,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFBuSVEwQ3IwTXc4SDI3OHRiZG0zdXFvb1gxQjhka1E5M2doUE9OVEh3NXJ6cWFuOVF5aWdYd1d4dXVQUkxkQmJ4Mmtnc1MxREJZNGtCMlNmWW02cW1icl9iUnVqQ2pSaE9hSXlZSXE1V18wRHdmY3FnTEJwZDVyQzdnTGFFWldBeXluOUFfOFpiQ2V4dTY5c1gySlA1cVVm0gGmAUFVX3lxTE91VUszeXB1ZW01bENfRjdrWndvVlhKYnZzY0h6OUZzYjNJV3JkMm5uUHB4cWRob3NiajVERGpnRDNFdGVNNXNyREkweTQwdW1HaU8yVnk4TTBJd1M3Rm1ySzlvNGtIME11QVVxYnVYc1lwWVVKUXRLem4wTV81aTJ0QzhKdGQxeHQxNm5nay1odWk2QVVSMXV6b25HUkdvemVTbjZ3THc",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798077244.0
-    },
-    {
-        "id": "aa914782c0",
-        "title_fa": "محدودیت جدی اسپیس‌ایکس روی اینترنت استارلینک پهپادهای اوکراینی",
-        "title_en": "SpaceX reports widespread unauthorized use of Starlink by Ukrainian UAVs",
-        "summary": [
-            "شرکت اسپیس‌ایکس از استفاده گسترده و غیرمجاز از شبکه استارلینک برای هدایت پهپادهای جنگی در اوکراین خبر داد.",
-            "برای متوقف کردن این روند، سرعت پایانه‌های استارلینک در اوکراین به ۸۰ مایل بر ساعت محدود شد.",
-            "بخش عمده‌ای از این دسترسی‌های غیرمجاز از طریق نسخه‌های تجاری مینی خریداری‌شده از فروشگاه‌ها انجام شده است."
-        ],
-        "impact": "مختل شدن عملیات‌های پهپادی اوکراین و ایجاد چالش جدی در لجستیک ارتباطی میدان جنگ.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2240333",
-        "clean_url": "https://tass.com/world/2240333",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798077240.0
     }
 ]
