@@ -418,6 +418,25 @@
         "timestamp": 1798234200.0
     },
     {
+        "id": "8fd853d590",
+        "title_fa": "ادعای حمله کتائب حزب‌الله به پایگاه آمریکا در کویت",
+        "title_en": "Iran war spills into Kuwait as Tehran-backed militia claims attack on American military base, defying Iraq's government",
+        "summary": [
+            "به گزارش بنزینگا، شبکه متحدان مسلح ایران در حال گسترش پیامدهای درگیری با آمریکا و اسرائیل در سطح منطقه است.",
+            "گروه شبه‌نظامی کتائب حزب‌الله روز جمعه مسئولیت حمله به یک پایگاه نظامی آمریکا در خاک کویت را بر عهده گرفت.",
+            "طبق این گزارش، اقدام این گروه مورد حمایت تهران با سرپیچی از دولت عراق انجام شده است."
+        ],
+        "impact": "گسترش حملات گروه‌های نیابتی به کویت، سطح تنش‌های نظامی در منطقه خلیج فارس را به شکل محسوسی افزایش می‌دهد.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Benzinga on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-war-spills-into-kuwait-as-tehran-backed-militia-claims-attack-on-american-military-base-defying-iraqs-government/ar-AA2klQ7Q",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-war-spills-into-kuwait-as-tehran-backed-militia-claims-attack-on-american-military-base-defying-iraqs-government/ar-AA2klQ7Q",
+        "image": "http://www.bing.com/th?id=ONUT.4J1bcvimuWXySdUTrHC_Jg&pid=News",
+        "timestamp": 1798232921.0
+    },
+    {
         "id": "68fe2be9a9",
         "title_fa": "پیشنهاد پیاده‌روی‌های روز باکسینگ دی در شفیلد",
         "title_en": "10 cobweb blowing Boxing Day walks to burn off your Christmas dinner in and around Sheffield",
@@ -5473,24 +5492,5 @@
         "clean_url": "https://themedialine.org/top-stories/amb-michael-oren-to-tml-us-backing-for-israels-ultimatum-to-hamas-a-key-takeaway-from-trump-eisenkot-meeting",
         "image": "https://themedialine.org/wp-content/uploads/2026/12/GettyImages-2310532086-scaled-e1798065426889-194539-liteimage-1140x640.webp",
         "timestamp": 1798065540.0
-    },
-    {
-        "id": "e299a218f8",
-        "title_fa": "سال پرآشوب پاکستان در ۲۰۲۶ با بحران‌های منطقه‌ای",
-        "title_en": "Frozen India ties, US-Iran mediation, political fault lines mark Pakistan's turbulent 2026",
-        "summary": [
-            "اسلام‌آباد در سال ۲۰۲۶ با تنش شدید مرزی با افغانستان، قطع روابط با هند و بحران عمیق اقتصادی دست‌وپنجه نرم کرد.",
-            "تلاش دولت پاکستان برای میانجیگری بین ایالات متحده و جمهوری اسلامی بی‌نتیجه ماند.",
-            "شکاف سیاسی داخلی و درگیری حزب عمران خان با ارتش، ثبات این کشور را به شدت تهدید می‌کند."
-        ],
-        "impact": "بحران‌های داخلی و منطقه‌ای پاکستان را در لبه پرتگاه بی‌ثباتی کامل قرار داده است.",
-        "tag": "منطقه‌ای",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "CNBCTV18",
-        "url": "https://www.cnbctv18.com/world/frozen-india-ties-us-iran-mediation-political-fault-lines-mark-pakistans-turbulent-2026-20060161.htm",
-        "clean_url": "https://www.cnbctv18.com/world/frozen-india-ties-us-iran-mediation-political-fault-lines-mark-pakistans-turbulent-2026-20060161.htm",
-        "image": "http://www.bing.com/th?id=ONUT.lVdciFgCk2Jf_aVdKXQLBQ&pid=News",
-        "timestamp": 1798064460.0
     }
 ]
