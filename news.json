@@ -292,6 +292,24 @@
         "timestamp": 1798278840.0
     },
     {
+        "id": "96bd39ed2a",
+        "title_fa": "تهدید زیرساخت‌های هوش مصنوعی آمریکا توسط سپاه پاسداران",
+        "title_en": "Islamic Revolutionary Guard Threatens to Destroy US AI Infrastructure",
+        "summary": [
+            "حسین محبی سخنگوی سپاه تهدید کرده اگر ترامپ دوباره دست به حمله بزند، زیرساخت‌های فناوری و مراکز داده مرتبط با آمریکا در منطقه را نابود می‌کنند.",
+            "تهدیدات جدید سپاه پس از آن مطرح می‌شود که ترامپ بار دیگر بر رویکرد تهاجمی واشنگتن علیه منافع تهران تأکید کرد."
+        ],
+        "impact": "گسترش سطح درگیری‌های احتمالی به زیرساخت‌های دیجیتال و فناوری کلیدی در خاورمیانه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.9,
+        "source": "Independent Journal Review",
+        "url": "https://ijr.com/journals/sandra-rhodes/islamic-revolutionary-guard-threatens-to-destroy-us-ai-infrastructure-09023fbc",
+        "clean_url": "https://ijr.com/journals/sandra-rhodes/islamic-revolutionary-guard-threatens-to-destroy-us-ai-infrastructure-09023fbc",
+        "image": "http://www.bing.com/th?id=ONUT.VAffh8toaTAttpamiocY5Q&pid=News",
+        "timestamp": 1798277760.0
+    },
+    {
         "id": "1b75b8c0b3",
         "title_fa": "تنش با ج.ا.ایران و فروپاشی توافق نفتی ریاض و مسکو",
         "title_en": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso",
@@ -705,6 +723,24 @@
         "clean_url": "https://www.msn.com/en-us/news/other/something-strange-is-happening-to-iran-its-oil-minister-says-sales-are-fine-and-its-central-bank-chief-said-we-dont-export-oil/ar-AA2knhUW",
         "image": "http://www.bing.com/th?id=ONUT.wxkCP0HnZRIVlE7Y-hULOA&pid=News",
         "timestamp": 1798263501.0
+    },
+    {
+        "id": "62c8cd0eb9",
+        "title_fa": "محاصره سفارت حکومت ایران در بغداد توسط نیروهای عراقی",
+        "title_en": "Iraqi Security Forces Have Reportedly Surrounded the Iranian Embassy. Here's Why.",
+        "summary": [
+            "نیروهای امنیتی عراق در واکنش به حملات پهپادی به نفت‌کش‌ها در بصره، اطراف سفارت جـ.ا را کاملاً قرنطینه کردند.",
+            "خشم عمومی در عراق نسبت به دخالت‌های تهران به نقطه جوش رسیده و معترضان شعار حاکمیت خط قرمز است سر دادند."
+        ],
+        "impact": "تزلزل شدید جایگاه نفوذ منطقه‌ای و امنیتی تهران در عراق.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Townhall",
+        "url": "https://townhall.com/news/amy-curtis/2026/12/26/iraqi-security-forces-around-iran-n2688689",
+        "clean_url": "https://townhall.com/news/amy-curtis/2026/12/26/iraqi-security-forces-around-iran-n2688689",
+        "image": "http://www.bing.com/th?id=ONUT.42190Enq6S-87iXhzfbQ8w&pid=News",
+        "timestamp": 1798261140.0
     },
     {
         "id": "0704661885",
@@ -5450,41 +5486,5 @@
         "clean_url": "https://tass.com/economy/2240637",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1798091160.0
-    },
-    {
-        "id": "d18ce50075",
-        "title_fa": "اتحادیه عرب: تهران باید سیاست منطقه‌ای خود را تغییر دهد",
-        "title_en": "Arab League chief urges Iran to rethink policy toward Arab states",
-        "summary": [
-            "دبیرکل اتحادیه عرب تاکید کرد که ایران سال‌هاست به جای همسایگان، تمرکز خود را روی قدرت‌های بزرگ گذاشته است.",
-            "کشورهای عربی خواستار شفافیت مطالبات از تهران و تغییر بنیادین در رفتار منطقه‌ای جمهوری اسلامی هستند."
-        ],
-        "impact": "فشار دیپلماتیک کشورهای عربی برای بازنگری در راهبردهای منطقه‌ای تهران.",
-        "tag": "منطقه‌ای",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2240635",
-        "clean_url": "https://tass.com/world/2240635",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798091040.0
-    },
-    {
-        "id": "3c0a183351",
-        "title_fa": "ترور مرموز مهندس کلیدی صنایع موشک‌سازی و شیمیایی در تهران",
-        "title_en": "Report: Iran’s Slain Chemical Weapons Scientist Apparently Had a Nuclear Sideline",
-        "summary": [
-            "رضا شهرابی فراهانی، متخصص ۲۷ ساله شاغل در برنامه‌های تسلیحاتی، در یک انفجار خودرو در نزدیکی تهران کشته شد.",
-            "گزارش‌ها نشان می‌دهد او علاوه بر بخش شیمیایی، در پروژه‌های پنهان اتمی و تولید مواد پیشران موشکی برای سپاه پاسداران فعالیت داشته است."
-        ],
-        "impact": "این حذف هدفمند ضربه سنگینی به زنجیره تامین فنی و تسلیحاتی ساختارهای نظامی داخل کشور وارد می‌کند.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "RedState",
-        "url": "https://redstate.com/wardclark/2026/12/24/report-irans-slain-chemical-weapons-scientist-apparently-had-a-nuclear-sideline-n2210857",
-        "clean_url": "https://redstate.com/wardclark/2026/12/24/report-irans-slain-chemical-weapons-scientist-apparently-had-a-nuclear-sideline-n2210857",
-        "image": "http://www.bing.com/th?id=ONUT.9fFBvu90rzrCe7a2siKtBw&pid=News",
-        "timestamp": 1798090860.0
     }
 ]
