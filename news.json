@@ -217,6 +217,25 @@
         "timestamp": 1798232400.0
     },
     {
+        "id": "d78e741b08",
+        "title_fa": "بحران انرژی قطر؛ خرید گاز از آمریکا برای جبران خسارت جنگ",
+        "title_en": "Qatar turns to US gas as Iran war halves its LNG exports",
+        "summary": [
+            "حملات موشکی ج.ا به تاسیسات انرژی قطر، صادرات این کشور را به نصف کاهش داده است.",
+            "قطر برای حفظ تعهدات بین‌المللی خود به خرید گاز از آمریکا روی آورده است.",
+            "خسارت ۲۰ میلیارد دلاری به زیرساخت‌های گازی قطر، بازگشت به ظرفیت کامل را تا ۳ سال غیرممکن کرده است."
+        ],
+        "impact": "اختلال در تنگه هرمز و ناامنی انرژی، جایگاه قطر را به عنوان صادرکننده اصلی تضعیف کرده است.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/liveblog/202612267802",
+        "clean_url": "https://www.iranintl.com/en/liveblog/202612267802",
+        "image": "http://www.bing.com/th?id=ONUT.P87JlWTAC1cjQRDTdFexIQ&pid=News",
+        "timestamp": 1798230840.0
+    },
+    {
         "id": "978223dac4",
         "title_fa": "چالش‌های ساختاری دموکراسی اسرائیل در میان بحران‌های منطقه‌ای",
         "title_en": "La democracia israelí, ante su mayor peligro",
@@ -5476,24 +5495,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds/ar-AA2kewpY",
         "image": "http://www.bing.com/th?id=ONUT.EPuPXVbrfJuUqS7qm5pIbg&pid=News",
         "timestamp": 1798045200.0
-    },
-    {
-        "id": "f2f1cd306f",
-        "title_fa": "توافق پشت پرده تهران و واشنگتن برای پایان جنگ",
-        "title_en": "What we know and don't know about the emerging deal to end the Iran war",
-        "summary": [
-            "دونالد ترامپ از پیشرفت مذاکرات برای باز شدن تنگه هرمز خبر داد و همزمان هشدار داد در صورت شکست توافق، درگیری‌ها از سر گرفته می‌شود.",
-            "محمدباقر قالیباف برای پیشبرد این گفت‌وگوها راهی قطر شده است تا پازل مذاکرات مستقیم با تیم آمریکایی تکمیل شود.",
-            "مقام‌های ایرانی و آمریکایی از حصول تفاهم روی بخش عمده‌ای از مسائل خبر می‌دهند، اما هنوز جزئیات نهایی مبهم است."
-        ],
-        "impact": "باز شدن احتمالی تنگه هرمز و توقف درگیری‌ها می‌تواند بازار انرژی و نرخ ارز را به شدت تحت تأثیر قرار دهد.",
-        "tag": "دیپلماسی",
-        "urgency": 8,
-        "sentiment": 0.4,
-        "source": "Spectrum News",
-        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/25/emerging-deal-to-end-u-s--iran-war-what-we-know",
-        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/05/25/emerging-deal-to-end-u-s--iran-war-what-we-know",
-        "image": "https://s7d2.scene7.com/is/image/TWCNews/Iran_AP_26144654269716_NAT_0525?wid=1250&hei=703&$wide-bg$",
-        "timestamp": 1798041720.0
     }
 ]
