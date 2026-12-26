@@ -145,6 +145,25 @@
         "timestamp": 1798226148.0
     },
     {
+        "id": "472c0f6065",
+        "title_fa": "نقش ترکیه در پازل تحریم‌های اقتصادی علیه تـهران",
+        "title_en": "Turkey holds a key to Trump’s economic blockade of Iran",
+        "summary": [
+            "دولت آنکارا مجوز فعالیت دو بانک تحت تحریم‌های واشنگتن مرتبط با تـهران را باطل کرد.",
+            "ترافیک سنگین کامیون‌ها در مرزهای مشترک نشان می‌دهد عملیات فشار حداکثری مسیر تجارت زمینی را تحت فشار گذاشته است.",
+            "بستن کامل مرزهای زمینی توسط ترکیه، چالش اصلی و سخت تیم دونالد ترامپ در این مرحله خواهد بود."
+        ],
+        "impact": "محدود شدن معبرهای تجاری زمینی، فشار ارزی بر حاکمیت را وارد فاز تازه‌ای می‌کند.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612269139",
+        "clean_url": "https://www.iranintl.com/en/202612269139",
+        "image": "http://www.bing.com/th?id=ONUT.ZrjD0wQM87FBLSlgtSByYg&pid=News",
+        "timestamp": 1798225080.0
+    },
+    {
         "id": "709226136c",
         "title_fa": "درخواست بررسی قضایی طرح حمله به ایران توسط لیبرمن",
         "title_en": "Lieberman Asks Attorney General to Probe Netanyahu Over Iran Attack Plan",
@@ -5482,23 +5501,5 @@
         "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/02/28/israel-launches-attack-on-iran-s-capital-with-u-s--help-as-tensions-high-over-nuclear-talks",
         "image": "http://www.bing.com/th?id=ONUT.3EF-ZsqxFzfkf_uwuB7RoA&pid=News",
         "timestamp": 1798031160.0
-    },
-    {
-        "id": "859b062d16",
-        "title_fa": "مرگ مرموز یک محقق ای... در حوالی ت...ان",
-        "title_en": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
-        "summary": [
-            "انفجار مرگبار و مشکوک یک پژوهشگر وابسته به ب...ه ج... در نزدیکی پایتخت، پرونده سلاح‌های کشتار جمعی ت...ان را دوباره به سرخط اخبار واشنگتن و تل‌آویو کشاند.",
-            "دونالد ترامپ و مقامات ارشد اس...ئیل در دیدار اخیر خود توافق کردند که مانع دسترسی این ر...یم به سلاح‌های شیمیایی و اتمی شوند."
-        ],
-        "impact": "افزایش شدید فشارهای امنیتی و اطلاعاتی بر پروژه‌های تسلیحاتی غیرمتعارف ج... اس...ی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
-        "clean_url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
-        "image": "http://www.bing.com/th?id=ONUT.yQl3F3izIdDFfwkZnqY-0A&pid=News",
-        "timestamp": 1798030500.0
     }
 ]
