@@ -584,6 +584,24 @@
         "timestamp": 1798236060.0
     },
     {
+        "id": "e4c2a81b10",
+        "title_fa": "ثبات نسبی ارزش رئال برزیل در برابر دلار آمریکا",
+        "title_en": "Brazilian real",
+        "summary": [
+            "داده‌های مالی نشان‌دهنده عدم تغییر در نرخ برابری رئال برزیل با دلار آمریکا است.",
+            "این گزارش صرفاً یک داده متداول مالی بوده و فاقد پیامد یا فوریت ژئوپلیتیکی است."
+        ],
+        "impact": "بدون هیچ‌گونه تأثیر مستقیم بر بازارهای منطقه‌ای یا اقتصاد ایران.",
+        "tag": "اقتصاد",
+        "urgency": 1,
+        "sentiment": 0.0,
+        "source": "Business Insider",
+        "url": "https://www.businessinsider.com/markets/currencies/brl-usd",
+        "clean_url": "https://www.businessinsider.com/markets/currencies/brl-usd",
+        "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+        "timestamp": 1798235940.0
+    },
+    {
         "id": "740086c272",
         "title_fa": "تناقض مرگبار سیاست تهران در عراق",
         "title_en": "US unlikely to wait for Iraq to rein in Iran-backed militias, historian says",
@@ -5473,24 +5491,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNY2Y1SW9rOHBlVjRSTzMteWJxcjcxcms1VnpRZ1VUQ2YtLW5jUUtoejJLZjdvNHp5MVFKWHIwZEE2bGNVYXFnb19USnlPbmV6THh3TGFLcWhxZTlKdEoxMVJkakszMlZiN0J6QVF4bWw0b0NyU3JON2tCc1JadTVEcm5Fd0lIQ3dIem9sNWphT3JROThrbnV2NXBUNEEzR0VZMlp0NmtuOVdnbjYtOU9fNW9uX0dBUlBXT0U1bTBBUzVUaWdaeTBHYllBZzlHQnJ6ZDRRcm14aTFFOFJRZlJNZm5QSV9qc3V2T0hsWEk0Q21VcklOWHNrcDJ6SjdYa3MyanMyVjVwQzdYN0U",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798076160.0
-    },
-    {
-        "id": "f17c1cfaff",
-        "title_fa": "سرکوب و بازداشت وکلای مستقل در ایـران",
-        "title_en": "UN rapporteur warns of growing persecution of independent lawyers in Iran",
-        "summary": [
-            "گزارشگر ویژه سازمان ملل نسبت به افزایش تهدید و بازداشت وکلای مستقل در ایـران هشدار داد.",
-            "دستگاه قضایی جـمهوری اسـلامی با زندانی کردن وکلا، متهمان را از حق دفاع محروم می‌کند.",
-            "بیست و پنج سازمان حقوق بشری خواهان آزادی فوری امیرسالار داودی شدند."
-        ],
-        "impact": "تشدید فشار بر جامعه حقوقی و حذف حامیان حقوق بشر در دادگاه‌های انقلاب.",
-        "tag": "حقوق بشر",
-        "urgency": 6,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612248587",
-        "clean_url": "https://www.iranintl.com/en/202612248587",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/79c2edb3c57d957b7447c0fed62b71f9e81fd167-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1798075140.0
     }
 ]
