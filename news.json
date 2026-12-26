@@ -1,5 +1,23 @@
 [
     {
+        "id": "e841721ff4",
+        "title_fa": "ممانعت از حضور خانواده معترض جان‌باخته بر مزار فرزندشان",
+        "title_en": "Iranian forces bar family from visiting slain protester’s grave on his birthday",
+        "summary": [
+            "ماموران امنیتی اجازه ندادند خانواده یک معترض کشته‌شده در روز تولدش بر سر مزار او حاضر شوند.",
+            "جلوگیری از برگزاری مراسم‌های یادبود، هراس جـ.م. از شکل‌گیری تجمع‌های اعتراضی را نشان می‌دهد."
+        ],
+        "impact": "تشدید فضای امنیتی و تلاش بی‌نتیجه برای خاموش کردن یاد جان‌باختگان راه آزادی",
+        "tag": "سرکوب",
+        "urgency": 6,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50NmZWNGsxZkRPZjIxVGNpR1B3VVFJQWlFVUFiOEFZTjBXcDJ5TzctVTN3UGxmTkZpbjFMZ3doN0ZZSVlxWjlReWJPRjA?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50NmZWNGsxZkRPZjIxVGNpR1B3VVFJQWlFVUFiOEFZTjBXcDJ5TzctVTN3UGxmTkZpbjFMZ3doN0ZZSVlxWjlReWJPRjA",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798289153.0
+    },
+    {
         "id": "cf7bac2520",
         "title_fa": "ارتش اسرائیل به دنبال پایان جنگ در تمام جبهه‌ها به جز تـهـران",
         "title_en": "Eisenkot, Israeli Army Seek to End Fighting on All Fronts Except Iran",
@@ -5472,24 +5490,5 @@
         "clean_url": "https://tass.com/world/2240333",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1798077240.0
-    },
-    {
-        "id": "266d48ce1b",
-        "title_fa": "بحران گاز و تعطیلی صنایع در زمستان",
-        "title_en": "Iran must cut household gas use to save factories, state media says",
-        "summary": [
-            "نکافت گاز در کشور به مرز بحرانی رسیده و ناترازی روزانه به سیصد میلیون مترمکعب بالغ شده است.",
-            "دولت برای جلوگیری از قطع گاز خانگی، ناچار به تعطیلی کارخانه‌ها و اعمال خاموشی‌های برنامه‌ریزی‌شده شده است.",
-            "رسانه‌های دولتی از مردم خواسته‌اند دمای خانه‌ها را پایین بیاورند تا صنایع کاملاً فلج نشوند."
-        ],
-        "impact": "فلج شدن تولید صنعتی، رشد بیکاری و سقوط بیشتر شاخص‌های اقتصادی.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612245561",
-        "clean_url": "https://www.iranintl.com/en/202612245561",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/4afafe69cfc649231f89ae1b27fc1940c206698a-909x682.jpg?w=320&h=240&q=90&fit=max&auto=format",
-        "timestamp": 1798077000.0
     }
 ]
