@@ -712,6 +712,25 @@
         "timestamp": 1798341960.0
     },
     {
+        "id": "07a8e4718f",
+        "title_fa": "قمار تهران روی فرسایش سیاست فشار حداکثری ترامپ",
+        "title_en": "Tehran is betting it can outlast Trump",
+        "summary": [
+            "حکومت ای-ران از طریق چاپ ریال بدون پشتوانه، حقوق نیروهای سرکوبگر را تامین می‌کند و به این روش برای بقا تکیه دارد.",
+            "فروش نفت به شدت کاهش یافته اما کمبود ارز سخت، بحران تورم و کمبود کالاهای وارداتی را تشدید کرده است.",
+            "واشنگتن فرصت تاریخی دارد تا با حمایت از مردم، کار حکومت را یکسره کند اما نباید توان مالی نیروهای امنیتی را دست‌کم بگیرد."
+        ],
+        "impact": "چاپ بی‌رویه ریال تورم را منفجر می‌کند اما ماشین سرکوب را موقتاً روشن نگه می‌دارد.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The Jerusalem Post",
+        "url": "https://www.jpost.com/opinion/article-919117",
+        "clean_url": "https://www.jpost.com/opinion/article-919117",
+        "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/657012",
+        "timestamp": 1798341000.0
+    },
+    {
         "id": "5414c46ead",
         "title_fa": "بودجه نظامی نجومی در سایه فروپاشی اقتصادی",
         "title_en": "Iran puts military expansion at heart of budget as economy falters",
@@ -5463,23 +5482,5 @@
         "clean_url": "https://www.algemeiner.com/2026/12/25/irans-proposed-60-percent-salary-hike-threatened-soaring-inflation-labor-unrest-spreads",
         "image": "http://www.bing.com/th?id=ONUT.jtYfc5C9j3JcNahadd9Vog&pid=News",
         "timestamp": 1798151640.0
-    },
-    {
-        "id": "b75b20778c",
-        "title_fa": "انتشار گزارش جدید از وضعیت تحولات ج.ا.ا",
-        "title_en": "Iran Update, December 24, 2026",
-        "summary": [
-            "موسسه تحلیل امنیتی کریتیکال تریتس گزارش تازه خود درباره وضعیت داخلی و منطقه‌ای را منتشر کرد.",
-            "این گزارش به بررسی آخرین تحولات امنیتی و نظامی مرتبط با حاکمیت تهران پرداخته است."
-        ],
-        "impact": "رصد مستمر تحولات امنیتی توسط نهادهای پژوهشی بین‌المللی",
-        "tag": "امنیت",
-        "urgency": 4,
-        "sentiment": 0.0,
-        "source": "Critical Threats",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRzJFWV9IUmJJaDZKOXRwcjFRSnpMVFBiVzRhVFR3NzZvWXgxelVMckJYcFloeUsyYUNrbjBxc3lhR3l1ZGhEYXRTOWRXQnNxWEl1RG9VZWpwc0F0dnBSbW5uSjJfcUFpZjlhcXlwUjhaYXdUY0lYeA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRzJFWV9IUmJJaDZKOXRwcjFRSnpMVFBiVzRhVFR3NzZvWXgxelVMckJYcFloeUsyYUNrbjBxc3lhR3l1ZGhEYXRTOWRXQnNxWEl1RG9VZWpwc0F0dnBSbW5uSjJfcUFpZjlhcXlwUjhaYXdUY0lYeA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798151257.0
     }
 ]
