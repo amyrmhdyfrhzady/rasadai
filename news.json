@@ -1,5 +1,23 @@
 [
     {
+        "id": "39c8fea5b6",
+        "title_fa": "هدف قرار گرفتن تاسیسات برق جده توسط شبه‌نظامیان وابسته به تهران",
+        "title_en": "Saudi-led coalition says Houthis attacked Jeddah power station",
+        "summary": [
+            "ائتلاف به رهبری عربستان اعلام کرد نیابتی‌های یمنی وابسته به حکومت ایران ایستگاه برق جده را هدف حمله قرار دادند.",
+            "این حملات زنجیره‌ای زیرساخت‌های حیاتی انرژی در شبه‌جزیره عربستان را بار دیگر در خط مقدم بحران قرار داده است."
+        ],
+        "impact": "افزایش ریسک امنیتی تاسیسات حیاتی انرژی در منطقه خلیج فارس",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612276897",
+        "clean_url": "https://www.iranintl.com/en/202612276897",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/865962b68a75c329fb45791dadd2d2d110f5f541-1248x832.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798378680.0
+    },
+    {
         "id": "1a2b21bedc",
         "title_fa": "اعتراف مقام ارشد بیت رهبری به بی‌مرزی موشک‌ها",
         "title_en": "Iran places no limits on missile range, official in supreme leader's office says",
@@ -274,6 +292,25 @@
         "timestamp": 1798356420.0
     },
     {
+        "id": "4cc7878b04",
+        "title_fa": "شکاف در بیت ترامپ؛ مخالفت پسر با جنگ با ایران",
+        "title_en": "Donald Trump Jr. Breaks With His Father Over Iran War: ‘Not a Fan’",
+        "summary": [
+            "دونالد ترامپ جونیور در مصاحبه‌ای صراحتاً اعلام کرد طرفدار جنگ اخیر آمریکا و اســراییل با ایران نیست.",
+            "او اذعان کرد این درگیری نظامی هزینه سنگینی بر دوش مردم گذاشته و عامل شکست جمهوری‌خواهان در انتخابات میان‌دوره‌ای بوده است.",
+            "نگرانی از تبدیل شدن این بحران به یک باتلاق فرسایشی دیگر، انگیزه اصلی این موضع‌گیری اعلام شده است."
+        ],
+        "impact": "تردید در بدنه حامیان ترامپ درباره تداوم درگیری نظامی با ایران",
+        "tag": "سیاسی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/donald-trump-jr-breaks-with-his-father-over-iran-war-not-a-fan-12877063",
+        "clean_url": "https://www.newsweek.com/donald-trump-jr-breaks-with-his-father-over-iran-war-not-a-fan-12877063",
+        "image": "http://www.bing.com/th?id=ONUT.rdoSUc-Zz0TU8iR8qFJsIw&pid=News",
+        "timestamp": 1798356180.0
+    },
+    {
         "id": "1e81a2b44c",
         "title_fa": "انفجار دو نفتکش در تنگه هرمز و تهدید نظامی ارتش",
         "title_en": "Iran's army says two oil tankers hit mines east of Strait of Hormuz",
@@ -344,6 +381,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798354097.0
+    },
+    {
+        "id": "99a63271b3",
+        "title_fa": "سقوط بازارهای مالی خلیج فارس زیر سایه تهدیدات منطقه",
+        "title_en": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+        "summary": [
+            "شاخص اکثر بازارهای بورس در خلیج فارس همزمان با تداوم حملات به کشتی‌ها و تنش‌های یمن نزولی شد.",
+            "ریسک‌های مرتبط با ایران و ناامنی‌های دریایی، سرمایه‌گذاران را به شدت نگران کرده است."
+        ],
+        "impact": "افت شاخص بورس‌های عربی به دلیل ناامنی‌های زنجیره تامین و انرژی",
+        "tag": "اقتصادی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27/",
+        "clean_url": "https://www.reuters.com/world/middle-east/most-gulf-markets-fall-tanker-attacks-saudi-houthi-hostilities-iran-risks-weigh-2026-12-27",
+        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798353840.0
     },
     {
         "id": "9be108022d",
@@ -5426,60 +5481,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRzJFWV9IUmJJaDZKOXRwcjFRSnpMVFBiVzRhVFR3NzZvWXgxelVMckJYcFloeUsyYUNrbjBxc3lhR3l1ZGhEYXRTOWRXQnNxWEl1RG9VZWpwc0F0dnBSbW5uSjJfcUFpZjlhcXlwUjhaYXdUY0lYeA",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798151257.0
-    },
-    {
-        "id": "efe8d6b53c",
-        "title_fa": "ابهام درباره وضعیت م–ج–ت–بـ–ا خامنه‌ای و قدرت‌گیری سپاه",
-        "title_en": "Israel on Iranian chemist's killing: 'We'll do what needs to be done'",
-        "summary": [
-            "م–ج–ت–بـ–ا خامنه‌ای از زمان حملات به علی خامنه‌ای در ۲۸ فوریه در انظار عمومی دیده نشده و فرامین خود را به صورت مکتوب ابلاغ می‌کند.",
-            "سپاه پاسداران فراتر از یک نهاد نظامی، به یک ساختار همه‌جانبه اقتصادی، امنیتی و سیاسی تبدیل شده که روندها را در دست دارد.",
-            "ساختار قدرت در ایران میان نهادهای غیرپاسخگو تقسیم شده و مراکز موازی تصمیم‌گیری حاکم هستند."
-        ],
-        "impact": "تثبیت حاکمیت امنیتی سپاه و افزایش تردیدها درباره آینده رهبری در غیاب چهره‌های کلیدی",
-        "tag": "سیاسی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612245022",
-        "clean_url": "https://www.iranintl.com/en/202612245022",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/8ecf37ad05a8587cb4b412d173323f85ffda2ba2-753x713.jpg?rect=21,0,713,713&w=576&h=576&q=90&fit=max&auto=format",
-        "timestamp": 1798150380.0
-    },
-    {
-        "id": "aa56c824e5",
-        "title_fa": "قدرت‌نمایی و ساختار مافیایی سپاه پاسداران در ساختار قدرت",
-        "title_en": "Iran poses threat to entire world, Liberman says",
-        "summary": [
-            "سپاه پاسداران طی چهار دهه به یک نهاد همه‌جانبه نظامی، اقتصادی و امنیتی تبدیل شده است.",
-            "مؤسسات قدرتمند حکومتی هیچ پاسخی به رأی مردم نمی‌دهند و قدرت میان کانون‌های موازی تقسیم شده است."
-        ],
-        "impact": "تثبیت حاکمیت امنیتی-نظامی بر ارکان سیاسی و اقتصادی کشور بدون پاسخگویی به شهروندان.",
-        "tag": "سپاه پاسداران",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612241507",
-        "clean_url": "https://www.iranintl.com/en/202612241507",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/0f0f805bc5c45260e397b9e50debdbaafb8ce2da-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1798149420.0
-    },
-    {
-        "id": "aaeff02c6d",
-        "title_fa": "حمایت واشنگتن از اعتصاب کامیون‌داران در ایران",
-        "title_en": "Day 30 of Iran’s truckers’ strike: Bessent voices support as sanctions escalate",
-        "summary": [
-            "وزیر خزانه‌داری آمریکا حمایت رسمی خود را از اعتصاب سراسری کامیون‌داران اعلام کرد.",
-            "این موضع‌گیری در راستای سیاست فشار حداکثری دولت ترامپ علیه جمهوری اسلامی صورت گرفته است."
-        ],
-        "impact": "تشدید فشارهای اقتصادی و سیاسی واشنگتن همزمان با فلج شدن بخش حمل‌ونقل داخلی",
-        "tag": "اقتصادی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Idaho Learning News on MSN",
-        "url": "https://www.msn.com/en-us/money/general/day-30-of-iran-s-truckers-strike-bessent-voices-support-as-sanctions-escalate/ar-AA2kiM8m",
-        "clean_url": "https://www.msn.com/en-us/money/general/day-30-of-iran-s-truckers-strike-bessent-voices-support-as-sanctions-escalate/ar-AA2kiM8m",
-        "image": "http://www.bing.com/th?id=ONUT.KmthGfRy6CH7r7B9ltoydQ&pid=News",
-        "timestamp": 1798149033.0
     }
 ]
