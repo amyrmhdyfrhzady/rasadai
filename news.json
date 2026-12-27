@@ -543,6 +543,24 @@
         "timestamp": 1798310700.0
     },
     {
+        "id": "8bfd1f7f50",
+        "title_fa": "آماده‌باش کامل در بغداد پس از تهدیدهای کتائب حزب‌الله",
+        "title_en": "Iraq puts security forces on highest alert after militia threat",
+        "summary": [
+            "گروه کتائب حزب‌الله به ساکنان اطراف سفارت آمریکا هشدار داده از این منطقه دور شوند.",
+            "نخست‌وزیر عراق تحت فشار شدید گروه‌های وابسته به حکومت ایران قرار دارد."
+        ],
+        "impact": "افزایش شدید ریسک امنیتی و احتمال درگیری مسلحانه در پایتخت عراق.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/",
+        "clean_url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798309740.0
+    },
+    {
         "id": "a61c59f8b7",
         "title_fa": "درخواست لیبرمن برای تحقیق درباره دستورات صادر شده توسط نتانیاهو علیه ایران",
         "title_en": "Israel's Liberman calls for probe into Netanyahu's Iran orders",
@@ -5461,24 +5479,5 @@
         "clean_url": "https://timesofindia.indiatimes.com/videos/international/irgc-claims-fourth-us-unmanned-vessel-destroyed-challenges-trumps-hormuz-control-claims/videoshow/137019848.cms",
         "image": "http://www.bing.com/th?id=ONUT.DQLGhy1pwpQyfSDJESoqfA&pid=News",
         "timestamp": 1798115280.0
-    },
-    {
-        "id": "80493441cd",
-        "title_fa": "ریزش قیمت نفت با عقب‌نشینی ترامپ از گزینه نظامی علیه ایـران",
-        "title_en": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-        "summary": [
-            "دونالد ترامپ با رد اقدام نظامی فوری در برابر تـهـران، بازار انرژی را آرام کرد.",
-            "نگرانی‌ها از اختلال در عرضه نفت خاورمیانه کاهش یافته و قیمت‌ها افت کرده است.",
-            "بازار نفت با وجود این کاهش، همچنان خود را برای سود سالانه آماده می‌کند."
-        ],
-        "impact": "کاهش تنش‌های نظامی به افت فوری قیمت نفت در بازارهای جهانی انجامید.",
-        "tag": "نفت",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "Reuters",
-        "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/",
-        "clean_url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798115100.0
     }
 ]
