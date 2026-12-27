@@ -401,6 +401,26 @@
         "timestamp": 1798368697.0
     },
     {
+        "id": "5308d94d91",
+        "title_fa": "تهدید پهپادی ایران در بیخ گوش آمریکا",
+        "title_en": "‘Kamikaze drones’ in Cuba could reach as far as NYC, but threat level is low: experts",
+        "summary": [
+            "اطلاعات ایالات متحده نشان می‌دهد که کوبا از سال ۲۰۲۳ حدود ۳۰۰ پهپاد ساخت ایران و روسیه را انبار کرده است.",
+            "پهپادهای انتحاری شاهد با برد بیش از ۱۵۰۰ مایل می‌توانند مناطقی از ایالات متحده را هدف قرار دهند.",
+            "کارشناسان نظامی معتقدند ار فرسوده کوبا توانایی اجرای موفقیت‌آمیز حملات دوربرد را ندارد.",
+            "دولت ترامپ در حال بررسی یک عملیات نظامی برای انهدام این تسلیحات در کوبا است."
+        ],
+        "impact": "احتمال اقدام نظامی پیشگیرانه ایالات متحده علیه انبار پهپادی در مرزهای جنوبی افزایش یافته است.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/27/world-news/kamikaze-drones-in-cuba-could-reach-as-far-as-nyc-but-threat-level-is-low-experts/",
+        "clean_url": "https://nypost.com/2026/12/27/world-news/kamikaze-drones-in-cuba-could-reach-as-far-as-nyc-but-threat-level-is-low-experts",
+        "image": "http://www.bing.com/th?id=ONUT.Cs4WwXV5jT6TKltvxHekPA&pid=News",
+        "timestamp": 1798368420.0
+    },
+    {
         "id": "4ab064f1ad",
         "title_fa": "پیروزی حیاتی منچستریونایتد و فرار موقت از منطقه سقوط",
         "title_en": "منچستریونایتد ۲-۰ ناتینگهام فارست؛ سومین برد فصل برای یوتانید و فرار از منطقه سقوط",
@@ -5465,24 +5485,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/senate-democrats-block-defense-bill-over-iran-war-powers-and-trump-says-the-cost-will-be-lives/ar-AA2kkbZV",
         "image": "http://www.bing.com/th?id=ONUT.g9MCzRTdej6sp2dZBwlvIQ&pid=News",
         "timestamp": 1798176332.0
-    },
-    {
-        "id": "6f182e9c33",
-        "title_fa": "کشتار ۷۰۰۰ نفری در دی ۱۴۰۴؛ سند جنایت ابعاد جدیدی یافت",
-        "title_en": "Iran: Victims without justice one year after protests",
-        "summary": [
-            "اعتراضات سراسری دی ۱۴۰۴ با محوریت معیشت و ناکارآمدی ساختاری از بازار تهران کلید خورد و به دانشگاه‌ها کشیده شد.",
-            "گزارش نهادهای حقوق بشری از کشتار خونین بیش از ۷۰۰۰ نفر در ۵۰ روز نخست اعتراضات پرده برمی‌دارد.",
-            "سرکوب عریان حکومت شامل کشتار صدها کودک و شهروند بی‌گناه، شکاف میان ملت و ج.ا را به نقطه بی‌بازگشت رساند."
-        ],
-        "impact": "ثبت مستند جنایات سیستماتیک سرکوبگران، مشروعیت باقی‌مانده حاکمیت را در سطح بین‌المللی کاملاً نابود کرد.",
-        "tag": "حقوق بشر",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "DW",
-        "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-        "clean_url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-        "image": "http://www.bing.com/th?id=ONUT._6YaMbeWGHlPgP12DCee-A&pid=News",
-        "timestamp": 1798176000.0
     }
 ]
