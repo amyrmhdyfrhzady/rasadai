@@ -252,6 +252,25 @@
         "timestamp": 1798302519.0
     },
     {
+        "id": "f5ecd87da7",
+        "title_fa": "آماده‌باش نظامی آمریکا در نزدیکی کوبا همزمان با تهدید ترامپ",
+        "title_en": "Iran, Russian drones reportedly in Cuba, US flexes military muscle as Trump weighs attack",
+        "summary": [
+            "حضور پهپادهای ج.ا و روسیه در کوبا، واشنگتن را به واکنش نظامی واداشته است.",
+            "ترامپ با تغییر لحن، گزینه حمله به زیرساخت‌های نظامی را روی میز گذاشته است.",
+            "افزایش پروازهای سوخت‌رسانی در فلوریدا نشان‌دهنده آمادگی برای عملیات احتمالی است."
+        ],
+        "impact": "افزایش تنش در حیاط خلوت آمریکا، احتمال درگیری مستقیم نظامی را به شدت بالا برده است.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Times Now on MSN",
+        "url": "https://www.msn.com/en-in/news/news/iran-russian-drones-reportedly-in-cuba-us-flexes-military-muscle-as-trump-weighs-attack/ar-AA2ko6wh",
+        "clean_url": "https://www.msn.com/en-in/news/news/iran-russian-drones-reportedly-in-cuba-us-flexes-military-muscle-as-trump-weighs-attack/ar-AA2ko6wh",
+        "image": "http://www.bing.com/th?id=ONUT.M0z2gL_zwGdZi2EbZCJFNw&pid=News",
+        "timestamp": 1798301361.0
+    },
+    {
         "id": "6ab28c32ca",
         "title_fa": "ادعای قالیباف درباره شکست آمریکا و اسرائیل",
         "title_en": "Ghalibaf: US, Israel 'Defeated' Despite Military Power",
@@ -5466,23 +5485,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzhpc2RncUpOaWNYaXFpWEpEamtjYzJ4aUxfdkxwOF81N2p4RHBBb19oc1lYeG1hcXVsdzI0R3RZc2lWR2dqNHQzQXQ2TWd4UVlTTS1xUFRTNHBBUWZQNW9ETFNvbUE3bnpqWUtpZjA5NUpjRWg2UVRrN1lfZ0dqT2QtaEFhYVJHY1pydEQ1NlpGZDFhSnJFbXF4SDRuUQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798097410.0
-    },
-    {
-        "id": "804ba51567",
-        "title_fa": "ویتنام کلاهبردار رمزارزی روس را تحویل مسکو داد",
-        "title_en": "Vietnam extradites Russian man accused of $95,455 cryptocurrency-related fraud",
-        "summary": [
-            "پلیس ویتنام با هماهنگی اینترپل، شهروند روس متهم به اختلاس ۷.۹ میلیون روبل (حدود ۹۵ هزار و ۴۵۵ دلار) را اخراج و همراه ماموران وزارت کشور روسیه به مسکو برگرداند.",
-            "این فرد از سال ۲۰۲۲ تا ۲۰۲۵ برای ترید در یک صرافی رمزارز از دیگران پول قرض گرفته بود، اما بی‌آنکه قصدی برای تسویه داشته باشد، پول‌ها را بالا کشید و فراری شد تا اینکه همین ماه نامش در فهرست تحت تعقیب بین‌المللی ثبت شد."
-        ],
-        "impact": "فعال ماندن کانال اینترپل بین مسکو و هانوی حتی برای پرونده‌های مالی متوسط، حاشیه امن فراریان اقتصادی روس در جنوب شرق آسیا را تنگ‌تر می‌کند.",
-        "tag": "رمزارز",
-        "urgency": 2,
-        "sentiment": -0.2,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/society/2240377",
-        "clean_url": "https://tass.com/society/2240377",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798097040.0
     }
 ]
