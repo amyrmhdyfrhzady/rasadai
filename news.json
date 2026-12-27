@@ -743,6 +743,24 @@
         "timestamp": 1798301053.0
     },
     {
+        "id": "4fe7d3902e",
+        "title_fa": "هدایت شبکه تروریستی علیه منافع یهودی از خاک ایران",
+        "title_en": "Two Pakistanis in Iran accused of directing plot against Jewish sites in India",
+        "summary": [
+            "دو تبعه پاکستانی مقیم قم از سوی نیروی قدس سپاه برای حمله به مراکز یهودی در هند مامور شده بودند.",
+            "متهمان از اعضای سابق تیپ زینبیون هستند و سه شهروند هندی را برای این عملیات استخدام کرده بودند."
+        ],
+        "impact": "افزایش فشارهای امنیتی بین‌المللی بر شبکه نیابتی ایران و تشدید نظارت بر تحرکات اتباع خارجی در قم.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Arab Times",
+        "url": "https://www.arabtimesonline.com/news/two-pakistanis-in-iran-accused-of-directing-plot-against-jewish-sites-in-india/",
+        "clean_url": "https://www.arabtimesonline.com/news/two-pakistanis-in-iran-accused-of-directing-plot-against-jewish-sites-in-india",
+        "image": "http://www.bing.com/th?id=ONUT._7bvHcIt2zfAI3fGH1-_EA&pid=News",
+        "timestamp": 1798300800.0
+    },
+    {
         "id": "29495760a2",
         "title_fa": "حمله هوایی به کاخ ریاست‌جمهوری و تاسیسات زیربنایی در صنعا",
         "title_en": "Iran-backed Houthis Say Saudi Strikes Hit Presidential Palace, Power Plant in Sanaa",
@@ -5460,23 +5478,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3hvU2YwWUlGZi1GTHZZMGNGcW5HaE96d21GdWNfd0NpcFpNdTBfVHFJaTdpY3NZZHZwWkRNYmRsaHF2RmhxcTBHa3BkaE03VWJ6YnlsRk1hXzdlVlpyVFpZRnNVSW9XNzlXRWdPNVVDX1JaSERrc1N6OVNub3k0cjNGZGFFT2hOZnRPUw",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798118508.0
-    },
-    {
-        "id": "3d81ea91e7",
-        "title_fa": "ادعای مسکو درباره تکمیل طرح‌های بازسازی دونباس",
-        "title_en": "All 2026 reconstruction plans for Donbass, Novorossia fulfilled — Khusnullin",
-        "summary": [
-            "معاون نخست‌وزیر روسیه از اجرای کامل برنامه‌های بازسازی مناطق دونباس و نووروسیا خبر داد.",
-            "مسکو هدف‌گذاری کرده تا این مناطق تا سال ۲۰۳۰ به میانگین شاخص‌های توسعه ملی روسیه برسند."
-        ],
-        "impact": "تثبیت تسلط مسکو بر مناطق اشغالی و سرعت دادن به روند هم‌رسانی زیرساختی آن‌ها به بدنه اصلی روسیه.",
-        "tag": "منطقه_جنگی",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/politics/2240613",
-        "clean_url": "https://tass.com/politics/2240613",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798117920.0
     }
 ]
