@@ -110,6 +110,25 @@
         "timestamp": 1798357598.0
     },
     {
+        "id": "9519d8849a",
+        "title_fa": "تهدید آمریکا به انتقام توسط محسن رضایی",
+        "title_en": "Iran's top security official vows revenge against US over killing of IRGC members in Iraq",
+        "summary": [
+            "دبیر شورای عالی امنیت ملی جمهوری اسلامی از گرفتن انتقام کشته‌شدن اعضای سپـاه پاسداران در عراق خبر داد.",
+            "این مقام ارشد امنیتی، ایالات متحده را عامل اصلی حملات پهپادی اخیر در خاک عراق معرفی کرد.",
+            "رضایی مدعی شد که واشنگتن تلاش می‌کند با ایجاد تفرقه، روابط میان دو ملت ایران و عراق را تخریب کند."
+        ],
+        "impact": "افزایش تنش‌های نظامی در منطقه و بالاتر رفتن ریسک امنیتی برای نیروهای آمریکایی در عراق.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612275664",
+        "clean_url": "https://www.iranintl.com/en/202612275664",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/c4107fc090158f414c9a934b407c76f14f16e886-1280x853.jpg?rect=0,1,1280,852&w=320&h=213&q=90&fit=max&auto=format",
+        "timestamp": 1798357560.0
+    },
+    {
         "id": "207905ff3c",
         "title_fa": "رهگیری پهپادهای انصارالله در آسمان عربستان",
         "title_en": "Two Houthi drones intercepted over western Saudi Arabia, coalition says",
@@ -5463,23 +5482,5 @@
         "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
         "image": "http://www.bing.com/th?id=ONUT._D5OJW1ftCxVVT4sVyQzZA&pid=News",
         "timestamp": 1798128000.0
-    },
-    {
-        "id": "f500d4df8e",
-        "title_fa": "دیدار آیزنکوت با نتانیاهو درباره مذاکرات با ترامپ",
-        "title_en": "Eisenkot to brief Netanyahu on Trump talks amid mounting anti-government protests",
-        "summary": [
-            "گادی آیزنکوت اطلاعات مربوط به گفت‌وگوهای تیم ترامپ را به بنیامین نتانیاهو منتقل می‌کند.",
-            "این دیدار در سایه اوج‌گیری اعتراضات ضدحکومتی علیه کابینه فعلی اسرائیل انجام می‌شود."
-        ],
-        "impact": "فشار سیاسی داخلی بر نتانیاهو هم‌زمان با رایزنی‌های پشت پرده با واشنگتن تشدید شده است.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6dmR3OTI4MU51RXpxeTdEYkczVFBxRHM3bzh3TzBFQW10d2RCbE14Qk5Yamgtcm9WcTV6LTl4aUh2RHl2OUV5ZUI0UHVpNTBpN2x2a29R?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6dmR3OTI4MU51RXpxeTdEYkczVFBxRHM3bzh3TzBFQW10d2RCbE14Qk5Yamgtcm9WcTV6LTl4aUh2RHl2OUV5ZUI0UHVpNTBpN2x2a29R",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798127989.0
     }
 ]
