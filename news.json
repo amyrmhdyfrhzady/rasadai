@@ -146,6 +146,24 @@
         "timestamp": 1798378680.0
     },
     {
+        "id": "acde4b7b09",
+        "title_fa": "هشدار صریح ترامپ به جـمـهـور‌ی اسـلامـی درباره قلمرو خطرناک",
+        "title_en": "President Trump warns Iran is treading on 'very dangerous territory'",
+        "summary": [
+            "دونالد ترامپ در یک تماس تلفنی بیست دقیقه‌ای، وضعیت کنونی جـمـهـور‌ی اسـلامـی را بسیار خطرناک توصیف کرد.",
+            "رئیس‌جمهور آمریکا رسماً از حملات ارتش اسرائیل به مواضع حـزب‌الـلـه حمایت کرد."
+        ],
+        "impact": "افزایش فشار سیاسی و روانی بر تهران همزمان با چراغ سبز واشنگتن به تل‌آویو.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "fox",
+        "url": "https://www.fox.com/watch/clip/fmc-5fkmh9y3gvmf5hd3/president-trump-warns-iran-is-treading-on-very-dangerous-territory",
+        "clean_url": "https://www.fox.com/watch/clip/fmc-5fkmh9y3gvmf5hd3/president-trump-warns-iran-is-treading-on-very-dangerous-territory",
+        "image": "http://www.bing.com/th?id=ONUT.EW65FAkB7xZh_lz6kUOprQ&pid=News",
+        "timestamp": 1798377120.0
+    },
+    {
         "id": "1a2b21bedc",
         "title_fa": "اعتراف مقام ارشد بیت رهبری به بی‌مرزی موشک‌ها",
         "title_en": "Iran places no limits on missile range, official in supreme leader's office says",
@@ -5466,23 +5484,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSzRFMm1yX2RsUXlKajNGT1YyX2p5MEdOeFpEWXUtOGJ6T2NwcFdUZi13ZGFoZGFWeGZJNlhzT05vS1ltUE9yeWNDZVJaUVgxSXptbkFDUUR5NUVKVU11U3JzTzRKckhGZE1ZMk1yYmVCVXJ1RU80c1BBaHAyN3RER0hEWVFKMGlFX0Q5ZlFVRTFnMnhUd0d2MFo5RzVHX084aFFUTHhLVExoaGJCLW5MTVI5bWNqVTVGem9NcGR4WjFZT2pPcVVpV1pObzJVRDF0dlBuYjl5VHd5dzM3S1JqeEJtNk11ZDlEUDc2cnJtMEF6REExYndwT0h5OVlSQ21VbXRFdUxvQk11UFAxeGhRd0h1MmRMRks0RUcyS3M5SzB1aDYt",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798171500.0
-    },
-    {
-        "id": "42ee03d326",
-        "title_fa": "هشدار تل آویو درباره برنامه تسلیحاتی ایران",
-        "title_en": "Report says Eisenkot sees no immediate threat from Iran's chemical arsenal",
-        "summary": [
-            "نخست وزیر اسرائیل برنامه تسلیحاتی ایران را تحول جدی خواند و از واکنش سنگین خبر داد.",
-            "گزارش‌ها نشان می‌دهد این مواضع بیشتر پیامی بازدارنده برای تهران بوده است."
-        ],
-        "impact": "افزایش تنش‌های لفظی و سایه تهدیدهای نظامی در معادلات منطقه‌ای.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "Israel National News",
-        "url": "https://www.israelnationalnews.com/news/439566",
-        "clean_url": "https://www.israelnationalnews.com/news/439566",
-        "image": "http://www.bing.com/th?id=ONUT.8wlPqTUTPD6bk18vDJ2kWQ&pid=News",
-        "timestamp": 1798171200.0
     }
 ]
