@@ -290,6 +290,25 @@
         "timestamp": 1798315260.0
     },
     {
+        "id": "ea0aa85e1f",
+        "title_fa": "هدف‌گیری تانکرهای سوخت حوثی‌ها توسط ارتش یمن",
+        "title_en": "Yemeni army says it targeted fuel tankers belonging to Iran-backed Houthis",
+        "summary": [
+            "ارتش یمن تانکرهای سوخت وابسته به شبه‌نظامیان حوثی را هدف قرار داد.",
+            "این تانکرها حامل سوختی بودند که قرار بود به شهر تعز برسد اما به جبهه جنگ منتقل می‌شد.",
+            "همزمان اسرائیل حملات سنگینی را علیه فرماندهان ارشد حزب‌الله و حماس در لبنان و غزه ترتیب داد."
+        ],
+        "impact": "اختلال در لجستیک سوختی گروه‌های نیابتی در یمن و تشدید درگیری‌های منطقه‌ای",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612279150",
+        "clean_url": "https://www.iranintl.com/en/202612279150",
+        "image": "http://www.bing.com/th?id=ONUT.2aEuRjeuV7Xc0DZ7J8TSmA&pid=News",
+        "timestamp": 1798313760.0
+    },
+    {
         "id": "db64addc40",
         "title_fa": "پایان درگیری با تهران در دستور کار واشنگتن",
         "title_en": "Watch Ending Iran conflict remains priority as divided government approaches - FNC",
@@ -5463,23 +5482,5 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-convenes-security-cabinet-reportedly-putting-together-military-campaign-to-support-us-blockade-on-iran",
         "image": "http://www.bing.com/th?id=ONUT.6crkuoOSZ2P8KB7tWx5OPA&pid=News",
         "timestamp": 1798108140.0
-    },
-    {
-        "id": "d8188ca986",
-        "title_fa": "توقیف رمزارزهای مرتبط با سپاه و نیابتی‌ها توسط اسرائیل",
-        "title_en": "Israel seizes cryptocurrency wallets linked to Iran's IRGC and proxies",
-        "summary": [
-            "طبق گزارش یاهو، اسرائیل کیف‌پول‌های ارز دیجیتال متصل به سپاه پاسداران و گروه‌های نیابتی ایران را توقیف کرده است.",
-            "این عملیات با هدف مسدود کردن کانال‌های مالی غیررسمی و جلوگیری از جابه‌جایی سرمایه خارج از شبکه بانکی بین‌المللی انجام شده است."
-        ],
-        "impact": "محدود شدن یکی از مسیرهای غیربانکی انتقال پول برای سپاه و گروه‌های نیابتی.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRks3enVwZFY4RzNWU2NWSDN4RVhaV0hub2ZwZk54SmZ6LVByeF9xb19VZjRwd2FwemFhRkFfamRBMVBmeHVpMlZudHU5ZHB5MDc1c0xLSjBqRnk4M1BRbGR5aGpVanZRMjc2alhnY1pPZE04QW53ZnNhNXhvTExxRnBJV1UwNk80T0J2SWk0dDZuV3NZRFUzUXpFR0Z1b3QxTXc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRks3enVwZFY4RzNWU2NWSDN4RVhaV0hub2ZwZk54SmZ6LVByeF9xb19VZjRwd2FwemFhRkFfamRBMVBmeHVpMlZudHU5ZHB5MDc1c0xLSjBqRnk4M1BRbGR5aGpVanZRMjc2alhnY1pPZE04QW53ZnNhNXhvTExxRnBJV1UwNk80T0J2SWk0dDZuV3NZRFUzUXpFR0Z1b3QxTXc",
-        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798107516.0
     }
 ]
