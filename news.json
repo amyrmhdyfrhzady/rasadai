@@ -218,6 +218,24 @@
         "timestamp": 1798358640.0
     },
     {
+        "id": "b4193e7c25",
+        "title_fa": "گزارش محرمانه: ارتش آمریکا برای جنگ با تهران آماده نیست",
+        "title_en": "Secret Report Found Air Force Was Unprepared for Iran War",
+        "summary": [
+            "مطالعه محرمانه نیروی هوایی آمریکا از ضعف‌های ساختاری و لجستیکی در هفته‌های نخست سناریوی جنگ با ایران پرده برداشت.",
+            "این گزارش هشدار می‌دهد که بدون رفع این خلاءها، پنتاگون در درگیری احتمالی با چین هم آسیب‌پذیر خواهد بود."
+        ],
+        "impact": "آشکار شدن آسیب‌پذیری‌های نظامی آمریکا و فشار بر پنتاگون برای بازنگری فوری در برنامه‌ریزی‌های جنگی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+        "clean_url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+        "image": "http://www.bing.com/th?id=ONUT._XvGebNWvexC4CKhAfN8gA&pid=News",
+        "timestamp": 1798357980.0
+    },
+    {
         "id": "134d8a4ff1",
         "title_fa": "اقتصاد جهانی زیر سایه بحران انرژی و تنش‌های ژئوپلیتیک",
         "title_en": "Global economy presses ahead amid mounting strains",
@@ -5464,23 +5482,5 @@
         "clean_url": "https://www.iranintl.com/en/202612244391",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/a7efdeccd261e7366818626c3f0fcddd0bcf5798-4448x2965.jpg?rect=0,3,4448,2961&w=320&h=213&q=90&fit=max&auto=format",
         "timestamp": 1798151760.0
-    },
-    {
-        "id": "e3b6adb3d7",
-        "title_fa": "تورم ۹۱ درصدی و خیزش اعتراضات کارگری در ایـران",
-        "title_en": "Iran’s Proposed 60 Percent Salary Hike Threatened by Soaring Inflation as Labor Unrest Spreads",
-        "summary": [
-            "دولت افزایش ۶۰ درصدی حقوق را مطرح کرده اما تورم سرسام‌آور تمام این رقم را پیش از پرداخت می‌بلعد.",
-            "اعتراضات کارگران به دلیل دستمزدهای عقب‌افتاده، تورم مواد غذایی بالای ۱۰۰ درصد و ناامنی شغلی در حال گسترش است."
-        ],
-        "impact": "فروپاشی بیشتر قدرت خرید و گسترش اعتصابات زنجیره‌ای کارگری در بخش‌های مختلف صنعتی.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Algemeiner",
-        "url": "https://www.algemeiner.com/2026/12/25/irans-proposed-60-percent-salary-hike-threatened-soaring-inflation-labor-unrest-spreads/",
-        "clean_url": "https://www.algemeiner.com/2026/12/25/irans-proposed-60-percent-salary-hike-threatened-soaring-inflation-labor-unrest-spreads",
-        "image": "http://www.bing.com/th?id=ONUT.jtYfc5C9j3JcNahadd9Vog&pid=News",
-        "timestamp": 1798151640.0
     }
 ]
