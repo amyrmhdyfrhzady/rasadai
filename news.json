@@ -164,6 +164,25 @@
         "timestamp": 1798390736.0
     },
     {
+        "id": "e1694be97f",
+        "title_fa": "فروپاشی ریال و قطع شریان مالی سپاه در سال ۲۰۲۷",
+        "title_en": "War returns to Iran with Israel, US strikes",
+        "summary": [
+            "وزیر خزانه‌داری آمریکا اعلام کرد ریال ایران ضعیف‌ترین ارز جهان در سال ۲۰۲۶ بوده و بیش از ۹۰ درصد ارزش خود را از دست داده است.",
+            "مقامات ارشد آمریکایی تأکید کردند که حکومت ج.م در سال ۲۰۲۷ توانایی مالی برای حمایت از نیابتی‌های خود را کاملاً از دست خواهد داد.",
+            "سپاه پاسداران به دلیل ورشکستگی شدید مالی دیگر قادر به ادامه ماشین ترور و پرداخت حقوق مزدوران خود نخواهد بود."
+        ],
+        "impact": "فلج شدن کامل ماشین جنگی نیابتی ج.م با فروپاشی ساختار مالی و ارزی کشور.",
+        "tag": "تحریم",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Dawn",
+        "url": "https://www.dawn.com/live/iran-israel-war",
+        "clean_url": "https://www.dawn.com/live/iran-israel-war",
+        "image": "https://i.dawn.com/large/2026/12/22182832788d41c.webp",
+        "timestamp": 1798384560.0
+    },
+    {
         "id": "9711e9c563",
         "title_fa": "هشدار صریح ترامپ به جـ.ـهـ.ـوری اسـ.ـلامـ.ـی و تأیید حمله به مقام ارشد حزب‌الله",
         "title_en": "Trump warns Iran against escalation, says he approved strike on Hezbollah military chief",
@@ -5467,23 +5486,5 @@
         "clean_url": "https://www.msn.com/en-in/news/other/iran-exploits-israel-s-political-chaos-shin-bet-warns-of-online-incitement-and-street-violence/vi-AA2kjDE6",
         "image": "http://www.bing.com/th?id=ONUT.22lA7ABv8rLu7fNi99rJTw&pid=News",
         "timestamp": 1798176720.0
-    },
-    {
-        "id": "846df5685f",
-        "title_fa": "واکنش تند ترامپ به مانع‌تراشی دموکرات‌ها در لایحه دفاعی",
-        "title_en": "Senate Democrats block defense bill over Iran war powers, and Trump says the cost will be lives",
-        "summary": [
-            "سناتورهای دموکرات با بلوکه کردن لایحه بودجه دفاعی، دست‌اندازی جدی در مسیر اختیارات جنگی ایجاد کردند.",
-            "دونالد ترامپ این اقدام را به منزله دادن امید کاذب به حکومت ای***** دانست و هشدار داد بهای این تصمیم با جان انسان‌ها پرداخت خواهد شد."
-        ],
-        "impact": "تشدید شکاف‌های سیاسی در واشنگتن بر سر مهار تحرکات نظامی و منطقه‌ای.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Idaho Learning News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/senate-democrats-block-defense-bill-over-iran-war-powers-and-trump-says-the-cost-will-be-lives/ar-AA2kkbZV",
-        "clean_url": "https://www.msn.com/en-us/news/other/senate-democrats-block-defense-bill-over-iran-war-powers-and-trump-says-the-cost-will-be-lives/ar-AA2kkbZV",
-        "image": "http://www.bing.com/th?id=ONUT.g9MCzRTdej6sp2dZBwlvIQ&pid=News",
-        "timestamp": 1798176332.0
     }
 ]
