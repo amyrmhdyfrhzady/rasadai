@@ -218,6 +218,25 @@
         "timestamp": 1798358640.0
     },
     {
+        "id": "a512a089bf",
+        "title_fa": "افسر ارتش اسرائیل به دلیل سوءاستفاده از اطلاعات محرمانه بازداشت شد",
+        "title_en": "IAF reserve major indicted for using classified Iran operation intel to win $52,000 on Polymarket",
+        "summary": [
+            "یک سرگرد رزرو نیروی هوایی اسرائیل با سوءاستفاده از اسناد محرمانه عملیات نظامی علیه ای-ران در بازار پیش‌بینی آنلاین پولیمارکت شرط‌بندی کرده است.",
+            "این فرد توانسته بیش از ۵۲ هزار دلار سود کسب کند که اکنون با اتهامات سنگین کلاهبرداری و خیانت در امانت مواجه شده است.",
+            "پرونده این تخلف امنیتی با همکاری مشترک شاباک، وزارت جنگ و پلیس نظامی پس از یک تحقیقات فشرده به دادگاه تل‌آویو ارسال شد."
+        ],
+        "impact": "این رسوایی امنیتی شکاف‌های حفاظتی در بدنه اطلاعاتی ارتش اسرائیل را در جریان عملیات‌های حساس عیان می‌کند.",
+        "tag": "امنیتی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/world/articles/iaf-major-indicted-using-classified-155310009.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/iaf-major-indicted-using-classified-155310009.html",
+        "image": "http://www.bing.com/th?id=ONUT.seOaiozBSykhWzJc078cZw&pid=News",
+        "timestamp": 1798357980.0
+    },
+    {
         "id": "b4193e7c25",
         "title_fa": "گزارش محرمانه: ارتش آمریکا برای جنگ با تهران آماده نیست",
         "title_en": "Secret Report Found Air Force Was Unprepared for Iran War",
@@ -5463,24 +5482,5 @@
         "clean_url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919306",
         "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752250",
         "timestamp": 1798152180.0
-    },
-    {
-        "id": "76f2518e8d",
-        "title_fa": "دستورات مکتوب مجتبی خامنه‌ای و قدرت‌گیری سپاه پاسداران",
-        "title_en": "Trump says Nvidia chips in Iran's drones 'aren't very good'",
-        "summary": [
-            "غیبت عمومی مجتبی خامنه‌ای پس از حملات آمریکا و اسرائیل و اداره امور با پیام‌های مکتوب.",
-            "تبدیل شدن سپاه به نهاد مسلط اقتصادی، امنیتی و سیاسی در ساختار قدرت.",
-            "ساختار مبهم قدرت در جـمهوری اسـلامی میان مراکز موازی و عدم پاسخگویی نهادهای اصلی به مردم."
-        ],
-        "impact": "تثبیت حاکمیت امنیتی-نظامی و حذف کامل نهادهای انتخابی از معادلات واقعی قدرت.",
-        "tag": "سپاه",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612244391",
-        "clean_url": "https://www.iranintl.com/en/202612244391",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/a7efdeccd261e7366818626c3f0fcddd0bcf5798-4448x2965.jpg?rect=0,3,4448,2961&w=320&h=213&q=90&fit=max&auto=format",
-        "timestamp": 1798151760.0
     }
 ]
