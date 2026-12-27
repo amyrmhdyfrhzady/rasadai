@@ -164,6 +164,25 @@
         "timestamp": 1798390736.0
     },
     {
+        "id": "9711e9c563",
+        "title_fa": "هشدار صریح ترامپ به جـ.ـهـ.ـوری اسـ.ـلامـ.ـی و تأیید حمله به مقام ارشد حزب‌الله",
+        "title_en": "Trump warns Iran against escalation, says he approved strike on Hezbollah military chief",
+        "summary": [
+            "ترامپ در مصاحبه با فاکس‌نیوز هشدار داد که تهران با ادامه تنش‌آفرینی اتمی وارد منطقه خطرناکی شده است.",
+            "واشنگتن تمرکز خود را روی اعمال فشار اقتصادی حداکثری و بلوکه‌سازی دریایی نفتکش‌ها گذاشته است.",
+            "ترامپ تأیید کرد از عملیات اسرائیل برای حذف فرمانده ارشد حزب‌الله مطلع بوده و آن را تأیید کرده است."
+        ],
+        "impact": "تشدید فشار نظامی و اقتصادی آمریکا همزمان با چراغ سبز به اقدامات ضربتی علیه نیابتی‌های منطقه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612274463",
+        "clean_url": "https://www.iranintl.com/en/202612274463",
+        "image": "http://www.bing.com/th?id=ONUT.1_rGWNFSOlYoGA1mjWU9wg&pid=News",
+        "timestamp": 1798379160.0
+    },
+    {
         "id": "39c8fea5b6",
         "title_fa": "هدف قرار گرفتن تاسیسات برق جده توسط شبه‌نظامیان وابسته به تهران",
         "title_en": "Saudi-led coalition says Houthis attacked Jeddah power station",
@@ -5466,23 +5485,5 @@
         "clean_url": "https://ijr.com/discover/world-2026-12-17-eisenkot-holds-calls-four-foreign-leaders-af900e96",
         "image": "http://www.bing.com/th?id=ONUT.-jvsLr2v7AAp_zBbtjbwvA&pid=News",
         "timestamp": 1798175880.0
-    },
-    {
-        "id": "f178c79b77",
-        "title_fa": "تهدید سپاه پاسداران به نابودی زیرساخت‌های هوش مصنوعی آمریکا",
-        "title_en": "Iran threatens to turn US AI infrastructure ‘into ashes’ if war resumes",
-        "summary": [
-            "سپاه پاسداران تهدید کرده در صورت بروز جنگ جدید، مراکز هوش مصنوعی و سرمایه‌گذاری‌های کلان آمریکا در منطقه را هدف قرار دهد.",
-            "مقام‌های نظامی جـمهوری اسـلامی مدعی شده‌اند جریان صادرات نفت، کود شیمیایی و گاز منطقه را در صورت اقدام نظامی قطع خواهند کرد."
-        ],
-        "impact": "افزایش تنش‌های نظامی و ایجاد نگرانی در بازارهای جهانی انرژی و فناوری منطقه",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Middle East Eye",
-        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes",
-        "clean_url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-threatens-turn-us-ai-infrastructure-ashes-if-war-resumes",
-        "image": "http://www.bing.com/th?id=ONUT.0slachDhLRhbEmUiixKyWQ&pid=News",
-        "timestamp": 1798175760.0
     }
 ]
