@@ -18,6 +18,24 @@
         "timestamp": 1798332666.6789944
     },
     {
+        "id": "756b1f1216",
+        "title_fa": "واکاوی مسیر دیپلماتیک آمریکا برای توافق لبنان",
+        "title_en": "US sees Lebanon framework agreement as only viable path forward",
+        "summary": [
+            "آمریکا چارچوب توافق لبنان را تنها مسیر عملیاتی پیش رو می‌داند.",
+            "واشنگتن به دنبال مهار بحران‌های منطقه‌ای از طریق راهکارهای سیاسی است."
+        ],
+        "impact": "تغییر موازنه‌های امنیتی در مرزهای شمالی اسرائیل و لبنان.",
+        "tag": "نیابتی",
+        "urgency": 5,
+        "sentiment": 0.1,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612270606",
+        "clean_url": "https://www.iranintl.com/en/202612270606",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/75945811a30c538e9517da9a81ff372386566833-1024x576.jpg?w=480&h=270&q=90&fit=max&auto=format",
+        "timestamp": 1798332660.0
+    },
+    {
         "id": "8dc21fdd55",
         "title_fa": "دستور آماده‌باش کتائب حزب‌الله به نیروهای خود",
         "title_en": "Iran-backed Kataib Hezbollah orders fighters to await further instructions",
@@ -5465,23 +5483,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAweWNwaTB1MExCazNNcWpLTFZNZzJqLUF6R2liUDRsd0hUd3BYaGRHTlhRYUVRMi02NTM0aHY2WkptOHI0YVVKbF95UUtGcmJCMVpoU0d3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798101261.0
-    },
-    {
-        "id": "e25b5b1c02",
-        "title_fa": "پوتین: هیچ خاک اوکراینی در دونباس وجود ندارد",
-        "title_en": "No Ukrainian territory in Donbass, Novorossiya — Putin",
-        "summary": [
-            "ولادیمیر پوتین در مصاحبه با رسانه روسی تاکید کرد مناطق دونباس و نوروسیه هرگز خاک اوکراین محسوب نمی‌شوند.",
-            "اشاره پوتین به منشور سازمان ملل برای توجیه مواضع مسکو و رد درخواست خروج نیروهای نظامی از مناطق اشغالی انجام شد."
-        ],
-        "impact": "تداوم مواضع سرسختانه مسکو و رد هرگونه عقب‌نشینی ارضی در جنگ اوکراین",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/politics/2240781",
-        "clean_url": "https://tass.com/politics/2240781",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798100400.0
     }
 ]
