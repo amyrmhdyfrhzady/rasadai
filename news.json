@@ -489,6 +489,25 @@
         "timestamp": 1798290000.0
     },
     {
+        "id": "6aac2c5f5b",
+        "title_fa": "شکست طرح محدودیت اختیارات جنگی ترامپ در کنگره آمریکا",
+        "title_en": "House narrowly rejects Iran war powers resolution in early test of Trump's strategy",
+        "summary": [
+            "مجموعه نمایندگان مجلس نمایندگان با اختلاف آرای کمی، قطعنامه توقف درگیری با ای-ران را رد کردند تا دست دولت برای ادامه تنش‌ها باز بماند.",
+            "این رای‌گیری نشان داد نگرانی‌های عمیقی میان قانون‌گذاران آمریکایی درباره هزینه‌های جانی و مالی این درگیری شکل گرفته است.",
+            "اقدام یک‌جانبه کاخ سفید برای ورود به جنگ بدون مجوز کنگره، یادآور بحران‌های گذشته در عراق و افغانستان است."
+        ],
+        "impact": "تثبیت قدرت اجرایی دولت آمریکا برای پیشبرد عملیات نظامی علیه ج-مهوری اس-لامی بدون تایید رسمی کنگره.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/03/05/house-vote-iran-war-powers-resolution",
+        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/03/05/house-vote-iran-war-powers-resolution",
+        "image": "http://www.bing.com/th?id=ONUT.3lhDE-GlTCqmgb-hV_L4XA&pid=News",
+        "timestamp": 1798289160.0
+    },
+    {
         "id": "e841721ff4",
         "title_fa": "ممانعت از حضور خانواده معترض جان‌باخته بر مزار فرزندشان",
         "title_en": "Iranian forces bar family from visiting slain protester’s grave on his birthday",
@@ -5465,23 +5484,5 @@
         "clean_url": "https://www.indiatoday.in/world/story/israel-protests-shin-bet-warns-iran-using-israeli-protests-to-secretly-incite-violence-3068433-2026-12-24",
         "image": "http://www.bing.com/th?id=ONUT.N869-_IzuyOEQhOh0ivwPw&pid=News",
         "timestamp": 1798098720.0
-    },
-    {
-        "id": "6b9bc116c4",
-        "title_fa": "ادعای سپاه درباره انهدام پهپاد آمریکایی",
-        "title_en": "IRGC says it shot down 60th US MQ-9 drone over southern Iran",
-        "summary": [
-            "نیروی هوافضای سپاه مدعی شد یک پهپاد شناسایی-رزمی ام‌کیو-۹ آمریکا را در آسمان جاسک هدف قرار داده است.",
-            "این نهاد نظامی ادعا کرده این شصتمین پهپاد ساقط شده آمریکایی است و نسبت به هرگونه تجاوز هوایی هشدار داد."
-        ],
-        "impact": "افزایش تنش‌های نظامی در منطقه خلیج فارس و دریای عمان",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.5,
-        "source": "Roya News English",
-        "url": "https://en.royanews.tv/news/77577/IRGC-says-it-shot-down-60th-US-MQ-9-drone-over-southern-Iran",
-        "clean_url": "https://en.royanews.tv/news/77577/IRGC-says-it-shot-down-60th-US-MQ-9-drone-over-southern-Iran",
-        "image": "https://img.royanews.tv/imagechanger/Size728Q70/storage/english/news/20261224/6b2cc57d402921798096253.jpg",
-        "timestamp": 1798098666.965052
     }
 ]
