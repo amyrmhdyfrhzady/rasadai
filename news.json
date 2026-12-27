@@ -180,6 +180,26 @@
         "timestamp": 1798315500.0
     },
     {
+        "id": "efed485fc6",
+        "title_fa": "چشم‌انداز ۲۰۲۶: آتش جنگ در خاورمیانه و تداوم بحران جهانی",
+        "title_en": "World in 2026: A year of fire, fury, fall and freeze",
+        "summary": [
+            "آغاز جنگ تازه در خاورمیانه و ناکامی ایالات متحده و اسرائیل در دستیابی به پیروزی سریع مقابل جـمهوری اسـلامی.",
+            "تداوم فرسایشی جنگ اوکراین و افزایش اعتراضات ضدسیستم در فرانسه و دیگر کشورهای اروپایی.",
+            "کنار رفتن بنیامین نتانیاهو از قدرت در اسرائیل و تردیدها درباره تغییر رویکردهای سیاسی تل‌آویو.",
+            "تمدید آتش‌بس تجاری میان چین و ایالات متحده به عنوان تنها نقطه ثبات در صحنه اقتصاد جهانی."
+        ],
+        "impact": "تشدید بی‌ثبات‌سازی نظم بین‌المللی و تداوم فشارهای نظامی و اقتصادی بر جـمهوری اسـلامی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+        "clean_url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+        "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/eoiufd/article71860112.ece/alternates/LANDSCAPE_1200/final.jpg",
+        "timestamp": 1798315260.0
+    },
+    {
         "id": "db64addc40",
         "title_fa": "پایان درگیری با تهران در دستور کار واشنگتن",
         "title_en": "Watch Ending Iran conflict remains priority as divided government approaches - FNC",
@@ -5465,24 +5485,5 @@
         "clean_url": "https://tass.com/economy/2240707",
         "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
         "timestamp": 1798098780.0
-    },
-    {
-        "id": "c04ed15ac9",
-        "title_fa": "شین‌بت: ج.ا.ا به دنبال دامن زدن به آشوب در اسرائیل",
-        "title_en": "Iran using Israeli protests to secretly incite violence, spy agency Shin Bet warns",
-        "summary": [
-            "سازمان اطلاعات داخلی اسرائیل از تلاش‌های سازمان‌یافته برای سوءاستفاده از اعتراضات داخلی جهت ایجاد خشونت خبر داد.",
-            "عوامل مرتبط با تـهـران با نفوذ در تجمعات، سعی در دوقطبی‌سازی جامعه و تحریک شهروندان به اقدامات خشونت‌آمیز دارند.",
-            "این گزارش نشان می‌دهد که ج.ا.ا از شکاف‌های سیاسی موجود در اسرائیل به عنوان اهرمی برای ناامن‌سازی استفاده می‌کند."
-        ],
-        "impact": "افزایش سطح آماده‌باش امنیتی و احتمال سرکوب شدیدتر تجمعات اعتراضی در اسرائیل به بهانه نفوذ خارجی.",
-        "tag": "امنیتی",
-        "urgency": 7,
-        "sentiment": -0.8,
-        "source": "India Today",
-        "url": "https://www.indiatoday.in/world/story/israel-protests-shin-bet-warns-iran-using-israeli-protests-to-secretly-incite-violence-3068433-2026-12-24",
-        "clean_url": "https://www.indiatoday.in/world/story/israel-protests-shin-bet-warns-iran-using-israeli-protests-to-secretly-incite-violence-3068433-2026-12-24",
-        "image": "http://www.bing.com/th?id=ONUT.N869-_IzuyOEQhOh0ivwPw&pid=News",
-        "timestamp": 1798098720.0
     }
 ]
