@@ -1,5 +1,24 @@
 [
     {
+        "id": "134d8a4ff1",
+        "title_fa": "اقتصاد جهانی زیر سایه بحران انرژی و تنش‌های ژئوپلیتیک",
+        "title_en": "Global economy presses ahead amid mounting strains",
+        "summary": [
+            "رشد اقتصاد جهانی در سال ۲۰۲۶ با چالش‌های به هم پیوسته و شکنندگی ساختاری روبروست.",
+            "تنش‌های ژئوپلیتیک و اختلال در زنجیره تامین هزینه‌های انرژی و تورم را بالا برده است.",
+            "اقدامات یکجانبه و حمایت‌گرایی اقتصادی خطر تکه‌تکه شدن بازارهای جهانی را افزایش داده است."
+        ],
+        "impact": "افزایش فشار مالی بر خانوارها و تداوم بی‌ثباتی در بازارهای انرژی و تامین جهانی.",
+        "tag": "اقتصاد",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "The Peninsula Qatar",
+        "url": "https://thepeninsulaqatar.com/article/27/12/2026/global-economy-presses-ahead-amid-mounting-strains",
+        "clean_url": "https://thepeninsulaqatar.com/article/27/12/2026/global-economy-presses-ahead-amid-mounting-strains",
+        "image": "https://www.bing.com/th?id=ONUT.idqMKUsr--N0Kfi9j7H76Q",
+        "timestamp": 1798357865.238924
+    },
+    {
         "id": "e34fe29c83",
         "title_fa": "حذف فرمانده ارشد ح-ز-ب‌ا-ل-ل-ه در نزدیکی بیروت",
         "title_en": "US War on Iran, Day 303: Israel Assassinates Senior Hezbollah Commander Near Beirut",
@@ -5460,24 +5479,5 @@
         "clean_url": "https://themedialine.org/headlines/6-kataib-hezbollah-members-killed-in-suspected-airstrike-south-of-baghdad",
         "image": "http://www.bing.com/th?id=ONUT.PP70PhQ3MKYnejtaF_lv5g&pid=News",
         "timestamp": 1798123440.0
-    },
-    {
-        "id": "2e006beb02",
-        "title_fa": "نامه بی‌سابقه سپاه به مردم آمریکا با چاشنی تهدید نفتی",
-        "title_en": "Iran’s Sends Explosive Christmas Message Directly To U.S. Citizens | Watch",
-        "summary": [
-            "سپاه پاسداران در پیامی پنج‌صفحه‌ای به مناسبت کریسمس، مردم آمریکا را مخاطب قرار داد و دولت ایالات متحده را عامل اصلی جنگ‌ها معرفی کرد.",
-            "در این نامه ضمن تهدید به ناامن‌سازی جریان نفت و گاز خاورمیانه، ناوهای آمریکایی به زندان‌های شناور تشبیه شدند.",
-            "ادعاهای بی‌اساس درباره ارتباط موساد با پرونده جفری اپستین از دیگر بخش‌های این پیام غیرمتعارف بود."
-        ],
-        "impact": "افزایش جنگ روانی تهران علیه واشنگتن و تهدید بازار انرژی در صورت بروز درگیری نظامی.",
-        "tag": "نیابتی",
-        "urgency": 6,
-        "sentiment": -0.6,
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/videos/international/irans-sends-explosive-christmas-message-directly-to-u-s-citizens-watch/videoshow/137034717.cms",
-        "clean_url": "https://timesofindia.indiatimes.com/videos/international/irans-sends-explosive-christmas-message-directly-to-u-s-citizens-watch/videoshow/137034717.cms",
-        "image": "http://www.bing.com/th?id=ONUT.3ZHOdQl7MsD4NP8UlmdJwA&pid=News",
-        "timestamp": 1798122420.0
     }
 ]
