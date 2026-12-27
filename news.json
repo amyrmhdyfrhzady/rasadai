@@ -90,6 +90,42 @@
         "timestamp": 1798368697.0
     },
     {
+        "id": "b4a8eedec3",
+        "title_fa": "ترامپ: برنامه فوری برای جنگ با ایران نداریم",
+        "title_en": "Trump has 'no immediate plan' for Iran after meeting with Israel PM Eisenkot",
+        "summary": [
+            "دونالد ترامپ پس از دیدار با مقام نظامی اسرائیل تاکید کرد فعلا تصمیمی برای تشدید درگیری ندارد.",
+            "وضعیت اقتصادی داخل ایران به دلیل بحران‌های انباشته بسیار وخیم ارزیابی شده است."
+        ],
+        "impact": "کاهش موقت هیجان کاذب جنگی در بازارهای مالی و ارزی.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.1,
+        "source": "USA TODAY on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-has-no-immediate-plan-for-iran-after-meeting-with-israel-pm-eisenkot/ar-AA2k7LpC",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-has-no-immediate-plan-for-iran-after-meeting-with-israel-pm-eisenkot/ar-AA2k7LpC",
+        "image": "http://www.bing.com/th?id=ONUT.hsnWgSmhtbtAiWIvl-4-ew&pid=News",
+        "timestamp": 1798366595.0
+    },
+    {
+        "id": "1eaa2e156a",
+        "title_fa": "پیشنهاد مذاکره مستقیم تیم ترامپ به ایران",
+        "title_en": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+        "summary": [
+            "معاون رئیس‌جمهور و وزیر خزانه‌داری آمریکا در پیامی مکتوب خواستار گفت‌وگوی مستقیم شدند.",
+            "هدف از این طرح، جلوگیری از تنش بیشتر و کاهش ریسک درگیری اعلام شده است."
+        ],
+        "impact": "تلاش واشنگتن برای باز کردن یک کانال دیپلماتیک موازی با سیاست فشار.",
+        "tag": "دیپلماسی",
+        "urgency": 7,
+        "sentiment": 0.3,
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+        "clean_url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+        "image": "http://www.bing.com/th?id=ONUT.egqTko_0zLtpJy04nyLUzg&pid=News",
+        "timestamp": 1798365840.0
+    },
+    {
         "id": "47f94ed99e",
         "title_fa": "موزه صنعتی؛ سرنوشت تلخ پارس جنوبی",
         "title_en": "Iran’s South Pars risks becoming a giant museum, executive warns",
@@ -5444,42 +5480,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/scott-bessent-rips-iran-over-hormuz-mine-claims-after-trump-warns-us-could-finish-it-off/ar-AA2kj7iB",
         "image": "http://www.bing.com/th?id=ONUT.FCA4ocMZmfX1Me_oM9fOtw&pid=News",
         "timestamp": 1798155586.0
-    },
-    {
-        "id": "430f8e75c7",
-        "title_fa": "حمله به نفتکش‌ها؛ باج‌گیری ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی از عراق",
-        "title_en": "Iran suspected of using tanker attacks to stop Iraq's push against militias",
-        "summary": [
-            "حملات پهپادی به نفتکش‌ها در بصره، ابزار جدید تهران برای فشار به بغداد و جلوگیری از محدود شدن نفوذ شبه‌نظامیان است.",
-            "گزارش‌ها نشان می‌دهد حداقل ۹ نفتکش هدف قرار گرفته‌اند که خسارتی ۷۰۰ میلیون دلاری به اقتصاد عراق وارد کرده است.",
-            "استفاده از پهپادها نشان‌دهنده استراتژی هدفمند برای ناامن‌سازی مسیرهای صادراتی عراق جهت امتیازگیری سیاسی است."
-        ],
-        "impact": "افزایش تنش در روابط بغداد و تهران و احتمال واکنش سخت‌تر دولت عراق علیه گروه‌های نیابتی.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612253646",
-        "clean_url": "https://www.iranintl.com/en/202612253646",
-        "image": "http://www.bing.com/th?id=ONUT.08rMgafVSPdofoKNEilwvg&pid=News",
-        "timestamp": 1798155300.0
-    },
-    {
-        "id": "529f748e10",
-        "title_fa": "تحقیقات اسرائیل درباره نقش دست‌های پشت پرده در تجمعات",
-        "title_en": "Israel Investigates Possible Iranian Role In Protests Outside Ahmad Tibi’s Home",
-        "summary": [
-            "نهادهای امنیتی اسرائیل در حال بررسی احتمال دست داشتن عوامل وابسته به ج.ه در ناآرامی‌ها و تجمع‌های اخیر پیرامون منزل احمد طیبی هستند.",
-            "هدف از این سناریو، دامن زدن به تنش‌های داخلی و ایجاد شکاف بیشتر در درون مرزها ارزیابی می‌شود."
-        ],
-        "impact": "افزایش حساسیت‌های امنیتی و رصد دقیق‌تر تحرکات مشکوک داخلی توسط تل‌آویو.",
-        "tag": "امنیتی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "i24NEWS",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTHdPSUtJcV8yQXJaX2V6MHp0R1A1RGJoaUsyUmhfQV90SE1ESVNubng2c1R5aVZXRVE1d21qY0d6bmEzY296M0ZYbnlaeXhDWk9vQ21oRHFlcHNHbm9EYU4xZTc4S1p2dTk1ZGhmQjNNUHotYkotNlAyVi1nT3cxTHRxN01mOTIwWHRLLUlLbEt5S05HUGw5Rm5sZmhWbkJvRUpYMXFXRmRCWThRRE1WRVZQMVRCTWJpUEZ6WHBtWE1ZcjVLdmVYTnpn?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTHdPSUtJcV8yQXJaX2V6MHp0R1A1RGJoaUsyUmhfQV90SE1ESVNubng2c1R5aVZXRVE1d21qY0d6bmEzY296M0ZYbnlaeXhDWk9vQ21oRHFlcHNHbm9EYU4xZTc4S1p2dTk1ZGhmQjNNUHotYkotNlAyVi1nT3cxTHRxN01mOTIwWHRLLUlLbEt5S05HUGw5Rm5sZmhWbkJvRUpYMXFXRmRCWThRRE1WRVZQMVRCTWJpUEZ6WHBtWE1ZcjVLdmVYTnpn",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798155180.0
     }
 ]
