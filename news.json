@@ -1,5 +1,24 @@
 [
     {
+        "id": "0818cb30de",
+        "title_fa": "اولتیماتوم کاخ سفید به تهران برای مذاکرات مستقیم بدون واسطه",
+        "title_en": "واشنطن عرضت على طهران محادثات مباشرة «خلال أيام» لتجنب التصعيد",
+        "summary": [
+            "معاون رئیس‌جمهور و وزیر خزانه‌داری آمریکا در نامه‌ای کتبی خواستار مذاکرات بدون واسطه با تهران شدند.",
+            "واشنطن تأکید کرده که هیچ تخفیف پیش‌دستانه‌ای در تحریم‌ها در کار نخواهد بود و وضعیت نه جنگ و نه صلح باید پایان یابد.",
+            "تیم دونالد ترامپ از حاکمیت ایران خواسته نماینده تام‌الاختیار خود را برای گفتگوهای سریع معرفی کند."
+        ],
+        "impact": "بستن مسیر دیپلماسی پنهان و فشارهای همه‌جانبه واشنگتن برای تسلیم اقتصادی و سیاسی حاکمیت.",
+        "tag": "دیپلماسی",
+        "urgency": 8,
+        "sentiment": -0.4,
+        "source": "aawsat.com",
+        "url": "https://aawsat.com/شؤون-إقليمية/5357476-واشنطن-عرضت-على-طهران-محادثات-مباشرة-خلال-أيام-لتجنب-التصعيد",
+        "clean_url": "https://aawsat.com/شؤون-إقليمية/5357476-واشنطن-عرضت-على-طهران-محادثات-مباشرة-خلال-أيام-لتجنب-التصعيد",
+        "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1927464.jpeg.webp?VersionId=ELFmQuy9ECRv8y.C0BJx0mkNAGtn_Ovj",
+        "timestamp": 1798396140.0
+    },
+    {
         "id": "48aadccbb7",
         "title_fa": "دورزدن فرماندهان آمریکایی در تصمیمات جنگی ترامپ و نتانیاهو",
         "title_en": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war",
@@ -820,6 +839,25 @@
         "clean_url": "https://www.tbsnews.net/explainer/why-iran-threatening-us-ai-infrastructure-across-middle-east-1644136",
         "image": "http://www.bing.com/th?id=ONUT.BAO3NLU8EPoTc4fiqAgREw&pid=News",
         "timestamp": 1798348680.0
+    },
+    {
+        "id": "c97ff4c167",
+        "title_fa": "فروپاشی کامل ریال و قطع شریان مالی سپاه پاسداران تا سال ۲۰۲۷",
+        "title_en": "Ο υπουργός Οικονομικών των ΗΠΑ τρολάρει την οικονομία του Ιράν: «Συγχαρητήρια, έχετε το πιο ...",
+        "summary": [
+            "وزیر خزانه‌داری آمریکا با کنایه به وضعیت اسفناک ارزش پول ملی، ریال را ضعیف‌ترین ارز جهان توصیف کرد.",
+            "برنامه واشنطن قطع کامل توان مالی ج.ا برای پرداخت حقوق نیروهای نظامی و تامین مالی گروه‌های نیابتی تا سه سال آینده است.",
+            "سقوط ۹۲ درصدی ارزش ریال در برابر دلار، اقتصاد کشور را به لبه پرتگاه ورشکستگی کامل کشانده است."
+        ],
+        "impact": "فلج شدن ماشین جنگی و نیابتی ج.ا به دلیل بحران عمیق ارزی و بی‌ارزش شدن بودجه نظامی.",
+        "tag": "ارز",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "Πρώτο Θέμα",
+        "url": "https://www.protothema.gr/world/article/1933727/o-upourgos-oikonomikon-ton-ipa-trolarei-tin-oikonomia-tou-iran-sugharitiria-ehete-to-pio-adunamo-nomisma-tou-kosmou/",
+        "clean_url": "https://www.protothema.gr/world/article/1933727/o-upourgos-oikonomikon-ton-ipa-trolarei-tin-oikonomia-tou-iran-sugharitiria-ehete-to-pio-adunamo-nomisma-tou-kosmou",
+        "image": "https://i1.prth.gr/images/640x640/jpg/files/2025-05-11/xrwma-bessent.webp",
+        "timestamp": 1798347120.0
     },
     {
         "id": "d28b4d669a",
@@ -5443,42 +5481,5 @@
         "clean_url": "https://www.jns.org/news/israel-news/eisenkot-weighs-next-steps-on-iran-following-trump-talks",
         "image": "http://www.bing.com/th?id=ONUT.MAkfIH7MrmUjF2kOI3kWbA&pid=News",
         "timestamp": 1798158600.0
-    },
-    {
-        "id": "0685db7d20",
-        "title_fa": "ساختار قدرت در هاله ای از ابهام پس از حوادث اخیر",
-        "title_en": "Iraq puts tanker attack losses at $700 million ahead of Iran talks",
-        "summary": [
-            "م. ک. از زمان حملات ائتلاف غربی-اسرائیلی در ۲۸ فوریه آفتابی نشده و فرمان هایش را به صورت مکتوب ابلاغ می کند.",
-            "سپاه پاسداران از یک نهاد نظامی فراتر رفته و تمام شریان های اقتصادی و امنیتی را قرق کرده است."
-        ],
-        "impact": "تنش در نوک هرم قدرت ساختار ج.ا. و افزایش شکاف میان نهادهای نظامی و انتخابی.",
-        "tag": "سیاسی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612257047",
-        "clean_url": "https://www.iranintl.com/en/202612257047",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/411ec656235b20526a66044e7019bf50df8f6d7c-3018x1698.jpg?w=576&h=324&q=90&fit=max&auto=format",
-        "timestamp": 1798157820.0
-    },
-    {
-        "id": "46f06b1b4f",
-        "title_fa": "استعفای جنجالی رئیس مرکز ضدتروریسم آمریکا در اعتراض به جنگ ایران",
-        "title_en": "Top counterterrorism official Kent resigns over Iran war, says country posed no imminent threat",
-        "summary": [
-            "جو کنت، مدیر مرکز ملی ضدتروریسم آمریکا با تاکید بر اینکه ایران هیچ تهدید فوری علیه واشنگتن نبوده، در اعتراض به حملات نظامی استعفا کرد.",
-            "این استعفا شکاف عمیق در بدنه ارشد دولت ترامپ و لایه‌های امنیتی آمریکا را بر سر مشروعیت درگیری نظامی با ایران به علن کشاند.",
-            "موضع‌گیری کنت درباره فشارهای سیاسی برای شروع این درگیری، تکیه‌گاه سیاسی ترامپ در داخل را در اوج تنش‌های منطقه‌ای متزلزل می‌کند."
-        ],
-        "impact": "افزایش فشارهای سیاسی بر کاخ سفید و تضعیف اجماع داخلی واشنگتن در مدیریت درگیری نظامی با ایران.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Spectrum News",
-        "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/03/17/joe-kent-counterterrorism-official-resigns-iran-war-no-imminent-threat",
-        "clean_url": "https://spectrumlocalnews.com/us/snplus/politics/2026/03/17/joe-kent-counterterrorism-official-resigns-iran-war-no-imminent-threat",
-        "image": "http://www.bing.com/th?id=ONUT.Y7pgE5snbRX7lYfDRULQVw&pid=News",
-        "timestamp": 1798155720.0
     }
 ]
