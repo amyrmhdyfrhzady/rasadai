@@ -331,6 +331,25 @@
         "timestamp": 1798469820.0
     },
     {
+        "id": "f0a253d68b",
+        "title_fa": "هشدار ترامپ درباره تهدید پهپادی کوبا و ایران",
+        "title_en": "Trump admin describes similar drone threat, but no direct link, between Cuba, Iran",
+        "summary": [
+            "دولت ترامپ تهدیدهای تسلیحاتی کوبا را مشابه پرونده نظامی جﻤهوری اسلامی توصیف کرد.",
+            "واشنگتن نسبت به توسعه تسلیحات پیشرفته پهپادی و موشکی در حیاط خلوت خود هشدار داد.",
+            "مقامات آمریکایی تاکید کردند این تسلیحات می‌تواند در چند دقیقه به مرزهای آمریکا برسد."
+        ],
+        "impact": "افزایش فشار همزمان بر حاکمان تهران و هاوانا با چاشنی تهدید نظامی",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Jewish News Syndicate",
+        "url": "https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran",
+        "clean_url": "https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran",
+        "image": "http://www.bing.com/th?id=ONUT.Nh9hO6TxQbPcIN503vftKg&pid=News",
+        "timestamp": 1798469220.0
+    },
+    {
         "id": "4cc7051997",
         "title_fa": "واکنش لندن به اقدام نظامی آمریکا در کوبا؛ تأکید بر رعایت قوانین بین‌المللی",
         "title_en": "UK calls for international law to be upheld amid US strike on Cuba",
@@ -5479,23 +5498,5 @@
         "clean_url": "https://www.msn.com/en-in/news/other/iran-s-fm-araghchi-calls-iraqi-counterpart-backs-peaceful-resolution-of-internal-matters-vows-support/ar-AA2knzSP",
         "image": "http://www.bing.com/th?id=ONUT.f2QT90w0rGV6vU-JpAUFGw&pid=News",
         "timestamp": 1798268520.0
-    },
-    {
-        "id": "f1f69ec8cf",
-        "title_fa": "دولت جدید اسرائیل و تداوم چالش‌های امنیتی",
-        "title_en": "Israel has a new government, but it’s facing age-old issues | In Focus",
-        "summary": [
-            "دولت تازه‌کار اسرائیل با همان بحران‌های کهنه‌ و ریشه‌دار امنیتی و منطقه‌ای دست‌و‌پنجه نرم می‌کند.",
-            "تغییرات کابینه هنوز نتوانسته فرمول پایداری برای حل مسائل امنیتی کلیدی تل‌آویو پیدا کند."
-        ],
-        "impact": "تداوم تنش‌های منطقه‌ای با وجود تغییرات سیاسی در ساختار قدرت اسرائیل",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Federal Way Mirror",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVpNZ2ctTnRJOTl1ZTY2YnUyYXNwTHYzNnkwWVFCUVh3amNyQVFKR1VBX3R4SUFWRVBoYjZNTkNDcWd2Nkk3dXNUbXFoamZNMHlNYUdiWWZ1blR5UndWaFRoT0kxYTZyNGpPZXBMNFRQcDVKZW12blpYNDV4TktfbHJhblBjcmdFX09tUWh4UXV4YWpwRzJLM2xkNWI4NnRNeW5wS0RBV3ViSWlyV3VGOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVpNZ2ctTnRJOTl1ZTY2YnUyYXNwTHYzNnkwWVFCUVh3amNyQVFKR1VBX3R4SUFWRVBoYjZNTkNDcWd2Nkk3dXNUbXFoamZNMHlNYUdiWWZ1blR5UndWaFRoT0kxYTZyNGpPZXBMNFRQcDVKZW12blpYNDV4TktfbHJhblBjcmdFX09tUWh4UXV4YWpwRzJLM2xkNWI4NnRNeW5wS0RBV3ViSWlyV3VGOA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798268498.0
     }
 ]
