@@ -439,6 +439,25 @@
         "timestamp": 1798413600.0
     },
     {
+        "id": "b074683514",
+        "title_fa": "افشای گزارش محرمانه آمریکا درباره بحران ذخایر تسلیحاتی در جنگ ایران",
+        "title_en": "Trump called Iran war success, but secret US report reveals military failures",
+        "summary": [
+            "گزارش‌های افشا شده از پنتاگون نشان می‌دهد نیروی هوایی آمریکا ظرف کمتر از شش هفته، دو برابر حد مجاز سنتکام تسلیحات مصرف کرده است.",
+            "ادعاهای ترامپ درباره پیروزی برق‌آسا با واقعیت میدانی تخلیه سریع انبار مهمات هوشمند همخوانی ندارد.",
+            "آسیب‌پذیری شدید زنجیره تأمین ارتش آمریکا، توان لوجستیکی این کشور در درگیری‌های طولانی‌مدت را زیر سوال برده است."
+        ],
+        "impact": "تخلیه سریع ذخایر استراتژیک پنتاگون، توان مانور نظامی واشنگتن در نبردهای منطقه‌ای آینده را به شدت محدود می‌کند.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "NDTV on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-called-iran-war-success-but-secret-us-report-reveals-military-failures/ar-AA2krSCd",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-called-iran-war-success-but-secret-us-report-reveals-military-failures/ar-AA2krSCd",
+        "image": "http://www.bing.com/th?id=ONUT.N2nXQRvS-tjJHn17vE43RQ&pid=News",
+        "timestamp": 1798412854.0
+    },
+    {
         "id": "6ee4e40b14",
         "title_fa": "هشدار صریح ترامپ به ط-هران درباره فعالیت اتمی",
         "title_en": "US President Donald Trump warns Iran over renewed nuclear activity in an",
@@ -819,6 +838,44 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798390736.0
+    },
+    {
+        "id": "89c9d68657",
+        "title_fa": "بحران سربازی حریدی‌ها؛ استخوان در گلوی دولت جدید آیزنکوت",
+        "title_en": "POLITICAL OVERVIEW: 18 Days Into Eisenkot’s Government, Chareidim Await Resolution To Draft Crisis Despite Major Budgetary Pledges",
+        "summary": [
+            "با گذشت ۱۸ روز از آغاز به کار دولت آیزنکوت، بحران معافیت سربازی جریان‌های ارتدوکس به چالش اصلی ائتلاف تبدیل شده است.",
+            "تخصیص بودجه‌های سنگین چندصد میلیونی به مدارس دینی نتوانسته رضایت احزاب مذهبی را برای جلب همکاری کامل جلب کند.",
+            "تأخیر در تصویب قوانین حمایتی از طلاب یهودی، ثبات سیاسی کابینه جدید را در آستانه فروپاشی قرار داده است."
+        ],
+        "impact": "تشدید شکاف‌های داخلی در تل‌آویو می‌تواند به فروپاشی زودهنگام ائتلاف حاکم و ناتوانی در تصمیم‌گیری‌های کلان منجر شود.",
+        "tag": "سیاست داخلی",
+        "urgency": 5,
+        "sentiment": -0.4,
+        "source": "The Yeshiva World",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2642204/political-overview-18-days-into-eisenkots-government-chareidim-await-resolution-to-draft-crisis-despite-major-budgetary-pledges.html",
+        "clean_url": "https://www.theyeshivaworld.com/news/israel-news/2642204/political-overview-18-days-into-eisenkots-government-chareidim-await-resolution-to-draft-crisis-despite-major-budgetary-pledges.html",
+        "image": "https://www.theyeshivaworld.com/wp-content/uploads/2026/11/AP26321816334773.jpg",
+        "timestamp": 1798387200.0
+    },
+    {
+        "id": "f497e406ef",
+        "title_fa": "تغییر کابینه اسرائیل؛ تداوم راهبرد استعماری آمریکا در خاورمیانه",
+        "title_en": "Netanyahu’s Departure and the Recalibration of American Power in the Middle East",
+        "summary": [
+            "خروج نتانیاهو و روی کار آمدن گادی آیزنکوت، تغییر بنیادی در حمایت‌های میلیاردی واشنگتن از تل‌آویو ایجاد نمی‌کند.",
+            "پیوند ساختاری منافع واشنگتن و اسرائیل بسیار عمیق‌تر از رفت‌وآمد چهره‌های سیاسی در تل‌آویو است.",
+            "کمک‌های چند میلیارد دلاری نظامی آمریکا فارغ از ترکیب کابینه اسرائیل همچنان ادامه خواهد یافت."
+        ],
+        "impact": "تثبیت خط‌مشی تسلیحاتی و حمایتی واشنگتن از اسرائیل بدون کوچک‌ترین تغییر در راهبردهای منطقه‌ای.",
+        "tag": "دیپلماسی",
+        "urgency": 6,
+        "sentiment": -0.2,
+        "source": "CounterPunch",
+        "url": "https://www.counterpunch.org/2026/12/28/netanyahus-departure-and-the-recalibration-of-american-power-in-the-middle-east/",
+        "clean_url": "https://www.counterpunch.org/2026/12/28/netanyahus-departure-and-the-recalibration-of-american-power-in-the-middle-east",
+        "image": "http://www.bing.com/th?id=ONUT.DrRgvNs6oeeIeJQsEehx-w&pid=News",
+        "timestamp": 1798387200.0
     },
     {
         "id": "a99bd4d562",
@@ -5429,59 +5486,5 @@
         "clean_url": "https://derechadiario.com.ar/estados-unidos/politica/iran-amenazo-destruir-infraestructura-inteligencia-artificial-eeuu-en-medio-oriente",
         "image": "https://d59jb5sy46ag5.cloudfront.net/imagenes_notas/PORTADAWEB-Irn-CentrosIA-EEUUjpg_126922831a93.webp",
         "timestamp": 1798207200.0
-    },
-    {
-        "id": "ddc2766a90",
-        "title_fa": "اتهام کاتس به آیزنکوت درباره جلوگیری از حمله به ایران",
-        "title_en": "Katz accuses Eisenkot of thwarting planned US-Israeli attack on Iran",
-        "summary": [
-            "به گزارش JNS، کاتس مدعی شده که آیزنکوت مانع اجرای یک حمله برنامه‌ریزی‌شده آمریکا و اسرائیل علیه ایران شده است.",
-            "فقط تیتر این خبر در دسترس است و متن کامل آن بازیابی نشده؛ از این‌رو اطلاعاتی درباره زمان این طرح یا پاسخ احتمالی آیزنکوت در این منبع ارائه نشده است."
-        ],
-        "impact": "این گزارش JNS بازتاب‌دهنده طرح یک اتهام سیاسی و اختلاف‌نظر در اسرائیل بر سر اقدام نظامی علیه ایران است.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "JNS",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnVrTXBtZTFTbmFJYmJ6eVlIRGctVTdLeTJqQnZ0Ty1vSl91b013eHkzWVdvbzRLRjl0YjA1RklIWWFXZUFXWUV5a3R2UDRNS2FVSXVnM0FBRDdBcE5vcWZKUkJRajl4bHhvRjRwME5BWEJVZ0xuTGFtdDVjbWpPanRpUnJIeHVIN1BZejFWelVBeDZqeUtTall5dHlkSGpMNVdyLVZ1cVA?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnVrTXBtZTFTbmFJYmJ6eVlIRGctVTdLeTJqQnZ0Ty1vSl91b013eHkzWVdvbzRLRjl0YjA1RklIWWFXZUFXWUV5a3R2UDRNS2FVSXVnM0FBRDdBcE5vcWZKUkJRajl4bHhvRjRwME5BWEJVZ0xuTGFtdDVjbWpPanRpUnJIeHVIN1BZejFWelVBeDZqeUtTall5dHlkSGpMNVdyLVZ1cVA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798206896.0
-    },
-    {
-        "id": "58e485db78",
-        "title_fa": "توافق آمریکا و اسرائیل برای ایجاد مجمع راهبردی جنگ",
-        "title_en": "Israel, US agree to establish strategic forum on war goals, Eisenkot says",
-        "summary": [
-            "بر اساس گزارش ایران اینترنشنال به نقل از آیزنکوت، اسرائیل و ایالات متحده برای ایجاد یک مجمع راهبردی درباره اهداف جنگ به توافق رسیده‌اند.",
-            "جزئیات بیشتری درباره ساختار این مجمع، اعضای آن یا زمان آغاز به کارش در این منبع منتشر نشده است."
-        ],
-        "impact": "طبق نقل‌قول آیزنکوت در ایران اینترنشنال، واشنگتن و تل‌آویو چارچوب تازه‌ای برای هماهنگی درباره اهداف جنگی تعریف کرده‌اند.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": 0.0,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12OGV3OWNKbUQ1SmxaS3ZGLW5HZF9ZVllxbUhWUkp6RFFHbGhVdk5zR1VFV3dhM1paZGNveXYzaDQ3SnVnVEh4TkNmSjFzT1VqeXc?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12OGV3OWNKbUQ1SmxaS3ZGLW5HZF9ZVllxbUhWUkp6RFFHbGhVdk5zR1VFV3dhM1paZGNveXYzaDQ3SnVnVEh4TkNmSjFzT1VqeXc",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798206814.0
-    },
-    {
-        "id": "c583c076ef",
-        "title_fa": "چشم‌انداز مبهم تنش‌های ایران و آمریکا در افق ۲۰۲۷",
-        "title_en": "Iran-US conflict: Will tensions escalate again in 2027?",
-        "summary": [
-            "بررسی‌های رسانه‌ای درباره احتمال اوج‌گیری دوباره درگیری‌ها میان تهران و واشنگتن در سال‌های آینده.",
-            "تداوم مناقشه بر سر برنامه‌های اتمی و نفوذ منطقه‌ای به عنوان موتور محرک تنش‌ها."
-        ],
-        "impact": "افزایش گمانه‌زنی‌ها درباره تداوم وضعیت بی‌ثباتی اقتصادی و سیاسی در بلندمدت.",
-        "tag": "سیاسی",
-        "urgency": 4,
-        "sentiment": -0.2,
-        "source": "Dhaka Tribune",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDVHLWR4M1BJTDdVc2syR25iR0NkMXNoWXNUei0xcWJIdkZIOXJ3T2xBaDY5Y0RxU2tYVnhiSWRSdHJjQUpQVE0yLTZaNHEzdTY5UjgzWVFpU2x1X210WkdiWUlNZUs5dGgxdkZWYW8zaDRYTVBzbFVXSkY4SC1mcVZEdVpYN2tiMnB1bFRJMGJzbk9OX1Y0eVZPMzZIaVlzekc0WtIBqgFBVV95cUxQTzZ1Y1NsVnVqT2ZLeVNMckQ4UFcxQ0pDZVFFR19RWm1qMjBuTGRNMll4NEE2UXhLcThyMHRadEJWeVp4WjJTNy14aWhvZnM1b3J1TE1ITVpuZmpCekJvWFB1ZTRxZ0sydzRHZ0IteGJYQV9xZkxybDdhbnNib29mZWZuZ29ZWVNVUmFmYmtuYVVyQTFidkFMSHdjalViY3VaOU8yem1xSExhUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDVHLWR4M1BJTDdVc2syR25iR0NkMXNoWXNUei0xcWJIdkZIOXJ3T2xBaDY5Y0RxU2tYVnhiSWRSdHJjQUpQVE0yLTZaNHEzdTY5UjgzWVFpU2x1X210WkdiWUlNZUs5dGgxdkZWYW8zaDRYTVBzbFVXSkY4SC1mcVZEdVpYN2tiMnB1bFRJMGJzbk9OX1Y0eVZPMzZIaVlzekc0WtIBqgFBVV95cUxQTzZ1Y1NsVnVqT2ZLeVNMckQ4UFcxQ0pDZVFFR19RWm1qMjBuTGRNMll4NEE2UXhLcThyMHRadEJWeVp4WjJTNy14aWhvZnM1b3J1TE1ITVpuZmpCekJvWFB1ZTRxZ0sydzRHZ0IteGJYQV9xZkxybDdhbnNib29mZWZuZ29ZWVNVUmFmYmtuYVVyQTFidkFMSHdjalViY3VaOU8yem1xSExhUQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798206793.0
     }
 ]
