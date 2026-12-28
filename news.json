@@ -422,6 +422,25 @@
         "timestamp": 1798421580.0
     },
     {
+        "id": "0ab6d5c7ad",
+        "title_fa": "پیام محرمانه واشنگتن به تهران درباره مذاکرات مستقیم",
+        "title_en": "Iran says it received ‘message’ from U.S. on direct talks",
+        "summary": [
+            "مقام‌های ارشد آمریکایی نامه‌ای برای گفتگوهای رو در رو به تهران فرستاده‌اند.",
+            "هدف از این پیام، جلوگیری از تنش بیشتر و خروج از وضعیت نه جنگ و نه صلح است.",
+            "تنگه هرمز همچنان در بحران و کشتی‌رانی تحت فشارهای شدید قرار دارد."
+        ],
+        "impact": "تلاش پشت‌پرده واشنگتن برای مهار بحران در تنگه هرمز و تغییر معادلات منطقه.",
+        "tag": "دیپلماسی",
+        "urgency": 7,
+        "sentiment": 0.1,
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
+        "clean_url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
+        "image": "http://www.bing.com/th?id=ONUT.gNth8nc7Dlp_5FpKTOycuw&pid=News",
+        "timestamp": 1798420860.0
+    },
+    {
         "id": "e0592a2488",
         "title_fa": "پیشنهاد مذاکره مستقیم واشنگتن به تهران بدون واسطه",
         "title_en": "J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded",
@@ -5471,24 +5490,5 @@
         "clean_url": "https://english.elpais.com/usa/2026-12-26/jared-kushners-shady-business-dealings-from-gulf-funds-to-the-defense-industry.html",
         "image": "http://www.bing.com/th?id=ONUT.wDQlxD-1Ntx3H1iXLvCuUw&pid=News",
         "timestamp": 1798214460.0
-    },
-    {
-        "id": "9905038728",
-        "title_fa": "پشت پرده تلاش‌های نتانیاهو برای جنگ با ایران",
-        "title_en": "No urgent threat, no US backing: Netanyahu’s reckless push for war with Iran",
-        "summary": [
-            "بنیامین نتانیاهو امنیت ملی و اطلاعات را برای اهداف سیاسی خود ابزار کرده است.",
-            "مقامات ارشد امنیتی و سیاسی معتقدند هیچ تهدید فوری برای توجیه جنگ وجود ندارد.",
-            "ارزیابی‌ها نشان می‌دهد رویارویی نظامی با ج.ه. در سال ۲۰۲۷ اجتناب‌ناپذیر است."
-        ],
-        "impact": "افزایش تنش‌های منطقه‌ای بدون پشتوانه فوری نظامی و تشدید بحران‌های سیاسی داخلی در اسرائیل.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "YNET News",
-        "url": "https://www.ynetnews.com/opinions-analysis/article/bkgkfynwqe",
-        "clean_url": "https://www.ynetnews.com/opinions-analysis/article/bkgkfynwqe",
-        "image": "http://www.bing.com/th?id=ONUT.C7I_qdutIaXHPXMfMm77Lg&pid=News",
-        "timestamp": 1798214040.0
     }
 ]
