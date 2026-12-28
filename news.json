@@ -239,6 +239,24 @@
         "timestamp": 1798416054.0
     },
     {
+        "id": "7010673b5d",
+        "title_fa": "سرنگونی حکومت ونزوئلا توسط آمریکا در آغاز سال",
+        "title_en": "What Mattered in National Security in 2026",
+        "summary": [
+            "نیروهای آمریکایی در هفته نخست سال ۲۰۲۶ موفق شدند حکومت ونزوئلا را سرنگون کنند.",
+            "این رویداد نشان‌دهنده تغییرات سریع در معادلات امنیت ملی و سیاست خارجی ایالات متحده است."
+        ],
+        "impact": "تغییر موازنه قدرت در آمریکای لاتین و ارسال پیام هشدار به سایر متحدان حکومت‌های اقتدارگرا",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": 0.2,
+        "source": "The Dispatch",
+        "url": "https://thedispatch.com/article/national-security-2026-year-in-review/",
+        "clean_url": "https://thedispatch.com/article/national-security-2026-year-in-review",
+        "image": "https://i0.wp.com/thedispatch.com/wp-content/uploads/2026/12/natsec-yearend.jpg?w=768&strip=all&ssl=1",
+        "timestamp": 1798416000.0
+    },
+    {
         "id": "b2b841cc7c",
         "title_fa": "حمله هوایی اسرائیل به ضاحیه بیروت",
         "title_en": "Israel launches three airstrikes on Beirut’s Dahiyeh",
@@ -5464,24 +5482,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/pope-leo-s-christmas-message-wake-up-call-needed-on-ai/ar-AA2kkiBP",
         "image": "http://www.bing.com/th?id=ONUT.kYti_0axtc0p4Gu3UVgxLw&pid=News",
         "timestamp": 1798201452.0
-    },
-    {
-        "id": "ca0702f1bd",
-        "title_fa": "تهدید صریح ترامپ علیه تـ-ک-و-ی-م سیاسی تـ-ه-ر-ا-ن",
-        "title_en": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-        "summary": [
-            "دونالد ترامپ در پیامی صریح و بی‌پرده در روز کریسمس، حاکمیت جـ-م-ه-و-ر-ی ا-س-لا-م-ی را تهدید به نابودی کامل کرد.",
-            "او مدعی شد که ناوگان دریایی و نیروی هوایی ا-ی-ر-ا-ن منهدم شده و کنترل تنگه هرمز و منابع نفتی در اختیار ایالات متحده است.",
-            "واشنگتن با این موضع‌گیری تند نشان داد که فشار حداکثری وارد فاز تازه و خطرناکی شده است."
-        ],
-        "impact": "افزایش شدید تنش‌های نظامی و بازگشت سایه جنگ تمام‌عیار به معادلات منطقه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
-        "clean_url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
-        "image": "http://www.bing.com/th?id=ONUT.5I_IK7I0F3hbi9wd0PpQbw&pid=News",
-        "timestamp": 1798200720.0
     }
 ]
