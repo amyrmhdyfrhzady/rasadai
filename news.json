@@ -1215,6 +1215,24 @@
         "timestamp": 1798408275.0
     },
     {
+        "id": "24ec5afa65",
+        "title_fa": "واکنش تند ترامپ به ادعای اتمی مقام حاکمیتی",
+        "title_en": "Trump Responds as Iran Claims Nuclear Program 'Stronger Than Before'",
+        "summary": [
+            "دونالد ترامپ با تردید به ادعای مقامات تهرانی مبنی بر قدرتمندتر شدن برنامه هسته‌ای واکنش نشان داد.",
+            "رئیس سازمان انرژی اتمی ایران تأکید کرد که ذخایر اورانیوم غنی‌شده به خارج منتقل نمی‌شود و مسیر گذشته ادامه دارد."
+        ],
+        "impact": "افزایش تنش‌های لفظی و احتمال بازگشت به سیاست فشار حداکثری علیه برنامه اتمی.",
+        "tag": "هسته‌ای",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/trump-responds-as-iran-claims-nuclear-program-stronger-than-before-12878016",
+        "clean_url": "https://www.newsweek.com/trump-responds-as-iran-claims-nuclear-program-stronger-than-before-12878016",
+        "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26358831961231.jpg?w=1600&quality=80&webp=1",
+        "timestamp": 1798407900.0
+    },
+    {
         "id": "ca1cd7f04b",
         "title_fa": "کمبود نیروی انسانی و تجهیزات نیروی هوایی آمریکا در جنگ با ایران",
         "title_en": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
@@ -5475,23 +5493,5 @@
         "clean_url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
         "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar-1-1798235455.jpg?resize=730,410&quality=80",
         "timestamp": 1798243260.0
-    },
-    {
-        "id": "cdf3f10f53",
-        "title_fa": "تهدید سپاه به نابودی زیرساخت‌های هوش مصنوعی آمریکا",
-        "title_en": "Iran warns US AI infrastructure could be destroyed",
-        "summary": [
-            "سپاه پاسداران تهدید کرده در صورت هرگونه اقدام نظامی آمریکا، زیرساخت‌های هوش مصنوعی و مراکز انرژی مرتبط با واشنگتن را هدف قرار می‌دهد.",
-            "حسین محبی از مقامات سپاه این خط تهدیدی را پیش کشیده تا با ایجاد رعب، هزینه هرگونه درگیری را برای سرمایه‌گذاران آمریکایی بالا ببرد."
-        ],
-        "impact": "تلاش برای ساخت ابزار بازدارندگی جدید و ایجاد فشار روانی بر بازار انرژی و فناوری.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "iHeartRadio News on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-warns-us-ai-infrastructure-could-be-destroyed/ar-AA2klLs7",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-warns-us-ai-infrastructure-could-be-destroyed/ar-AA2klLs7",
-        "image": "http://www.bing.com/th?id=ONUT.-K8aUBSEOT4dnonQpaZFYg&pid=News",
-        "timestamp": 1798239780.0
     }
 ]
