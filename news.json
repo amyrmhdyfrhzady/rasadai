@@ -332,6 +332,24 @@
         "timestamp": 1798455540.0
     },
     {
+        "id": "554dd059c6",
+        "title_fa": "درخواست کمک زوج تبعه انگلیس از زندان اوین",
+        "title_en": "British couple jailed in Iran appeal for international help",
+        "summary": [
+            "خانواده کریگ و لیندسی فورمن، زوج زندانی در ایـران، خواستار دخالت و فشار بین‌المللی برای آزادی آن‌ها شدند.",
+            "حکومت از شهروندان دوتابعیتی و خارجی به عنوان ابزار فشار و گروگان‌گیری در معادلات سیاسی استفاده می‌کند."
+        ],
+        "impact": "افزایش هزینه‌های دیپلماتیک و انزوای بیشتر حاکمیت در عرصه بین‌المللی.",
+        "tag": "دیپلماسی",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/british-couple-jailed-in-iran-appeal-for-international-help/",
+        "clean_url": "https://www.timesofisrael.com/liveblog_entry/british-couple-jailed-in-iran-appeal-for-international-help",
+        "image": "http://www.bing.com/th?id=ONUT.ltiAwZd9U-ORtsimGiLlzA&pid=News",
+        "timestamp": 1798455480.0
+    },
+    {
         "id": "07da26b8de",
         "title_fa": "حمله هوایی ترامپ به کوبا؛ دکترین فشار حداکثر در حیاط خلوت",
         "title_en": "Trump Announces US Strike on Cuba, Third Nation Attacked This Year",
@@ -5472,23 +5490,5 @@
         "clean_url": "https://www.iranintl.com/en/202612263541",
         "image": "http://www.bing.com/th?id=ONUT.kuMPEpFndGYYWoG8iVHKRw&pid=News",
         "timestamp": 1798257960.0
-    },
-    {
-        "id": "bd728334a7",
-        "title_fa": "طرح جدید برای عبور از بن‌بست تهران و واشنگتن",
-        "title_en": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
-        "summary": [
-            "کشورهای حاشیه خلیج فارس به دنبال توافق مستقل با ایران و آمریکا هستند.",
-            "این فرمول دوگانه می‌تواند منافع اقتصادی و امنیتی هر دو طرف را تامین کند."
-        ],
-        "impact": "کاهش تنش‌های منطقه‌ای با میانجیگری کشورهای اسلامی قابل دسترس است.",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": 0.4,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html",
-        "clean_url": "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html",
-        "image": "http://www.bing.com/th?id=ONUT.963VoifpZcaXhJA3td0-Ig&pid=News",
-        "timestamp": 1798257600.0
     }
 ]
