@@ -94,6 +94,25 @@
         "timestamp": 1798477800.0
     },
     {
+        "id": "acf72accc1",
+        "title_fa": "حمله نظامی ترامپ به کوبا؛ هدف تغییر ساختار سیاسی است",
+        "title_en": "The Trump administration's case for attacking Cuba",
+        "summary": [
+            "دونالد ترامپ حملات نظامی به کوبا را با ادعای توقف برنامه‌های تسلیحاتی پیشرفته این کشور توجیه کرد.",
+            "فراتر از مسئله نظامی، هدف اصلی دولت آمریکا فشار برای تغییر بنیادین ساختار سیاسی هاوانا است.",
+            "این اقدام تنش‌های چندین دهه‌ای میان دو کشور را وارد فاز نظامی و خطرناکی کرده است."
+        ],
+        "impact": "افزایش تنش‌های نظامی در منطقه و ارسال سیگنال سخت به سایر رقبا.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.7,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-administrations-case-attacking-cuba-170034298.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-administrations-case-attacking-cuba-170034298.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/2a074b57d62d4e89435ef3e4cb66e4145086340a795d617218446cd2c72fa100/lightyear_networkapi/resizefill_w1200;quality_80;format_webp/https://media.zenfs.com/en/newsweek_sports_200/50d97ca1475648798630cc99859b01bf.jpg",
+        "timestamp": 1798477200.0
+    },
+    {
         "id": "8d3070a823",
         "title_fa": "تحریم و جنگ، تـهـران را به دامن طالبان انداخت",
         "title_en": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
@@ -571,6 +590,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWhkcHBrSlFUeGFPcmRMSElGX3RfcndlVjdEV3M2dkhGeTFhaXdqbXdaQ2J0bjhhTEswMjlTRERjZWl4ZXVkMERhcGhqUGtITU1ud3AwWmp5R3RYdnR4aGl0aUo1UzJDZDYwTmR0bDEzWmFYay1nNVNfcmQ2UmxacldPem5OZ2N2N1RXWUh2MExXdGJBZklVZy1jaDVsN0UtODJuTG9qOTIzaDRydnVRYkF2bFgyZ2s",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798453888.0
+    },
+    {
+        "id": "62a9d13eb3",
+        "title_fa": "فشار معیشتی و سایه سنگین اعتراضات بر حکومت",
+        "title_en": "Iranians caught between war and repression, one year on from mass protests",
+        "summary": [
+            "بحران اقتصادی و سقوط ارزش پول ملی، جامعه را در آستانه شکل‌گیری موج تازه‌ای از اعتراضات قرار داده است.",
+            "ترکیب تحریم‌های سنگین، جنگ و سرکوب شدید حکومتی، شرایط زندگی مردم را به شدت سخت کرده است.",
+            "مقام‌های امنیتی نسبت به شکل‌گیری دوباره تجمع‌های اعتراضی خیابانی به شدت هشدار داده‌اند."
+        ],
+        "impact": "تشدید نارضایتی عمومی می‌تواند جقهه جدیدی از اعتراضات ضدحکومتی را باز کند.",
+        "tag": "اعتراضات",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Radio France Internationale",
+        "url": "https://www.rfi.fr/en/international/20261228-iranians-caught-between-war-and-repression-one-year-after-mass-protests-grand-bazaar",
+        "clean_url": "https://www.rfi.fr/en/international/20261228-iranians-caught-between-war-and-repression-one-year-after-mass-protests-grand-bazaar",
+        "image": "http://www.bing.com/th?id=ONUT.4f5KBVP8xK1hJNdoCfeZiQ&pid=News",
+        "timestamp": 1798452120.0
     },
     {
         "id": "1e8846c515",
@@ -5458,41 +5496,5 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/iraqi-authorities-vow-to-respond-with-iron-fist-after-iran-backed-group-threatens-us-embassy",
         "image": "http://www.bing.com/th?id=ONUT.anWyAsXGJOUT1ud-onQgeg&pid=News",
         "timestamp": 1798264740.0
-    },
-    {
-        "id": "63742af952",
-        "title_fa": "چالش‌های دولت جدید اسرائیل و سیاست‌های منطقه‌ای",
-        "title_en": "Eisenkot: Agent of Change or Disappointment?",
-        "summary": [
-            "روی کار آمدن چهره‌های جدید لحن تل‌آویو را تغییر داده اما ساختار راهبردی دست‌نخورده باقی مانده است.",
-            "اصلاحات قضایی داخلی و بررسی خطاهای امنیتی اکتبر هفتم در دستور کار دولت جدید قرار دارد."
-        ],
-        "impact": "تنظیم مجدد دیپلماسی تل‌آویو با متحدان غربی و شرکای منطقه‌ای",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": 0.1,
-        "source": "The National Herald",
-        "url": "https://www.thenationalherald.com/eisenkot-agent-of-change-or-disappointment/",
-        "clean_url": "https://www.thenationalherald.com/eisenkot-agent-of-change-or-disappointment",
-        "image": "http://www.bing.com/th?id=ONUT.vPm0qLCumjFidwt4LpAijw&pid=News",
-        "timestamp": 1798264380.0
-    },
-    {
-        "id": "1540ab3a07",
-        "title_fa": "تناقض در آمار فروش نفت جـمـهـورى اسـلامـى",
-        "title_en": "Something strange is happening to Iran: its oil minister says sales are fine, and its central bank chief said 'we don't export oil'",
-        "summary": [
-            "محاصره دریایی آمریکا صادرات نفت را به شدت زمین‌گیر کرده و روزانه میلیون‌ها دلار خسارت به همراه دارد.",
-            "مقام‌های ارشد اقتصادی تناقض‌گویی می‌کنند؛ وزیر نفت از رونق فروش می‌گوید و رئیس بانک مرکزی منکر صادرات نفت می‌شود."
-        ],
-        "impact": "فلج شدن درآمدهای ارزی و تلاش سیستم برای سرپوش گذاشتن بر فاجعه اقتصادی.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "National Security Journal on MSN",
-        "url": "https://www.msn.com/en-us/news/other/something-strange-is-happening-to-iran-its-oil-minister-says-sales-are-fine-and-its-central-bank-chief-said-we-dont-export-oil/ar-AA2knhUW",
-        "clean_url": "https://www.msn.com/en-us/news/other/something-strange-is-happening-to-iran-its-oil-minister-says-sales-are-fine-and-its-central-bank-chief-said-we-dont-export-oil/ar-AA2knhUW",
-        "image": "http://www.bing.com/th?id=ONUT.wxkCP0HnZRIVlE7Y-hULOA&pid=News",
-        "timestamp": 1798263501.0
     }
 ]
