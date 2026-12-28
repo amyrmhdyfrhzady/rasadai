@@ -897,6 +897,24 @@
         "timestamp": 1798390736.0
     },
     {
+        "id": "ab3a59c1b9",
+        "title_fa": "بازی تاکتیکی ترامپ با صادرات تراشه‌های هوش مصنوعی به چین",
+        "title_en": "World in Brief: America strikes Cuba; Trump refuses to sign AI chip exports bill",
+        "summary": [
+            "دونالد ترامپ از امضای لایحه محدودیت صادرات تراشه‌های پیشرفته هوش مصنوعی به چین شانه خالی کرد، اما جلوی قانون شدن آن را هم نگرفت.",
+            "این مانور سیاسی دست واشنگتن را برای چانه‌زنی‌های آینده با پکن باز می‌گذارد و هم‌زمان اهرم فشار بر صنعت فناوری چین را حفظ می‌کند."
+        ],
+        "impact": "افزایش بلاتکلیفی غول‌های فناوری و تشدید تلاطم در بازار جهانی تراشه.",
+        "tag": "فناوری",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "The Economist",
+        "url": "https://www.economist.com/the-world-in-brief/2026/12/28/6d0a1da2-6302-4afd-809a-2ed095bdab48",
+        "clean_url": "https://www.economist.com/the-world-in-brief/2026/12/28/6d0a1da2-6302-4afd-809a-2ed095bdab48",
+        "image": "http://www.bing.com/th?id=ONUT.D7jYfZiNFakikEon7O1Ciw&pid=News",
+        "timestamp": 1798387200.0
+    },
+    {
         "id": "89c9d68657",
         "title_fa": "بحران سربازی حریدی‌ها؛ استخوان در گلوی دولت جدید آیزنکوت",
         "title_en": "POLITICAL OVERVIEW: 18 Days Into Eisenkot’s Government, Chareidim Await Resolution To Draft Crisis Despite Major Budgetary Pledges",
@@ -5470,24 +5488,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRzktQXFFTHVNakVYU2p5dFRpRlhiN2JDdVFXOXRQU25MZVZQSHhFYTZyWFEtSTJGeTB0dTIzcjRsZEptSXlkdkE1NEZ4SjNKVVNLUTNIeUdFZEhrVk53aUEweG1UbTJWYkRCR0RpajRrb2o2SzRjd2tPS1p0Y0JsNU9MYkRrZThSX1AydV9vTkV0NW5GSTZ2T1dieXp6VDFySjhla0dCc2xKZw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798209830.0
-    },
-    {
-        "id": "6cc98d55f8",
-        "title_fa": "کره جنوبی در مسیر ساخت زیردریایی اتمی",
-        "title_en": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
-        "summary": [
-            "لی جائه میونگ از آغاز پروژه ساخت زیردریایی با سوخت هسته‌ای خبر داد.",
-            "سئول برای تامین سوخت مورد نیاز این زیردریایی در حال چانه‌زنی با واشنگتن است.",
-            "این اقدام نشان‌دهنده تغییر دکترین دفاعی کره جنوبی برای مقابله با تهدیدات منطقه‌ای است."
-        ],
-        "impact": "تغییر موازنه قدرت در شرق آسیا و افزایش تنش‌های هسته‌ای در شبه‌جزیره کره.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": 0.2,
-        "source": "Fort Worth Star-Telegram",
-        "url": "https://www.star-telegram.com/news/nation-world/world/article318734708.html",
-        "clean_url": "https://www.star-telegram.com/news/nation-world/world/article318734708.html",
-        "image": "http://www.bing.com/th?id=ONUT.NlfsivaT9fxno6otWA8qrA&pid=News",
-        "timestamp": 1798209060.0
     }
 ]
