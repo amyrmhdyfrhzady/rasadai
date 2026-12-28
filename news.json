@@ -1,5 +1,23 @@
 [
     {
+        "id": "ac5e755335",
+        "title_fa": "فروش اوراق نفت در بورس انرژی برای تامین کسری بودجه",
+        "title_en": "Iran warns of more forceful response to any new US or Israeli attack",
+        "summary": [
+            "دولت قصد دارد بخشی از نفت خام تولیدی را از طریق بورس انرژی و با پایه ریالی عرضه کند تا از این طریق نقدینگی جذب کند.",
+            "با توجه به حجم تولید و قیمت‌گذاری‌ها، بخش عمده‌ای از درآمد حاصله باید به صندوق توسعه ملی و شرکت ملی نفت تخصیص یابد."
+        ],
+        "impact": "این اقدام تلاشی برای دور زدن مشکلات مالی دولت است اما تورم و بدهی‌های بین‌بخشی را افزایش می‌دهد.",
+        "tag": "ارز",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612283888",
+        "clean_url": "https://www.iranintl.com/en/202612283888",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/007c2e3644683023cfd87283f03da60835f5bee9-768x512.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798444740.0
+    },
+    {
         "id": "e234e294b9",
         "title_fa": "محکومیت حمله آمریکا به کوبا از سوی تهران",
         "title_en": "Iran condemns US attack on Cuba",
@@ -5464,23 +5482,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10Vy1kQURLdWloemtMdC1SOWs2eTNGcHplbEVLN3VCcU5MdUIzWFJrQUs0bS1IdmRidVVn",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798205832.0
-    },
-    {
-        "id": "a48e3ebe7d",
-        "title_fa": "خط و نشان فرمانده سپاه برای پاسخ بدون مرز به حملات احتمالی",
-        "title_en": "IRGC Chief: Any Attack Will Meet Response 'Without Geographic Limits'",
-        "summary": [
-            "فرمانده سپاه تهدید کرده که هرگونه تجاوز با واکنشی فراتر از مرزهای جغرافیایی روبه‌رو خواهد شد.",
-            "این لفاظی‌ها مصرف داخلی داشته و معمولاً برای پوشش ضعف‌های امنیتی و بازدارندگی از دست رفته مطرح می‌شود."
-        ],
-        "impact": "افزایش تنش‌های لفظی میان مقامات نظامی و طرف‌های مقابل در منطقه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Kurdistan24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzNGcS1LRnc3TVZzVWRCV3YxVXQ5ZkhtQkJpNjltRWdGNF9ma2xYOGczdURNVjJMdFJqNGtIUllPX3h5cVg3MEJDd1RMZDhlOVBHZnpERzZZa0wzVGdoa0JaYTMzdkt1d3l0M2c3bG43eWZTQ2djM3NEUnBSQnQzQWctdl9sWDRNM1J5Qm93dHdvdkxvSWpPZy16cU1WbF9QeEc3UWJYVUhvME5oZllr?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzNGcS1LRnc3TVZzVWRCV3YxVXQ5ZkhtQkJpNjltRWdGNF9ma2xYOGczdURNVjJMdFJqNGtIUllPX3h5cVg3MEJDd1RMZDhlOVBHZnpERzZZa0wzVGdoa0JaYTMzdkt1d3l0M2c3bG43eWZTQ2djM3NEUnBSQnQzQWctdl9sWDRNM1J5Qm93dHdvdkxvSWpPZy16cU1WbF9QeEc3UWJYVUhvME5oZllr",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798205668.0
     }
 ]
