@@ -773,6 +773,25 @@
         "timestamp": 1798434900.0
     },
     {
+        "id": "c92895f26e",
+        "title_fa": "نامه محرمانه ترامپ و پاسخ رد تهران به مذاکره",
+        "title_en": "Trump's secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war",
+        "summary": [
+            "دونالد ترامپ نامه‌ای محرمانه برای انجام مذاکره مستقیم با هدف جلوگیری از جنگ تازه به تهران فرستاده است.",
+            "حکومت ج.م.ا این پیشنهاد را رد کرده و همزمان فشارها و حملات به کشتی‌های تجاری در منطقه را افزایش داده است.",
+            "واشنگتن در حال بررسی گام بعدی خود در برابر این رویکرد تهران است."
+        ],
+        "impact": "افزایش ریسک درگیری نظامی و تشدید فشارهای اقتصادی بر ج.م.ا",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The National",
+        "url": "https://www.msn.com/en-ae/news/world/trumps-secret-letter-to-iran-tehran-rejects-offer-of-direct-talks-to-avert-renewed-war/ar-AA2krRAR",
+        "clean_url": "https://www.msn.com/en-ae/news/world/trumps-secret-letter-to-iran-tehran-rejects-offer-of-direct-talks-to-avert-renewed-war/ar-AA2krRAR",
+        "image": "https://www.thenationalnews.com/resizer/v2/J26V35FBCVJ47BGCPZ42KLSNHE.jpg?auth=107c62a7d13cf2217dea983e5d8fbd65c75fd4bb99b2ac117cc16a38e24de4a9&smart=true&width=400&height=225",
+        "timestamp": 1798434461.0
+    },
+    {
         "id": "f9bf2e4f93",
         "title_fa": "فراخوان شاهزاده رضا پهلوی برای اعتصابات سراسری در ۱۸ و ۱۹ دی",
         "title_en": "Reza Pahlavi calls for strikes and non-cooperation on January 8 and 9",
@@ -5472,24 +5491,5 @@
         "clean_url": "https://www.the-sun.com/news/17498317/trump-invasion-cuba-havana-iran",
         "image": "http://www.bing.com/th?id=ONUT.ncJpFZbpXFpciEg4GDsLkA&pid=News",
         "timestamp": 1798249320.0
-    },
-    {
-        "id": "a524b5342d",
-        "title_fa": "تنش لفظی ترامپ و سپاه؛ نامه به مردم آمریکا در کریسمس",
-        "title_en": "Iran sends Israel-laden letter to Americans after Trump threat",
-        "summary": [
-            "به گزارش روزنامه دیلی‌پست نیجریه، دونالد ترامپ، رئیس‌جمهور آمریکا، روز پنجشنبه در مارالاگو و در جریان تماس‌های سالانه برنامه کریسمس نوراد از نیروهای آمریکایی در خارج از کشور قدردانی کرد و گفت آمریکا برای پیروزی می‌جنگد نه برای تساوی. او همچنین به ایران هشدار داد که اگر رفتار خود را اصلاح نکند، دوام چندانی نخواهد داشت.",
-            "در واکنش به این اظهارات، خبرگزاری تسنیم روز جمعه نامه‌ای طولانی از سوی سپاه پاسداران خطاب به «مردم شریف» آمریکا منتشر کرد که به درگیری‌های خاورمیانه، وضعیت انسانی در غزه، لبنان و یمن و چشم‌انداز صلح منطقه‌ای می‌پردازد.",
-            "بر اساس گزارش دیلی‌پست نیجریه، نویسندگان این نامه اسرائیل را آغازگر جنگ با ایران معرفی کرده و از دولت واشنگتن خواسته‌اند برای هموار شدن مسیر صلح و عدالت در منطقه، حمایت خود از اسرائیل را متوقف کند."
-        ],
-        "impact": "بر پایه گزارش منتشرشده، این هشدارها و نامه‌نگاری علنی، رویارویی لفظی میان واشنگتن و تهران را بر سر مسائل منطقه‌ای و نقش اسرائیل ادامه داده است.",
-        "tag": "تنش لفظی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Daily Post Nigeria",
-        "url": "https://dailypost.ng/2026/12/26/iran-replies-trumps-threat-with-israel-laden-letter-to-americans/",
-        "clean_url": "https://dailypost.ng/2026/12/26/iran-replies-trumps-threat-with-israel-laden-letter-to-americans",
-        "image": "http://www.bing.com/th?id=ONUT.NckC0G9ERam31qZc-M3zHQ&pid=News",
-        "timestamp": 1798248060.0
     }
 ]
