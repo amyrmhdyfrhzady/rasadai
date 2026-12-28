@@ -401,6 +401,24 @@
         "timestamp": 1798390736.0
     },
     {
+        "id": "a99bd4d562",
+        "title_fa": "بی‌توجهی تهران به نامه واشنگتن و شماره واتساپ",
+        "title_en": "Iran Ignores WhatsApp Number At Bottom of Official US Letter Urging Negotiations: Report",
+        "summary": [
+            "نامه مقامات آمریکایی برای مذاکره با ایران و جلوگیری از جنگ، بدون پاسخ ماند.",
+            "رسانه‌های وابسته به س،پ،ا،ه از وجود یک شماره واتساپ در انتهای نامه آمریکا برای تماس خبر دادند."
+        ],
+        "impact": "بن‌بست کامل دیپلماتیک و افزایش احتمال درگیری نظامی.",
+        "tag": "تحریم",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/iran-ignores-whatsapp-number-bottom-005527661.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/iran-ignores-whatsapp-number-bottom-005527661.html",
+        "image": "http://www.bing.com/th?id=ONUT.d5yLpCy2eWGNP5wdMjG1Gw&pid=News",
+        "timestamp": 1798387200.0
+    },
+    {
         "id": "33d10f1aa6",
         "title_fa": "واکنش تند وزارت خارجه ج.ا به هلاکت فرمانده ارشد حزب‌الله",
         "title_en": "Iran denounces Israeli strike that eliminated Hezbollah commander",
@@ -472,6 +490,24 @@
         "clean_url": "https://www.dawn.com/live/iran-israel-war",
         "image": "https://i.dawn.com/large/2026/12/22182832788d41c.webp",
         "timestamp": 1798384560.0
+    },
+    {
+        "id": "8aa9b4e644",
+        "title_fa": "درگیری خونین در تل‌آویو همزمان با اعتراضات ضددولتی",
+        "title_en": "13 Israeli police officers injured, 10 protesters arrested during anti-govt rally in Tel Aviv",
+        "summary": [
+            "هزاران نفر در تل‌آویو با نیروهای امنیتی درگیر شدند و بزرگراه آیالون را بستند.",
+            "این اعتراضات به زخمی شدن سیزده مامور پلیس و بازداشت ده معترض انجامید."
+        ],
+        "impact": "بالارفتن فشار داخلی بر کابینه اسرائیل همزمان با تنش‌های خارجی.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "Dawn",
+        "url": "https://www.dawn.com/news/2054159",
+        "clean_url": "https://www.dawn.com/news/2054159",
+        "image": "http://www.bing.com/th?id=ONUT.SEHh0TDW6NFKGyOvR06CVw&pid=News",
+        "timestamp": 1798379580.0
     },
     {
         "id": "9711e9c563",
@@ -1022,6 +1058,25 @@
         "clean_url": "https://www.ynetnews.com/article/b1kdbpc11qe",
         "image": "http://www.bing.com/th?id=ONUT.kw7x8DPwF0yoHPprEdk4Xw&pid=News",
         "timestamp": 1798361940.0
+    },
+    {
+        "id": "1ec211897a",
+        "title_fa": "هدف‌گیری ارشد ح،ز،ب‌،ا،ل،ل،ا،ه در جنوب بیروت",
+        "title_en": "Israel Warned of ‘Dangerous Escalation’ After Hezbollah Commander Killed",
+        "summary": [
+            "حمله هوایی اسرائیل به حومه بیروت منجر به هلاکت محمدعلی شرف از فرماندهان ارشد میدانی شد.",
+            "ارتش اسرائیل این فرد را رئیس ستاد نظامی ح،ز،ب،ا،ل،ل،ا،ه معرفی کرد.",
+            "رئیس‌جمهور لبنان این اقدام را تشدید خطرناک تنش‌ها در منطقه خواند."
+        ],
+        "impact": "افزایش احتمال پاسخ موشکی و تشدید درگیری‌ها در مرزهای شمالی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/israel-warned-of-dangerous-escalation-after-hezbollah-commander-killed-12876664",
+        "clean_url": "https://www.newsweek.com/israel-warned-of-dangerous-escalation-after-hezbollah-commander-killed-12876664",
+        "image": "http://www.bing.com/th?id=ONUT.t1XIvIAha1UHlKnkFf4D9g&pid=News",
+        "timestamp": 1798361880.0
     },
     {
         "id": "ae47b7f46d",
@@ -5427,61 +5482,5 @@
         "clean_url": "https://apnews.com/article/oriente-medio-navidad-gaza-israel-arabia-saudi-yemen-iran-5deab6fe53cf7e6774a1995caf9b9a44",
         "image": "http://www.bing.com/th?id=ONUT.0bGOZYxTzUn0DaByHyjQLA&pid=News",
         "timestamp": 1798194060.0
-    },
-    {
-        "id": "94090b84e1",
-        "title_fa": "آیزنکوت در دیدار با ترامپ: حمله هوایی رژیم را ساقط نمی‌کند",
-        "title_en": "Airstrikes Cannot Birth Peace: The Truth Eisenkot Spoke In Florida",
-        "summary": [
-            "نخست‌وزیر جدید اسرائیل در دیدار با دونالد ترامپ اعتراف کرد که تغییر حکومت در ایـران با دخالت نظامی ممکن نیست.",
-            "تجربه تلخ عراق و لیبی نشان می‌دهد که حذف فیزیکی یک حاکم به ثبات و دموکراسی منجر نمی‌شود.",
-            "ایـران با جمعیت ۹۰ میلیونی ساختاری پیچیده دارد که با بمباران هوایی تسلیم نخواهد شد."
-        ],
-        "impact": "تغییر رویکرد تل‌آویو از توهم براندازی نظامی به واقع‌گرایی استراتژیک در قبال جـمهوری اسـلامی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Modern Ghana",
-        "url": "https://www.modernghana.com/news/1556652/airstrikes-cannot-birth-peace-the-truth-eisenkot.html",
-        "clean_url": "https://www.modernghana.com/news/1556652/airstrikes-cannot-birth-peace-the-truth-eisenkot.html",
-        "image": "https://cdn.modernghana.com/content/300/360/12242026100836-g30n1r5ddx-screenshot20261224-131622.png",
-        "timestamp": 1798193040.0
-    },
-    {
-        "id": "e2041e46dc",
-        "title_fa": "تهدید جدید سپاه به بزرگترین حمله تاریخ",
-        "title_en": "Iran warns of 'biggest attack yet' in horror new WW3 threat",
-        "summary": [
-            "فرماندهان سـپـاه در لفاظی‌های تازه خود از احتمال انجام بزرگترین حمله نظامی علیه مواضع دشمنان خبر دادند.",
-            "تهدیدات اخیر همزمان با افزایش تنش‌ها در منطقه و ادعای حمله موشکی به یک کشتی در نزدیکی دبی مطرح شده است.",
-            "مقام‌های نظامی جـمـهـوری اسـلامـی کشورهای میزبان پایگاه‌های آمریکایی را به پیامدهای سنگین خطای محاسباتی هشدار دادند."
-        ],
-        "impact": "افزایش ریسک امنیتی در آب‌های خلیج فارس و تشدید جنگ روانی علیه کشورهای همسایه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Daily Express",
-        "url": "https://www.express.co.uk/news/world/2277066/iran-warns-biggest-attack-yet",
-        "clean_url": "https://www.express.co.uk/news/world/2277066/iran-warns-biggest-attack-yet",
-        "image": "https://cdn.images.express.co.uk/img/dynamic/78/1200x630/7288420.jpg",
-        "timestamp": 1798192320.0
-    },
-    {
-        "id": "6d657ff872",
-        "title_fa": "موضع‌گیری عراقچی درباره تحریم‌ها و پیامدهای اقتصادی آن",
-        "title_en": "Araghchi: US Sanctions Hurt Iranians and Neighbors but Will Not Break Iran's Will",
-        "summary": [
-            "عباس عراقچی، وزیر خارجه جمهوری اسلامی، مدعی شد تحریم‌های آمریکا اراده حکومت را نمی‌شکند، اما اعتراف کرد این فشارها به مردم و کشورهای همسایه آسیب می‌زند.",
-            "دستگاه دیپلماسی تهران با روایتی تکراری، تلاش می‌کند بار پیامدهای سوءمدیریت و بحران‌های معیشتی را کاملاً به فـ.ـشار حداکثری واشنگتن نسبت دهد."
-        ],
-        "impact": "تلاش دیپلماتیک برای کوچک‌نمایی آثار تحریم بر بدنه حکومت و توجیه فشار اقتصادی بر شهروندان.",
-        "tag": "تحریم",
-        "urgency": 4,
-        "sentiment": -0.4,
-        "source": "Kurdistan24",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPck5tcDVETmVrVjBfMGl0XzNoWFV2S3lZVV9SYzFabE5ndFlfblZqeHdRMU9qMkRhb24tMC1qQ3hQVWFuZ1ZIYUNVQW5KeGVQQy1ZcUw5NHdPalcwY3lDa2JteWVQUktBekN1LVV0SXM4VngxUV9NeEFrVmctRUgxYWRsVWExOFREVVo5TjhldFdyLVpyMHczY1dad3ZRMFAzVTFyQkRlWjF3dm8zaEhJQjc1Vjh0TWRKWmc1Qk0tcWw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPck5tcDVETmVrVjBfMGl0XzNoWFV2S3lZVV9SYzFabE5ndFlfblZqeHdRMU9qMkRhb24tMC1qQ3hQVWFuZ1ZIYUNVQW5KeGVQQy1ZcUw5NHdPalcwY3lDa2JteWVQUktBekN1LVV0SXM4VngxUV9NeEFrVmctRUgxYWRsVWExOFREVVo5TjhldFdyLVpyMHczY1dad3ZRMFAzVTFyQkRlWjF3dm8zaEhJQjc1Vjh0TWRKWmc1Qk0tcWw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798190194.0
     }
 ]
