@@ -1,5 +1,24 @@
 [
     {
+        "id": "07da26b8de",
+        "title_fa": "حمله هوایی ترامپ به کوبا؛ دکترین فشار حداکثر در حیاط خلوت",
+        "title_en": "Trump Announces US Strike on Cuba, Third Nation Attacked This Year",
+        "summary": [
+            "دونالد ترامپ از انهدام تاسیسات نظامی و کارخانه کشتی‌سازی هاوانا با هدف نابودی برنامه پهپادی و موشکی کوبا خبر داد.",
+            "این سومین مداخله نظامی ایالات متحده در سال جاری میلادی پس از ونزوئلا و ایران است.",
+            "هاوانا این اقدام را تجاوز آشکار خوانده، اما ترامپ مدعی است مقام‌های کوبایی درخواست مذاکره دارند."
+        ],
+        "impact": "تغییر موازنه قوا در آمریکای لاتین و ارسال سیگنال جنگ‌طلبانه به متحدان سنتی تهران در منطقه.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.8,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/trump-announces-us-strike-on-cuba-12879084",
+        "clean_url": "https://www.newsweek.com/trump-announces-us-strike-on-cuba-12879084",
+        "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26358862978609-d4ea2c.jpg?w=640&quality=80&webp=1",
+        "timestamp": 1798455360.0
+    },
+    {
         "id": "241bfaf2ca",
         "title_fa": "پیش‌شرط تهران برای مذاکره با واشنگتن",
         "title_en": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
@@ -5471,23 +5490,5 @@
         "clean_url": "https://www.wwltv.com/article/news/nation-world/remembering-notable-figures-2026-influencers-leaders-trailblazers/507-da1b028a-3e2b-48ca-be31-d50ab1f9d8a8",
         "image": "http://www.bing.com/th?id=ONUT.ZxMDZcmXyiYlsmuQEiOIwg&pid=News",
         "timestamp": 1798216620.0
-    },
-    {
-        "id": "4b17890e90",
-        "title_fa": "شکست جمهوری‌خواهان در انتخابات میان‌دوره‌ای ۲۰۲۶",
-        "title_en": "‘20/80 Republicans’ demanded perfection in 2026 — and got defeat",
-        "summary": [
-            "افت چشمگیر مشارکت پایگاه رأی ترامپ عامل اصلی شکست جمهوری‌خواهان در انتخابات میان‌دوره‌ای ارزیابی شد.",
-            "با وجود بهبود نسبی شاخص‌های اقتصادی مانند تورم و قیمت سوخت، حامیان ترامپ انگیزه‌ای برای حضور پای صندوق‌ها نداشتند."
-        ],
-        "impact": "تغییر موازنه‌ قدرت به زیان جریان ترامپیست در کنگره آمریکا.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/25/opinion/20-80-republicans-demanded-perfection-and-got-defeat/",
-        "clean_url": "https://nypost.com/2026/12/25/opinion/20-80-republicans-demanded-perfection-and-got-defeat",
-        "image": "http://www.bing.com/th?id=ONUT.XlprcU8CWDnuWQXJ6P-G3w&pid=News",
-        "timestamp": 1798215360.0
     }
 ]
