@@ -315,6 +315,25 @@
         "timestamp": 1798460520.0
     },
     {
+        "id": "a7073f775e",
+        "title_fa": "رسوایی سیگنال در پنتاگون و ضعف انبارهای تسلیحاتی آمریکا",
+        "title_en": "Pentagon’s Signal scandal resurfaces as secret report exposes military communication failures during Iran war and warns U.S. weapons stockpiles could take years to rebuild",
+        "summary": [
+            "افشای استفاده نظامیان آمریکایی از اپلیکیشن تجاری سیگنال برای انتقال داده‌های هدف‌گیری در جنگ با ایران به دلیل اختلالات ارتباطی.",
+            "گزارش محرمانه موسسه رند هشدار می‌دهد که بازسازی ذخایر تسلیحاتی آسیب‌دیده ایالات متحده سال‌ها زمان نیاز دارد.",
+            "ضعف در استقرار سامانه‌های امن پیش از درگیری، ارتش را در برابر رقبای بزرگی مثل چین آسیب‌پذیر کرده است."
+        ],
+        "impact": "آسیب‌پذیری‌های ارتباطی و کمبود ذخایر تسلیحاتی، چالش جدی پنتاگون در درگیری‌های آینده است.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Wonderwall",
+        "url": "https://www.wonderwall.com/politics/us-air-force-iran-war-study-signal-communications-failures/",
+        "clean_url": "https://www.wonderwall.com/politics/us-air-force-iran-war-study-signal-communications-failures",
+        "image": "http://www.bing.com/th?id=ONUT.a8HgCoXn8M_KNsk0A2BeXQ&pid=News",
+        "timestamp": 1798460400.0
+    },
+    {
         "id": "54c2cfa0bf",
         "title_fa": "موانع اصلی توافق صلح میان آمریکا و ایران",
         "title_en": "What Issues Do The US And Iran Need to Resolve for Any Peace Deal?",
@@ -5474,23 +5493,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SeEVoeTBsTGNjNXNvVENXTnRBVXpfQTFwT2w1MlVTZ1JUaTZ5UGRKTy01MlFGTW9IRzUxOVJIVUpFT3JUbGpwbFdVQzE0OGdPdXVnQzdBcWxBMU51VjJmbldWY2hmUDlyM3VUaXZXakhFX0FxQVlaWC0xQWk",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798260540.0
-    },
-    {
-        "id": "ab6bd2a027",
-        "title_fa": "تهدید سفارت آمریکا توسط گروهک کتائب حزب‌الله در عراق",
-        "title_en": "Iraqi pro-Iran militia Kataeb Hezbollah threatens US embassy, Washington-backed prime minister",
-        "summary": [
-            "شبه‌نظامیان وابسته به ایران در بغداد به مردم دستور دادند از اطراف سفارت آمریکا دور شوند.",
-            "این گروهک مسلح همچنین بانک حامی نخست‌وزیر متبوع آمریکا در عراق را تهدید به حمله کرد."
-        ],
-        "impact": "افزایش شدید ریسک امنیتی و احتمال درگیری‌های مسلحانه در قلب بغداد علیه منافع غربی.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Times of Israel on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iraqi-pro-iran-militia-kataeb-hezbollah-threatens-us-embassy-washington-backed-prime-minister/ar-AA2kmtKY",
-        "clean_url": "https://www.msn.com/en-us/news/other/iraqi-pro-iran-militia-kataeb-hezbollah-threatens-us-embassy-washington-backed-prime-minister/ar-AA2kmtKY",
-        "image": "http://www.bing.com/th?id=ONUT.4MBTA9OVT8mz4BWHbBmTEQ&pid=News",
-        "timestamp": 1798260258.0
     }
 ]
