@@ -551,6 +551,24 @@
         "timestamp": 1798443180.0
     },
     {
+        "id": "ad40f9dc18",
+        "title_fa": "هشدار صریح ترامپ به ط-ر-ح-ق-د-م",
+        "title_en": "Trump warns Iran ‘we will end it very quickly’ if Tehran is ‘not smart’",
+        "summary": [
+            "ترامپ در اقامتگاه مار-ا-لاگو صراحتاً تهدید کرد که در صورت حماقت تهران، کار را خیلی سریع تمام خواهند کرد.",
+            "فشار حداکثری و محاصره دریایی، حاکمیت را در لبه پرتگاه بقا قرار داده است."
+        ],
+        "impact": "افزایش احتمال درگیری نظامی و تنگ‌تر شدن حلقه فشار بر حاکمیت.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612280730",
+        "clean_url": "https://www.iranintl.com/en/202612280730",
+        "image": "http://www.bing.com/th?id=ONUT.7cNLIPxXX56QyzpjYLw9gw&pid=News",
+        "timestamp": 1798441680.0
+    },
+    {
         "id": "dfb42a694a",
         "title_fa": "پیشنهاد پنهان مذاکره مستقیم از سوی آمریکا به تهران",
         "title_en": "Confidential letter: US offered Iran direct negotiations",
@@ -5475,24 +5493,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-warns-us-ai-infrastructure-could-be-destroyed/ar-AA2klLs7",
         "image": "http://www.bing.com/th?id=ONUT.-K8aUBSEOT4dnonQpaZFYg&pid=News",
         "timestamp": 1798239780.0
-    },
-    {
-        "id": "e0a89943d3",
-        "title_fa": "هشدار شبه‌نظامیان وابسته به ایران به ساکنان اطراف سفارت آمریکا",
-        "title_en": "Iraqi militia warns residents near US embassy in Baghdad to leave",
-        "summary": [
-            "گروه مسلح کتائب حزب‌الله به ساکنان و کاسبان اطراف سفارت آمریکا در بغداد هشدار داد محل را ترک کنند.",
-            "نخست‌وزیر عراق تلاش می‌کند بازوی گروه‌های مسلح وابسته به تهران را کوتاه کند و قدرت دولت مرکزی را بالا ببرد.",
-            "وزارت کشور عراق دستور استقرار فوری نیروهای امنیتی در پایتخت را صادر کرد تا جلوی هرگونه آشوب را بگیرد."
-        ],
-        "impact": "بالرفتن سطح تنش‌های امنیتی در بغداد و آماده‌باش نیروهای دولتی در برابر تحرکات گروه‌های نیابتی.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "The Straits Times",
-        "url": "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
-        "clean_url": "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
-        "image": "http://www.bing.com/th?id=ONUT.c2E5MZBdmDiuC6pAYKgIPQ&pid=News",
-        "timestamp": 1798239000.0
     }
 ]
