@@ -238,6 +238,24 @@
         "timestamp": 1798395480.0
     },
     {
+        "id": "24ddb3d528",
+        "title_fa": "اعتراف نزدیکان ترامپ به چالش جنگ با ایران در انتخابات",
+        "title_en": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+        "summary": [
+            "پسر دونالد ترامپ در گفتگو با چارلی کرک تأیید کرد که سایه جنگ با ایران کارزار انتخاباتی ۲۰۲۶ را بسیار دشوار کرده بود.",
+            "این موضع‌گیری هم‌راستا با انتقادات قبلی جی‌دی ونس، تلاش جناح ترامپ برای فاصله گرفتن از تبعات منفی تنش‌های نظامی را نشان می‌دهد."
+        ],
+        "impact": "هزینه‌های سیاسی جنگ برای حامیان دولت آمریکا برجسته شد.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+        "clean_url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+        "image": "http://www.bing.com/th?id=ONUT.7n8rIW6J0gJkJAXxeekg-A&pid=News",
+        "timestamp": 1798391340.0
+    },
+    {
         "id": "48aadccbb7",
         "title_fa": "دورزدن فرماندهان آمریکایی در تصمیمات جنگی ترامپ و نتانیاهو",
         "title_en": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war",
@@ -5468,23 +5486,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WeUJ2R0ZPanlVOF9tM0lnUkwtdFNOVHdEN19TNUNSM01sWVR0SXN4cGxvR2xPZ3B3NFhCSlFZdGc2ZHJXYWxwRkRCVDV2TnY2QzBFVkM5UV9CUQ",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798186523.0
-    },
-    {
-        "id": "1ac60f6726",
-        "title_fa": "درخواست بررسی قضایی دستور جنجالی نتانیاهو درباره ایران",
-        "title_en": "Liberman asks AG to launch potential criminal probe of Netanyahu’s last-minute Iran attack order",
-        "summary": [
-            "آویگدور لیبرمن از دادستان کل خواست تا درباره دستور جنجالی روزهای پایانی نتانیاهو به ارتش تحقیقات کیفری آغاز کند.",
-            "این پرونده به تصمیمات ناگهانی و مشکوک امنیتی در بالاترین سطوح قدرت در اسرائیل مربوط می‌شود."
-        ],
-        "impact": "تشدید جنگ قدرت و چالش‌های حقوقی برای چهره‌های ارشد سیاسی اسرائیل",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/liveblog_entry/liberman-asks-ag-to-launch-potential-criminal-probe-of-netanyahus-last-minute-iran-attack-order/",
-        "clean_url": "https://www.timesofisrael.com/liveblog_entry/liberman-asks-ag-to-launch-potential-criminal-probe-of-netanyahus-last-minute-iran-attack-order",
-        "image": "http://www.bing.com/th?id=ONUT.uPtIWnhFEf0BuJYXNGMzQg&pid=News",
-        "timestamp": 1798185480.0
     }
 ]
