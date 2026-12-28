@@ -1,5 +1,24 @@
 [
     {
+        "id": "f0a47d34f7",
+        "title_fa": "تهدید تکراری تـهران به حمله علیه پایگاه‌های آمریکا و اسـرائیل",
+        "title_en": "Interventie sua iran",
+        "summary": [
+            "تـهران در واکنش به فشارهای نظامی، دوباره به استراتژی تهدید متوسل شده است.",
+            "این لفاظی‌ها در حالی مطرح می‌شود که توان بازدارندگی جـمهوری اسـلامی به شدت زیر سوال رفته است.",
+            "هدف اصلی این پیام‌ها، ایجاد هراس در میان متحدان منطقه‌ای آمریکا و جلوگیری از اقدام نظامی مستقیم است."
+        ],
+        "impact": "افزایش تنش‌های لفظی که نشان‌دهنده بن‌بست استراتژیک تـهران در برابر فشارهای خارجی است.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Ziare.com",
+        "url": "https://ziare.com/interventie-sua-iran/",
+        "clean_url": "https://ziare.com/interventie-sua-iran",
+        "image": "https://www.bing.com/th?id=ONUT.kv-RALAdO5qX_cgcdALUgA",
+        "timestamp": 1798436772.7451034
+    },
+    {
         "id": "730eec32dc",
         "title_fa": "پیشنهاد مذاکره مستقیم دولت ترامپ به جمهوری اسلامی",
         "title_en": "No more mediators: US wants direct talks with Iran, shares WhatsApp number",
@@ -5463,23 +5482,5 @@
         "clean_url": "https://www.timesofisrael.com/liveblog_entry/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait",
         "image": "http://www.bing.com/th?id=ONUT.o4SSF3hIplRqr72aKmNnEQ&pid=News",
         "timestamp": 1798200180.0
-    },
-    {
-        "id": "9bb0128dd1",
-        "title_fa": "کاهش قیمت گازوئیل در آمریکا پس از ماه‌ها رکوردشکنی",
-        "title_en": "Diesel below $5 for first time in months",
-        "summary": [
-            "قیمت گازوئیل برای نخستین بار در ماه‌های اخیر به زیر ۵ دلار رسید که خبری مثبت برای صنعت حمل‌ونقل و لجستیک است",
-            "ترامپ با دور زدن تحریم‌ها و صدور مجوزهای ویژه برای سوخت‌های معاف از مالیات، تلاش دارد قیمت انرژی را پیش از آغاز رسمی کارش کنترل کند"
-        ],
-        "impact": "کاهش هزینه‌های حمل‌ونقل کالا و کاهش فشار تورمی بر زنجیره تأمین",
-        "tag": "انرژی",
-        "urgency": 5,
-        "sentiment": 0.3,
-        "source": "Yahoo",
-        "url": "https://www.yahoo.com/news/us/articles/diesel-below-5-first-time-200025722.html",
-        "clean_url": "https://www.yahoo.com/news/us/articles/diesel-below-5-first-time-200025722.html",
-        "image": "http://www.bing.com/th?id=ONUT.e2BmOpIkf0y6pUmE20HJ0A&pid=News",
-        "timestamp": 1798200000.0
     }
 ]
