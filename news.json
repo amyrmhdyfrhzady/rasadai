@@ -803,6 +803,24 @@
         "timestamp": 1798378140.0
     },
     {
+        "id": "446a377c62",
+        "title_fa": "ریزش نفت برنت زیر سایه احتمال مذاکرات و تنش‌ها",
+        "title_en": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+        "summary": [
+            "بازار نفت به اخبار احتمالی توافق دیپلماتیک بین ایالات متحده و جـمـهـوری اسـلامـی واکنش منفی نشان داد.",
+            "حملات اخیر به تاسیسات و نفتکش‌ها در خاورمیانه نتوانست جلوی افت قیمت نفت را بگیرد."
+        ],
+        "impact": "کاهش موقت قیمت نفت برنت به دلیل امیدواری بازار به فروکش کردن تنش‌ها",
+        "tag": "نفت",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "The News & Observer",
+        "url": "https://www.newsobserver.com/news/nation-world/national/article318752848.html",
+        "clean_url": "https://www.newsobserver.com/news/nation-world/national/article318752848.html",
+        "image": "http://www.bing.com/th?id=ONUT.6SoU9hU3b6OOGwT5mh4BQA&pid=News",
+        "timestamp": 1798377780.0
+    },
+    {
         "id": "acde4b7b09",
         "title_fa": "هشدار صریح ترامپ به جـمـهـور‌ی اسـلامـی درباره قلمرو خطرناک",
         "title_en": "President Trump warns Iran is treading on 'very dangerous territory'",
@@ -5464,23 +5482,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nSnZRN1Y0Y0s5VHVDTzJKcTdubEhXWkRVNGpxeFd2bVlYOVhSNlQzdmtOWG82bTUtSWVxd1d2Y2k3M2lKZjlMQ3lsVG8",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798202407.0
-    },
-    {
-        "id": "b855990a36",
-        "title_fa": "پشت پرده دیدار آیزنکوت و ترامپ درباره تـهران",
-        "title_en": "Eisenkot talks shop with Trump but says nothing of substance",
-        "summary": [
-            "ترامپ اعلام کرده تا زمان تسلیم کامل تـهران تصمیمی درباره پرونده هسته‌ای نمی‌گیرد و این موضوع را به ماه ژانویه موکول کرده است.",
-            "واشنگتن تصمیم‌گیری درباره جنگ با تـهران را برای خود نگه داشته اما دست تل‌آویو را در سرکوب مقاومت فلسطین باز گذاشته است."
-        ],
-        "impact": "تخلیه فشار نظامی از روی مهره‌های منطقه‌ای و تمرکز واشنگتن بر سناریوی فشار حداکثری.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "TRT World",
-        "url": "https://www.trtworld.com/article/e992324308d3",
-        "clean_url": "https://www.trtworld.com/article/e992324308d3",
-        "image": "https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b2af604e59bf2a18a14a175/original/b0aff6b2-2d25-4851-b5f1-811c121e988d-1797977604966.jpg?width=1440&format=webp&quality=80",
-        "timestamp": 1798202340.0
     }
 ]
