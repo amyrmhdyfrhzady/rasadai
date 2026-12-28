@@ -164,6 +164,24 @@
         "timestamp": 1798390736.0
     },
     {
+        "id": "33d10f1aa6",
+        "title_fa": "واکنش تند وزارت خارجه ج.ا به هلاکت فرمانده ارشد حزب‌الله",
+        "title_en": "Iran denounces Israeli strike that eliminated Hezbollah commander",
+        "summary": [
+            "دستگاه دیپلماسی ج.ا حمله هوایی اسرائیل به بلال ابوعیسی را اقدامی تروریستی خواند.",
+            "این موضع‌گیری پس از تأیید رسمی مرگ رئیس ستاد نظامی حزب‌الله در جبل‌لبنان منتشر شد."
+        ],
+        "impact": "تشدید جنگ لفظی میان تهران و تل‌آویو پس از ضربه سنگین به ساختار نظامی حزب‌الله.",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Israel National News",
+        "url": "https://www.israelnationalnews.com/news/439724",
+        "clean_url": "https://www.israelnationalnews.com/news/439724",
+        "image": "http://www.bing.com/th?id=ONUT.gGwvSRQtBoJXYLUJm3N27A&pid=News",
+        "timestamp": 1798387200.0
+    },
+    {
         "id": "92fb1f0f20",
         "title_fa": "فروش نفت به مردم؛ تلاشی ناکام برای جبران کسری بودجه",
         "title_en": "Iran’s plan to sell oil to its own people may barely dent revenue losses",
@@ -382,6 +400,24 @@
         "clean_url": "https://news.az/news/which-wars-could-break-out-in-2027-six-global-flashpoints-that-could-reshape-the-world",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798371600.0
+    },
+    {
+        "id": "6423908dda",
+        "title_fa": "خشونت در تظاهرات تل‌آویو با ده‌ها زخمی و بازداشتی",
+        "title_en": "100 detained, over 70 injured, including 31 police officers, in anti-government protests in Israel",
+        "summary": [
+            "اعتراضات ضددولتی در تل‌آویو به درگیری خیابانی کشیده شد و بیش از ۷۰ زخمی برجای گذاشت.",
+            "پلیس از بازداشت ۱۰۰ نفر خبر داد و مقامات درباره افزایش خشونت‌ها هشدار دادند."
+        ],
+        "impact": "بالارفتن تنش‌های سیاسی داخلی در اسرائیل و چالش امنیت شهری.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": -0.6,
+        "source": "APA.AZ",
+        "url": "https://en.apa.az/asia/100-detained-over-70-injured-including-31-police-officers-in-anti-government-protests-in-israel-video-544736",
+        "clean_url": "https://en.apa.az/asia/100-detained-over-70-injured-including-31-police-officers-in-anti-government-protests-in-israel-video-544736",
+        "image": "https://en.apa.az/storage/news/2026/december/27/big/6b30bc8014b0d6b30bc8014b0e17983560966b30bc8014b0b6b30bc8014b0c.jpg",
+        "timestamp": 1798370400.0
     },
     {
         "id": "45ceb0bb1d",
@@ -5451,41 +5487,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFJBTnVEV1lXRUFRaXNURWlVVFdCS21abkU5MFNnZ2tXUlN2Zy1rbnZhUGN0N193UFowYWo3ckNYUkRNeXdaZ0d3WG05cURqTWVNcTFzeEpMVmM5MGc0Q2o2YWp5aWdSUzZSM0JrdmRDcUhTOHBTcmVWR0JlY2ltcmRfWVpURkRMbnhlU0xQcUlZWmd6akdmUzNZQ2RiZ0ZfSlNR",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798181668.0
-    },
-    {
-        "id": "e264b846aa",
-        "title_fa": "سپاه پاسداران حکومت طالبان را فاسد خواند",
-        "title_en": "Iran’s IRGC Calls First Taliban Rule \"Autocratic and Corrupt\"",
-        "summary": [
-            "سپاه در ارزیابی جدید خود، ساختار قدرت طالبان را استبدادی و آغشته به فساد دانسته است",
-            "این موضع‌گیری نشان‌دهنده شکاف عمیق و رقابت پشت پرده تهران با حاکمان کابل است"
-        ],
-        "impact": "افزایش تنش‌های مرزی و سیاسی میان تهران و کابل در آینده نزدیک",
-        "tag": "نیابتی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "thekabultribune.com",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fSU5BbVctbERhcHFSOE1zaEVGbjB3VnZzVnBoRUVxX2pkd1dOV0xueFQ5cFhDblk1V1N1bkRuSGxPbzlXQXlVdVJEcXdZems?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fSU5BbVctbERhcHFSOE1zaEVGbjB3VnZzVnBoRUVxX2pkd1dOV0xueFQ5cFhDblk1V1N1bkRuSGxPbzlXQXlVdVJEcXdZems",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798181059.0
-    },
-    {
-        "id": "ee4772fb12",
-        "title_fa": "متلک‌پراکنی دیپلماتیک سفارت ج.ا به وزیر خزانه‌داری جدید آمریکا",
-        "title_en": "Iran's embassy mocks Scott Bessent on Christmas Day: 'Completely ruined your sleep and appetite'",
-        "summary": [
-            "سفارت ج.ا در آفریقای جنوبی در واکنش به موضع‌گیری‌های تند اسکات بسنت، وزیر خزانه‌داری آمریکا، با انتشار پیامی کلامی سعی کرد فشار تحریم‌ها را کم‌اهمیت جلوه دهد.",
-            "تمرکز ویژه بسنت بر مسدود کردن شریان‌های مالی و صادرات نفت ج.ا، مسئولان تهران را دست‌پاچه کرده و آن‌ها را به سمت جنگ روانی در شبکه‌های اجتماعی کشانده است."
-        ],
-        "impact": "تداوم و تشدید سیاست فشار حداکثری آمریکا بر شریان‌های ارزی ج.ا در دولت جدید.",
-        "tag": "دیپلماسی",
-        "urgency": 4,
-        "sentiment": -0.4,
-        "source": "International Business Times UK on MSN",
-        "url": "https://www.msn.com/en-gb/news/other/iran-s-embassy-mocks-scott-bessent-on-christmas-day-completely-ruined-your-sleep-and-appetite/ar-AA2kkQzn",
-        "clean_url": "https://www.msn.com/en-gb/news/other/iran-s-embassy-mocks-scott-bessent-on-christmas-day-completely-ruined-your-sleep-and-appetite/ar-AA2kkQzn",
-        "image": "http://www.bing.com/th?id=ONUT.yYyhgatptyDx-VfvzPy3vw&pid=News",
-        "timestamp": 1798179376.0
     }
 ]
