@@ -18,6 +18,24 @@
         "timestamp": 1798416054.0
     },
     {
+        "id": "51e0036fdc",
+        "title_fa": "ایران در سال ۲۰۲۶؛ دست‌وپنجه نرم کردن با جنگ و تحریم",
+        "title_en": "Yearender: Iran through 2026 -- weathering war and sanctions",
+        "summary": [
+            "سال ۲۰۲۶ برای جـمهوری اسـلامی با سایه سنگین جنگ و فشارهای اقتصادی شدید همراه بوده است.",
+            "خبرگزاری شین‌هوآ در گزارشی به بررسی وضعیت شکننده ساختار سیاسی و اقتصادی ایران در سال پیش رو پرداخته است."
+        ],
+        "impact": "تداوم بحران‌های انباشته، اقتصاد کشور را بیش از پیش در تنگنا قرار می‌دهد.",
+        "tag": "تحریم",
+        "urgency": 5,
+        "sentiment": -0.6,
+        "source": "Xinhua",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ul9Ud3FzNHZZUTczR0ZaVWp4V2JndWVIZDJWOG5MM1FuS2dRNmNuQlNaTGVIdXQzWDVzNHF3cVRRVzR6NkdhcWJSVFlJeWFYNVlhZ2Qxd0JJMzdJV2JnNEtoUUoycFVxVkowNzF4QUxlUGt0WHBXWk83TFM?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16Ul9Ud3FzNHZZUTczR0ZaVWp4V2JndWVIZDJWOG5MM1FuS2dRNmNuQlNaTGVIdXQzWDVzNHF3cVRRVzR6NkdhcWJSVFlJeWFYNVlhZ2Qxd0JJMzdJV2JnNEtoUUoycFVxVkowNzF4QUxlUGt0WHBXWk83TFM",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798408275.0
+    },
+    {
         "id": "ca1cd7f04b",
         "title_fa": "کمبود نیروی انسانی و تجهیزات نیروی هوایی آمریکا در جنگ با ایران",
         "title_en": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
@@ -5467,25 +5485,5 @@
         "clean_url": "https://www.middleeastmonitor.com/20261225-netanyahu-attacks-eisenkot-government-over-iran-calls-it-dangerous-we-were-ready-to-act-without-us-approval",
         "image": "http://www.bing.com/th?id=ONUT.H7A6SHICYsJPCW7UZ--j3Q&pid=News",
         "timestamp": 1798182600.0
-    },
-    {
-        "id": "04f474c979",
-        "title_fa": "گزارش ایران اینترنشنال از وضعیت مجتبی خامنه‌ای و نقش سپاه",
-        "title_en": "Khamenei adviser says Iran won't be fooled by Trump and Eisenkot",
-        "summary": [
-            "ایران اینترنشنال گزارش داد مجتبی خامنه‌ای از زمان حملات ۲۸ فوریه آمریکا و اسرائیل که به کشته شدن علی خامنه‌ای انجامید، در انظار عمومی دیده یا شنیده نشده و تصمیم‌هایش از طریق پیام‌های مکتوب خوانده می‌شود.",
-            "بر اساس تیتر این گزارش، یکی از مشاوران خامنه‌ای گفته است ایران فریب دونالد ترامپ و آیزنکوت را نخواهد خورد.",
-            "این رسانه می‌نویسد سپاه پاسداران طی چهار دهه به نهادی نظامی، اقتصادی، اطلاعاتی، سیاسی و عقیدتی تبدیل شده که توان بالایی در شکل‌دهی به رویدادها و محدود کردن گزینه‌های سیاسی دارد، اما لزوماً مرجع نهایی قدرت نیست.",
-            "به نوشته ایران اینترنشنال، قدرت در ایران میان مراکز هم‌پوشان تقسیم شده و با وجود رئیس‌جمهور و مجلس منتخب، صلاحیت نامزدها توسط شورایی مرتبط با رهبر تایید می‌شود و قدرتمندترین نهادها به رأی‌دهندگان پاسخگو نیستند."
-        ],
-        "impact": "بر اساس این گزارش، غیبت عمومی مجتبی خامنه‌ای هم‌زمان با پررنگ شدن نقش سپاه، نحوه تقسیم قدرت و تصمیم‌گیری در ساختار حاکمیتی ایران را تحت تاثیر قرار داده است.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.3,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612251581",
-        "clean_url": "https://www.iranintl.com/en/202612251581",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/b486100c0d8cfb2e70ed0f9e093f64a8005dae90-4960x3694.jpg?rect=18,0,4925,3694&w=320&h=240&q=90&fit=max&auto=format",
-        "timestamp": 1798181760.0
     }
 ]
