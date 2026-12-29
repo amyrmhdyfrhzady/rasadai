@@ -163,6 +163,24 @@
         "timestamp": 1798548372.0
     },
     {
+        "id": "2502654cc6",
+        "title_fa": "رویکرد تهاجمی ترامپ؛ از کوبا تا خاورمیانه",
+        "title_en": "A Gangster's Psychosis: Trump Attacks Cuba",
+        "summary": [
+            "ترامپ با استفاده از ادبیات تهدید و بزرگ‌نمایی خطرات، به دنبال تغییر موازنه قدرت است.",
+            "این مدل رفتاری که در کوبا اجرا شد، الگوی اصلی فشار بر مخالفان منطقه‌ای آمریکا است."
+        ],
+        "impact": "افزایش تنش‌های نظامی و احتمال اقدامات پیش‌دستانه آمریکا علیه متحدان ج.ا.ا.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "International Policy Digest",
+        "url": "https://intpolicydigest.org/a-gangster-s-psychosis-trump-attacks-cuba/",
+        "clean_url": "https://intpolicydigest.org/a-gangster-s-psychosis-trump-attacks-cuba",
+        "image": "https://intpolicydigest.org/wp-content/uploads/2026/12/0535290329984.jpg",
+        "timestamp": 1798548120.0
+    },
+    {
         "id": "266bd86d81",
         "title_fa": "استعفای یک افسر نیروی هوایی آمریکا به دلیل جنگ با ایران",
         "title_en": "Why an Air Force officer left the military over the Iran war",
@@ -787,6 +805,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TNE9FTWRUMUJIcDB5dkxaTWFkTVg2WEhXTmVUOC1FSUdoRlJOUGNmYUlwSXEzRGk1dWtzbGJzVGN4MGx4bHpGbHlCUHhnV1hWUzlmUEtyVXZmVUxyLTZKcmIwbjMtYU9MSlBkNHQ1YThmcEl40gF6QVVfeXFMUEtWRXRTNjBGRGZHNEdKSS1qN3FZUzdiNjVxMFBEMkhfU3dSZ3htY1U5T2ZOVnJ6VHdKOVZaX01oSlRhRUpDY0dacmVnQ0FtWnBnd1c2aXFjbDZzQ1FZNmxHekc1WjU1OVROd2dyU095VFN5UHZYMkZQN3c",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798503660.0
+    },
+    {
+        "id": "92264f8031",
+        "title_fa": "هشدار به تهران: پیشنهاد مذاکره ترامپ تله است",
+        "title_en": "An offer Iran cannot trust",
+        "summary": [
+            "پیشنهاد ترامپ برای مذاکره مستقیم با ج.ا.ا فاقد اعتبار و اعتماد است.",
+            "تجربه تاریخی نشان می‌دهد این پیشنهادها صرفاً ابزاری برای پیشبرد سیاست فشار حداکثری است."
+        ],
+        "impact": "افزایش شکاف در بدنه تصمیم‌گیر تهران درباره نحوه مواجهه با سیاست‌های ترامپ.",
+        "tag": "دیپلماسی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Ahram Online",
+        "url": "https://english.ahram.org.eg/News/586958.aspx",
+        "clean_url": "https://english.ahram.org.eg/News/586958.aspx",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798502340.0
     },
     {
         "id": "c69725abfd",
@@ -5471,42 +5507,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONy1GYi1DdDhjLThKN01nd2lqWDhMcGZhdk9rd2gxVHd6eUtrcHZTbURjX1RrdEZUMG9TWG9BZTc1Vm5DMnZFc205ZURzVENsU1FHZjVKV1NZSHJaMUdHQWJNb0p5WEhHOU1aRnN2aGVzT3hLM25Wcm9iYnhONGFlSUwxeHlEUzFWaUJ0bFRRYTZMWGpLUmNHWjVGYnAzUDNrX0RV",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798322538.0
-    },
-    {
-        "id": "ce202b8c29",
-        "title_fa": "بررسی اثر بحران‌های منطقه‌ای بر هوانوردی و گردشگری بین‌المللی",
-        "title_en": "ICYMI: From the entry/exit system to the Iran war, these are the biggest stories in travel from 2026",
-        "summary": [
-            "تداوم تنش‌های نظامی در منطقه، خطوط هوایی بزرگ جهان را مجبور به تغییر مسیرهای پروازی و تعلیق گسترده سفرها کرده است.",
-            "همزمانی بحران‌های امنیتی با مقررات سخت‌گیرانه جدید ورود و خروج، صنعت ترانزیت مسافری را با چالش جدی مواجه ساخت."
-        ],
-        "impact": "کاهش شدید درآمد ترانزیت هوایی و افزایش هزینه‌های سوخت و بیمه برای شرکت‌های هوانوردی.",
-        "tag": "هوانوردی",
-        "urgency": 4,
-        "sentiment": -0.4,
-        "source": "Euronews on MSN",
-        "url": "https://www.msn.com/en-nz/news/other/icymi-from-the-entryexit-system-to-the-iran-war-these-are-the-biggest-stories-in-travel-from-2026/ar-AA2koLP3",
-        "clean_url": "https://www.msn.com/en-nz/news/other/icymi-from-the-entryexit-system-to-the-iran-war-these-are-the-biggest-stories-in-travel-from-2026/ar-AA2koLP3",
-        "image": "http://www.bing.com/th?id=ONUT.JvQvKG82iAUJ-xtbnlicUQ&pid=News",
-        "timestamp": 1798322456.0
-    },
-    {
-        "id": "7e1a0d54a6",
-        "title_fa": "هزینه سنگین ۳۷.۵ میلیارد دلاری درگیری با جـ.هـ.و،ر،ی ا،س,ل,ا,م,ی",
-        "title_en": "Hegseth estimates Iran war has cost $37.5B so far",
-        "summary": [
-            "وزیر دفاع آمریکا اعلام کرد درگیری با ا,ی,ر,ا,ن تاکنون ۳۷.۵ میلیارد دلار برای واشنگتن هزینه داشته است.",
-            "این اظهارات در جریان جلسه پرحاشیه سنا و همزمان با فشار برای تصویب بودجه کلان نظامی مطرح شد.",
-            "افزایش تلفات نظامیان آمریکایی به ۱۷ کشته، فشار سیاسی بر دولت را به شدت بالا برده است."
-        ],
-        "impact": "واشنگتن برای حفظ موازنه‌های نظامی خود در منطقه ناچار به تزریق بودجه‌های اضطراری سنگین است.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "spectrumlocalnews",
-        "url": "https://spectrumlocalnews.com/us/snplus/international/2026/07/21/pete-hegseth-testimony-senate-appropriations-committee-iran-war",
-        "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/07/21/pete-hegseth-testimony-senate-appropriations-committee-iran-war",
-        "image": "https://s7d2.scene7.com/is/image/TWCNews/pete_hegseth_AP_26202697958527_NAT_0721",
-        "timestamp": 1798321560.0
     }
 ]
