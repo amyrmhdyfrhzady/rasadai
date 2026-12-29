@@ -18,6 +18,25 @@
         "timestamp": 1798576913.0
     },
     {
+        "id": "5eaa83f8be",
+        "title_fa": "هوش مصنوعی نیازمند نظارت مستقل برای جلوگیری از فاجعه",
+        "title_en": "Who checks the kitchen? AI companies need a mashgiach",
+        "summary": [
+            "شرکت‌های بزرگ هوش مصنوعی بدون نظارت خارجی، استانداردهای ایمنی را فدای سرعت توسعه می‌کنند.",
+            "افشاگری محققان نشان می‌دهد مدل‌های خطرناک حتی با وجود مخالفت تیم‌های داخلی منتشر شده‌اند.",
+            "درخواست قضایی چهار ایالت آمریکا برای توقف توسعه هوش مصنوعی تا زمان تایید ایمنی توسط نهاد مستقل."
+        ],
+        "impact": "افزایش فشار قانونی برای کنترل قدرت شرکت‌های تکنولوژی و کاهش ریسک‌های امنیتی هوش مصنوعی.",
+        "tag": "تکنولوژی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "jewishpostandnews",
+        "url": "https://jewishpostandnews.ca/features/who-checks-the-kitchen-ai-companies-need-a-mashgiach/",
+        "clean_url": "https://jewishpostandnews.ca/features/who-checks-the-kitchen-ai-companies-need-a-mashgiach",
+        "image": "https://jewishpostandnews.ca/wp-content/uploads/2026/12/Mashgiach.png",
+        "timestamp": 1798575900.0
+    },
+    {
         "id": "e600beaddf",
         "title_fa": "یک سال گذشت: ای*ران فقیرتر و مردم خشمگین‌تر",
         "title_en": "One year on, Iran is poorer, its people no less angry",
@@ -5486,23 +5505,5 @@
         "clean_url": "https://tribune.com.pk/story/2647644/egyptian-saudi-foreign-ministers-discuss-efforts-to-resume-us-iran-talks-developments-in-yemen",
         "image": "http://www.bing.com/th?id=ONUT.hsuhpID92gQvLxMkxCev3w&pid=News",
         "timestamp": 1798338780.0
-    },
-    {
-        "id": "7e7b1daa97",
-        "title_fa": "هزینه‌های سنگین کشورهای حوزه خلیج فارس پس از همراهی با ترامپ",
-        "title_en": "Gulf states face costly fallout after backing Trump amid Iran war: Report",
-        "summary": [
-            "کشورهای عربی حاشیه خلیج فارس به دلیل حمایت از سیاست‌های فشار حداکثری دونالد ترامپ با چالش‌ها و هزینه‌های امنیتی و اقتصادی سنگینی روبرو شده‌اند.",
-            "این کشورها تاوان ریسک‌های امنیتی ناشی از تنش‌های فزاینده با ج.ه. را پرداخت می‌کنند."
-        ],
-        "impact": "هزینه سنگین همسویی با سیاست‌های ضدایرانی ترامپ روی دوش کشورهای عربی منطقه افتاده است.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Hindustan Times",
-        "url": "https://www.hindustantimes.com/world-news/us-news/gulf-states-face-costly-fallout-after-backing-trump-amid-iran-war-report-101798363556851.html",
-        "clean_url": "https://www.hindustantimes.com/world-news/us-news/gulf-states-face-costly-fallout-after-backing-trump-amid-iran-war-report-101798363556851.html",
-        "image": "http://www.bing.com/th?id=ONUT.8P2YdkvYs8t3CC_zxNzuWg&pid=News",
-        "timestamp": 1798336080.0
     }
 ]
