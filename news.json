@@ -1,5 +1,25 @@
 [
     {
+        "id": "449807d698",
+        "title_fa": "گزارش ایران‌اینترنشنال: بیکاری کارگران و پیمانکاری پارس جنوبی",
+        "title_en": "Blackouts cost Iran's workers their jobs as middlemen keep grip on South Pars",
+        "summary": [
+            "به گزارش ایران‌اینترنشنال به نقل از خبرگزاری ایلنا، نمایندگان کارگری اعلام کرده‌اند کمبود انرژی در ایران باعث از دست رفتن شیفت‌ها و مشاغل کارگران صنعتی شده است.",
+            "حشمت‌الله سلیمانی، رئیس انجمن صنفی کارگران پالایشگاه چهارم پارس جنوبی، به ایلنا گفت در ماه آذر پرداخت مستقیم دستمزد انجام نشد و شرکت‌های پیمانکاری واسطه همچنان در جای خود باقی هستند.",
+            "سلیمانی با اشاره به فعالیت کارگران پیمانکاری این مجتمع گازی در عسلویه، در شرایط سخت و دور از خانواده، افزود آنان از پرداخت‌های عملکردی که کارکنان رسمی دریافت می‌کنند، محروم‌اند.",
+            "در تهران و اطراف آن نیز، بنا بر همین گزارش، قطعی برق و محدودیت‌های گاز شماری از واحدهای صنعتی کوچک را به تعطیلی کشانده است."
+        ],
+        "impact": "بنا بر گزارش ایلنا و ایران‌اینترنشنال، محدودیت انرژی و ادامه حضور پیمانکاران واسطه، درآمد و امنیت شغلی کارگران صنعتی و کسب‌وکارهای کوچک اطراف تهران را تحت فشار گذاشته است.",
+        "tag": "انرژی",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612295268",
+        "clean_url": "https://www.iranintl.com/en/202612295268",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/2311dde07a51428a11f9809d45a055c93808e587-1160x774.jpg?rect=0,1,1160,773&w=480&h=320&q=90&fit=max&auto=format",
+        "timestamp": 1798533180.0
+    },
+    {
         "id": "ac98a57653",
         "title_fa": "امتناع وال استریت ژورنال از اصلاح خطا درباره حوثی‌ها",
         "title_en": "WSJ Refuses to Correct Line Leaving Israel Out of Houthis’ Entry into 2026 Iran War",
@@ -5482,23 +5502,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-earned-4-billion-a-month-from-oil-trump-s-blockade-has-cut-that-to-almost-nothing/ar-AA2knOlW",
         "image": "http://www.bing.com/th?id=ONUT.iF7rF2QWOdrFpWVIFiMgKg&pid=News",
         "timestamp": 1798295720.0
-    },
-    {
-        "id": "2ed674bd43",
-        "title_fa": "خطر تله سیاسی ترامپ برای دموکرات‌ها بر سر پرونده ایران",
-        "title_en": "Democrats Risk Owning Trump's Iran War Disaster if They End It Too Soon",
-        "summary": [
-            "حزب دموکرات نگران است که توقف زودهنگام سیاست‌های سخت‌گیرانه در قبال جـ.ـمـ.ـهـ.ـوری اسـ.ـلا‌مـ.ـی به پای آن‌ها نوشته شود.",
-            "واشنگتن در حال سنگین‌کردن هزینه‌های سیاسی و امنیتی هرگونه عقب‌نشینی در برابر تهران است."
-        ],
-        "impact": "دولت آمریکا ناچار است هزینه‌های سیاسی تصمیمات خود درباره ایران را مدیریت کند.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "The Fulcrum",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3l5SVlCTmdXdjB3aWlWaXpHWThOSW9iOUZ2aGlVWC10dVAwVnc3REM0TFZYLU5hLXFPWTJqejFBZGFaeklVcGg5bm5RSFBUd19pZWFXRm9aam4zcERNVGN4dnRNS2ZiVVNQazlJYnVlNW9OamlwZ2QzLXQwV3QzNHpZU1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3l5SVlCTmdXdjB3aWlWaXpHWThOSW9iOUZ2aGlVWC10dVAwVnc3REM0TFZYLU5hLXFPWTJqejFBZGFaeklVcGg5bm5RSFBUd19pZWFXRm9aam4zcERNVGN4dnRNS2ZiVVNQazlJYnVlNW9OamlwZ2QzLXQwV3QzNHpZU1E",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798294657.0
     }
 ]
