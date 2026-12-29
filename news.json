@@ -182,6 +182,44 @@
         "timestamp": 1798516740.0
     },
     {
+        "id": "e69c0da81e",
+        "title_fa": "اولویت‌بندی بودجه نظامی در اوج فروپاشی اقتصادی",
+        "title_en": "Iran's economy is in crisis. It is still bolstering military spending as US war continues.",
+        "summary": [
+            "اختصاص ۱۳ درصد از بودجه کشور به بخش نظامی با وجود تورم افسارگسیخته و کاهش درآمدهای نفتی.",
+            "تداوم تولید موشک و پهپاد در حالی که معیشت مردم زیر چرخ‌دنده‌های تحریم له شده است.",
+            "تلاش برای حفظ قدرت نظامی به قیمت قربانی کردن ثبات اقتصادی و رفاه عمومی."
+        ],
+        "impact": "تشدید فشار اقتصادی بر مردم برای تامین هزینه‌های ماجراجویی‌های نظامی و نیابتی.",
+        "tag": "اقتصاد",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "International Business Times on MSN",
+        "url": "https://www.msn.com/en-us/news/other/irans-economy-is-in-crisis-it-is-still-bolstering-military-spending-as-us-war-continues/ar-AA2kxil9",
+        "clean_url": "https://www.msn.com/en-us/news/other/irans-economy-is-in-crisis-it-is-still-bolstering-military-spending-as-us-war-continues/ar-AA2kxil9",
+        "image": "http://www.bing.com/th?id=ONUT.w1-DETcFV3sZGRdn6Ijduw&pid=News",
+        "timestamp": 1798515602.0
+    },
+    {
+        "id": "715dad321e",
+        "title_fa": "بحران شکاف عمیق میان حاکمیت و جامعه در ایران",
+        "title_en": "Iranian MP says US aims to sideline Iraqi militias ahead of possible Iran strike",
+        "summary": [
+            "هادی خانیکی اعتراف کرد که تبعیض سیستماتیک، اعتماد عمومی را به نقطه فروپاشی رسانده است.",
+            "نهادهای واسط و احزاب سیاسی به ابزارهای دستوری تبدیل شده و کارکرد خود را از دست داده‌اند.",
+            "سرمایه اجتماعی در ج.ا.ا به شدت افت کرده و جامعه نسبت به آینده دچار سردرگمی مطلق است."
+        ],
+        "impact": "فقدان پشتوانه مردمی، توان بازدارندگی داخلی حاکمیت را در برابر بحران‌های احتمالی به شدت کاهش می‌دهد.",
+        "tag": "اجتماعی",
+        "urgency": 5,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612291797",
+        "clean_url": "https://www.iranintl.com/en/202612291797",
+        "image": "http://www.bing.com/th?id=ONUT.8CHIXmKh4yCsbQjiATGFKQ&pid=News",
+        "timestamp": 1798515300.0
+    },
+    {
         "id": "95d598cd88",
         "title_fa": "یادآوری خیزش‌های دسامبر؛ کابوس همیشگی ج.ا",
         "title_en": "December Marks the Anniversaries of Three Momentous Uprisings in Iran",
@@ -5466,42 +5504,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/the-us-naval-blockade-is-strangling-iran-s-economy-and-even-tehran-s-budget-official-is-assuming-zero-oil-revenue-will-come-in-next-year/ar-AA2knRmz",
         "image": "http://www.bing.com/th?id=ONUT.5YgQQeR-YoamCUdRL86k-Q&pid=News",
         "timestamp": 1798301053.0
-    },
-    {
-        "id": "4fe7d3902e",
-        "title_fa": "هدایت شبکه تروریستی علیه منافع یهودی از خاک ایران",
-        "title_en": "Two Pakistanis in Iran accused of directing plot against Jewish sites in India",
-        "summary": [
-            "دو تبعه پاکستانی مقیم قم از سوی نیروی قدس سپاه برای حمله به مراکز یهودی در هند مامور شده بودند.",
-            "متهمان از اعضای سابق تیپ زینبیون هستند و سه شهروند هندی را برای این عملیات استخدام کرده بودند."
-        ],
-        "impact": "افزایش فشارهای امنیتی بین‌المللی بر شبکه نیابتی ایران و تشدید نظارت بر تحرکات اتباع خارجی در قم.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Arab Times",
-        "url": "https://www.arabtimesonline.com/news/two-pakistanis-in-iran-accused-of-directing-plot-against-jewish-sites-in-india/",
-        "clean_url": "https://www.arabtimesonline.com/news/two-pakistanis-in-iran-accused-of-directing-plot-against-jewish-sites-in-india",
-        "image": "http://www.bing.com/th?id=ONUT._7bvHcIt2zfAI3fGH1-_EA&pid=News",
-        "timestamp": 1798300800.0
-    },
-    {
-        "id": "29495760a2",
-        "title_fa": "حمله هوایی به کاخ ریاست‌جمهوری و تاسیسات زیربنایی در صنعا",
-        "title_en": "Iran-backed Houthis Say Saudi Strikes Hit Presidential Palace, Power Plant in Sanaa",
-        "summary": [
-            "حوثی‌ها مدعی شدند عربستان کاخ ریاست‌جمهوری و نیروگاه برق صنعا را هدف قرار داده است.",
-            "این حملات در حالی رخ می‌دهد که تنش‌ها میان ریاض و نیروهای نیابتی ج.ا در یمن دوباره بالا گرفته است.",
-            "هدف قرار دادن زیرساخت‌های حیاتی نشان‌دهنده تغییر فاز درگیری‌ها به سمت تقابل مستقیم‌تر است."
-        ],
-        "impact": "افزایش ناامنی در یمن و احتمال گسترش دایره درگیری‌های منطقه‌ای به مرزهای عربستان.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Arab Times",
-        "url": "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/",
-        "clean_url": "https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa",
-        "image": "http://www.bing.com/th?id=ONUT.KZzLGFC78U39KhYjwfdEVg&pid=News",
-        "timestamp": 1798300800.0
     }
 ]
