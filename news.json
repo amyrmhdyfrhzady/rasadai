@@ -1,5 +1,23 @@
 [
     {
+        "id": "9404d32234",
+        "title_fa": "سناریوی جنگ فراگیر در خاورمیانه و تبعات آن بر امنیت منطقه",
+        "title_en": "Middle East in 2026: Wars spread, ceasefires falter and crises deepen",
+        "summary": [
+            "حملات نظامی گسترده آمریکا و اسرائیل به تاسیسات و مقامات ارشد ج.ا معادله امنیتی منطقه را به کلی تغییر داده است.",
+            "شکست آتش‌بس‌ها و گسترش درگیری‌ها به کشورهای حاشیه خلیج فارس، بازارهای انرژی را به شدت ناامن کرده است."
+        ],
+        "impact": "گسترش آتش جنگ به سراسر منطقه و بحران جدی در امنیت مسیرهای انرژی.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The Siasat Daily",
+        "url": "https://www.siasat.com/middle-east-in-2026-wars-spread-ceasefires-falter-and-crises-deepen-3607739/",
+        "clean_url": "https://www.siasat.com/middle-east-in-2026-wars-spread-ceasefires-falter-and-crises-deepen-3607739",
+        "image": "https://cdn.siasat.com/wp-content/uploads/2026/12/middle-east-wars-2026-feature.jpg",
+        "timestamp": 1798507800.0
+    },
+    {
         "id": "1f51f9654d",
         "title_fa": "آزمون سخت بازار رمزارزها در بحران جنگ با ایران",
         "title_en": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
@@ -238,6 +256,24 @@
         "timestamp": 1798480440.0
     },
     {
+        "id": "431d9218cf",
+        "title_fa": "توقف ۵۳ نفتکش در آب‌های ایران با تشدید محاصره دریایی",
+        "title_en": "At least 53 tankers carrying Iranian oil remain off Iran’s coast, UANI says",
+        "summary": [
+            "گروه اتحاد ضد ايران هسته‌اي تایید کرد که ۵۳ نفتکش حامل نفت و فرآورده‌های نفتی همچنان در سواحل ایران معطل مانده‌اند.",
+            "از اواسط تیرماه هیچ نفتکش بزرگی نتوانسته از محاصره دریایی آمریکا در خلیج عمان فرار کند."
+        ],
+        "impact": "فلج شدن صادرات نفت و تخلیه نشدن محموله‌های انرژی ایران زیر فشار نظامی آمریکا.",
+        "tag": "نفت",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612298442",
+        "clean_url": "https://www.iranintl.com/en/202612298442",
+        "image": "http://www.bing.com/th?id=ONUT.bmn-xJzKFdisAn8n-Qvvug&pid=News",
+        "timestamp": 1798479660.0
+    },
+    {
         "id": "45ee441d22",
         "title_fa": "ادعای تسنیم درباره دیدار محرمانه مرعشی با ویتکاف",
         "title_en": "IRGC-linked media claims secret reformist-Witkoff meeting in Turkey",
@@ -384,6 +420,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XRlZxOWhOV1hQakRITjRldFRaVHZGdUZEWDl6TFRuaVI2dzFXSEJ3Q2dNZHZLVVdTcEhOOGVnYnlwNVUtS1ZLWklCMVZvRE85YUdIbVg1NjBNUGlJaUN2bFp2bW1OUWlxZGFJREVTLWFVdWNlTERr",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798473865.0
+    },
+    {
+        "id": "0c1e0addef",
+        "title_fa": "تداوم ریسک‌های تنگه هرمز و بن‌بست در مذاکرات تهران و واشنگتن",
+        "title_en": "Oil steadies as Hormuz shipping risks persist, Iran talks remain stalled",
+        "summary": [
+            "قیمت نفت در بازار جهانی به دلیل ریسک‌های امنیتی تنگه هرمز و بی‌نتیجه ماندن مذاکرات مستقیم تثبیت شد.",
+            "تهران شرط بازگشایی تنگه هرمز را رفع تحریم‌ها عنوان کرده و واشنگتن نیز رویه نظارتی خود را حفظ کرده است."
+        ],
+        "impact": "حفظ قیمت بالای نفت در بازارهای جهانی و تداوم بلاتکلیفی اقتصادی.",
+        "tag": "ارز",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/oil-steadies-hormuz-shipping-risks-013029162.html",
+        "clean_url": "https://finance.yahoo.com/energy/articles/oil-steadies-hormuz-shipping-risks-013029162.html",
+        "image": "http://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News",
+        "timestamp": 1798473540.0
     },
     {
         "id": "b4d2437242",
@@ -5448,59 +5502,5 @@
         "clean_url": "https://ijr.com/journals/sandra-rhodes/islamic-revolutionary-guard-threatens-to-destroy-us-ai-infrastructure-09023fbc",
         "image": "http://www.bing.com/th?id=ONUT.VAffh8toaTAttpamiocY5Q&pid=News",
         "timestamp": 1798277760.0
-    },
-    {
-        "id": "1b75b8c0b3",
-        "title_fa": "تنش با ج.ا.ایران و فروپاشی توافق نفتی ریاض و مسکو",
-        "title_en": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso",
-        "summary": [
-            "درگیری نظامی در منطقه، توازن شکننده بازار نفت بین عربستان و روسیه را به هم می‌زند.",
-            "افزایش ریسک‌های امنیتی، استراتژی‌های هماهنگ اوپک‌پلاس را با چالش جدی روبرو کرده است."
-        ],
-        "impact": "بی‌ثباتی در قیمت جهانی نفت و احتمال تغییر در سیاست‌های تولیدی کشورهای صادرکننده.",
-        "tag": "انرژی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWZMaWpsUTZWSmZsY1lja0VrMXNQVExaWXRDNGtsckt5MG1aeE9lUUM1X2FoOWdzX3ltSkhFbVRkUDVfZkhydXpubS12dmtJNHlNRndnakpQQno0VmdWUHJkWHlHWGUtYkxOdktjTWF5LXBoZC1mSG5fcjVZZVVPM0s0cGNXdC04UEZDaU81MDJLb1EwelU3bGY2MHh3UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWZMaWpsUTZWSmZsY1lja0VrMXNQVExaWXRDNGtsckt5MG1aeE9lUUM1X2FoOWdzX3ltSkhFbVRkUDVfZkhydXpubS12dmtJNHlNRndnakpQQno0VmdWUHJkWHlHWGUtYkxOdktjTWF5LXBoZC1mSG5fcjVZZVVPM0s0cGNXdC04UEZDaU81MDJLb1EwelU3bGY2MHh3UQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798277652.0
-    },
-    {
-        "id": "85a99bc376",
-        "title_fa": "عقب‌نشینی وزارت خارجه از اظهارات جنجالی درباره فتوی هسته‌ای",
-        "title_en": "Iran's FM says nuclear fatwa is unchanged weeks after declaring it gone",
-        "summary": [
-            "عباس عراقچی طی مصاحبه‌ای ادعا کرد موضع اتمی حکومت بدون تغییر مانده است.",
-            "این سخنان در تضاد آشکار با اظهارات قبلی همین مقام ارشد درباره تغییر دکترین هسته‌ای مطرح شد."
-        ],
-        "impact": "تلاش دستگاه دیپلماسی برای کاهش فشارهای بین‌المللی با بازی با کلمات در خصوص برنامه اتمی.",
-        "tag": "هسته‌ای",
-        "urgency": 7,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612266000",
-        "clean_url": "https://www.iranintl.com/en/202612266000",
-        "image": "http://www.bing.com/th?id=ONUT.VWQhu9_KV2oXdLXRkXooyQ&pid=News",
-        "timestamp": 1798277160.0
-    },
-    {
-        "id": "895b965495",
-        "title_fa": "تنش در تنگه هرمز و اقدام متقابل علیه استرالیا",
-        "title_en": "Iran Declares Australian Navy ‘Terrorist Organization’, Four Tankers Hit Mines in Hormuz",
-        "summary": [
-            "نیروی دریایی استرالیا در پاسخ به قرار گرفتن سپاه در لیست سیاه، تروریستی اعلام شد.",
-            "برخورد چهار تانکر نفت‌کش با مین در تنگه هرمز، امنیت آبراه حیاتی انرژی را به شدت مختل کرد."
-        ],
-        "impact": "افزایش ریسک دریانوردی در خلیج فارس و جهش قیمت نفت در بازارهای جهانی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "Palestine Chronicle",
-        "url": "https://www.palestinechronicle.com/iran-declares-australian-navy-terrorist-organization-four-tankers-hit-mines-in-hormuz/",
-        "clean_url": "https://www.palestinechronicle.com/iran-declares-australian-navy-terrorist-organization-four-tankers-hit-mines-in-hormuz",
-        "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798276080.0
     }
 ]
