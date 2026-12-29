@@ -1,5 +1,23 @@
 [
     {
+        "id": "876ab83155",
+        "title_fa": "گزارش سی‌بی‌ان نیوز درباره روابط ایران و کوبا و وضعیت حزب‌الله",
+        "title_en": "Cuba-Iran Ties Cited in US Airstrike Aftermath; Analyst Claims Israel has Degraded Hezbollah Power in Lebanon",
+        "summary": [
+            "به گزارش شبکه خبری سی‌بی‌ان نیوز، در پی حملات هوایی ایالات متحده، روابط میان کوبا و ایران مورد توجه قرار گرفته است.",
+            "یک تحلیلگر در این گزارش مدعی شده است که اسرائیل توانسته قدرت حزب‌الله در لبنان را کاهش دهد."
+        ],
+        "impact": "بر اساس گزارش سی‌بی‌ان نیوز، تحولات پس از حملات هوایی آمریکا و کاهش توان حزب‌الله از محورهای اصلی ارزیابی‌های منطقه‌ای است.",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "CBN News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY08tY0x0M2FXa2U0TmhleHhDVG52RjVUUkFfelBvT0JMdHoyUnc5dWV2dDlkckQwM1RYZmtwQ0ZWMzk5cDFEQ3VLUWRGZVdJRXBXcEhlanF0SFJKNEFGUi0wbENDT055RDhZSWlMTFJKZDVTdnNTcWtKRUREdklyRnU0ekJoTXV0eDRTbXFVTHRJeXdOR3pjNjZmVkR0eGZQR1hfOXBtQUh2dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY08tY0x0M2FXa2U0TmhleHhDVG52RjVUUkFfelBvT0JMdHoyUnc5dWV2dDlkckQwM1RYZmtwQ0ZWMzk5cDFEQ3VLUWRGZVdJRXBXcEhlanF0SFJKNEFGUi0wbENDT055RDhZSWlMTFJKZDVTdnNTcWtKRUREdklyRnU0ekJoTXV0eDRTbXFVTHRJeXdOR3pjNjZmVkR0eGZQR1hfOXBtQUh2dw",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798538795.0
+    },
+    {
         "id": "bf39e6b8e6",
         "title_fa": "ارزیابی انرژی‌ناو از رویکرد رهبری جدید اسرائیل در قبال ایران",
         "title_en": "New Israeli Leadership May Temper Iran War, Not Its Path: Bousso",
@@ -235,6 +253,26 @@
         "clean_url": "https://www.siasat.com/middle-east-in-2026-wars-spread-ceasefires-falter-and-crises-deepen-3607739",
         "image": "https://cdn.siasat.com/wp-content/uploads/2026/12/middle-east-wars-2026-feature.jpg",
         "timestamp": 1798507800.0
+    },
+    {
+        "id": "3cd76563a3",
+        "title_fa": "واکنش فرمانده بسیج به آمریکا و گزارش‌هایی از مشکلات کارگران در ایران",
+        "title_en": "Iran’s Basij chief accuses US of trying to sow divisions and stir unrest in Iran",
+        "summary": [
+            "به گزارش ایران اینترنشنال، حسین طائب، فرمانده بسیج، در سالگرد اعتراضات سراسری، ایالات متحده را به تلاش برای ایجاد تفرقه میان مردم و مسئولان، برهم زدن امنیت و ترویج سبک زندگی آمریکایی متهم کرد.",
+            "بر اساس این گزارش، طائب همچنین آمریکا و اسرائیل را به تلاش برای تصرف نفت و دیگر منابع ایران متهم کرد و گفت که این دو کشور در رسیدن به اهداف خود ناکام مانده‌اند.",
+            "ایران اینترنشنال به نقل از نمایندگان کارگری گزارش داد که کمبود انرژی در ایران باعث از دست رفتن شیفت‌های کاری و مشاغل کارگران صنعتی شده است.",
+            "طبق اظهارات نمایندگان کارگری که در این گزارش بازتاب یافته، کارگران پیمانی در بزرگ‌ترین مجتمع گازی ایران همچنان وابسته به پیمانکاران واسطه هستند و در آذرماه پرداخت مستقیم دستمزد نداشته‌اند."
+        ],
+        "impact": "طبق گزارش ایران اینترنشنال، در حالی که فرمانده بسیج از ناکامی تهدیدات خارجی سخن می‌گوید، کمبود انرژی و تداوم حضور پیمانکاران فشار مستقیمی بر اشتغال و دستمزد کارگران وارد کرده است.",
+        "tag": "سیاسی و کارگری",
+        "urgency": 6,
+        "sentiment": -0.5,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612297698",
+        "clean_url": "https://www.iranintl.com/en/202612297698",
+        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
+        "timestamp": 1798506900.0
     },
     {
         "id": "1f51f9654d",
@@ -5465,41 +5503,5 @@
         "clean_url": "https://www.newser.com/story/402322/cruise-ship-passengers-record-us-warship-near-cuba.html",
         "image": "http://www.bing.com/th?id=ONUT.yYHs7Myor1oacVwNvFUYrQ&pid=News",
         "timestamp": 1798298820.0
-    },
-    {
-        "id": "3b531893aa",
-        "title_fa": "هشدار قانون‌گذاران آمریکایی درباره مداخله نظامی در کوبا",
-        "title_en": "Lawmakers warn Trump administration against military intervention in Cuba",
-        "summary": [
-            "سناتور بیل کاسیدی تاکید کرد هرگونه حمله پیشگیرانه به کوبا نیازمند مصوبه کنگره است.",
-            "واشنگتن تلاش می‌کند از تنش‌های نظامی بی‌محابا در حیاط خلوت خود جلوگیری کند."
-        ],
-        "impact": "محدود شدن دست‌باز دولت در اقدامات نظامی شتاب‌زده بدون تایید نمایندگان کنگره.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Politico",
-        "url": "https://www.politico.com/news/2026/12/26/lawmakers-warn-trump-cuba-01228109",
-        "clean_url": "https://www.politico.com/news/2026/12/26/lawmakers-warn-trump-cuba-01228109",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798297980.0
-    },
-    {
-        "id": "776493ff61",
-        "title_fa": "جنجال و درگیری لفظی میان چهره‌های رسانه‌ای آمریکا",
-        "title_en": "Radio Star Calls Out Mina Kimes for ‘Deep Throating’ Hot Dogs and Defending Pablo Torre Over Antisemitic Accusations",
-        "summary": [
-            "کرید کارتون در برنامه رادیویی خود به تندی از مینا کیمز بابت دفاع از پابلو توره انتقاد کرد.",
-            "این جنجال پس از اظهارات جنجالی توره درباره مالکان ورزشی و سیاست‌های اسرائیل شکل گرفت."
-        ],
-        "impact": "تشدید جنگ رسانه‌ای در حوزه ورزش و سیاست آمریکا.",
-        "tag": "رسانه",
-        "urgency": 3,
-        "sentiment": -0.5,
-        "source": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/general/articles/radio-star-calls-mina-kimes-230858022.html",
-        "clean_url": "https://sports.yahoo.com/general/articles/radio-star-calls-mina-kimes-230858022.html",
-        "image": "http://www.bing.com/th?id=ONUT.ixQ-lE6h6hJq6tMJJHlZ3A&pid=News",
-        "timestamp": 1798297740.0
     }
 ]
