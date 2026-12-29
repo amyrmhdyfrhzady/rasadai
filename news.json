@@ -18,6 +18,24 @@
         "timestamp": 1798534606.0
     },
     {
+        "id": "3d645fa3b7",
+        "title_fa": "صفحه گالری ویدیویی ستاد فرماندهی مرکزی آمریکا",
+        "title_en": "U.S. Central Command Video Gallery",
+        "summary": [
+            "طبق عنوان ثبت‌شده از وب‌سایت رسمی ستاد فرماندهی مرکزی آمریکا (U.S. Central Command)، این مورد تنها به صفحه گالری ویدیویی این نهاد نظامی اشاره دارد.",
+            "در متن ارسالی از این منبع هیچ خبر مشخص، بیانیه یا جزئیاتی درباره محتوای ویدیوها و زمان انتشار آن‌ها وجود ندارد."
+        ],
+        "impact": "بر اساس داده موجود، این صفحه یک لینک آرشیوی است و گزارش خبری، نظامی یا اقتصادی جدیدی را مطرح نمی‌کند.",
+        "tag": "آرشیو نظامی",
+        "urgency": 1,
+        "sentiment": 0.0,
+        "source": "U.S. Central Command (.mil)",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdUZpaEJ4VVFlR0lXZEx4Sk83c2RnN2hWVnl2WTZfaHo5MWNURElXQUVHd1VTS1lDMGtIOGhPZ2dPS2h5ZXlSWElqRndEV1RuWjJMNXZxaTdyUUJEVGdtQlIxV212UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdUZpaEJ4VVFlR0lXZEx4Sk83c2RnN2hWVnl2WTZfaHo5MWNURElXQUVHd1VTS1lDMGtIOGhPZ2dPS2h5ZXlSWElqRndEV1RuWjJMNXZxaTdyUUJEVGdtQlIxV212UQ",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798534586.0
+    },
+    {
         "id": "449807d698",
         "title_fa": "گزارش ایران‌اینترنشنال: بیکاری کارگران و پیمانکاری پارس جنوبی",
         "title_en": "Blackouts cost Iran's workers their jobs as middlemen keep grip on South Pars",
@@ -5483,23 +5501,5 @@
         "clean_url": "https://sports.yahoo.com/general/articles/radio-star-calls-mina-kimes-230858022.html",
         "image": "http://www.bing.com/th?id=ONUT.ixQ-lE6h6hJq6tMJJHlZ3A&pid=News",
         "timestamp": 1798297740.0
-    },
-    {
-        "id": "fd06345e10",
-        "title_fa": "هشدار گروه‌های مسلح به سفارت آمریکا همزمان با مذاکرات تهران",
-        "title_en": "Live - Iran-backed militia issues US embassy warning as Iraq holds talks in Tehran",
-        "summary": [
-            "گروه‌های نیابتی وابسته به حاکمیت د-ر-ا-ی-ر-ا-ن همزمان با رایزنی‌های بغداد در تهران، تهدیدهای مستقیمی علیه منافع و سفارت ایالات متحده مطرح کردند.",
-            "این تحرکات نشان می‌دهد که مسیر دیپلماسی منطقه‌ای همواره با اهرم فشار نظامی و تهدید امنیتی پیش برده می‌شود."
-        ],
-        "impact": "افزایش ریسک امنیتی برای حضور دیپلماتیک ایالات متحده در عراق.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798296382.0
     }
 ]
