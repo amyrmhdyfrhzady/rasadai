@@ -73,6 +73,24 @@
         "timestamp": 1798549200.0
     },
     {
+        "id": "4e1f356e0f",
+        "title_fa": "توجیهات دولت ترامپ برای حمله به کوبا",
+        "title_en": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
+        "summary": [
+            "دونالد ترامپ و مقامات ارشد دولت، حمله به یک کارخانه کشتی‌سازی در کوبا را به بهانه برنامه‌های پهپادی و موشکی این کشور انجام دادند.",
+            "دولت آمریکا دلایل متعددی برای این اقدام نظامی مطرح کرده تا افکار عمومی تردید خود را نسبت به این جنگ‌افروزی کنار بگذارد."
+        ],
+        "impact": "افزایش تنش‌های نظامی در منطقه و چالش دولت آمریکا در توجیه اقدامات جنگ‌طلبانه برای افکار عمومی.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "The Tribune-Democrat",
+        "url": "https://www.tribdem.com/news/latest_news/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes-from-drones-to-monroe-doctrine/article_032f7c75-3261-5662-a624-70730cfaa339.html",
+        "clean_url": "https://www.tribdem.com/news/latest_news/trump-officials-give-variety-of-reasons-to-justify-cuban-airstrikes-from-drones-to-monroe-doctrine/article_032f7c75-3261-5662-a624-70730cfaa339.html",
+        "image": "https://bloximages.chicago2.vip.townnews.com/tribdem.com/content/tncms/assets/v3/editorial/0/b4/0b4cd038-73ca-56da-913c-f7ade281b17c/6b33b6ee6efc3.image.jpg?resize=750,500",
+        "timestamp": 1798548420.0
+    },
+    {
         "id": "5253dfc374",
         "title_fa": "تلفات غیرنظامیان در خلیج فارس حین جنگ با ایــرآن",
         "title_en": "Civilian casualties in the Gulf during the Iran war: briefing",
@@ -5485,23 +5503,5 @@
         "clean_url": "https://www.iranintl.com/en/202612261288",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/7378a10910d79964dd1f07c8af86690ff3a7e0b1-1100x732.jpg?rect=49,34,1049,698&w=320&h=213&q=90&fit=max&auto=format",
         "timestamp": 1798316040.0
-    },
-    {
-        "id": "acd8a66bbb",
-        "title_fa": "حمله اسرائیل به حومه بیروت؛ هدف‌گیری فرمانده ارشد حزب‌الله",
-        "title_en": "Israel targets Hezbollah military official, the first strike near Lebanese capital in months",
-        "summary": [
-            "اسرائیل با شکستن سکوت چند ماهه، مستقیماً به نزدیکی پایتخت لبنان حمله کرد.",
-            "این اقدام نشان‌دهنده تغییر استراتژی اسرائیل از درگیری‌های مرزی به حذف مستقیم مهره‌های کلیدی در عمق خاک لبنان است."
-        ],
-        "impact": "افزایش شدید تنش‌ها و احتمال واکنش تلافی‌جویانه حزب‌الله در عمق خاک اسرائیل.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Politico",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONERibE9HaThPeUtOSWNRLWVFVjAxVEY2dkowREYzV3JRbEFDQUlHY0Zsd3RXNjQ4NWo3WjFYQWE3VUlycU1hXzM1TUM5WU9uTkg4a01venRzNzN3QmVvZUZ0eV9yN0huRnR5cm56Y25EUHRLZ2hfSjd4Q3IydzYtQnVxWERPY2EyYkdBNnVqRlBKT3EyQmY0WVZYZTJWaUdzbkluNkNnZktQM1dBRTE0LWtCYmVWckZMOXRxdlRBZEFNMUdpMlJyWXlxaDZYTXRtYkdvanowa2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONERibE9HaThPeUtOSWNRLWVFVjAxVEY2dkowREYzV3JRbEFDQUlHY0Zsd3RXNjQ4NWo3WjFYQWE3VUlycU1hXzM1TUM5WU9uTkg4a01venRzNzN3QmVvZUZ0eV9yN0huRnR5cm56Y25EUHRLZ2hfSjd4Q3IydzYtQnVxWERPY2EyYkdBNnVqRlBKT3EyQmY0WVZYZTJWaUdzbkluNkNnZktQM1dBRTE0LWtCYmVWckZMOXRxdlRBZEFNMUdpMlJyWXlxaDZYTXRtYkdvanowa2c",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798315980.0
     }
 ]
