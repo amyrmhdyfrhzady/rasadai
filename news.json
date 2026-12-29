@@ -37,6 +37,24 @@
         "timestamp": 1798513997.0
     },
     {
+        "id": "4f319adc97",
+        "title_fa": "انتخاب حمله محدود به کوبا توسط ترامپ",
+        "title_en": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+        "summary": [
+            "دونالد ترامپ دستور یک حمله نظامی محدود به خاک کوبا را صادر کرده است.",
+            "موج نااطمینانی‌ها درباره سناریوهای بعدی واشنگتن در قبال هاوانا به شدت بالا رفته است."
+        ],
+        "impact": "آغاز دور جدیدی از تنش‌های نظامی در حیاط خلوت ایالات متحده.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798512690.0
+    },
+    {
         "id": "fc2c53f48a",
         "title_fa": "جهش قیمت نفت همزمان با بن‌بست مذاکرات تهران و واشنگتن",
         "title_en": "Oil Rises Amid Diminished Prospects of U.S.-Iran Talks to End Conflict",
@@ -5481,23 +5499,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/3-young-children-and-a-woman-killed-2-other-children-wounded-in-florida-apartment-stabbing-police-say/ar-AA2knlDJ",
         "image": "http://www.bing.com/th?id=ONUT.0YpXn7pQJBSTCnqApnwHbw&pid=News",
         "timestamp": 1798290323.0
-    },
-    {
-        "id": "ab77d257a1",
-        "title_fa": "تیم ترامپ فشار سیاسی بر هاوانا را افزایش داد",
-        "title_en": "Trump aides ramp up Cuba rhetoric as U.S. calls military movement routine",
-        "summary": [
-            "مایک والتز، مقام ارشد تیم ترامپ اعلام کرد که کوبا بیش از هر زمان دیگری در انزوای دیپلماتیک قرار دارد.",
-            "مقامات آمریکایی همزمان تحرکات نظامی اخیر در منطقه را روتین خواندند."
-        ],
-        "impact": "سیگنال‌های فشار حداکثری دولت جدید آمریکا علیه متحدان منطقه‌ای تهران.",
-        "tag": "تحریم",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "The Washington Post",
-        "url": "https://www.washingtonpost.com/national-security/2026/12/26/trump-aides-ramp-up-cuba-rhetoric-us-calls-military-movement-routine/",
-        "clean_url": "https://www.washingtonpost.com/national-security/2026/12/26/trump-aides-ramp-up-cuba-rhetoric-us-calls-military-movement-routine",
-        "image": "http://www.bing.com/th?id=ONUT.tzpDf-cThlqWwfIfVBDvTA&pid=News",
-        "timestamp": 1798290300.0
     }
 ]
