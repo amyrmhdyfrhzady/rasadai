@@ -1,5 +1,23 @@
 [
     {
+        "id": "1fc001d372",
+        "title_fa": "شکست سیاست فشار ترامپ بر ساختارهای انقلابی",
+        "title_en": "Trump will fail in Cuba for the same reason he failed in Iran",
+        "summary": [
+            "دونالد ترامپ با تهدید تغییر رژیم و اقدامات نظامی در کوبا به دنبال تکرار سیاست‌های گذشته است.",
+            "ساختارهای حاکمیتی در ایران و کوبا به دلیل ریشه‌های انقلاب مردمی، در برابر فشارهای خارجی مقاومت سرسختانه‌ای دارند."
+        ],
+        "impact": "فشار حداکثری نظامی بدون درک ماهیت درونی حکومت‌ها راه به جایی نمی‌برد.",
+        "tag": "سیاست خارجی",
+        "urgency": 7,
+        "sentiment": -0.2,
+        "source": "The New Arab",
+        "url": "https://www.newarab.com/opinion/trump-will-fail-cuba-same-reason-he-failed-iran",
+        "clean_url": "https://www.newarab.com/opinion/trump-will-fail-cuba-same-reason-he-failed-iran",
+        "image": "https://www.newarab.com/sites/default/files/styles/large_16_9/public/2026-12/GettyImages-2311019367-(1)_0_0.jpg?h=199d8c1f&itok=Odp5X1nq",
+        "timestamp": 1798543980.0
+    },
+    {
         "id": "df6f842e3d",
         "title_fa": "تردید تهران به پیام صلح آمریکا همزمان با چالش اصلاح‌طلبان",
         "title_en": "Iran Casts Doubt on U.S. Peace Overture as Reformists Challenge Tehran’s Hard Line",
@@ -383,6 +401,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYmtYOS03QmFTdXBLNDBobXM4N0FNUHhlV0pPWXgyRGJzb3NwSUxxSVFNMDBfMHFlU1lSbXVfYXozLVdwd3VtY3NlSjdZMHlvZWllWTVrcWZ1Qk11VnA2V0VqZW9henJyNGw0dVVrdzR6XzNCRkNQLUVhZG9KNmdkS20xaDZBYWFtVGx5eThRcktmREk5RzdwRmNBVQ",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798498695.0
+    },
+    {
+        "id": "281bad2991",
+        "title_fa": "پایان عصر نتانیاهو و چالش‌های حیاتی اسرائیل",
+        "title_en": "Does the end of 2026 mark the beginning of an era for Israel?",
+        "summary": [
+            "سه ستون اصلی امنیت اسرائیل یعنی دموکراسی، قدرت نظامی و روابط راهبردی با آمریکا دستخوش تغییرات جدی شده است.",
+            "گذر از دوران بنیامین نتانیاهو به سمت یک فضای سیاسی جدید، با بحران‌های داخلی و انزوای فزاینده جهانی همزمان شده است."
+        ],
+        "impact": "اسرائیل در عرصه داخلی و منطقه‌ای با بی‌ثباتی ساختاری بی‌سابقه‌ای روبه‌رو است.",
+        "tag": "منطقه‌ای",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "The Jerusalem Post",
+        "url": "https://www.jpost.com/opinion/article-919479",
+        "clean_url": "https://www.jpost.com/opinion/article-919479",
+        "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752525",
+        "timestamp": 1798498680.0
     },
     {
         "id": "fdbf1016e9",
@@ -5467,42 +5503,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdHUyM01pbnZha0Z5VXlwenpmQ0R4VHlCV1BzSXowM3k3S2x6dFpUaDYyZER4dmt2LUxKdFBPU2ZQUkp2dGllNTFfeEFNcUlBV0Y3ZFdrcXJDT3M1Ny1VYVplRjdFNGt4MmRtSzUyZUwzRFBlTG5BNk1KMU5ubDRlbmFVbnZEY05SM2JWZW1ITmpEalN5dVlpQXpaOXJOQ3hGRHlrdnl5WS1NTndBa1VuRWlsQmZOZmx0ZHkzQ0VueUZaNjl0ZDBjSEh3UmpaUFVSTEdQRjhQSHpreEpxdEJLMFlsbVdzNXRjZVNuZkNibkhBY3o2SjVkcVFEX2xxblpTSUE",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798302519.0
-    },
-    {
-        "id": "f5ecd87da7",
-        "title_fa": "آماده‌باش نظامی آمریکا در نزدیکی کوبا همزمان با تهدید ترامپ",
-        "title_en": "Iran, Russian drones reportedly in Cuba, US flexes military muscle as Trump weighs attack",
-        "summary": [
-            "حضور پهپادهای ج.ا و روسیه در کوبا، واشنگتن را به واکنش نظامی واداشته است.",
-            "ترامپ با تغییر لحن، گزینه حمله به زیرساخت‌های نظامی را روی میز گذاشته است.",
-            "افزایش پروازهای سوخت‌رسانی در فلوریدا نشان‌دهنده آمادگی برای عملیات احتمالی است."
-        ],
-        "impact": "افزایش تنش در حیاط خلوت آمریکا، احتمال درگیری مستقیم نظامی را به شدت بالا برده است.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Times Now on MSN",
-        "url": "https://www.msn.com/en-in/news/news/iran-russian-drones-reportedly-in-cuba-us-flexes-military-muscle-as-trump-weighs-attack/ar-AA2ko6wh",
-        "clean_url": "https://www.msn.com/en-in/news/news/iran-russian-drones-reportedly-in-cuba-us-flexes-military-muscle-as-trump-weighs-attack/ar-AA2ko6wh",
-        "image": "http://www.bing.com/th?id=ONUT.M0z2gL_zwGdZi2EbZCJFNw&pid=News",
-        "timestamp": 1798301361.0
-    },
-    {
-        "id": "9f7ce7147b",
-        "title_fa": "فلج شدن مـالی جـمهوری اسـلامی زیر بار فشارهای نـظامی و تحریمی",
-        "title_en": "The US naval blockade is strangling Iran’s economy, and even Tehran’s budget official is assuming zero oil revenue will come in next year",
-        "summary": [
-            "سازمان برنامه و بودجه اعتراف کرده که بودجه سال آینده، سخت‌ترین شرایط را از زمان ملی شدن نفت دارد.",
-            "فروش نفت به صفر رسیده و فشار عملیاتی آمریکا اقتصاد مـقاوتی را زمین‌گیر کرده است."
-        ],
-        "impact": "خالی شدن کامل خزانه حکومت و ناتوانی در تامین هزینه‌های جاری و سرکوب.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "Fortune on MSN",
-        "url": "https://www.msn.com/en-us/news/other/the-us-naval-blockade-is-strangling-iran-s-economy-and-even-tehran-s-budget-official-is-assuming-zero-oil-revenue-will-come-in-next-year/ar-AA2knRmz",
-        "clean_url": "https://www.msn.com/en-us/news/other/the-us-naval-blockade-is-strangling-iran-s-economy-and-even-tehran-s-budget-official-is-assuming-zero-oil-revenue-will-come-in-next-year/ar-AA2knRmz",
-        "image": "http://www.bing.com/th?id=ONUT.5YgQQeR-YoamCUdRL86k-Q&pid=News",
-        "timestamp": 1798301053.0
     }
 ]
