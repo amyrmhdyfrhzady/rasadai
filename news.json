@@ -1,5 +1,24 @@
 [
     {
+        "id": "6bad7d5a49",
+        "title_fa": "تایید هویت دومین کشته انفجار خودرو در نزدیکی تهران",
+        "title_en": "Iran names second scientist killed in December 20 car bombing near Tehran",
+        "summary": [
+            "تسنیم وابسته به س-پ-ا-ه، علی‌اصغر ابهری را به عنوان دومین قربانی انفجار ۲۰ دسامبر معرفی کرد.",
+            "تغییر روایت رسمی از متخصص فناوری به عضو ب-س-ی-ج، نشان‌دهنده ابعاد امنیتی و اطلاعاتی این ترور است.",
+            "تداوم حملات به سوخت‌بران بلوچ توسط نیروهای امنیتی، نشان‌دهنده سرکوب سیستماتیک در مناطق مرزی است."
+        ],
+        "impact": "افزایش شکاف امنیتی و تشدید فضای سرکوب در مناطق مرزی و پایتخت.",
+        "tag": "امنیتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612304041",
+        "clean_url": "https://www.iranintl.com/en/202612304041",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/5512cd25fd380bd1ff1b7eae9affebc5db035f72-1200x799.jpg?rect=1,0,1199,799&w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798632000.0
+    },
+    {
         "id": "3d02459c2e",
         "title_fa": "گزارش اسرائیل هیوم: تسنیم اسرائیل را عامل مرگ دانشمند ایرانی دانست",
         "title_en": "Tasnim blames Israel for Iranian scientist car-blast death",
@@ -5482,24 +5501,5 @@
         "clean_url": "https://www.iranintl.com/en/202612270978",
         "image": "http://www.bing.com/th?id=ONUT.shK9NkcYrBWI3HjqedUWyg&pid=News",
         "timestamp": 1798365660.0
-    },
-    {
-        "id": "8929b4d348",
-        "title_fa": "سالگرد خونین اعتراضات و سرکوب مرگبار در جـمهوری اسـلامی",
-        "title_en": "Iran’s forbidden anniversary: 'If our children were Mossad agents, why fear our grief?'",
-        "summary": [
-            "خانواده‌های داغدار و کادرهای درمان شمار جانباختگان سرکوب‌های حکومتی را فراتر از پنجاه هزار نفر اعلام کرده‌اند.",
-            "مقامات ارشد آمریکا برآورد تلفات اعتراضات سراسری را بین نود تا صد هزار نفر تخمین زده‌اند.",
-            "دستگاه سرکوب حاکمیت با وجود آمارهای تکان‌دهنده، همچنان به روایت‌سازی‌های دروغین و تهدید بازماندگان ادامه می‌دهد."
-        ],
-        "impact": "تشدید خشم عمومی و عمیق‌تر شدن شکاف میان ملت و بدنه حاکمیت در آستانه سالگرد اعتراضات سراسری",
-        "tag": "سرکوب",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "The Jerusalem Post",
-        "url": "https://www.jpost.com/opinion/article-919471",
-        "clean_url": "https://www.jpost.com/opinion/article-919471",
-        "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/742950",
-        "timestamp": 1798365600.0
     }
 ]
