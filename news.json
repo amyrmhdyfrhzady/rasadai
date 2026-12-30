@@ -257,6 +257,25 @@
         "timestamp": 1798589448.0
     },
     {
+        "id": "68037174df",
+        "title_fa": "چالش‌های هولناک جﻤهوری اسلامی در افق ۲۰۲۷",
+        "title_en": "Iran faces a year of big questions and big choices",
+        "summary": [
+            "حکومت با ترکیبی از وحشت و بقا پس از ضربات سنگین سال‌های قبل دست‌وپنجه نرم می‌کند.",
+            "فروپاشی اقتصادی و فقر عمومی جامعه، انگیزه اعتراضات را به شدت بالا نگه داشته است.",
+            "دولت‌های منطقه به دلیل عدم فروپاشی حاکمیت، ناچار به دیپلماسی با تهران شده‌اند."
+        ],
+        "impact": "بقا در لبه تیغ بحران‌های داخلی و فشارهای فرسایشی خارجی.",
+        "tag": "سیاسی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "en.majalla",
+        "url": "https://en.majalla.com/node/335080/politics/iran-faces-year-big-questions-and-big-choices",
+        "clean_url": "https://en.majalla.com/node/335080/politics/iran-faces-year-big-questions-and-big-choices",
+        "image": "https://static.majalla.com/styles/800x418/public/2026-12/226137.jpeg?VersionId=YHx5ouTKMgr0RhQZ40HxF9iNmg_0v8rl",
+        "timestamp": 1798588800.0
+    },
+    {
         "id": "ad6e800872",
         "title_fa": "دور زدن تحریم‌های رمزارز توسط روسیه با روش‌های جدید",
         "title_en": "What Happens to Russia's Crypto Infrastructure if Sanctions Tighten Further?",
@@ -5485,23 +5504,5 @@
         "clean_url": "https://www.iranintl.com/en/202612273644",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/485f8058e5676c1a15fc541962c0965c4b7c391b-4208x2800.jpg?rect=4,0,4200,2800&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1798356180.0
-    },
-    {
-        "id": "c7b228e49e",
-        "title_fa": "بودجه جنگی ج.ا دو برابر شد",
-        "title_en": "Iran doubles its war budget, 'Missile production will continue around the clock'",
-        "summary": [
-            "تهران منابع مالی نظامی خود را به شدت افزایش داده است.",
-            "خطوط تولید موشک به صورت شبانه‌روزی و بدون وقفه فعال هستند."
-        ],
-        "impact": "تزریق منابع مالی کلان به صنایع موشکی با وجود بحران شدید اقتصادی.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Israel Hayom",
-        "url": "https://www.israelhayom.com/2026/12/27/iran-defense-budget-pezeshkian-missile-production/",
-        "clean_url": "https://www.israelhayom.com/2026/12/27/iran-defense-budget-pezeshkian-missile-production",
-        "image": "http://www.bing.com/th?id=ONUT.dErOTMCNaV0F0yPyzdUjTg&pid=News",
-        "timestamp": 1798355640.0
     }
 ]
