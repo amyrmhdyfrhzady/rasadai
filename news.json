@@ -366,6 +366,24 @@
         "timestamp": 1798631460.0
     },
     {
+        "id": "f16203824b",
+        "title_fa": "شکست حقوقی دولت ترامپ در پرونده سرویس پولی شبکه اجتماعی",
+        "title_en": "Donald Trump Suffers Court Blow Over $100K Wall Street Perk — Report",
+        "summary": [
+            "یک قناد فدرال درخواست دولت برای رد دعوای حقوقی علیه سرویس پولی تروث سوشال را رد کرد.",
+            "دادگاه تشخیص داد که ارائه دسترسی زودهنگام به اطلاعات بازار به شرکت‌های وال‌استریت احتمالا حقوق اساسی شاکیان را نقض کرده است."
+        ],
+        "impact": "چالش حقوقی برای مدل کسب‌وکار ارتباطی دولت و اتهام رانت‌خواری اطلاعاتی",
+        "tag": "ارز",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Reality Tea",
+        "url": "https://www.realitytea.com/2026/12/30/donald-trump-court-blow-wall-street-truth-social/",
+        "clean_url": "https://www.realitytea.com/2026/12/30/donald-trump-court-blow-wall-street-truth-social",
+        "image": "http://www.bing.com/th?id=ONUT.-3J0AhXkbehR7SG_m3flzA&pid=News",
+        "timestamp": 1798630500.0
+    },
+    {
         "id": "072405b5f3",
         "title_fa": "شکست حقوقی ترامپ در فروش دسترسی به تروث سوشال",
         "title_en": "Court rules Trump scheme to sell early access to his Truth Social posts unconstitutional",
@@ -588,6 +606,25 @@
         "timestamp": 1798619200.0
     },
     {
+        "id": "901d4cd604",
+        "title_fa": "حمله هوایی ترامپ به کوبا در کانون جنجال‌های حقوقی",
+        "title_en": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
+        "summary": [
+            "دونالد ترامپ حمله به تاسیسات نظامی و دریایی کوبا را کاملاً موفقیت‌آمیز خواند و هدف آن را نابودی برنامه موشکی و پهپادی هاوانا اعلام کرد.",
+            "سودابه دبیرکل سازمان ملل متحد و شماری از رهبران جهان این اقدام را نقض آشکار قوانین بین‌المللی دانستند.",
+            "قانون‌گذاران آمریکایی از هر دو حزب دموکرات و جمهوری‌خواه خواستار ارائه مجوزهای قانونی کنگره برای این عملیات شدند."
+        ],
+        "impact": "افزایش شکاف‌های سیاسی در واشنگتن و انزوای دیپلماتیک دولت ترامپ در سطح بین‌المللی",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "TIME",
+        "url": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/",
+        "clean_url": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law",
+        "image": "http://www.bing.com/th?id=ONUT.6jHfCGrMY0_qEkcQBDOBxg&pid=News",
+        "timestamp": 1798619160.0
+    },
+    {
         "id": "9ea39810fa",
         "title_fa": "بحران انرژی و توقف پروژه‌های گازرسانی روستایی",
         "title_en": "Saudi-led coalition says it intercepts two Houthi cruise missiles, vows response",
@@ -660,6 +697,24 @@
         "clean_url": "https://parsi.euronews.com/2026/12/30/kim-jong-un-north-korea-nuclear-expansion-us-strikes-iran-cuba-venezuela",
         "image": "https://www.bing.com/th?id=ONUT.nU11VsEFYEVFnCeQ10hBMg",
         "timestamp": 1798617069.9454386
+    },
+    {
+        "id": "1f31979fb9",
+        "title_fa": "پیش‌بینی‌های تنش‌زا برای آینده صنعت هوش مصنوعی",
+        "title_en": "Five Predictions for a Pivotal Year in AI",
+        "summary": [
+            "تحلیلگران پیش‌بینی می‌کنند دموکرات‌ها در سال پیش رو تحقیقات گسترده‌ای را علیه غول‌های فناوری حامی دولت آغاز خواهند کرد.",
+            "رسوایی‌های امنیتی و سیاسی شرکت‌های بزرگ تراشه‌سازی، صنعت فناوری را وارد بحران کرده است."
+        ],
+        "impact": "تشدید تقابل سیاسی میان دولت و شرکت‌های بزرگ فناوری در سیلیکون ولی",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.3,
+        "source": "TIME",
+        "url": "https://time.com/article/2026/12/30/ai-predictions-2027/",
+        "clean_url": "https://time.com/article/2026/12/30/ai-predictions-2027",
+        "image": "http://www.bing.com/th?id=ONUT.Hm3p8z06Kw3z3c9LaHIZPw&pid=News",
+        "timestamp": 1798616340.0
     },
     {
         "id": "173ed4473e",
@@ -5446,59 +5501,5 @@
         "clean_url": "https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-west-asia-trump-economic-pressure-iran-hormuz-tanker-attacks-20061174.htm",
         "image": "http://www.bing.com/th?id=ONUT.Ikxzc-ZMy6UIVUFMAdjE6A&pid=News",
         "timestamp": 1798391340.0
-    },
-    {
-        "id": "24ddb3d528",
-        "title_fa": "اعتراف نزدیکان ترامپ به چالش جنگ با ایران در انتخابات",
-        "title_en": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
-        "summary": [
-            "پسر دونالد ترامپ در گفتگو با چارلی کرک تأیید کرد که سایه جنگ با ایران کارزار انتخاباتی ۲۰۲۶ را بسیار دشوار کرده بود.",
-            "این موضع‌گیری هم‌راستا با انتقادات قبلی جی‌دی ونس، تلاش جناح ترامپ برای فاصله گرفتن از تبعات منفی تنش‌های نظامی را نشان می‌دهد."
-        ],
-        "impact": "هزینه‌های سیاسی جنگ برای حامیان دولت آمریکا برجسته شد.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
-        "clean_url": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
-        "image": "http://www.bing.com/th?id=ONUT.7n8rIW6J0gJkJAXxeekg-A&pid=News",
-        "timestamp": 1798391340.0
-    },
-    {
-        "id": "48aadccbb7",
-        "title_fa": "دورزدن فرماندهان آمریکایی در تصمیمات جنگی ترامپ و نتانیاهو",
-        "title_en": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war",
-        "summary": [
-            "پنتاگون از طرح‌های نظامی مشترک دونالد ترامپ و بنیامین نتانیاهو برای درگیری با ایـران بی‌خبر نگه داشته شده است.",
-            "این تصمیمات محرمانه نشان‌دهنده دور زدن ساختارهای رسمی نظامی ایالات متحده برای اجرای عملیات‌های ضربتی است."
-        ],
-        "impact": "افزایش ریسک درگیری نظامی ناخواسته و به هم ریختن محاسبات امنیتی منطقه.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798390736.0
-    },
-    {
-        "id": "ab3a59c1b9",
-        "title_fa": "بازی تاکتیکی ترامپ با صادرات تراشه‌های هوش مصنوعی به چین",
-        "title_en": "World in Brief: America strikes Cuba; Trump refuses to sign AI chip exports bill",
-        "summary": [
-            "دونالد ترامپ از امضای لایحه محدودیت صادرات تراشه‌های پیشرفته هوش مصنوعی به چین شانه خالی کرد، اما جلوی قانون شدن آن را هم نگرفت.",
-            "این مانور سیاسی دست واشنگتن را برای چانه‌زنی‌های آینده با پکن باز می‌گذارد و هم‌زمان اهرم فشار بر صنعت فناوری چین را حفظ می‌کند."
-        ],
-        "impact": "افزایش بلاتکلیفی غول‌های فناوری و تشدید تلاطم در بازار جهانی تراشه.",
-        "tag": "فناوری",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "The Economist",
-        "url": "https://www.economist.com/the-world-in-brief/2026/12/28/6d0a1da2-6302-4afd-809a-2ed095bdab48",
-        "clean_url": "https://www.economist.com/the-world-in-brief/2026/12/28/6d0a1da2-6302-4afd-809a-2ed095bdab48",
-        "image": "http://www.bing.com/th?id=ONUT.D7jYfZiNFakikEon7O1Ciw&pid=News",
-        "timestamp": 1798387200.0
     }
 ]
