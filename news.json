@@ -1,5 +1,24 @@
 [
     {
+        "id": "5a7438a0da",
+        "title_fa": "گزارش JNS از چرخش آمریکا به دکترین پیشگیری در کوبا",
+        "title_en": "The US attack on Cuba: America's adoption of Israel's prevention doctrine",
+        "summary": [
+            "پایگاه خبری جویش نیوز سندیکیت (JNS) در تحلیلی با استناد به تاریخ ۲۸ دسامبر ۲۰۲۶، مدعی حمله چهار جنگنده اف-۳۵ آمریکا به تأسیسات پهپادی و موشکی کوبا در کارخانه کشتی‌سازی دریایی هاوانا شده است.",
+            "این رسانه می‌نویسد این عملیات محدود، چرخش واشنگتن از بیش از شش دهه سیاست «مهار» به دکترین «پیشگیری» است و این رویکرد را با اصل امنیتی اسرائیل پس از حمله هفتم اکتبر ۲۰۲۳ حماس مقایسه می‌کند.",
+            "به ادعای این منبع، آمریکا پس از شکست خلیج خوک‌ها در ۱۹۶۱ و بحران موشکی ۱۹۶۲ روی این فرض تکیه داشت که کوبا می‌تواند دشمن باقی بماند اما خطرناک نشود؛ همان فرضی که به گفته نویسنده، اسرائیل نیز پیش از هفتم اکتبر درباره حماس داشت."
+        ],
+        "impact": "در تحلیل جویش نیوز سندیکیت، فاصله گرفتن واشنگتن از سیاست مهار سنتی و روی آوردن به اقدام پیشگیرانه علیه توان پهپادی و موشکی در ۹۰ مایلی کی‌وست فلوریدا، معادله امنیتی این منطقه را وارد مرحله تازه‌ای می‌کند.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.3,
+        "source": "Jewish News Syndicate",
+        "url": "https://www.jns.org/analysis/the-us-attack-on-cuba-americas-adoption-of-israels-prevention-doctrine",
+        "clean_url": "https://www.jns.org/analysis/the-us-attack-on-cuba-americas-adoption-of-israels-prevention-doctrine",
+        "image": "https://static.jns.org/dims4/default/36e23ad/2147483647/strip/true/crop/7386x4155+0+385/resize/1440x810!/format/webp/quality/90/?url=https://k2-prod-jns-prod.s3.us-east-1.amazonaws.com/brightspot/2f/fc/12e428aa4afc98cc1b1b7c753f08/gettyimages-2311013097.jpg",
+        "timestamp": 1798623120.0
+    },
+    {
         "id": "cf481f3645",
         "title_fa": "مرور دو دهه جنگ پنهان و نبرد اطلاعاتی موساد علیه ایران",
         "title_en": "Twenty years of the Mossad’s secret war against Iran",
@@ -5482,23 +5501,5 @@
         "clean_url": "https://spectrumlocalnews.com/us/snplus/international/2026/06/24/united-states-iran-nuclear-sites-israel-lebanon-strait-hormuz-negotiations-interim-deal",
         "image": "https://s7d2.scene7.com/is/image/TWCNews/nuclearboss_AP_26175170713571_NAT_062426",
         "timestamp": 1798359840.0
-    },
-    {
-        "id": "93a57ea9cc",
-        "title_fa": "غافلگیری ارتش آمریکا از طرح جنگ با ایران",
-        "title_en": "Trump, Netanyahu’s accelerated Iran war timeline left US military scrambling",
-        "summary": [
-            "ترامپ و نتانیاهو زمان‌بندی حمله به ایران را جلو انداخته و فرماندهان ارتش آمریکا را کاملاً غافلگیر کرده‌اند.",
-            "کمبود نیرو و وقت کافی برای آماده‌سازی، ستاد فرماندهی آمریکا را در وضعیت اضطراری قرار داده است."
-        ],
-        "impact": "آغاز تنش‌های نظامی با وجود عدم آمادگی کامل لجستیکی آمریکا",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.9,
-        "source": "The Jerusalem Post on MSN",
-        "url": "https://www.msn.com/en-au/news/other/trump-netanyahu-s-accelerated-iran-war-timeline-left-us-military-scrambling/ar-AA2kqBec",
-        "clean_url": "https://www.msn.com/en-au/news/other/trump-netanyahu-s-accelerated-iran-war-timeline-left-us-military-scrambling/ar-AA2kqBec",
-        "image": "http://www.bing.com/th?id=ONUT.DjRcgwt9ZwMlOsAVwowWvQ&pid=News",
-        "timestamp": 1798359446.0
     }
 ]
