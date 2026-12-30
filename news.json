@@ -254,6 +254,24 @@
         "timestamp": 1798570534.0
     },
     {
+        "id": "744fd12a18",
+        "title_fa": "لغو هشدار خطر در جازان همزمان با تهدیدات انصارالله",
+        "title_en": "Saudi Arabia lifts danger warning in Jazan after threats from Iran-backed Houthis",
+        "summary": [
+            "مقام‌های مدنی عربستان هشدار اضطراری در منطقه مرزی جازان را به سرعت لغو کردند.",
+            "گروه‌های نیابتی وابسته به ج.ا مدعی حمله به تاسیسات انرژی آرامکو شدند اما ریاض این ادعاها را تایید نکرد."
+        ],
+        "impact": "افزایش ناامنی در مسیرهای کشتیرانی دریای سرخ و واکنش سریع پدافندی عربستان.",
+        "tag": "نیابتی",
+        "urgency": 7,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612305893",
+        "clean_url": "https://www.iranintl.com/en/202612305893",
+        "image": "http://www.bing.com/th?id=ONUT.64-M4aRV-jhLxVKqvC8fwQ&pid=News",
+        "timestamp": 1798569540.0
+    },
+    {
         "id": "03ca50824c",
         "title_fa": "دور زدن تحریم‌های آمریـکا با شبکه پنهان مالی",
         "title_en": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
@@ -470,6 +488,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM1huRnZUcHl6cnFIbEY0b3RYY0F5enJQanlzbmoyeU9wY0R2ZVZfb1A3MTI4ZXlLbWhXcllNbkUxR0tYZ3VuOUhrc0lvQzJYdzNfV2lES0RQMVBPa0l3bC1nZFA4TDQ3VXREdzd3dkFoanhRZzZxY3V0QmQ0NlZ0OXV3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798549200.0
+    },
+    {
+        "id": "4ae1b28183",
+        "title_fa": "احتمال اقدام نظامی تازه ترامپ علیه ج.ا",
+        "title_en": "Trump eyes new military operation against Iran soon — Israeli TV",
+        "summary": [
+            "منابع تلویزیون اسرائیل از احتمال شروع عملیات نظامی بزرگ آمریکا علیه ج.ا در هفته‌های آینده خبر دادند.",
+            "مقام‌های ارشد واشنگتن و تل‌آویو رایزنی‌های فشرده‌ای را درباره سناریوهای نظامی و امنیتی آغاز کرده‌اند."
+        ],
+        "impact": "بالارفتن شدید ریسک‌های امنیتی و تنش نظامی در منطقه.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "TASS Russian News Agency",
+        "url": "https://tass.com/world/2243143",
+        "clean_url": "https://tass.com/world/2243143",
+        "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261230/1497697.jpg",
+        "timestamp": 1798549140.0
     },
     {
         "id": "4e1f356e0f",
@@ -5465,41 +5501,5 @@
         "clean_url": "https://ziare.com/cautare/întârziere-pag20",
         "image": "https://www.bing.com/th?id=ONUT.C5NGsKWZGKGvlLd42XPvaA",
         "timestamp": 1798350669.3539789
-    },
-    {
-        "id": "afdd5ff9eb",
-        "title_fa": "شکست حملات حوثی‌ها در تعز؛ عقب‌نشینی نیابتی‌ها",
-        "title_en": "Yemen's army says it repels Iran-backed Houthi attacks on multiple fronts in Taiz",
-        "summary": [
-            "ارتش یمن با پشتیبانی هوایی توانست حملات شبه‌نظامیان حوثی وابسته به ت,ه,ر,ا,ن را در چند جبهه دفع کند.",
-            "در این درگیری‌ها انبارهای مهمات و تجهیزات زرهی متعلق به نیروهای نیابتی هدف قرار گرفت و نابود شد."
-        ],
-        "impact": "تضعیف مواضع نیابتی‌های حوثی در یمن، زنجیره تامین فشار منطقه‌ای ج,ه,و,ر,ی ا,س,ل,ا,م,ی را مختل می‌کند.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612275390",
-        "clean_url": "https://www.iranintl.com/en/202612275390",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/485f8058e5676c1a15fc541962c0965c4b7c391b-4208x2800.jpg?rect=4,0,4200,2800&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1798350600.0
-    },
-    {
-        "id": "400538788e",
-        "title_fa": "بنیامین نتانیاهو: ایران به دنبال ترور من است",
-        "title_en": "‘Iran wants me dead’: Netanyahu says assassination threats keep him away from anti-government protests",
-        "summary": [
-            "نخست‌وزیر اسرائیل مدعی شد تهدیدات ترور مانع حضور او در تجمعات ضدحکومتی شده است.",
-            "این ادعا در شرایط اوج‌گیری تنش‌های امنیتی میان تل‌آویو و تهران مطرح شد."
-        ],
-        "impact": "افزایش سطح آماده‌باش حفاظتی مقامات ارشد اسرائیل در سایه جنگ سایه‌ها.",
-        "tag": "امنیتی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RVV9aWWJLWC1RWjlodnFIZ0w4UTB1dnluNTRvX01JX3ktSlFWUmp2YWdKRXkySnNLLUowVVFWRWZ3WU04a0ZaWnlsbDJyYVRYdVZuT2c4OA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RVV9aWWJLWC1RWjlodnFIZ0w4UTB1dnluNTRvX01JX3ktSlFWUmp2YWdKRXkySnNLLUowVVFWRWZ3WU04a0ZaWnlsbDJyYVRYdVZuT2c4OA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798349286.0
     }
 ]
