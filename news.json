@@ -1,5 +1,23 @@
 [
     {
+        "id": "ea6ae160be",
+        "title_fa": "بازگشایی فرودگاه‌های آسیب‌دیده از حملات",
+        "title_en": "Iran says all airports damaged in US, Israeli attacks have resumed operations",
+        "summary": [
+            "مقام‌های هوانوردی از ازسرگیری فعالیت تمامی فرودگاه‌های آسیب‌دیده در حملات ایالات متحده و اسرائیل خبر دادند.",
+            "این اقدام با هدف عادی‌سازی شرایط و جلوگیری از فلج شدن خطوط حمل‌ونقل هوایی انجام شده است."
+        ],
+        "impact": "بازگشت جریان پروازها به حالت عادی پس از یک دوره اختلال امنیتی",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.2,
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2tkSVZIOFR2V1pUazVaR3ZrUHVuM2pRX3hVMFU5SlhMeVBqMEdtOEZKR3ZMN0pjTl9MYV9HbjB6U2NHNkNJRXRwY0Zxal8zMy1IeWFlTnZfMUJSeXhrUUN0eFV1dXoyS0lQbG41Y05mZTNjbXJCRUpFaTFRdmlPZGNYSnNuRVFBeGo2aTVRRlZQSDd4RW1waUctV1FzazBZZ0NqOV8xRlVZalhpUm1ZZEpqU2xyVm0zUkkyUVNB?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2tkSVZIOFR2V1pUazVaR3ZrUHVuM2pRX3hVMFU5SlhMeVBqMEdtOEZKR3ZMN0pjTl9MYV9HbjB6U2NHNkNJRXRwY0Zxal8zMy1IeWFlTnZfMUJSeXhrUUN0eFV1dXoyS0lQbG41Y05mZTNjbXJCRUpFaTFRdmlPZGNYSnNuRVFBeGo2aTVRRlZQSDd4RW1waUctV1FzazBZZ0NqOV8xRlVZalhpUm1ZZEpqU2xyVm0zUkkyUVNB",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798663181.0
+    },
+    {
         "id": "bcfcf625fa",
         "title_fa": "فریاد انتقام از درون حاکمیت و اعتراف ظریف به بن‌بست منطقه‌ای",
         "title_en": "Khamenei's representative says revenge will heal Iran",
@@ -5483,24 +5501,5 @@
         "clean_url": "https://aawsat.com/شؤون-إقليمية/5357476-واشنطن-عرضت-على-طهران-محادثات-مباشرة-خلال-أيام-لتجنب-التصعيد",
         "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1927464.jpeg.webp?VersionId=ELFmQuy9ECRv8y.C0BJx0mkNAGtn_Ovj",
         "timestamp": 1798396140.0
-    },
-    {
-        "id": "f99f1d755f",
-        "title_fa": "فروپاشی اقتصادی سپاه و سقوط آزاد ریال",
-        "title_en": "Bessent 'congratulates' IRGC on rial being world's weakest currency in 2026",
-        "summary": [
-            "وزیر خزانه‌داری آمریکا اعلام کرد که ریال ضعیف‌ترین پول جهان در سال ۲۰۲۶ شده است.",
-            "با نابودی اقتصاد، توان مالی حکومت برای حمایت از نیروهای نیابتی تا سال آینده به صفر می‌رسد.",
-            "ادعاهای گذشته مقامات ارشد درباره قدرتمندسازی پول ملی مایه تمسخر بازارهای جهانی شده است."
-        ],
-        "impact": "ورشکستگی کامل مالی، حکومت را در تامین هزینه‌های داخلی و جنگ‌های نیابتی ناکام می‌گذارد.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "iranintl",
-        "url": "https://www.iranintl.com/en/202612272227",
-        "clean_url": "https://www.iranintl.com/en/202612272227",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/3f1a23ec9a9649bfdf02d4572827e64089a9831f-900x506.jpg?w=320&h=180&q=90&fit=max&auto=format",
-        "timestamp": 1798395480.0
     }
 ]
