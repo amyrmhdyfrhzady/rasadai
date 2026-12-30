@@ -311,6 +311,24 @@
         "timestamp": 1798631460.0
     },
     {
+        "id": "072405b5f3",
+        "title_fa": "شکست حقوقی ترامپ در فروش دسترسی به تروث سوشال",
+        "title_en": "Court rules Trump scheme to sell early access to his Truth Social posts unconstitutional",
+        "summary": [
+            "قاضی فدرال آمریکا طرح پولی دونالد ترامپ برای فروش دسترسی زودهنگام به اطلاعیه‌های رسمی دولتی را غیرقانونی اعلام کرد.",
+            "این طرح ماهانه صد هزار دلاری که از طریق پلتفرم تروث سوشال اجرا می‌شد، نقض آشکار متمم‌های اول و پنجم قانون اساسی شناخته شد."
+        ],
+        "impact": "این حکم دسترسی رانت‌گونه به اخبار دولت آمریکا را مسدود می‌کند.",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Common Dreams",
+        "url": "https://www.commondreams.org/newswire/court-rules-trump-scheme-to-sell-early-access-to-his-truth-social-posts-unconstitutional",
+        "clean_url": "https://www.commondreams.org/newswire/court-rules-trump-scheme-to-sell-early-access-to-his-truth-social-posts-unconstitutional",
+        "image": "https://www.commondreams.org/media-library/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vYXNzZXRzLnJibC5tcy82NjgzNzk4My9vcmlnaW4ucG5nIiwiZXhwaXJlc19hdCI6MTg1NDAwNzA1OH0.IJs35jaeCQ3jGYrrWjwnupdDJO4OtMUelRKt4Cngd3I/image.png?width=210",
+        "timestamp": 1798630440.0
+    },
+    {
         "id": "c648bd1471",
         "title_fa": "بررسی مسیر گذار از ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی در کنفرانس بین‌المللی",
         "title_en": "Iran's Next Uprising and the Path to Democratic Regime Change: International Conference Explores Prospects",
@@ -5484,23 +5502,5 @@
         "clean_url": "https://www.dawn.com/live/iran-israel-war",
         "image": "https://i.dawn.com/large/2026/12/22182832788d41c.webp",
         "timestamp": 1798384560.0
-    },
-    {
-        "id": "8aa9b4e644",
-        "title_fa": "درگیری خونین در تل‌آویو همزمان با اعتراضات ضددولتی",
-        "title_en": "13 Israeli police officers injured, 10 protesters arrested during anti-govt rally in Tel Aviv",
-        "summary": [
-            "هزاران نفر در تل‌آویو با نیروهای امنیتی درگیر شدند و بزرگراه آیالون را بستند.",
-            "این اعتراضات به زخمی شدن سیزده مامور پلیس و بازداشت ده معترض انجامید."
-        ],
-        "impact": "بالارفتن فشار داخلی بر کابینه اسرائیل همزمان با تنش‌های خارجی.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "Dawn",
-        "url": "https://www.dawn.com/news/2054159",
-        "clean_url": "https://www.dawn.com/news/2054159",
-        "image": "http://www.bing.com/th?id=ONUT.SEHh0TDW6NFKGyOvR06CVw&pid=News",
-        "timestamp": 1798379580.0
     }
 ]
