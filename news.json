@@ -384,6 +384,24 @@
         "timestamp": 1798630440.0
     },
     {
+        "id": "9ad21d9223",
+        "title_fa": "فلج‌شدن اقتصاد ایران و تعطیلی مراکز آموزشی به دلیل بحران انرژی",
+        "title_en": "Iran's deepening energy crisis paralyses economy as universities close",
+        "summary": [
+            "کمبود شدید انرژی و ناتوانی در تأمین سوخت، چرخ‌های اقتصاد کشور را از کار انداخته است.",
+            "تداوم این شرایط باعث تعطیلی دانشگاه‌ها و مراکز عمومی شده که بحران را وارد مرحله تازه‌ای کرده است."
+        ],
+        "impact": "فروپاشی تدریجی ساختارهای اقتصادی و اختلال کامل در زندگی روزمره شهروندان.",
+        "tag": "اقتصادی",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "ABC (Australian Broadcasting Corporation) on MSN",
+        "url": "https://www.msn.com/en-au/money/markets/irans-deepening-energy-crisis-paralyses-economy-as-universities-close/ar-AA2kCSid",
+        "clean_url": "https://www.msn.com/en-au/money/markets/irans-deepening-energy-crisis-paralyses-economy-as-universities-close/ar-AA2kCSid",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798629466.0
+    },
+    {
         "id": "c648bd1471",
         "title_fa": "بررسی مسیر گذار از ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی در کنفرانس بین‌المللی",
         "title_en": "Iran's Next Uprising and the Path to Democratic Regime Change: International Conference Explores Prospects",
@@ -5481,25 +5499,6 @@
         "url": "https://www.economist.com/the-world-in-brief/2026/12/28/6d0a1da2-6302-4afd-809a-2ed095bdab48",
         "clean_url": "https://www.economist.com/the-world-in-brief/2026/12/28/6d0a1da2-6302-4afd-809a-2ed095bdab48",
         "image": "http://www.bing.com/th?id=ONUT.D7jYfZiNFakikEon7O1Ciw&pid=News",
-        "timestamp": 1798387200.0
-    },
-    {
-        "id": "89c9d68657",
-        "title_fa": "بحران سربازی حریدی‌ها؛ استخوان در گلوی دولت جدید آیزنکوت",
-        "title_en": "POLITICAL OVERVIEW: 18 Days Into Eisenkot’s Government, Chareidim Await Resolution To Draft Crisis Despite Major Budgetary Pledges",
-        "summary": [
-            "با گذشت ۱۸ روز از آغاز به کار دولت آیزنکوت، بحران معافیت سربازی جریان‌های ارتدوکس به چالش اصلی ائتلاف تبدیل شده است.",
-            "تخصیص بودجه‌های سنگین چندصد میلیونی به مدارس دینی نتوانسته رضایت احزاب مذهبی را برای جلب همکاری کامل جلب کند.",
-            "تأخیر در تصویب قوانین حمایتی از طلاب یهودی، ثبات سیاسی کابینه جدید را در آستانه فروپاشی قرار داده است."
-        ],
-        "impact": "تشدید شکاف‌های داخلی در تل‌آویو می‌تواند به فروپاشی زودهنگام ائتلاف حاکم و ناتوانی در تصمیم‌گیری‌های کلان منجر شود.",
-        "tag": "سیاست داخلی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "The Yeshiva World",
-        "url": "https://www.theyeshivaworld.com/news/israel-news/2642204/political-overview-18-days-into-eisenkots-government-chareidim-await-resolution-to-draft-crisis-despite-major-budgetary-pledges.html",
-        "clean_url": "https://www.theyeshivaworld.com/news/israel-news/2642204/political-overview-18-days-into-eisenkots-government-chareidim-await-resolution-to-draft-crisis-despite-major-budgetary-pledges.html",
-        "image": "https://www.theyeshivaworld.com/wp-content/uploads/2026/11/AP26321816334773.jpg",
         "timestamp": 1798387200.0
     }
 ]
