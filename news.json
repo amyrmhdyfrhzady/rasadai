@@ -18,6 +18,24 @@
         "timestamp": 1798636929.0
     },
     {
+        "id": "8d23558fd9",
+        "title_fa": "تکذیب ادعای حضور پهپادهای ایران در کوبا از سوی نتانیاهو",
+        "title_en": "Netanyahu denies discussing Cuba threat with Trump after Iran drone report",
+        "summary": [
+            "دفتر نخست‌وزیری اسرائیل گزارش‌های مربوط به گفتگو با ترامپ درباره تهدید پهپادی ایران در کوبا را به شدت رد کرد.",
+            "رویترز پیش‌تر مدعی شده بود اطلاعات محرمانه‌ای درباره تجهیز کوبا به پهپادهای ایرانی به واشنگتن رسیده است."
+        ],
+        "impact": "این تکذیب‌نامه تلاش می‌کند تا از التهاب‌آفرینی پیرامون حضور نظامی ایران در حیاط خلوت آمریکا جلوگیری کند.",
+        "tag": "نظامی",
+        "urgency": 5,
+        "sentiment": -0.2,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612306231",
+        "clean_url": "https://www.iranintl.com/en/202612306231",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/4831921f7b0ea91a77ef50f5b4be40a46e27c89e-5203x3469.jpg?w=300&h=200&q=90&fit=crop&auto=format",
+        "timestamp": 1798635540.0
+    },
+    {
         "id": "ccd4628fb3",
         "title_fa": "ع عقب‌نشینی سئول پس از هشدار طهران در خلیج فارس",
         "title_en": "South Korea rules out involvement in Iran war after Tehran's warning",
@@ -5482,25 +5500,5 @@
         "clean_url": "https://www.rawstory.com/trump-iran-2678863216",
         "image": "http://www.bing.com/th?id=ONUT.KY22fJ8S_hO33fqeggpaHQ&pid=News",
         "timestamp": 1798368540.0
-    },
-    {
-        "id": "5308d94d91",
-        "title_fa": "تهدید پهپادی ایران در بیخ گوش آمریکا",
-        "title_en": "‘Kamikaze drones’ in Cuba could reach as far as NYC, but threat level is low: experts",
-        "summary": [
-            "اطلاعات ایالات متحده نشان می‌دهد که کوبا از سال ۲۰۲۳ حدود ۳۰۰ پهپاد ساخت ایران و روسیه را انبار کرده است.",
-            "پهپادهای انتحاری شاهد با برد بیش از ۱۵۰۰ مایل می‌توانند مناطقی از ایالات متحده را هدف قرار دهند.",
-            "کارشناسان نظامی معتقدند ار فرسوده کوبا توانایی اجرای موفقیت‌آمیز حملات دوربرد را ندارد.",
-            "دولت ترامپ در حال بررسی یک عملیات نظامی برای انهدام این تسلیحات در کوبا است."
-        ],
-        "impact": "احتمال اقدام نظامی پیشگیرانه ایالات متحده علیه انبار پهپادی در مرزهای جنوبی افزایش یافته است.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/27/world-news/kamikaze-drones-in-cuba-could-reach-as-far-as-nyc-but-threat-level-is-low-experts/",
-        "clean_url": "https://nypost.com/2026/12/27/world-news/kamikaze-drones-in-cuba-could-reach-as-far-as-nyc-but-threat-level-is-low-experts",
-        "image": "http://www.bing.com/th?id=ONUT.Cs4WwXV5jT6TKltvxHekPA&pid=News",
-        "timestamp": 1798368420.0
     }
 ]
