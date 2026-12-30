@@ -274,6 +274,24 @@
         "timestamp": 1798638517.0
     },
     {
+        "id": "d1fad86c8b",
+        "title_fa": "نشست اضطراری امنیت ملی آمریکا درباره ایران با حضور ترامپ",
+        "title_en": "Iran live updates: Trump expected to hold high-level nat'l security meeting on Iran",
+        "summary": [
+            "دونالد ترامپ نشست سطح بالایی را برای بررسی پرونده ایران برگزار می‌کند.",
+            "این جلسه نشان‌دهنده تمرکز دولت آمریکا بر اتخاذ تصمیمات جدید است."
+        ],
+        "impact": "افزایش فشار سیاسی و احتمال اقدامات سخت‌گیرانه علیه حکومت",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "ABC News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-live-updates-trump-expected-to-hold-high-level-nat-l-security-meeting-on-iran/ar-AA2k1Cg5",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-live-updates-trump-expected-to-hold-high-level-nat-l-security-meeting-on-iran/ar-AA2k1Cg5",
+        "image": "http://www.bing.com/th?id=ONUT.TzbUYoGq_zGUHxTcBJyDYw&pid=News",
+        "timestamp": 1798638249.0
+    },
+    {
         "id": "27a73bf66b",
         "title_fa": "عقب‌نشینی دولت عراق از پذیرش گروه‌های نایب ج.ا",
         "title_en": "Iran-backed militia says Iraq no longer needs it to fight Islamic State",
@@ -623,6 +641,25 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtamRNSlhsN293TkN4aGl0WjVxQUhGNUdISUp5WjZmTTJ3bmtNTzVoTXpQWEcySmVrblZ4R3RoZkdLcnZ3b0dqX1hxYw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798625210.0
+    },
+    {
+        "id": "dd048f0d86",
+        "title_fa": "شعله‌ور شدن درگیری‌ها در یمن و حملات موشکی به زیرساخت‌های انرژی",
+        "title_en": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
+        "summary": [
+            "حملات هوایی شدید در یمن تلفات انسانی برجای گذاشته و تنش میان حوثی‌ها و عربستان را به اوج رسانده است.",
+            "یک نفتکش در بندر عربستان و یک شناور در آب‌های امارات هدف اصابت پرتابه قرار گرفتند.",
+            "اسرائیل از انهدام محموله تسلیحاتی حزب‌الله خبر داد اما ارتش لبنان مدعي شد موردی نیافته است."
+        ],
+        "impact": "گسترش بحران منطقه‌ای و تهدید امنیت انرژی خاورمیانه",
+        "tag": "نیابتی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Associated Press",
+        "url": "https://www.yahoo.com/news/world/articles/vessel-ablaze-projectile-strike-off-101216971.html",
+        "clean_url": "https://www.yahoo.com/news/world/articles/vessel-ablaze-projectile-strike-off-101216971.html",
+        "image": "https://media.zenfs.com/en/ap.org/f6af30669d17df501a4585cf87e4f2fd.jpg",
+        "timestamp": 1798625157.0
     },
     {
         "id": "5a7438a0da",
@@ -5466,41 +5503,5 @@
         "clean_url": "https://www.msn.com/en-ae/news/world/iran-in-2027-the-longest-night-has-passed-but-region-s-energy-sector-still-faces-perils/ar-AA2krA98",
         "image": "http://www.bing.com/th?id=ONUT.1GN5hkaouS6wULC1pEIuqg&pid=News",
         "timestamp": 1798400106.0
-    },
-    {
-        "id": "7fe02b24e2",
-        "title_fa": "گزارش محرمانه از ناکادمی آمریکا برای جنگ با ج--ر--ی--م--ه",
-        "title_en": "Secret study finds major planning, communications failures left US unprepared for Iran war: Report",
-        "summary": [
-            "یک مطالعه محرمانه نشان می‌دهد که ارتش آمریکا با ضعف‌های جدی در برنامه‌ریزی و ارتباطات مواجه بوده است.",
-            "این گزارش پرده از عدم آمادگی ساختاری واشنگتن برایتونش نظامی با ایران برمی‌دارد."
-        ],
-        "impact": "تردید در آمادگی نظامی آمریکا می‌تواند محاسبات بازدارندگی در منطقه را تغییر دهد.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnkwbWktSDJONE9EQmFCWVpxVkl3VXFqYWJLMGhTUUJFWkJSeFFLSWV5NnlMeGtCdDk4U2RhMjgxNHJVbGhyTVpVZy01LTR0Z0xlUzJsVkZ3NXI1YzI0Q0lsclNuaDlDaWpYdEI4aUlCNWpWZ29FdjEzRXE5RHFMZzBlTFdyNWQ0TVhWTWl2dTVIVV83QU81a0gyWWRweVBpZEt0RWRIakhaN1EtdEVibTFBdm1LbW5VejBYWlNvWGRrVW5UMmc2ZXo5NUJzcGJCNEtFck5LM0M?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnkwbWktSDJONE9EQmFCWVpxVkl3VXFqYWJLMGhTUUJFWkJSeFFLSWV5NnlMeGtCdDk4U2RhMjgxNHJVbGhyTVpVZy01LTR0Z0xlUzJsVkZ3NXI1YzI0Q0lsclNuaDlDaWpYdEI4aUlCNWpWZ29FdjEzRXE5RHFMZzBlTFdyNWQ0TVhWTWl2dTVIVV83QU81a0gyWWRweVBpZEt0RWRIakhaN1EtdEVibTFBdm1LbW5VejBYWlNvWGRrVW5UMmc2ZXo5NUJzcGJCNEtFck5LM0M",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798399479.0
-    },
-    {
-        "id": "f2e6d9496d",
-        "title_fa": "هدف‌گیری اقتصاد ایران توسط وزیر خزانه‌داری آمریکا",
-        "title_en": "Ο Μπέσεντ ειρωνεύεται το Ιράν για την κατάρρευση του ριάλ και προβλέπει οικονομικό \"στραγγαλισμό\"",
-        "summary": [
-            "اسکات بسنت، وزیر خزانه‌داری آمریکا، با اشاره به سقوط شدید ارزش ریال، از فروپاشی اقتصادی ج.م.ا گفت.",
-            "واشنگتن برنامه‌ریزی کرده تا سال ۲۰۲۷ میلادی، ساختار مالی س.پ.ا.ه را به‌طور کامل زمین‌گیر کند."
-        ],
-        "impact": "فشار سنگین ارزی و تنگنای مالی شدید برای نهادهای نظامی حاکم در راه است.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "News 24/7",
-        "url": "https://www.msn.com/el-gr/news/other/ο-μπέσεντ-ειρωνεύεται-το-ιράν-για-την-κατάρρευση-του-ριάλ-και-προβλέπει-οικονομικό-στραγγαλισμό/ar-AA2kpUys",
-        "clean_url": "https://www.msn.com/el-gr/news/other/ο-μπέσεντ-ειρωνεύεται-το-ιράν-για-την-κατάρρευση-του-ριάλ-και-προβλέπει-οικονομικό-στραγγαλισμό/ar-AA2kpUys",
-        "image": "https://www.news247.gr/wp-content/uploads/2026/12/bessent-640x426.jpg",
-        "timestamp": 1798398485.0
     }
 ]
