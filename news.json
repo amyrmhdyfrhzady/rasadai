@@ -91,6 +91,25 @@
         "timestamp": 1798645620.0
     },
     {
+        "id": "06bcd03482",
+        "title_fa": "هدف‌گیری محموله تسلیحاتی حزب‌الله در شمال لبنان توسط اسرائیل",
+        "title_en": "Israel says it struck weapons shipment bound for Hezbollah",
+        "summary": [
+            "ارتش اسرائیل اعلام کرد یک خودروی غیرنظامی حامل تسلیحات برای حزب‌الله را در نزدیکی طرابلس هدف قرار داده است.",
+            "هدف این محموله بازسازی توان نظامی حزب‌الله پس از درگیری‌ها عنوان شده است.",
+            "اسرائیل تاکید کرد که اجازه نخواهد داد نیابتی‌های ایران توان رزمی خود را احیا کنند."
+        ],
+        "impact": "تشدید فشار نظامی بر خطوط لجستیکی حزب‌الله در خاک لبنان.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612309236",
+        "clean_url": "https://www.iranintl.com/en/202612309236",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/06db2a89f2e6ab1f26c64508216a41b31b700a58-1920x1080.png?w=320&amp;h=180&amp;q=90&amp;fit=max&amp;auto=format",
+        "timestamp": 1798642800.0
+    },
+    {
         "id": "500f5df9fc",
         "title_fa": "کمپین تحریم کالاهای ایرانی در عراق؛ جنگ روانی یا خشم منطقه‌ای؟",
         "title_en": "Trade official dismisses boycott poster linking Iranian goods to Iraqi deaths",
@@ -5483,23 +5502,5 @@
         "clean_url": "https://www.israelnationalnews.com/news/439724",
         "image": "http://www.bing.com/th?id=ONUT.gGwvSRQtBoJXYLUJm3N27A&pid=News",
         "timestamp": 1798387200.0
-    },
-    {
-        "id": "9e5f1a65fc",
-        "title_fa": "آمادگی کرملین برای آتش‌بس سال نو میلادی",
-        "title_en": "Russia prepares for New Year ceasefire — Peskov",
-        "summary": [
-            "مسکو با وجود نقض توافق در کریسمس کاتولیک، برای آتش‌بس جدید در آستانه سال نو آماده می‌شود.",
-            "سخنگوی ریاست‌جمهوری روسیه تایید کرد که برنامه‌ریزی برای آتش‌بس‌های اعلام‌شده از سوی فرمانده کل قوا همچنان پابرجا است."
-        ],
-        "impact": "این آتش‌بس‌های مقطعی بیشتر جنبه تبلیغاتی دارند و تاثیر پایداری بر روند جنگ نخواهند گذاشت.",
-        "tag": "نظامی",
-        "urgency": 4,
-        "sentiment": 0.2,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/politics/2241763",
-        "clean_url": "https://tass.com/politics/2241763",
-        "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261228/1497471.jpg",
-        "timestamp": 1798386480.0
     }
 ]
