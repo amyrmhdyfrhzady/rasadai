@@ -37,6 +37,25 @@
         "timestamp": 1798645620.0
     },
     {
+        "id": "500f5df9fc",
+        "title_fa": "کمپین تحریم کالاهای ایرانی در عراق؛ جنگ روانی یا خشم منطقه‌ای؟",
+        "title_en": "Trade official dismisses boycott poster linking Iranian goods to Iraqi deaths",
+        "summary": [
+            "پوسترهایی در شبکه‌های اجتماعی عراق دست به دست می‌شود که از مردم می‌خواهد محصولات لبنی ایرانی را به دلیل آنچه دست داشتن در خون عراقی‌ها خوانده‌اند، تحریم کنند.",
+            "دبیر اتاق مشترک بازرگانی ایران و عراق این کمپین را عملیات روانی رقبای منطقه‌ای دانسته است.",
+            "ع عراق بزرگترین بازار صادرات غیرنفتی جـمـهـورۍ اسـلا‌مـی است و حجم تجارت دوجانبه به میلیاردها دلار می‌رسد."
+        ],
+        "impact": "تنش‌های منطقه‌ای و فشارهای روانی می‌تواند سودآوری صادرات غیرنفتی به عراق را به خطر بیندازد.",
+        "tag": "اقتصادی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612300140",
+        "clean_url": "https://www.iranintl.com/en/202612300140",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/84541e3978871352edac1dc5479b539c3200d48c-672x1024.jpg?rect=8,0,656,822&w=320&h=401&q=90&fit=max&auto=format",
+        "timestamp": 1798641720.0
+    },
+    {
         "id": "cf5653d825",
         "title_fa": "بررسی چشم‌انداز گذار و شکنندگی حکومت در نشست آنلاین مقاومت",
         "title_en": "Online conference examines Iran's uprisings, regime fragility, and prospects for domestic political change",
@@ -5484,23 +5503,5 @@
         "clean_url": "https://www.newsobserver.com/news/nation-world/national/article318752848.html",
         "image": "http://www.bing.com/th?id=ONUT.6SoU9hU3b6OOGwT5mh4BQA&pid=News",
         "timestamp": 1798377780.0
-    },
-    {
-        "id": "acde4b7b09",
-        "title_fa": "هشدار صریح ترامپ به جـمـهـور‌ی اسـلامـی درباره قلمرو خطرناک",
-        "title_en": "President Trump warns Iran is treading on 'very dangerous territory'",
-        "summary": [
-            "دونالد ترامپ در یک تماس تلفنی بیست دقیقه‌ای، وضعیت کنونی جـمـهـور‌ی اسـلامـی را بسیار خطرناک توصیف کرد.",
-            "رئیس‌جمهور آمریکا رسماً از حملات ارتش اسرائیل به مواضع حـزب‌الـلـه حمایت کرد."
-        ],
-        "impact": "افزایش فشار سیاسی و روانی بر تهران همزمان با چراغ سبز واشنگتن به تل‌آویو.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "fox",
-        "url": "https://www.fox.com/watch/clip/fmc-5fkmh9y3gvmf5hd3/president-trump-warns-iran-is-treading-on-very-dangerous-territory",
-        "clean_url": "https://www.fox.com/watch/clip/fmc-5fkmh9y3gvmf5hd3/president-trump-warns-iran-is-treading-on-very-dangerous-territory",
-        "image": "http://www.bing.com/th?id=ONUT.EW65FAkB7xZh_lz6kUOprQ&pid=News",
-        "timestamp": 1798377120.0
     }
 ]
