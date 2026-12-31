@@ -1,5 +1,24 @@
 [
     {
+        "id": "69eea56945",
+        "title_fa": "هشدار تل آویو به ترامپ درباره پهپادهای کوبا",
+        "title_en": "Trump confirms receiving intelligence on possible threat from Cuban drones to Mar-a-Lago — Jerusalem Post",
+        "summary": [
+            "ترامپ تایید کرد که اطلاعاتی از سوی اسرائیل درباره تهدید پهپادی کوبا علیه اقامتگاهش در مارآلاگو دریافت کرده است.",
+            "رویترز پیش‌تر اعلام کرده بود تهران پهپادهایی به کوبا ارسال کرده، اما نهادهای امنیتی آمریکا این موضوع را تایید نکرده‌اند.",
+            "ترامپ درباره احتمال از سرگیری عملیات نظامی علیه ایران در مصاحبه اخیرش پاسخی نداده است."
+        ],
+        "impact": "افزایش تنش‌های اطلاعاتی میان تل‌آویو و واشنگتن پیرامون تحرکات منطقه‌ای ج.ا",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.3,
+        "source": "UA.NEWS",
+        "url": "https://ua.news/en/dovkolo-svitu/tramp-pidtverdiv-otrimannia-danikh-pro-mozhlivu-zagrozu-kubinskikh-droniv-dlia-mar-a-lago-jerusalem-post",
+        "clean_url": "https://ua.news/en/dovkolo-svitu/tramp-pidtverdiv-otrimannia-danikh-pro-mozhlivu-zagrozu-kubinskikh-droniv-dlia-mar-a-lago-jerusalem-post",
+        "image": "https://www.bing.com/th?id=ONUT.ko3_6WXDIbwCcID4hcQ9jg",
+        "timestamp": 1798760767.1093419
+    },
+    {
         "id": "3cda3dd257",
         "title_fa": "روایت فرسایش روحی و بحران در ج-م-هوری ا-س-لا-می",
         "title_en": "IRGC spokesman likens Trump and Bessent to Hitler and Goebbels",
@@ -5484,23 +5503,5 @@
         "clean_url": "https://finance.yahoo.com/energy/articles/oil-steadies-hormuz-shipping-risks-013029162.html",
         "image": "http://www.bing.com/th?id=ONUT.ZoB_ucwV8l3do7Q8DrZz0A&pid=News",
         "timestamp": 1798473540.0
-    },
-    {
-        "id": "b4d2437242",
-        "title_fa": "بازی دوگانه آیزنکوت و استقبال ترامپ از نخست‌وزیر جدید اسرائیل",
-        "title_en": "Eisenkot battles Netanyahu and woos Democratic leaders",
-        "summary": [
-            "گادی آیزنکوت در حال رقابت سیاسی با بنیامین نتانیاهو و جلب نظر رهبران حزب دموکرات ایالات متحده است.",
-            "دونالد ترامپ در اقامتگاه مارالاگو میزبان نخست‌وزیر جدید اسرائیل شد، همزمان با گزارش‌ها از تشدید فشارها بر شهروندان فلسطینی داخل اراضی اشغالی."
-        ],
-        "impact": "تغییرات در پازل سیاسی تل‌آویو می‌تواند معادلات حمایتی واشنگتن از دولت اسرائیل را تحت تأثیر قرار دهد.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "The Electronic Intifada",
-        "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
-        "clean_url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
-        "image": "http://www.bing.com/th?id=ONUT.abF1BxJ7PYh2QIs4kvxDsg&pid=News",
-        "timestamp": 1798472160.0
     }
 ]
