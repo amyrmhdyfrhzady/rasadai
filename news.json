@@ -238,6 +238,24 @@
         "timestamp": 1798665240.0
     },
     {
+        "id": "9b2038d48e",
+        "title_fa": "ضربه مرگبار به راس هرم جـ.ـهـ.ـوری اسـ.ـلامی",
+        "title_en": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+        "summary": [
+            "حمله اولیه اسرائیل و آمریکا منجر به کشته شدن علی خـ.ـامنه‌ای و فرماندهان ارشد ارتش شد.",
+            "ساختار قدرت پس از این ضربه سنگین به اجرای طرح اضطراری شماره ۱۱۰ روی آورد."
+        ],
+        "impact": "فروپاشی فرماندهی مرکزی و سردرگمی شدید در بدنه ارشد حکومت.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+        "clean_url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+        "image": "http://www.bing.com/th?id=ONUT.lEXKnaxBQt7iTsS9sDA71g&pid=News",
+        "timestamp": 1798664460.0
+    },
+    {
         "id": "ea6ae160be",
         "title_fa": "بازگشایی فرودگاه‌های آسیب‌دیده از حملات",
         "title_en": "Iran says all airports damaged in US, Israeli attacks have resumed operations",
@@ -435,6 +453,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tckNjd2dmZU5fM3R2MUE5b3F6ak5qSFo0R0wwX0tKYkxIS2VBTGw4N2FST3BoQjUxNm5WMnp4QXpfUEVNaFR5Mk4yVndCVWpRcjl2WExZeVM3UUQ5VVBlOC1ReVhiLVZUUW01emd1R1ZzZnlTUFVN",
         "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798646722.0
+    },
+    {
+        "id": "22da837d8f",
+        "title_fa": "اختلاف در تیم ترامپ پیرامون حمله به تاسیسات اتمی",
+        "title_en": "Trump weighs strikes on Iran's Pickaxe Mountain nuclear site as advisers divided",
+        "summary": [
+            "دونالد ترامپ گزینه حمله به سایت اتمی کوه کلنگ را روی میز بررسی دارد اما مشاورانش دو دسته شده‌اند.",
+            "برخی مقامات معتقدند حملات جدید تاثیری بر تغییر رفتار تـ.ـهـ.ـران یا توقف تهدید کشتیرانی در تنگه هرمز ندارد."
+        ],
+        "impact": "سایه سنگین تصمیمات نظامی ایالات متحده بر آینده امنیت انرژی و منطقه.",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.6,
+        "source": "ynetnews",
+        "url": "https://www.ynetnews.com/article/b15ixdmg7l",
+        "clean_url": "https://www.ynetnews.com/article/b15ixdmg7l",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/28/BkMtxiegfQl/BkMtxiegfQl_0_0_1280_865_0_large.jpg",
+        "timestamp": 1798646400.0
     },
     {
         "id": "8d070bcfc2",
@@ -5466,43 +5502,5 @@
         "clean_url": "https://www.iranintl.com/en/202612280946",
         "image": "http://www.bing.com/th?id=ONUT.v9gBw4a88jt4B3NA7-YB9g&pid=News",
         "timestamp": 1798419960.0
-    },
-    {
-        "id": "15de01fa3b",
-        "title_fa": "فروپاشی اقتصاد و خونین‌ترین اعتراضات علیه ج--مهوری اس--لامی",
-        "title_en": "How Iran's Deadliest Protests In Decades Unfolded",
-        "summary": [
-            "سقوط ارزش ریال به کانال‌های بی‌سابقه و تورم بالای ۴۰ درصد، کاسبان بازار تهران را به کف خیابان کشاند.",
-            "سرکوب خونین اعتراضات توسط نیروهای امنیتی، هزاران کشته برجا گذاشته و این دوره را به مرگبارترین سرکوب دهه‌های اخیر تبدیل کرده است.",
-            "اعتراضات دی ماه نشان داد خشم انباشته اقتصادی پتانسیل به چالش کشیدن کل ساختار حاکم را دارد."
-        ],
-        "impact": "تشدید بحران مشروعیت نظام و افزایش شکاف میان حاکمیت و جامعه به دلیل ناکارآمدی اقتصادی",
-        "tag": "اعتراضات",
-        "urgency": 9,
-        "sentiment": -0.9,
-        "source": "Radio Free Europe/Radio Liberty",
-        "url": "https://www.rferl.org/a/iran-january-deadly-protests-anniversary/33923427.html",
-        "clean_url": "https://www.rferl.org/a/iran-january-deadly-protests-anniversary/33923427.html",
-        "image": "https://gdb.rferl.org/4596435f-c153-4ec4-9560-04ac7ac8f424_cx0_cy9_cw0_w1023_r1_s.jpg",
-        "timestamp": 1798418340.0
-    },
-    {
-        "id": "7847077bae",
-        "title_fa": "تداوم سیاست‌های تهاجمی اسرائیل با وجود تغییر دولت",
-        "title_en": "Yearender: Netanyahu is gone, but the politics that enabled genocide remain",
-        "summary": [
-            "تغییر کابینه در اسرائیل نه تنها منجر به کاهش تنش‌ها نشده، بلکه با مخالفت صریح با تشکیل دولت فلسطینی همراه بوده است.",
-            "افزایش شهرک‌سازی‌ها و درگیری‌های نظامی در مناطق اشغالی نشان‌دهنده تداوم رویکرد سخت‌گیرانه در قبال بحران فلسطین است.",
-            "تلفات غیرنظامیان و هدف قرار گرفتن نیروهای بین‌المللی، انزوای دیپلماتیک اسرائیل را در مجامع جهانی تشدید کرده است."
-        ],
-        "impact": "تنش‌های منطقه‌ای با تداوم سیاست‌های نظامی‌گرایانه در کرانه باختری و مرزها تشدید می‌شود.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "TRT World",
-        "url": "https://www.trtworld.com/article/2fea4033188c",
-        "clean_url": "https://www.trtworld.com/article/2fea4033188c",
-        "image": "http://www.bing.com/th?id=ONUT.BW5qoC8ZTS_de0huwIfDuA&pid=News",
-        "timestamp": 1798418100.0
     }
 ]
