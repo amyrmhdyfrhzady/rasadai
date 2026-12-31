@@ -1,5 +1,23 @@
 [
     {
+        "id": "d60cc577cb",
+        "title_fa": "اعتراف مجلس به بن‌بست فروش نفت و تلاش برای بودجه جنگی",
+        "title_en": "Iran MP says now is the best time to end budget's reliance on oil",
+        "summary": [
+            "یکی از اعضای کمیسیون بودجه مجلس اعتراف کرد تحریم‌ها و محدودیت‌های دریایی، فروش نفت را زمین‌گیر کرده و حالا بهترین زمان برای قطع وابستگی بودجه به نفت است.",
+            "حکومت با تحمیل مالیات‌های سنگین و استقراض دولتی، به دنبال بستن یک بودجه جنگی برای جبران کسری درآمدهاست."
+        ],
+        "impact": "تشدید فشار مالی بر دوش مردم با افزایش مالیات‌ها برای جبران کسری بودجه نفت.",
+        "tag": "اقتصاد",
+        "urgency": 7,
+        "sentiment": -0.6,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612315923",
+        "clean_url": "https://www.iranintl.com/en/202612315923",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/cca2fdc54cfadff7cbe37654f1ef82ad6b045d10-1280x853.jpg?rect=73,88,1053,702&w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798750080.0
+    },
+    {
         "id": "702f3ddf0d",
         "title_fa": "بسیج دانشگاه‌های ایران برای اهداف نظامی",
         "title_en": "Iranian universities put their capabilities at service of war effort, minister says",
@@ -5485,23 +5503,5 @@
         "clean_url": "https://www.reuters.com/world/iran",
         "image": "http://www.bing.com/th?id=ONUT.jIn8LKOPNCB_8GFSTO7IlQ&pid=News",
         "timestamp": 1798465800.0
-    },
-    {
-        "id": "39f990ae67",
-        "title_fa": "انهدام انبار تسلیحاتی کوبا در فاصله ۹۰ مایلی خاک آمریکا با جنگنده‌های رادارگریز",
-        "title_en": "REBECCA GRANT: F-35 stealth strike stops Cuba's drone threat 90 miles from US",
-        "summary": [
-            "دونالد ترامپ از هدف قرار گرفتن انبار پهپادها و تسلیحات زیرسطحی کوبا توسط جنگنده‌های اف ۳۵ خبر داد.",
-            "مقام‌های آمریکایی مدعی شدند هاوانا با الگوبرداری از تهران قصد ایجاد تهدید در نزدیکی مرزهای آمریکا را داشته است."
-        ],
-        "impact": "تغییر موازنه امنیتی در حیاط خلوت آمریکا و افزایش تنش در منطقه کارائیب.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": 0.3,
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us",
-        "clean_url": "https://www.foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us",
-        "image": "http://www.bing.com/th?id=ONUT._mj6pmdX1zjdU36jgN-87A&pid=News",
-        "timestamp": 1798464480.0
     }
 ]
