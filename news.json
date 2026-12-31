@@ -349,6 +349,25 @@
         "timestamp": 1798727640.0
     },
     {
+        "id": "4d53478fac",
+        "title_fa": "جامعه در برزخ جنگ و خفقان اقتصادی",
+        "title_en": "Iran plans to host regional security summit in Tehran next week",
+        "summary": [
+            "فروپاشی اقتصاد خانواده‌ها و نابودی پس‌اندازها زیر سایه قطع طولانی مدت اینترنت و بحران‌های امنیتی.",
+            "گسترش روزافزون ناامیدی و فرسودگی روانی در میان شهروندان با تداوم شرایط بحرانی.",
+            "بن‌بست سیاسی و سردرگمی عمومی برای خروج از وضعیت موجود میان جنگ و صلح شکننده."
+        ],
+        "impact": "عمیق‌تر شدن شکاف میان ملت و ج.ا و افزایش چشمگیر خشم فروخورده عمومی.",
+        "tag": "جامعه",
+        "urgency": 8,
+        "sentiment": -0.9,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612314329",
+        "clean_url": "https://www.iranintl.com/en/202612314329",
+        "image": "http://www.bing.com/th?id=ONUT.zNb_tmtimLBiPZ10uxr_mA&pid=News",
+        "timestamp": 1798723200.0
+    },
+    {
         "id": "f376abc787",
         "title_fa": "بحران اعتماد میان جامعه و حاکمیت ج.ا",
         "title_en": "Iranians mock state TV's 'new image' of unseen leader as AI-made",
@@ -5484,24 +5503,5 @@
         "clean_url": "https://www.nbcnewyork.com/news/national-international/why-has-the-us-launched-strikes-against-cuba/6589147",
         "image": "https://media.nbcnewyork.com/2019/09/NYC_aerial-1-1.png?fit=2060,847&#038;quality=85&#038;strip=all&#038;w=400&#038;h=44&#038;crop=1",
         "timestamp": 1798469820.0
-    },
-    {
-        "id": "f0a253d68b",
-        "title_fa": "هشدار ترامپ درباره تهدید پهپادی کوبا و ایران",
-        "title_en": "Trump admin describes similar drone threat, but no direct link, between Cuba, Iran",
-        "summary": [
-            "دولت ترامپ تهدیدهای تسلیحاتی کوبا را مشابه پرونده نظامی جﻤهوری اسلامی توصیف کرد.",
-            "واشنگتن نسبت به توسعه تسلیحات پیشرفته پهپادی و موشکی در حیاط خلوت خود هشدار داد.",
-            "مقامات آمریکایی تاکید کردند این تسلیحات می‌تواند در چند دقیقه به مرزهای آمریکا برسد."
-        ],
-        "impact": "افزایش فشار همزمان بر حاکمان تهران و هاوانا با چاشنی تهدید نظامی",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Jewish News Syndicate",
-        "url": "https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran",
-        "clean_url": "https://www.jns.org/news/u-s-news/trump-admin-describes-similar-drone-threat-but-no-direct-link-between-cuba-iran",
-        "image": "http://www.bing.com/th?id=ONUT.Nh9hO6TxQbPcIN503vftKg&pid=News",
-        "timestamp": 1798469220.0
     }
 ]
