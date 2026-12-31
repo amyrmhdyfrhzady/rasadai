@@ -1,5 +1,41 @@
 [
     {
+        "id": "464a6fe302",
+        "title_fa": "بررسی گزینه نظامی جدید علیه اهداف حکومتی در میز ترامپ",
+        "title_en": "Trump soll neuen Angriff auf Iran überlegen",
+        "summary": [
+            "تیم امنیت ملی دولت آمریکا نشست اضطراری درباره واکنش به اقدامات ا-ران برگزار کرد.",
+            "هدف از این حملات احتمالی، وادار کردن مقامات تهران به عقب‌نشینی و پذیرش میز مذاکره است."
+        ],
+        "impact": "بالارفتن ریسک درگیری مستقیم نظامی در منطقه",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Österreichischer Rundfunk",
+        "url": "https://orf.at/stories/3452455/",
+        "clean_url": "https://orf.at/stories/3452455",
+        "image": "https://orf.at/mojo/1_4_1/storyserver//news/common/images/og-fallback-news.png",
+        "timestamp": 1798700772.1981616
+    },
+    {
+        "id": "e2a839ace9",
+        "title_fa": "هشدار تل آویو به ترامپ درباره پهپادهای ای-ران در کوبا",
+        "title_en": "Israel soll Trump vor iranischen Drohnen in Kuba gewarnt haben",
+        "summary": [
+            "اطلاعات محرمانه موساد به واشنگتن از ارسال پهپادهای حکومتی به کوبا برای تهدید خاک آمریکا خبر داد.",
+            "اقامتگاه ترامپ در فلوریدا به عنوان هدف احتمالی این تسلیحات پهپادی تعیین شده بود."
+        ],
+        "impact": "افزایش تنش‌های نظامی میان واشنگتن و محور منطقه‌ای",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Österreichischer Rundfunk",
+        "url": "https://orf.at/stories/3452454/",
+        "clean_url": "https://orf.at/stories/3452454",
+        "image": "https://orf.at/mojo/1_4_1/storyserver//news/common/images/og-fallback-news.png",
+        "timestamp": 1798700772.1980546
+    },
+    {
         "id": "ea26a41c3d",
         "title_fa": "آماده‌باش کامل اسرائیل برای پاسخ موشکی ج,ب,ه,وری ا,س,لا,م,ی و حزب‌الله",
         "title_en": "Shafaq News..Israel braces for possible Iran, Hezbollah attacks",
@@ -143,6 +179,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW82OUFHdnczYjR6UFY0dXNOSVdXRVYtWXZwWTI3Z3l6ejlNTVc5V3lrNk5xeTlnT1JtVmxKb0Y1SmdPMGt4ZWlCVmR6Nng5VnpnV2xWcWVCTHNUSTJSd3R6dDVxclFieklmb3VmbkthQ1hPOW44NGY3Qi1qTkJVTlUwRjNvdWR1OGY4ZlM3bm0yaDBTa3EtTnd5TzRxeGhOY03SAcgBQVVfeXFMUElkeEg5RzN4aENxQnhMLWRPVS1uY00zODFweFkwcDhNY2lLYTN1ZWVVVmlpYndITEJEX0lyNW5QZ09HMThxZFpFbzMzM2RyMWpveThWYS05ajBuWDI5aVZvQ0FZVTJpV2FtVHJtcHdJdTdRNEZzcVBrTWl2c3czR09sZ3hiYzFKZGp0dVhlWUdhSTMwd2Z0MnJjNXR5eml5bEhFZncwNkpSUlRYVFNVczdSRzVFMjRCQm96d3ZKYi1xeE55TjZrN2o",
         "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798675249.0
+    },
+    {
+        "id": "1929eb9bc9",
+        "title_fa": "فرسایش قدرت جهانی آمریکا در سایه درگیری‌های فرسایشی",
+        "title_en": "As the USA Sinks in Global Standing: Cuba, Gaza, Iran, Ukraine, Venezuela, West Bank",
+        "summary": [
+            "دهه‌ها جنگ و مداخله نظامی، جایگاه و اعتبار جهانی واشنگتن را به شدت تضعیف کرده است.",
+            "رقیبان جهانی با بهره‌برداری از این هزینه‌های گزاف، در حال یارگیری و چیدن پازل قدرت خود هستند."
+        ],
+        "impact": "کاهش نفوذ استراتژیک آمریکا در معادلات بین‌المللی",
+        "tag": "سیاسی",
+        "urgency": 5,
+        "sentiment": -0.5,
+        "source": "The Peoples Voice",
+        "url": "https://www.thepeoplesvoice.org/TPV3/Voices.php/2026/12/31/as-the-usa-sinks-in",
+        "clean_url": "https://www.thepeoplesvoice.org/TPV3/Voices.php/2026/12/31/as-the-usa-sinks-in",
+        "image": "https://www.thepeoplesvoice.org/TPV3/media/blogs/blog/header.gif",
+        "timestamp": 1798675200.0
     },
     {
         "id": "364739c03b",
@@ -5445,61 +5499,5 @@
         "clean_url": "https://www.timesnownews.com/world/iran-condemns-us-strike-on-cuba-calls-trumps-military-action-violation-of-sovereignty-article-156733028",
         "image": "http://www.bing.com/th?id=ONUT.xrCHlABc7fdc7sePfUT6LA&pid=News",
         "timestamp": 1798422000.0
-    },
-    {
-        "id": "9bbee36224",
-        "title_fa": "واکنش ترامپ پس از حمله موشکی به هاوانا",
-        "title_en": "ترامپ می‌گوید در پی حمله دوباره به کوبا نیست؛ روسیه حمله آمریکا را محکوم کرد",
-        "summary": [
-            "دونالد ترامپ تأیید کرد که آمریکا به تأسیسات بندری هاوانا برای نابودی تسلیحات انباشته‌شده حمله کرده است.",
-            "واشینگتن پیش از انجام عملیات به مقام‌های کوبا هشدار داده بود و فعلاً برنامه‌ای برای ادامه حملات ندارد.",
-            "روسیه و ایران این اقدام را محکوم کردند و برخی مقام‌های اروپایی و آمریکایی نسبت به عواقب آن هشدار دادند."
-        ],
-        "impact": "افزایش تنش‌های منطقه‌ای و مرزبندی جدید قدرت‌ها بر سر تحولات کوبا.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.6,
-        "source": "رادیو فردا",
-        "url": "https://www.radiofarda.com/a/trump-cuba-attack-reactions/33929141.html",
-        "clean_url": "https://www.radiofarda.com/a/trump-cuba-attack-reactions/33929141.html",
-        "image": "http://www.bing.com/th?id=ONUT.9dbzIlzRxPBPXfT66rHwgg&pid=News",
-        "timestamp": 1798421760.0
-    },
-    {
-        "id": "6d53dc58c8",
-        "title_fa": "فروش اوراق نفت در بورس انرژی برای تامین کسری بودجه",
-        "title_en": "Australia vows to protect citizens after Iran designates its navy a terrorist organization",
-        "summary": [
-            "دولت وزارت نفت را موظف کرده حداقل ۵ درصد از تولید نفت را در بورس انرژی عرضه کند.",
-            "این طرح با هدف جمع‌آوری نقدینگی و جبران کسری بودجه از طریق انتشار گواهی سپرده نفت انجام می‌شود."
-        ],
-        "impact": "فروش نفت به مردم با ریال نشان‌دهنده عمق بحران تامین مالی دولت است.",
-        "tag": "اقتصادی",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612286819",
-        "clean_url": "https://www.iranintl.com/en/202612286819",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/9cc2bea79a1cae0074a199ca6951f661b77b9928-4096x2731.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1798421580.0
-    },
-    {
-        "id": "0ab6d5c7ad",
-        "title_fa": "پیام محرمانه واشنگتن به تهران درباره مذاکرات مستقیم",
-        "title_en": "Iran says it received ‘message’ from U.S. on direct talks",
-        "summary": [
-            "مقام‌های ارشد آمریکایی نامه‌ای برای گفتگوهای رو در رو به تهران فرستاده‌اند.",
-            "هدف از این پیام، جلوگیری از تنش بیشتر و خروج از وضعیت نه جنگ و نه صلح است.",
-            "تنگه هرمز همچنان در بحران و کشتی‌رانی تحت فشارهای شدید قرار دارد."
-        ],
-        "impact": "تلاش پشت‌پرده واشنگتن برای مهار بحران در تنگه هرمز و تغییر معادلات منطقه.",
-        "tag": "دیپلماسی",
-        "urgency": 7,
-        "sentiment": 0.1,
-        "source": "The Hindu",
-        "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
-        "clean_url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
-        "image": "http://www.bing.com/th?id=ONUT.gNth8nc7Dlp_5FpKTOycuw&pid=News",
-        "timestamp": 1798420860.0
     }
 ]
