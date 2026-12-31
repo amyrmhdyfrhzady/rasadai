@@ -1,5 +1,24 @@
 [
     {
+        "id": "d892ce1ef9",
+        "title_fa": "بررسی گزینه نظامی علیه ایران در تیم ترامپ",
+        "title_en": "If Trump strikes Iran again, securing the Strait of Hormuz must come first",
+        "summary": [
+            "دونالد ترامپ در اقامتگاه مارالاسو با تیم امنیت ملی درباره احتمال اقدام نظامی علیه ایران تشکیل جلسه داد.",
+            "عباس عراقچی مدعی شد کشورش آماده جنگ است که این لفاظی‌ها به جهش شش درصدی قیمت نفت انجامید.",
+            "امنیت کشتیرانی در تنگه هرمز و تهدیدات مین‌گذاری دریایی به دغدغه اصلی تحلیلگران نظامی تبدیل شده است."
+        ],
+        "impact": "افزایش تنش‌های نظامی در خلیج فارس مستقیماً بازار انرژی و قیمت نفت را متلاطم کرد.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/opinion/trump-strikes-iran-securing-strait-hormuz-must-come-first",
+        "clean_url": "https://www.foxnews.com/opinion/trump-strikes-iran-securing-strait-hormuz-must-come-first",
+        "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/d819fb9a-aeac-4568-a923-c66160167412/395231df-27c7-4716-a1b2-a3f52ae804b5/1280x720/match/676/380/image.jpg",
+        "timestamp": 1798733400.0
+    },
+    {
         "id": "8804b5fcfe",
         "title_fa": "بررسی گزینه‌های نظامی آمریکا برای ضربه به ج.ا",
         "title_en": "U.S. weighs new attacks on Iran; Israel to join UN Children’s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan",
@@ -365,6 +384,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUUdjazNCaDlmWnJmVDJLZnIxY3lNa0dHU2Zhd2JPc2JOUE1FN0hYTXlfTXpzaDFBZEhrcFMyWW5aSExpY3RmZ19oanh3WnJmMGtUOUVpV2JSMkVTR1paYUt3ZU9UZWN5VVpTVW05TjZIY1lLWTZGeUJpMmxwRHNhaWdVUV9OSjlRbWpLYUp6SkIwdjdzMW15M3hoa2pIZEU2bEhIdklKQnlYa3g2SUtpMXNZZjRyTWRnSmZjRm83azQySEl2OGdPeWY3bElMQmlhTG9GcUxvMmxyenJQaWk5dS1YdHZmUQ",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798705747.0
+    },
+    {
+        "id": "3d3a074c51",
+        "title_fa": "طرح مخفیانه جـ.هـ.ا.ن برای سناریوی حذف رهبر",
+        "title_en": "Khamenei approved Iran's secret Plan 110 before his killing: How it worked",
+        "summary": [
+            "ساختار حکومتی پیش از این طرح محرمانه‌ای موسوم به پلن ۱۱۰ را برای شرایط اضطراری حذف رهبر آماده کرده بود.",
+            "این سناریو نحوه واکنش و تداوم ساختار نظامی را پس از حملات احتمالی ایالات متحده و اسرائیل ترسیم می‌کند."
+        ],
+        "impact": "افشای اسناد طرح‌های اضطراری نشان‌دهنده نگرانی شدید ساختار از ضربات سردرگمی‌آفرین به راس هرم قدرت است.",
+        "tag": "امنیتی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "India Today on MSN",
+        "url": "https://www.msn.com/en-in/news/other/khamenei-approved-iran-s-secret-plan-110-before-his-killing-how-it-worked/ar-AA2kH13X",
+        "clean_url": "https://www.msn.com/en-in/news/other/khamenei-approved-iran-s-secret-plan-110-before-his-killing-how-it-worked/ar-AA2kH13X",
+        "image": "http://www.bing.com/th?id=ONUT.GnJ3LIB5hRONgNeZLkmpkg&pid=News",
+        "timestamp": 1798705135.0
     },
     {
         "id": "1437fb49eb",
@@ -5462,41 +5499,5 @@
         "clean_url": "https://www.ibtimes.com/veterans-question-evidence-us-strikes-cuba-iran-3811346",
         "image": "http://www.bing.com/th?id=ONUT.JQBW_Zk-Vjg8XC-9a1Bvlg&pid=News",
         "timestamp": 1798452120.0
-    },
-    {
-        "id": "45d6a4f335",
-        "title_fa": "تمرکز نظامی اسرائیل روی ایـران و سنجش هزینه جنگ توسط آمریکا",
-        "title_en": "Israel keeps Iran in its sights while US assesses cost of war",
-        "summary": [
-            "اسرائیل همچنان گزینه نظامی علیه تاسیسات و برنامه‌های تـران را روی میز نگه داشته است.",
-            "واشنگتن در حال محاسبه هزینه‌های احتمالی یک درگیری تمام‌عیار در منطقه است."
-        ],
-        "impact": "افزایش احتمال تحرکات نظامی پیشگیرانه علیه جـمـهـورِی اسـلامـی با وجود احتیاط‌های آمریکا",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "middle-east-online.com",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMU0tQlRRanQ5WGxmd3F1NFZWeS1ELU5XM3lnSEw1dHNQYWhlbTdTdjN4bGNWYVBkSWN4VWdHWkN5UE5uWHpfUVdfVXBSdFhMNmduU0VaeWFtUUZIZjJhRlRWSEFRMF8xNzZIdnJieDRYNURCdk5kVlp4NldMWmpMdmVJTWtOT0FqaHFMZHJWRGs2Vkk?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMU0tQlRRanQ5WGxmd3F1NFZWeS1ELU5XM3lnSEw1dHNQYWhlbTdTdjN4bGNWYVBkSWN4VWdHWkN5UE5uWHpfUVdfVXBSdFhMNmduU0VaeWFtUUZIZjJhRlRWSEFRMF8xNzZIdnJieDRYNURCdk5kVlp4NldMWmpMdmVJTWtOT0FqaHFMZHJWRGs2Vkk",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798450233.0
-    },
-    {
-        "id": "8e5b04b644",
-        "title_fa": "ادامه تلاش‌های اسرائیل برای خنثی‌سازی تهدیدهای ا.ی.ر.ا.ن",
-        "title_en": "Israel continues efforts to thwart Iranian threats, defense minister says",
-        "summary": [
-            "وزیر دفاع اسرائیل بر استمرار عملیات‌ها برای مقابله با خطرات منطقه‌ای ج.ه.ا تأکید کرد.",
-            "تل‌آویو خطوط دفاعی و اطلاعاتی خود را برای رصد تحرکات نیابتی تقویت کرده است."
-        ],
-        "impact": "حفظ حالت آماده‌باش امنیتی در مرزهای شمالی و غربی اسرائیل.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.5,
-        "source": "Al Arabiya English",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUm1ZTWtmNFNmbUxxUFhWY19kUndlLTloTnZNV09pYnhMU1pTZWtWQ1lOcWRGbWlpcUVrV1ZLUzdrMnRDSDVHTl9LeWxlVjFxT3hqWkhMNmoxQTVrT3I0WkhTLWdqOUZSSzBjV0ZjQ2ZiNUtLTWM3ekN1SnZObGNQcHlxM2phU1hwT0pOQm15YW8wSlc3S3FUTDRpSllKOTlxTkpUNnNHSVdBSzlTX1pUY3hsUW9POXp4VWp1b0JMTENtUk55cS1fZmZ30gHPAUFVX3lxTE10MGpHMGpVZFJJOUhRT3F0OV9YSG9UTENjdm5SVnJFUG96SkpFcWdKYjJFWlNUcDc1bGRhYTE2aGZPWmQtelpod1luNnl6M0M1WVA1NGlFZnY3U1VsYWh1QXZNcDgxakNsQ0hFNVFNQWczOUVCa1lCWDlWSzlUUHVBd3NMTy1rVTRCc1Bicndfby1aVTUtbTl5OGsyODV6LVkyLXhlLUhBZFFKQmI1allYeWRHRWVqZWZ3aEFIdE9UUWFwckdGeFpmMlBETWhyRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUm1ZTWtmNFNmbUxxUFhWY19kUndlLTloTnZNV09pYnhMU1pTZWtWQ1lOcWRGbWlpcUVrV1ZLUzdrMnRDSDVHTl9LeWxlVjFxT3hqWkhMNmoxQTVrT3I0WkhTLWdqOUZSSzBjV0ZjQ2ZiNUtLTWM3ekN1SnZObGNQcHlxM2phU1hwT0pOQm15YW8wSlc3S3FUTDRpSllKOTlxTkpUNnNHSVdBSzlTX1pUY3hsUW9POXp4VWp1b0JMTENtUk55cS1fZmZ30gHPAUFVX3lxTE10MGpHMGpVZFJJOUhRT3F0OV9YSG9UTENjdm5SVnJFUG96SkpFcWdKYjJFWlNUcDc1bGRhYTE2aGZPWmQtelpod1luNnl6M0M1WVA1NGlFZnY3U1VsYWh1QXZNcDgxakNsQ0hFNVFNQWczOUVCa1lCWDlWSzlUUHVBd3NMTy1rVTRCc1Bicndfby1aVTUtbTl5OGsyODV6LVkyLXhlLUhBZFFKQmI1allYeWRHRWVqZWZ3aEFIdE9UUWFwckdGeFpmMlBETWhyRQ",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798449840.0
     }
 ]
