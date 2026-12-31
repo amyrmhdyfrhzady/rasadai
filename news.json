@@ -236,6 +236,25 @@
         "timestamp": 1798684140.0
     },
     {
+        "id": "a9aa964e22",
+        "title_fa": "گزارش فرست‌پست از انتشار عکس جدید مجتبی خامنه‌ای",
+        "title_en": "Iran releases new photo of Mojtaba Khamenei: Will it put speculation over his health to rest?",
+        "summary": [
+            "بر اساس تیتر منتشرشده در رسانه فرست‌پست (Firstpost)، ایران تصویر تازه‌ای از مجتبی خامنه‌ای منتشر کرده است.",
+            "فرست‌پست در عنوان این گزارش این پرسش را مطرح کرده است که آیا انتشار این عکس به گمانه‌زنی‌ها درباره وضعیت سلامت او پایان می‌دهد یا خیر.",
+            "متن اصلی خبر در داده‌های دریافتی در دسترس نیست و به جای آن صرفاً پیام خطای دسترسی (edgesuite.net) ثبت شده است؛ بنابراین جزئیات بیشتری درباره تاریخ تصویر، محل ثبت یا محتوای دقیق گزارش فرست‌پست قابل تأیید نیست."
+        ],
+        "impact": "بر پایه تیتر فرست‌پست، موضوع به بحث‌های رسانه‌ای پیرامون وضعیت سلامت مجتبی خامنه‌ای مربوط است، اما به دلیل نبود متن کامل گزارش نمی‌توان درباره ابعاد عملی آن نتیجه‌گیری کرد.",
+        "tag": "سیاست ایران",
+        "urgency": 4,
+        "sentiment": 0.0,
+        "source": "Firstpost",
+        "url": "https://www.firstpost.com/explainers/iran-releases-new-photo-of-mojtaba-khamenei-will-it-put-speculation-over-his-health-to-rest-14070148.html",
+        "clean_url": "https://www.firstpost.com/explainers/iran-releases-new-photo-of-mojtaba-khamenei-will-it-put-speculation-over-his-health-to-rest-14070148.html",
+        "image": "http://www.bing.com/th?id=ONUT.g6wdXcEfKfSWQSztPKjqtg&pid=News",
+        "timestamp": 1798677180.0
+    },
+    {
         "id": "8fc4be41e6",
         "title_fa": "برنامه ترامپ برای دور جدید حملات سنگین به ج.ا",
         "title_en": "Trump Weighing New Round of Major Strikes Against Iran",
@@ -5483,24 +5502,5 @@
         "clean_url": "https://www.iranintl.com/en/202612283532",
         "image": "http://www.bing.com/th?id=ONUT.Xou1-KWNLzOnqvW2J49dGA&pid=News",
         "timestamp": 1798428960.0
-    },
-    {
-        "id": "c91e434287",
-        "title_fa": "فروش نفت در بورس؛ تلاش ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی برای جبران کسری بودجه",
-        "title_en": "Oil prices fall as US push for direct talks with Iran raises hopes of easing tensions",
-        "summary": [
-            "دولت برای پوشش کسری بودجه سنگین، به فروش اوراق سلف نفتی در بورس انرژی روی آورده است.",
-            "این اقدام در واقع پیش‌خور کردن درآمدهای نفتی آینده است که تورم‌زایی شدیدی در پی خواهد داشت.",
-            "سهم ناچیز دولت از این فروش نشان‌دهنده ناتوانی در تامین هزینه‌های جاری بدون دست‌اندازی به صندوق توسعه ملی است."
-        ],
-        "impact": "فروش اوراق نفتی به مردم، نقدینگی را به صورت موقت جمع کرده اما بحران کسری بودجه را عمیق‌تر می‌کند.",
-        "tag": "اقتصاد",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612288398",
-        "clean_url": "https://www.iranintl.com/en/202612288398",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/9cc2bea79a1cae0074a199ca6951f661b77b9928-4096x2731.jpg?w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1798428600.0
     }
 ]
