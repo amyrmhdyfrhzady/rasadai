@@ -351,6 +351,25 @@
         "timestamp": 1798714183.0
     },
     {
+        "id": "053fbe99a9",
+        "title_fa": "حمله هوایی آمریکا به تاسیسات بندری هاوانا",
+        "title_en": "The arrogance of American imperialism",
+        "summary": [
+            "جنگنده‌های اف-۳۵ آمریکا به دستور دونالد ترامپ یک مرکز نظامی و کارخانه کشتی‌سازی در بندر هاوانا را بمباران کردند.",
+            "ترامپ هدف از این عملیات را نابودی تسلیحات و فشار برای تغییر سیاسی در کوبا اعلام کرد.",
+            "مقامات کوبا خسارات وارده را تایید کرده و از آسیب دیدن زیرساخت‌ها خبر دادند."
+        ],
+        "impact": "تغییر معادلات امنیتی در حیاط خلوت سنتی آمریکا و افزایش تنش‌های منطقه‌ای",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Frontline",
+        "url": "https://frontline.thehindu.com/world-affairs/us-imperialism-american-hegemony-global-sovereignty/article71876176.ece",
+        "clean_url": "https://frontline.thehindu.com/world-affairs/us-imperialism-american-hegemony-global-sovereignty/article71876176.ece",
+        "image": "https://fl-i.thgim.com/public/incoming/rgzwv/article71876197.ece/alternates/LANDSCAPE_1200/us+imperialism+attack+on+cuba.jpg",
+        "timestamp": 1798711740.0
+    },
+    {
         "id": "c434c7f5b5",
         "title_fa": "هشدار ایران درباره گسترش جنگ در پی گزینه‌های نظامی ترامپ",
         "title_en": "Iran warns of wider conflict as Trump weighs new US strikes | Daily Sabah",
@@ -5483,24 +5502,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlc4a0pERC11dUlsei1zd1l3VDZSRFZmVlBMYXk2RDdLR05JVXFBQUVqM0xmT0QyWTFvOC12aWVvR3IwY1ZuXzU0aWhoUF85Wmp4TzZKaGxhd1pKcGJSUUxLdzlkcEpNT3QzY2txN2l5bGphNm11M0xEOFZUUmJKSDRNTUpnX3JsRVNtRGVTZDI2dw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798460520.0
-    },
-    {
-        "id": "a7073f775e",
-        "title_fa": "رسوایی سیگنال در پنتاگون و ضعف انبارهای تسلیحاتی آمریکا",
-        "title_en": "Pentagon’s Signal scandal resurfaces as secret report exposes military communication failures during Iran war and warns U.S. weapons stockpiles could take years to rebuild",
-        "summary": [
-            "افشای استفاده نظامیان آمریکایی از اپلیکیشن تجاری سیگنال برای انتقال داده‌های هدف‌گیری در جنگ با ایران به دلیل اختلالات ارتباطی.",
-            "گزارش محرمانه موسسه رند هشدار می‌دهد که بازسازی ذخایر تسلیحاتی آسیب‌دیده ایالات متحده سال‌ها زمان نیاز دارد.",
-            "ضعف در استقرار سامانه‌های امن پیش از درگیری، ارتش را در برابر رقبای بزرگی مثل چین آسیب‌پذیر کرده است."
-        ],
-        "impact": "آسیب‌پذیری‌های ارتباطی و کمبود ذخایر تسلیحاتی، چالش جدی پنتاگون در درگیری‌های آینده است.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.6,
-        "source": "Wonderwall",
-        "url": "https://www.wonderwall.com/politics/us-air-force-iran-war-study-signal-communications-failures/",
-        "clean_url": "https://www.wonderwall.com/politics/us-air-force-iran-war-study-signal-communications-failures",
-        "image": "http://www.bing.com/th?id=ONUT.a8HgCoXn8M_KNsk0A2BeXQ&pid=News",
-        "timestamp": 1798460400.0
     }
 ]
