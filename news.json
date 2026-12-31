@@ -19,6 +19,25 @@
         "timestamp": 1798708360.2037282
     },
     {
+        "id": "4d99a0b282",
+        "title_fa": "افت ارزش ریال همزمان با افزایش نگرانی‌ها از درگیری نظامی",
+        "title_en": "Iranian rial falls to 3.01 million per dollar on fears of renewed war",
+        "summary": [
+            "به گزارش ایران اینترنشنال، بهای هر دلار آمریکا در بازار آزاد ایران به حدود ۳.۰۱ میلیون ریال رسید که نشان‌دهنده واکنش بازار به نگرانی‌ها از احتمال حملات نظامی آمریکا و اسرائیل است.",
+            "این گزارش به نقل از منابع رسانه‌ای عنوان می‌کند که دونالد ترامپ و مشاوران امنیت ملی وی گزینه‌های نظامی مرتبط با ایران را به بحث گذاشته‌اند.",
+            "همچنین طبق اظهارات یک نماینده مجلس، برخی شرکت‌های داروسازی تولید داروهای روانپزشکی را به دلیل عدم صرفه اقتصادی و سوءمدیریت کاهش داده‌اند که این موضوع باعث جیره‌بندی در داروخانه‌ها شده است."
+        ],
+        "impact": "افزایش نوسانات ارزی در پی تنش‌های امنیتی و تشدید کمبودهای دارویی در بازار داخلی ایران.",
+        "tag": "ارز",
+        "urgency": 7,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202612315721",
+        "clean_url": "https://www.iranintl.com/en/202612315721",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/7b2fa9bf394869681f62a55453f6a690db9703e1-800x533.jpg?w=320&h=213&q=90&fit=max&auto=format",
+        "timestamp": 1798707180.0
+    },
+    {
         "id": "37d604c346",
         "title_fa": "ترامپ و چالش‌های جنگ منطقه‌ای با ج.ا",
         "title_en": "Trump to Netanyahu: 10 global leaders who defined 2026, and what 2027 holds",
@@ -5484,24 +5503,5 @@
         "clean_url": "https://www.iranintl.com/en/202612286405",
         "image": "http://www.bing.com/th?id=ONUT.lQZ0eCLbKm_uNfH2MR2yqg&pid=News",
         "timestamp": 1798431960.0
-    },
-    {
-        "id": "74c78cafee",
-        "title_fa": "حراج نفت در بورس برای جبران کسری بودجه شدید",
-        "title_en": "Iran bars families from holding memorials on anniversaries of protesters’ deaths",
-        "summary": [
-            "دولت برای فرار از ورشکستگی، فروش ۵ درصد از تولید نفت را در بورس انرژی اجباری کرده است.",
-            "این طرح در واقع پیش‌خور کردن درآمدهای آینده و استقراض پنهان از صندوق توسعه ملی است.",
-            "تبدیل نفت به اوراق ریالی، تلاشی برای جمع‌آوری نقدینگی سرگردان و کنترل موقت تورم است که در نهایت به چاپ پول بیشتر منجر می‌شود."
-        ],
-        "impact": "فشار تورمی سنگین به دلیل تزریق اوراق بدهی نفتی به بازار و کاهش ذخایر ارزی کشور.",
-        "tag": "اقتصاد",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612289388",
-        "clean_url": "https://www.iranintl.com/en/202612289388",
-        "image": "http://www.bing.com/th?id=ONUT.0Y2dsR0sm82Lzx72B6gQ1w&pid=News",
-        "timestamp": 1798430520.0
     }
 ]
