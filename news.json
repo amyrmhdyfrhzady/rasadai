@@ -1,5 +1,24 @@
 [
     {
+        "id": "e002262174",
+        "title_fa": "شکست امنیتی بزرگ در بیت رهبری و تردید درباره علی شمخانی",
+        "title_en": "Iran suspects Ali Shamkhani of spying after meeting that killed Khamenei: NYT",
+        "summary": [
+            "نیویورک تایمز از آغاز تحقیقات امنیتی از علی شمخانی به اتهام جاسوسی برای سرویس‌های خارجی خبر داد.",
+            "بررسی‌ها نشان می‌دهد شمخانی با اصرار فراوان فرماندهان ارشد را به جلسه مرگبار صبح روز حمله در ترکیب بیت کشونده است.",
+            "دستور صریح شمخانی به محمد پاکپور برای لغو سفر و حضور اجباری در جلسه، ابعاد این پازل امنیتی را پیچیده‌تر کرده است."
+        ],
+        "impact": "این افشاگری از درون سیستم، شکاف عمیق امنیتی و پروژه نفوذ در بالاترین سطوح حاکمیت را نمایان می‌کند.",
+        "tag": "امنیتی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "Roya News English",
+        "url": "https://en.royanews.tv/news/77813/Iran-suspects-Ali-Shamkhani-of-spying-after-meeting-that-killed-Khamenei:-NYT",
+        "clean_url": "https://en.royanews.tv/news/77813/Iran-suspects-Ali-Shamkhani-of-spying-after-meeting-that-killed-Khamenei:-NYT",
+        "image": "https://www.bing.com/th?id=ONUT.07ptLU-qdJmTlJmrVG6XWQ",
+        "timestamp": 1798708360.2037282
+    },
+    {
         "id": "37d604c346",
         "title_fa": "ترامپ و چالش‌های جنگ منطقه‌ای با ج.ا",
         "title_en": "Trump to Netanyahu: 10 global leaders who defined 2026, and what 2027 holds",
@@ -5484,23 +5503,5 @@
         "clean_url": "https://www.newsweek.com/one-year-ago-iranians-dared-dream-what-dream-now-12860829",
         "image": "http://www.bing.com/th?id=ONUT.ryjmCJbWHbyURNlWNQ_FAg&pid=News",
         "timestamp": 1798430400.0
-    },
-    {
-        "id": "730eec32dc",
-        "title_fa": "پیشنهاد مذاکره مستقیم دولت ترامپ به جمهوری اسلامی",
-        "title_en": "No more mediators: US wants direct talks with Iran, shares WhatsApp number",
-        "summary": [
-            "دولت ترامپ با ارسال یک شماره واتساپ خواستار مذاکره مستقیم و فوری با تهران شده تا از درگیری نظامی جلوگیری کند.",
-            "این پیشنهاد بدون میانجی‌گری مطرح شده اما تاکنون هیچ پاسخ رسمی از سوی مقامات ج-ه-م-و-ر-ی ا-س-لا-م-ی دریافت نشده است."
-        ],
-        "impact": "فشار دیپلماتیک همزمان با تهدیدات نظامی برای کشاندن تهران به پای میز مذاکره",
-        "tag": "دیپلماسی",
-        "urgency": 8,
-        "sentiment": 0.2,
-        "source": "India Today",
-        "url": "https://www.msn.com/en-us/news/other/no-more-mediators-us-wants-direct-talks-with-iran-shares-whatsapp-number/ar-AA2krQZr",
-        "clean_url": "https://www.msn.com/en-us/news/other/no-more-mediators-us-wants-direct-talks-with-iran-shares-whatsapp-number/ar-AA2krQZr",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/us-president-donald-trump-and-iran-supreme-leader-mojtaba-khamenei-283832172-16x9_0.png?VersionId=beZmDylugPB6D25wzX0rVCmxlMYtaxsw&size=690:388",
-        "timestamp": 1798429252.0
     }
 ]
