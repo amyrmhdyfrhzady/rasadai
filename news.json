@@ -545,6 +545,25 @@
         "timestamp": 1798646722.0
     },
     {
+        "id": "2510398bc8",
+        "title_fa": "اجرای سناریوی اضطراری ۱۱۰ برای بقای حکومت پس از مرگ رهبر",
+        "title_en": "Iran’s Plan 110: How the regime prepared for Khamenei’s assassination and suspects betrayal from within",
+        "summary": [
+            "حکومت با فعال‌سازی طرح ۱۱۰ که شخص علی خامنه‌ای آن را تایید کرده بود، توانست در برابر ضربات سنگین اسرائیل و آمریکا دوام بیاورد.",
+            "بستن تنگه هرمز و واکنش نظامی گسترده، ارکان نظام را از فروپاشی نجات داد و جنگ را به بن‌بست کشاند.",
+            "حلقه حفاظتی پیرامون رهبر جمهوری اسلامی به دلیل نفوذ و لو رفتن محل استقرار، تحت بازجویی‌های سنگین امنیتی قرار دارد."
+        ],
+        "impact": "بستن تنگه هرمز و باز شدن پرونده نفوذ امنیتی در بالاترین سطوح حاکمیت.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.8,
+        "source": "ynetnews",
+        "url": "https://www.ynetnews.com/article/s1fhtdqfxg",
+        "clean_url": "https://www.ynetnews.com/article/s1fhtdqfxg",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/05/Skzlpo11DFWe/Skzlpo11DFWe_0_0_3000_2000_0_large.jpg",
+        "timestamp": 1798646400.0
+    },
+    {
         "id": "22da837d8f",
         "title_fa": "اختلاف در تیم ترامپ پیرامون حمله به تاسیسات اتمی",
         "title_en": "Trump weighs strikes on Iran's Pickaxe Mountain nuclear site as advisers divided",
@@ -5480,24 +5499,5 @@
         "clean_url": "https://www.iranintl.com/en/202612288836",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/9cc2bea79a1cae0074a199ca6951f661b77b9928-4096x2731.jpg?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1798422180.0
-    },
-    {
-        "id": "19a702e361",
-        "title_fa": "واکنش تند تهران و مسکو به حمله نظامی ترامپ به کوبا",
-        "title_en": "Iran, Russia Condemn US Strike On Cuba, Call Trump's Military Action 'Act Of Aggression'",
-        "summary": [
-            "دونالد ترامپ از دستور حمله هوایی دقیق به تاسیسات پهپادی و موشکی در بندر هاوانا خبر داد.",
-            "دستگاه دیپلماسی ج.ه.ا این اقدام را رویکردی قانون‌شکنانه و تهاجمی توصیف کرد.",
-            "روسیه نیز اقدام نظامی واشنگتن را به شدت محکوم و آن را تجاوز آشکار خواند."
-        ],
-        "impact": "افزایش تنش‌های ژئوپلیتیک میان مثلث واشنگتن با تهران، مسکو و هاوانا.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Times Now",
-        "url": "https://www.timesnownews.com/world/iran-condemns-us-strike-on-cuba-calls-trumps-military-action-violation-of-sovereignty-article-156733028",
-        "clean_url": "https://www.timesnownews.com/world/iran-condemns-us-strike-on-cuba-calls-trumps-military-action-violation-of-sovereignty-article-156733028",
-        "image": "http://www.bing.com/th?id=ONUT.xrCHlABc7fdc7sePfUT6LA&pid=News",
-        "timestamp": 1798422000.0
     }
 ]
