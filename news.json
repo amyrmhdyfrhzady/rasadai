@@ -1,5 +1,24 @@
 [
     {
+        "id": "4ebd805e5c",
+        "title_fa": "چشم‌انداز تیره و تار اسرائیل در سال ۲۰۲۷",
+        "title_en": "My predictions for Israel in 2027, and why I hope some prove wrong",
+        "summary": [
+            "بودجه انقباضی و سخت‌گیرانه برای سال‌های آینده اسرائیل پیش‌بینی می‌شود.",
+            "بن‌بست راهبردی در پرونده اتمی و منطقه‌ای با ای.را.ن همچنان پابرجا خواهد ماند.",
+            "توافق‌های شکننده در غزه و سوریه چالش‌های امنیتی تل‌آویو را تشدید می‌کند."
+        ],
+        "impact": "تداوم بحران‌های امنیتی و اقتصادی در پهنه خاورمیانه و مرزهای اسرائیل",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "The Jerusalem Post",
+        "url": "https://www.msn.com/en-my/news/other/my-predictions-for-israel-in-2027-and-why-i-hope-some-prove-wrong/ar-AA2kK0XE",
+        "clean_url": "https://www.msn.com/en-my/news/other/my-predictions-for-israel-in-2027-and-why-i-hope-some-prove-wrong/ar-AA2kK0XE",
+        "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753185",
+        "timestamp": 1798835520.0
+    },
+    {
         "id": "21aadce2cc",
         "title_fa": "افزایش تنش‌های میان ایالات متحده و جمهوری اسلامی",
         "title_en": "Where things stand as U.S.-Iran tensions rise again",
@@ -401,6 +420,25 @@
         "clean_url": "https://www.iranintl.com/en/202701013820",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/7a00ce58154d9ec5cbddb337132018e0ae621e0f-768x432.jpg?w=320&h=180&q=90&fit=max&auto=format",
         "timestamp": 1798799820.0
+    },
+    {
+        "id": "e0a05d51ce",
+        "title_fa": "واکنش ترامپ به رفتارهای ج.ا: فعلاً حمله نظامی در دستور کار نیست",
+        "title_en": "Trump expected to meet with senior officials to discuss next steps as he says Iran is 'misbehaving'",
+        "summary": [
+            "دونالد ترامپ تاکید کرد که فعلاً برنامه فوری برای اقدام نظامی جدید علیه ت.ه.ر.ا.ن ندارد.",
+            "او با لحنی هشدارآمیز گفت که ح.ک.و.م.ت ایران همچنان به رفتار‌های مخرب خود ادامه می‌دهد.",
+            "ترامپ برای بررسی گام‌های بعدی در قبال فعالیت‌های ج.ا با مقامات ارشد امنیت ملی دیدار می‌کند."
+        ],
+        "impact": "سایه سنگین فشار حداکثری و احتمال بازگشت تحریم‌های فلج‌کننده بر اقتصاد ایران",
+        "tag": "آمریکا",
+        "urgency": 8,
+        "sentiment": -0.5,
+        "source": "CNN on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-expected-to-meet-with-senior-officials-to-discuss-next-steps-as-he-says-iran-is-misbehaving/ar-AA2kI9Mv",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-expected-to-meet-with-senior-officials-to-discuss-next-steps-as-he-says-iran-is-misbehaving/ar-AA2kI9Mv",
+        "image": "http://www.bing.com/th?id=ONUT.4DQwFjewK867dhdJBjaVqA&pid=News",
+        "timestamp": 1798799731.0
     },
     {
         "id": "9bb75fd514",
@@ -5462,41 +5500,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeUl2cWZ6RlJ6QjhCRm9IdjhoeHIzNXpMUXhGbWJkYWVSY3R2Si1KZlRHNEFTcVg4ODBPaGNCZVFGMHRZNTZDU1phSXY0b2QxNThhWHJkR1hrSW1xQVJjTXgwTVhaMHdwR3NVd19tMFYxWTNBMmlCVF9Ick8yQVhRZjdXcmpLZ3lOa3JNREtQamNhWDZybHVpci10Z0NkLXQ4d0VtbEstUVlXNHpaNEJpRm4xZjZ2U0YxTmZUZjdBZGhER0tSNXd4Tk1RTEZvcDFSUUFvSA",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798559402.0
-    },
-    {
-        "id": "dd270fbadb",
-        "title_fa": "دیدار محرمانه معاون ترامپ با مقام ارشد امنیتی اسرائیل",
-        "title_en": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
-        "summary": [
-            "جی دی ونس در آستانه تصمیم‌گیری دونالد ترامپ درباره ایران، با مسوول ارشد امنیت داخلی اسرائیل دیدار کرد.",
-            "این دیدار نشان‌دهنده هماهنگی نزدیک واشنگتن و تل‌آویو برای تعیین گام‌های بعدی در قبال تهران است."
-        ],
-        "impact": "سیگنال جدی به جبهه مقاومت و حکومت ایران درباره احتمال تشدید فشارهای مشترک آمریکا و اسرائیل",
-        "tag": "دیپلماسی",
-        "urgency": 8,
-        "sentiment": -0.4,
-        "source": "Axios",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSE1KNmJNVVYxUlJkZkVoTlFjeXA4ZXhsSzdSTkE1TXRmeHFYTEJqTUVkYVN4bUY1OHRfU25SYXRHcjJDM2FYU2UwQ2FCM3JZaDl0WEJKcmswZldqQlhPWUZJQmk3eERYUHp5cDZqNA?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSE1KNmJNVVYxUlJkZkVoTlFjeXA4ZXhsSzdSTkE1TXRmeHFYTEJqTUVkYVN4bUY1OHRfU25SYXRHcjJDM2FYU2UwQ2FCM3JZaDl0WEJKcmswZldqQlhPWUZJQmk3eERYUHp5cDZqNA",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798559331.0
-    },
-    {
-        "id": "874137daa0",
-        "title_fa": "تغییرات سیاست آمریکا و پیچیدگی تحریم‌های ضد ج.ا",
-        "title_en": "The Evolving Landscape Of Iran-related Sanctions: Impacts Of U.S. Policy Shifts On International Business",
-        "summary": [
-            "تغییر جهت‌گیری‌های واشنگتن، فضای کسب‌وکارهای بین‌المللی مرتبط با ج.ا را به شدت ناامن و غیرقابل پیش‌بینی کرده است.",
-            "شرکت‌های خارجی برای فرار از جریمه‌های سنگین، ناچار به بازنگری کامل در ساختار همکاری‌های خود هستند."
-        ],
-        "impact": "افزایش هزینه‌های دور زدن تحریم و انزوای بیشتر شبکه مالی ج.ا در بازارهای جهانی.",
-        "tag": "تحریم",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Legal 500",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdHUyM01pbnZha0Z5VXlwenpmQ0R4VHlCV1BzSXowM3k3S2x6dFpUaDYyZER4dmt2LUxKdFBPU2ZQUkp2dGllNTFfeEFNcUlBV0Y3ZFdrcXJDT3M1Ny1VYVplRjdFNGt4MmRtSzUyZUwzRFBlTG5BNk1KMU5ubDRlbmFVbnZEY05SM2JWZW1ITmpEalN5dVlpQXpaOXJOQ3hGRHlrdnl5WS1NTndBa1VuRWlsQmZOZmx0ZHkzQ0VueUZaNjl0ZDBjSEh3UmpaUFVSTEdQRjhQSHpreEpxdEJLMFlsbVdzNXRjZVNuZkNibkhBY3o2SjVkcVFEX2xxblpTSUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdHUyM01pbnZha0Z5VXlwenpmQ0R4VHlCV1BzSXowM3k3S2x6dFpUaDYyZER4dmt2LUxKdFBPU2ZQUkp2dGllNTFfeEFNcUlBV0Y3ZFdrcXJDT3M1Ny1VYVplRjdFNGt4MmRtSzUyZUwzRFBlTG5BNk1KMU5ubDRlbmFVbnZEY05SM2JWZW1ITmpEalN5dVlpQXpaOXJOQ3hGRHlrdnl5WS1NTndBa1VuRWlsQmZOZmx0ZHkzQ0VueUZaNjl0ZDBjSEh3UmpaUFVSTEdQRjhQSHpreEpxdEJLMFlsbVdzNXRjZVNuZkNibkhBY3o2SjVkcVFEX2xxblpTSUE",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798558028.0
     }
 ]
