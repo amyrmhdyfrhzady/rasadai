@@ -368,6 +368,24 @@
         "timestamp": 1798817198.0
     },
     {
+        "id": "b3b485ff6e",
+        "title_fa": "انفجار در تهران، مشهد و اصفهان همزمان با جلسه امنیت ملی ترامپ",
+        "title_en": "Trump meets national-security team on Iran as potential strikes loom",
+        "summary": [
+            "رسانه‌های داخلی از وقوع انفجارهای همزمان در نقاط کلیدی کشور از جمله اصفهان و نزدیکی تاسیسات هسته‌ای خبر دادند.",
+            "این رخداد همزمان با نشست اضطراری تیم امنیت ملی دونالد ترامپ درباره ایران صورت گرفته است."
+        ],
+        "impact": "آغاز دور جدیدی از درگیری‌های نظامی و افزایش شدید ریسک امنیتی در داخل کشور.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The Wall Street Journal on MSN",
+        "url": "https://www.msn.com/en-us/news/other/trump-meets-national-security-team-on-iran-as-potential-strikes-loom/ar-AA2kMzTm",
+        "clean_url": "https://www.msn.com/en-us/news/other/trump-meets-national-security-team-on-iran-as-potential-strikes-loom/ar-AA2kMzTm",
+        "image": "http://www.bing.com/th?id=ONUT.mKabaddrwhIxDI75R4PidA&pid=News",
+        "timestamp": 1798816680.0
+    },
+    {
         "id": "cbcdf5e02c",
         "title_fa": "آغاز حملات هوایی مشترک آمریکا و اسرائیل به ایران",
         "title_en": "US and Israel launch renewed airstrikes against Iran",
@@ -5486,23 +5504,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/trump-blames-democrats-for-stalled-iran-deal-but-iran-points-to-sanctions-and-blockade/ar-AA2kB5Ap",
         "image": "http://www.bing.com/th?id=ONUT.e9FsiZSXsjFLkibsLMiWjA&pid=News",
         "timestamp": 1798585944.0
-    },
-    {
-        "id": "6355049443",
-        "title_fa": "دخالت تهران در عراق و ادعای پهپادی علیه کوبا",
-        "title_en": "Iran will not remain indifferent to Iraq developments, MP says",
-        "summary": [
-            "یک نماینده مجلس هشدار داد که تــــــــهران نسبت به تحولات امنیتی عراق بی‌تفاوت نخواهد ماند.",
-            "ادعاهای اطلاعاتی اسرائیل درباره تحویل پهپادهای ایرانی به کوبا برای تهدید منافع آمریکا مطرح شده است."
-        ],
-        "impact": "افزایش تنش‌های امنیتی میان واشنگتن و تــــــــهران در پرونده‌های منطقه‌ای و فرامنطقه‌ای.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612304967",
-        "clean_url": "https://www.iranintl.com/en/202612304967",
-        "image": "https://www.iranintl.com/images/ii/og-fallback.jpg",
-        "timestamp": 1798583880.0
     }
 ]
