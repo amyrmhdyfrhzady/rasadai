@@ -368,6 +368,24 @@
         "timestamp": 1798816500.0
     },
     {
+        "id": "4aa5c37acd",
+        "title_fa": "آغاز حملات سنگین هوایی آمریکا و اسرائیل به ایران",
+        "title_en": "US and Israel resume large-scale airstrikes across Iran",
+        "summary": [
+            "جنگنده‌های آمریکایی و اسرائیلی مواضع مختلفی را در شهرهای مختلف ای-ران بمباران کردند.",
+            "این حملات پس از ماه‌ها بن‌بست سیاسی و نظامی کلید خورده و وضعیت را به آستانه جنگ تمام‌عیار کشانده است."
+        ],
+        "impact": "شکسته‌شدن سد سکوت نظامی و ورود تنش‌ها به فاز درگیری مستقیم و گسترده.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The Chosun Ilbo on MSN",
+        "url": "https://www.msn.com/en-xl/news/other/us-and-israel-resume-large-scale-airstrikes-across-iran/ar-AA2kMN2F",
+        "clean_url": "https://www.msn.com/en-xl/news/other/us-and-israel-resume-large-scale-airstrikes-across-iran/ar-AA2kMN2F",
+        "image": "http://www.bing.com/th?id=ONUT.omrjkJs4UcKsmyjQDsmIiQ&pid=News",
+        "timestamp": 1798816241.0
+    },
+    {
         "id": "3ffe752989",
         "title_fa": "حملات جدید ایالات متحده به ایران پس از دیدار با مقامات اسرائیل",
         "title_en": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
@@ -5485,23 +5503,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wdUVvVU5HZGZVSTVQQVVfaGE5U25ZSnVJaDVyaC0ydTFubnI5eW12MjVlMzhwX0RYNmpwc25INThsaVphbkZoVHIwMDc3azNJLTQtVkdfMTdHbWNR",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798581480.0
-    },
-    {
-        "id": "78c8dac699",
-        "title_fa": "گزارش اطلاعاتی اسرائیل به ترامپ درباره تهدید پهپادی کوبا",
-        "title_en": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-        "summary": [
-            "منابع خبری اعلام کردند اطلاعات محرمانه اسرائیل درباره خطر پهپادی کوبا به دونالد ترامپ منتقل شده است.",
-            "این تحول نشان‌دهنده رصد تحرکات هم‌پیمانان منطقه‌ای حکومت و تلاش برای بستن منافذ امنیتی اطراف مرزهای آمریکا است."
-        ],
-        "impact": "افزایش حساسیت امنیتی واشنگتن روی فعالیت‌های نفوذی در حیاط خلوت خود.",
-        "tag": "امنیتی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798580623.0
     }
 ]
