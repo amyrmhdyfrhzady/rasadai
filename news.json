@@ -276,6 +276,24 @@
         "timestamp": 1798742280.0
     },
     {
+        "id": "e4c2a81b10",
+        "title_fa": "نوسان محدود ارزش رئال برزیل در برابر دلار",
+        "title_en": "Brazilian real",
+        "summary": [
+            "نرخ برابری رئال برزیل با دلار آمریکا تغییر بسیار ناچیزی ثبت کرد.",
+            "بازارهای ارزی واکنش خاصی به داده‌های جدید نشان ندادند."
+        ],
+        "impact": "ثبات نسبی در مبادلات ارزی برزیل و آمریکا.",
+        "tag": "ارز",
+        "urgency": 2,
+        "sentiment": 0.1,
+        "source": "Business Insider",
+        "url": "https://www.businessinsider.com/markets/currencies/brl-usd",
+        "clean_url": "https://www.businessinsider.com/markets/currencies/brl-usd",
+        "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+        "timestamp": 1798738620.0
+    },
+    {
         "id": "7e76ff9145",
         "title_fa": "خطای محاسباتی در آلارم‌های امنیتی اخیر علیه تـهـران",
         "title_en": "Israeli Official Says Iran Alert Was Based On Mistaken Assessments",
@@ -5485,24 +5503,6 @@
         "url": "https://townhall.com/columnists/struanstevenson/2026/12/29/iran-2026-the-year-the-regime-lost-its-future-n2688797",
         "clean_url": "https://townhall.com/columnists/struanstevenson/2026/12/29/iran-2026-the-year-the-regime-lost-its-future-n2688797",
         "image": "http://www.bing.com/th?id=ONUT.6eavt-AevM39VODSkfbxVQ&pid=News",
-        "timestamp": 1798473540.0
-    },
-    {
-        "id": "e194cd12d2",
-        "title_fa": "انتقاد تند از سیاست‌های آمریکا در قبال حکومت ج.ا",
-        "title_en": "Iran’s Useful Idiots",
-        "summary": [
-            "دولت ترامپ نتوانست سیاست فشار حداکثری واقعی و بدون اغماض را علیه ساختار قدرت در تهران پیاده کند.",
-            "مخالفان داخلی و لابی‌های حامی ج.ا در غرب همچنان به عنوان بازوی کمکی حاکمیت عمل می‌کنند."
-        ],
-        "impact": "ادامه تساهل غرب فرصت تنفس اقتصادی و سیاسی به حاکمیت می‌دهد.",
-        "tag": "تحریم",
-        "urgency": 5,
-        "sentiment": -0.7,
-        "source": "Townhall",
-        "url": "https://townhall.com/columnists/allenwest/2026/12/29/irans-useful-idiots-n2688799",
-        "clean_url": "https://townhall.com/columnists/allenwest/2026/12/29/irans-useful-idiots-n2688799",
-        "image": "http://www.bing.com/th?id=ONUT.FTsA4Hs2ne7TqIjLgz3NHw&pid=News",
         "timestamp": 1798473540.0
     }
 ]
