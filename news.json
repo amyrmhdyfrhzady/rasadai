@@ -368,6 +368,24 @@
         "timestamp": 1798817820.0
     },
     {
+        "id": "a61e3c11a8",
+        "title_fa": "شوک جنگ به بازار انرژی جهان",
+        "title_en": "Iran War",
+        "summary": [
+            "تنش‌های نظامی میان آمریكا و جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی بازار جهانی نفت و گاز را با تکانه‌های شدیدی روبه‌رو کرده است.",
+            "کشورها ناچارند برای تامین امنیت انرژی خود، هزینه‌های بسیار سنگین‌تری بپردازند."
+        ],
+        "impact": "افزایش چشمگیر هزینه‌های انرژی و تغییر مسیر زنجیره تامین جهانی نفت.",
+        "tag": "انرژی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/iran/",
+        "clean_url": "https://www.reuters.com/world/iran",
+        "image": "http://www.bing.com/th?id=ONUT.jIn8LKOPNCB_8GFSTO7IlQ&pid=News",
+        "timestamp": 1798817460.0
+    },
+    {
         "id": "4fb0a5334f",
         "title_fa": "آغاز حملات سنگین ترامپ و اسرائیل به اهدافی در خاک جـ.ـهـ.ـو،ری اسـ.ـلامی",
         "title_en": "Iran-US war latest: Explosions reported in two cities including Tehran",
@@ -5486,23 +5504,5 @@
         "clean_url": "https://japannews.yomiuri.co.jp/society/general-news/20261230-366438",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798588080.0
-    },
-    {
-        "id": "8c4e5f6472",
-        "title_fa": "جنجال تخلیه اقامتگاه نخست‌وزیری توسط بنیامین نتانیاهو",
-        "title_en": "Netanyahu Reportedly Refuses to Leave Israeli Prime Minister's Residence",
-        "summary": [
-            "بنیامین نتانیاهو از ترک اقامتگاه رسمی نخست‌وزیری اسرائیل خودداری می‌کند.",
-            "این اقدام تنش‌ها میان تیم او و دولت جدید به ریاست گادی آیزنکوت را وارد فاز تازه‌ای کرده است."
-        ],
-        "impact": "ایجاد بحران سیاسی داخلی در ساختار قدرت اسرائیل همزمان با تغییرات کابینه.",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "TIME",
-        "url": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence/",
-        "clean_url": "https://time.com/article/2026/12/30/israel-benjamin-netanyahu-gadi-eisenkot-prime-minister-residence",
-        "image": "http://www.bing.com/th?id=ONUT.iTuwq9K0N8nAgi4H9SZfMA&pid=News",
-        "timestamp": 1798587000.0
     }
 ]
