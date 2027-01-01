@@ -313,6 +313,24 @@
         "timestamp": 1798782229.0
     },
     {
+        "id": "28c9f90f02",
+        "title_fa": "نشست اضطراب‌آز‌مایی تهران با بازیگران کلیدی منطقه",
+        "title_en": "Iran to host meeting with five regional countries: Why it matters",
+        "summary": [
+            "تهران میزبان وزرای خارجه عربستان، مصر، ترکیه، قطر و پاکستان با محوریت امنیت منطقه شد.",
+            "این نشست همزمان با تماس امیر قطر با دونالد ترامپ و سیگنال‌های متناقض واشنگتن درباره تنش‌های نظامی شکل گرفته است."
+        ],
+        "impact": "تلاش جمهوری اسلامی برای خرید زمان و ایجاد سپر سیاسی در برابر فشارهای فزاینده خارجی.",
+        "tag": "دیپلماسی",
+        "urgency": 6,
+        "sentiment": -0.1,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/iran-host-meeting-five-regional-132002156.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/iran-host-meeting-five-regional-132002156.html",
+        "image": "http://www.bing.com/th?id=ONUT.hTWnYx3sLTLKYY88COHfOA&pid=News",
+        "timestamp": 1798780800.0
+    },
+    {
         "id": "6052db81e8",
         "title_fa": "چشم‌انداز فرسایشی شدن تنش‌ها با ایـران تا سال ۲۰۲۷",
         "title_en": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
@@ -5480,24 +5498,5 @@
         "clean_url": "https://www.iranintl.com/en/202612292402",
         "image": "http://www.bing.com/th?id=ONUT.5nu-a2PVityDE5A8pkzJuw&pid=News",
         "timestamp": 1798527060.0
-    },
-    {
-        "id": "a7591b313c",
-        "title_fa": "ترامپ: اختلافات داخلی آمریکا مانع توافق با ج.ا شده است",
-        "title_en": "ترامپ: اگر جمهوری‌خواهان و دموکرات‌ها متحد بودند، جنگ با ایران «بلافاصله» تمام می‌شد",
-        "summary": [
-            "ترامپ مدعی است ج.ا به دلیل شکاف سیاسی در واشینگتن، از تن دادن به توافق نهایی طفره می‌رود.",
-            "او معتقد است دموکرات‌ها با تهدیدهای داخلی، فرصت دستیابی به یک توافق تاریخی را از بین برده‌اند.",
-            "پیام ترامپ نشان می‌دهد او همچنان به دنبال استفاده از اهرم فشار برای کشاندن تهران به میز مذاکره است."
-        ],
-        "impact": "تداوم بلاتکلیفی در سیاست خارجی آمریکا نسبت به ج.ا و افزایش امیدواری تهران به فرسایشی شدن فشارها.",
-        "tag": "دیپلماتیک",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "رادیو فردا",
-        "url": "https://www.radiofarda.com/a/trump-if-democrats-and-republicans-were-united--war-with-iran-would-end-immediately/33930122.html",
-        "clean_url": "https://www.radiofarda.com/a/trump-if-democrats-and-republicans-were-united--war-with-iran-would-end-immediately/33930122.html",
-        "image": "http://www.bing.com/th?id=ONUT.-PAXI9fmJSL-C-9HLTu7Pw&pid=News",
-        "timestamp": 1798526940.0
     }
 ]
