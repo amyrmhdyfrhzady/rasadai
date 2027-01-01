@@ -199,6 +199,24 @@
         "timestamp": 1798761689.0
     },
     {
+        "id": "ee8f193bf1",
+        "title_fa": "اقتصاد ایرلند و وابستگی عمیق به سرمایه‌گذاری خارجی",
+        "title_en": "A wider window on the world: The best of The Wall Street Journal on The Currency",
+        "summary": [
+            "مدل اقتصادی ایرلند کاملاً بر پایه ارتباطات بین‌المللی و جذب شرکت‌های بزرگ چندملیتی بنا شده است.",
+            "نگاه رو به بیرون و سفرهای گسترده، بخش مهمی از فرهنگ و هویت اقتصادی این کشور را تشکیل می‌دهد."
+        ],
+        "impact": "تاکید بر تداوم رویکرد جهانی‌سازی و جذب سرمایه برای پایداری اقتصادی ایرلند.",
+        "tag": "اقتصاد",
+        "urgency": 3,
+        "sentiment": 0.5,
+        "source": "The Currency",
+        "url": "https://thecurrency.news/articles/251416/a-wider-window-on-the-world-the-best-of-the-wall-street-journal-on-the-currency/",
+        "clean_url": "https://thecurrency.news/articles/251416/a-wider-window-on-the-world-the-best-of-the-wall-street-journal-on-the-currency",
+        "image": "https://thecurrency.news/wp-content/uploads/2026/01/WSJ.ArticleHeader.New_.jpg",
+        "timestamp": 1798761600.0
+    },
+    {
         "id": "69eea56945",
         "title_fa": "هشدار تل آویو به ترامپ درباره پهپادهای کوبا",
         "title_en": "Trump confirms receiving intelligence on possible threat from Cuban drones to Mar-a-Lago — Jerusalem Post",
@@ -5478,24 +5496,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMUtXdmF0clBiY21wTTg3UVNiMzNfOTQzZlFQeEdCdE5VZFFmVEMzQ2pVbE5KM3NNMmVjeE5zZjhacmNjSE0xbGR3X0RQUjVxSW1TNzZkMFctamxwQ2hOVGZHcmJsOURvUjNtSm02S1N6cW1CWk1PZjRqdHBEYngzVWJTTUlSbUE",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798495500.0
-    },
-    {
-        "id": "0b71b8614a",
-        "title_fa": "دکترین ترامپ و بازگشت به سیاست زور در حیاط خلوت",
-        "title_en": "Five key takeaways from Donald Trump's speech about the US strikes in Cuba",
-        "summary": [
-            "دونالد ترامپ با استناد به دکترین سنتی مونرو، حملات اخیر به کوبا را مستقیماً به امنیت ملی آمریکا پیوند زد.",
-            "تأکید بر تسلط منطقه‌ای نشان می‌دهد تیم سیاست خارجی او هیچ تساهلی در قبال بازیگران رقیب در قاره آمریکا ندارد.",
-            "این سخنرانی پیامی آشکار به تهران و سایر مخالفان واشنگتن است که ایالات متحده برای حفظ منافع امنیتی خود دست به هر اقدامی می‌زند."
-        ],
-        "impact": "افزایش ریسک تنش‌های ژئوپلیتیک و بازگشت واشنگتن به رویکرد مداخله‌جویانه صریح.",
-        "tag": "سیاسی",
-        "urgency": 7,
-        "sentiment": -0.4,
-        "source": "Al Jazeera",
-        "url": "https://www.msn.com/en-us/news/other/five-key-takeaways-from-donald-trump-s-speech-about-the-us-strikes-in-cuba/ar-AA2kv5yH",
-        "clean_url": "https://www.msn.com/en-us/news/other/five-key-takeaways-from-donald-trump-s-speech-about-the-us-strikes-in-cuba/ar-AA2kv5yH",
-        "image": "https://s.yimg.com/lo/mysterio/api/b2bcd7ce23c84970166f3690008aaebfb739b0f41b4943f0590f55bb03efc881/lightyear_networkapi/resizefill_w1200;quality_80;format_webp/https://media.zenfs.com/en/al_jazeera_289/dafd180976d1fefa54a61247c5fc12b3.jpg",
-        "timestamp": 1798495024.0
     }
 ]
