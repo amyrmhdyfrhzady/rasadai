@@ -330,6 +330,24 @@
         "timestamp": 1798811280.0
     },
     {
+        "id": "3a459f8678",
+        "title_fa": "تهدید محسن رضایی به ایجاد بحران اقتصادی جهانی در صورت حمله",
+        "title_en": "Iran's Rezaei threatens unprecedented global economic crisis if attacked",
+        "summary": [
+            "محسن رضایی در واکنش به تحولات اخیر، تهدید کرده که هرگونه اقدام نظامی علیه ایران، اقتصاد جهانی را با بحرانی بی‌سابقه روبه‌رو خواهد کرد.",
+            "هم‌زمان با این لفاظی‌ها، رسانه‌ها از پرواز جنگنده‌های آمریکایی در آسمان عراق و جنگنده‌های اسرائیلی در آسمان سوریه خبر داده‌اند."
+        ],
+        "impact": "افزایش ریسک نظامی در منطقه و بالا رفتن احتمال تنش‌های بزرگ در مرزهای هوایی عراق و سوریه.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.7,
+        "source": "The Jerusalem Post on MSN",
+        "url": "https://www.msn.com/en-us/news/other/iran-s-rezaei-threatens-unprecedented-global-economic-crisis-if-attacked/ar-AA2kLUvA",
+        "clean_url": "https://www.msn.com/en-us/news/other/iran-s-rezaei-threatens-unprecedented-global-economic-crisis-if-attacked/ar-AA2kLUvA",
+        "image": "http://www.bing.com/th?id=ONUT.e4Z-JI40UWATWuahlr8mPQ&pid=News",
+        "timestamp": 1798811220.0
+    },
+    {
         "id": "8e01509430",
         "title_fa": "آیزنکوت: تصمیمات درباره ج.ا.ا بدون ملاحظات خارجی اتخاذ می‌شود",
         "title_en": "Eisenkot vows to make decisions on Iran with ‘only sound judgment,’ not outside interests",
@@ -5482,23 +5500,5 @@
         "clean_url": "https://www.iranintl.com/en/202612291644",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/316f34fe9ab1e5e4058de1d309bd76f25eb879b5-1252x882.png?rect=0,24,1252,835&w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1798571460.0
-    },
-    {
-        "id": "b60124ef02",
-        "title_fa": "ترامپ در حال بررسی گزینه جنگ با ایران",
-        "title_en": "Trump ‘seriously considering renewing Iran war’ — report",
-        "summary": [
-            "گزارش‌های تازه نشان می‌دهد ترامپ به طور جدی احتمال درگیری نظامی مستقیم با ت-ه-ر-ا-ن را بررسی می‌کند.",
-            "این موضع‌گیری نشان‌دهنده بازگشت احتمالی به سیاست فشار حداکثری با چاشنی تهدید نظامی است."
-        ],
-        "impact": "افزایش تنش‌های لفظی و نظامی می‌تواند بازارهای ارز و طلا در ایران را به شدت ملتهب کند.",
-        "tag": "نظامی",
-        "urgency": 10,
-        "sentiment": -0.8,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmw2dWpkWU1RY2xrVy12d2gxT3VQUUpXQXNvejVuNDFTY0J4a25DdGFlVkgxVjhjMUZiN3gyYUthOGNNbUtDQ2kxNWdMcFFpc196UlF3MFFzblo2VEVxZVRKTlAxbDhzXzQ5QU9yZUVZR2VRUnFKck9ldEotbUN1SEFyYVFnMXkyaEVrb3ZQZGp3Zmd5U3RNV0dOQlBuTGM?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmw2dWpkWU1RY2xrVy12d2gxT3VQUUpXQXNvejVuNDFTY0J4a25DdGFlVkgxVjhjMUZiN3gyYUthOGNNbUtDQ2kxNWdMcFFpc196UlF3MFFzblo2VEVxZVRKTlAxbDhzXzQ5QU9yZUVZR2VRUnFKck9ldEotbUN1SEFyYVFnMXkyaEVrb3ZQZGp3Zmd5U3RNV0dOQlBuTGM",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798570534.0
     }
 ]
