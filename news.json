@@ -1,5 +1,23 @@
 [
     {
+        "id": "ad02c5d743",
+        "title_fa": "تکذیب حمله نظامی آمریکا همزمان با گزارش انفجار در جنوب ايران",
+        "title_en": "US denies carrying out strikes in Iran amid reported explosions in country’s south",
+        "summary": [
+            "منابع رسمی ایالات متحده انجام هرگونه حمله هوایی به داخل خاک ايران را رد کردند.",
+            "این تکذیبیه پس از انتشار گزارش‌هایی درباره وقوع انفجار در مناطق جنوبی کشور صادر شد."
+        ],
+        "impact": "ابهام پیرامون منشا انفجارهای اخیر در جنوب کشور را افزایش داد.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "The Times of Israel",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUxKTU5tbXc3LWhHV0szMVA4ZDBWa3JBVGFMZWxJaHVyMDFEY1pDRk11eV9YalNSUTQ4LTU2SldvNnZCWUEyUUp6QXdkRW9HV0ZETjdJNVgyVTBqTTJqNUJrdmR3ZTlVa0hZbk5ZZGstenNKMVRIUjF4anhoSm5lN3YyeTAxbEJHZTNNWDNkck5mTFpLMURrVkpYdVdYdmJ4dWtSX0xGdXVrVU1RRlRLT0xfVm92eHFrdGJlVk8ta0JxQUNTd3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUxKTU5tbXc3LWhHV0szMVA4ZDBWa3JBVGFMZWxJaHVyMDFEY1pDRk11eV9YalNSUTQ4LTU2SldvNnZCWUEyUUp6QXdkRW9HV0ZETjdJNVgyVTBqTTJqNUJrdmR3ZTlVa0hZbk5ZZGstenNKMVRIUjF4anhoSm5lN3YyeTAxbEJHZTNNWDNkck5mTFpLMURrVkpYdVdYdmJ4dWtSX0xGdXVrVU1RRlRLT0xfVm92eHFrdGJlVk8ta0JxQUNTd3c",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798763789.0
+    },
+    {
         "id": "69eea56945",
         "title_fa": "هشدار تل آویو به ترامپ درباره پهپادهای کوبا",
         "title_en": "Trump confirms receiving intelligence on possible threat from Cuban drones to Mar-a-Lago — Jerusalem Post",
@@ -438,6 +456,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlVGWVlybjhYLUxhQXNVdWY1S1Q2WUNtM1lGcG02VUdLN0JNMm1zYndVU29LNjFJOXZKb0t1UzdfMDlHWjlBZUpTeUVpM0xzeDJlVnNvY1FiUDRvSS1LaDFnWEtqcFh3UWxScG90dW1YU2pRSXp4bkw4U01JeTRmckZHa0t0OTlCaEpPWUlHR184WDFaU0E",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798731043.0
+    },
+    {
+        "id": "0df670f862",
+        "title_fa": "افشای اختلاف درون‌جبهه‌ای ترامپ بر سر جنگ با ايران",
+        "title_en": "Tucker Carlson Accuses Pete Hegseth of Using Natalie Harp To Push Iran War",
+        "summary": [
+            "تاکر کارلسون، مفسر مطرح محافظه‌کار، وزیر دفاع را متهم کرد که با نشان دادن ویدیوهای خشن جنگی به دونالد ترامپ، قصد دارد او را وارد درگیری نظامی تازه کند.",
+            "ترامپ بلافاصله در شبکه اجتماعی خود این ادعاها را کاملاً تکذیب و آن را اخبار جعلی خواند."
+        ],
+        "impact": "شکاف میان حامیان ترامپ درباره رویکرد نظامی در قبال تـهـران را عیان کرد.",
+        "tag": "نظامی",
+        "urgency": 6,
+        "sentiment": -0.4,
+        "source": "Newsweek",
+        "url": "https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-using-natalie-harp-to-push-iran-war-12902204",
+        "clean_url": "https://www.newsweek.com/tucker-carlson-accuses-pete-hegseth-of-using-natalie-harp-to-push-iran-war-12902204",
+        "image": "http://www.bing.com/th?id=ONUT.EkrVxr_lNyy0HIrpe14HYg&pid=News",
+        "timestamp": 1798729380.0
     },
     {
         "id": "adb2a31c94",
@@ -5467,42 +5503,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yLV82cHJhcnEyeGtYSldva08wYW90a0hsMUJ3bUZmajVHUUxEbHk0WXEzNjd6UDVLc2tqRkFPNVdxTXlZdVJuaXh3bGRaN25fX2g1V21KRURrdnJCRXlaZGd5MXpfYWdUaEY5VkMzdEtndUpvZ0NPbg",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798476663.0
-    },
-    {
-        "id": "5393df3dd8",
-        "title_fa": "هشدار صریح ترامپ به ط-ر-ح ا-ت-م-ی ج-م-ه-و-ر-ی ا-س-ل-ا-م-ی",
-        "title_en": "Trump warns Iran is on \"very dangerous territory\" as Tehran refuses to yield on nuclear work",
-        "summary": [
-            "دونالد ترامپ با اشاره به امتناع تهران از انتقال اورانیوم غنی‌شده به خارج، وضعیت حکومت را بسیار خطرناک توصیف کرد.",
-            "مقامات ایرانی هنوز هیچ پاسخ رسمی به پیشنهاد مذاکره مستقیم واشنگتن نداده‌اند.",
-            "فشار حداکثری آمریکا روی برنامه هسته‌ای با سرعت بیشتری فعال شده است."
-        ],
-        "impact": "افزایش ریسک درگیری نظامی و تشدید تحریم‌های اقتصادی علیه حکومت",
-        "tag": "هسته‌ای",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Latin Times",
-        "url": "https://www.msn.com/en-us/news/other/trump-warns-iran-is-on-very-dangerous-territory-as-tehran-refuses-to-yield-on-nuclear-work/ar-AA2kuiyz",
-        "clean_url": "https://www.msn.com/en-us/news/other/trump-warns-iran-is-on-very-dangerous-territory-as-tehran-refuses-to-yield-on-nuclear-work/ar-AA2kuiyz",
-        "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ktQSG.img?w=768&h=512&m=6&x=403&y=113&s=196&d=196",
-        "timestamp": 1798476589.0
-    },
-    {
-        "id": "06a7b9934b",
-        "title_fa": "درگیری دریایی آمریکا با پهپاد ایران و رد نامه مذاکره",
-        "title_en": "US strikes Iran sea drone; Iran calls US letter calling for direct talks propaganda",
-        "summary": [
-            "نیروهای آمریکایی یک فروند پهپاد دریایی منتسب به ایران را هدف قرار دادند و منهدم کردند.",
-            "تهران نامه واشنگتن برای مذاکره مستقیم را یک شو تبلیغاتی توخالی خواند و آن را رد کرد."
-        ],
-        "impact": "بال رفتن سطح تنش‌های نظامی در آب‌های خلیج فارس و بن‌بست کامل در دیپلماسی مستقیم.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "UPI on MSN",
-        "url": "https://www.msn.com/en-us/news/other/iran-us-letter-calling-for-direct-talks-is-propaganda-unprofessional/ar-AA2ktVFt",
-        "clean_url": "https://www.msn.com/en-us/news/other/iran-us-letter-calling-for-direct-talks-is-propaganda-unprofessional/ar-AA2ktVFt",
-        "image": "http://www.bing.com/th?id=ONUT.AeRVqboz3yGf3F4hpsAzeg&pid=News",
-        "timestamp": 1798475350.0
     }
 ]
