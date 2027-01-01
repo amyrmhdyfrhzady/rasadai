@@ -1,5 +1,25 @@
 [
     {
+        "id": "e8e8f343d3",
+        "title_fa": "گزارش ایران اینترنشنال از فشار جنگ، قطعی اینترنت و معیشت",
+        "title_en": "Former Revolutionary Guards chief says God chose Mojtaba Khamenei",
+        "summary": [
+            "بر اساس گزارش ایران اینترنشنال، میان تیتر ارسالی درباره اظهارات فرمانده پیشین سپاه پیرامون مجتبی خامنه‌ای و متن اصلی خبر ناهمخوانی وجود دارد و متن موجود به وضعیت زندگی شهروندان در آستانه سال ۲۰۲۷ می‌پردازد.",
+            "به نقل از این رسانه، حسین، طراح وب ۳۰ ساله، از توقف پروژه‌های کاری و بی‌ارزش شدن پس‌انداز رهن خانه‌اش در پی کشته‌شدن افراد در تهرانپارس، جنگ ۳۹ روزه با آمریکا و اسرائیل و قطعی ۸۸ روزه اینترنت خبر داده و گفته روحیه خود را از دست داده است.",
+            "ایران اینترنشنال همچنین به نقل از شهروندی دیگر با نام رعنا و با استناد به نظرسنجی‌های اخیر گزارش می‌دهد که بخش قابل توجهی از جامعه میان جنگ و صلح معلق مانده و احساس خستگی، انزوا و نارضایتی افزایش یافته است.",
+            "در پایان متن ارسالی به انتشار آمار تورم سالانه یا گزارش مرکز آمار ایران در ۲۹ دسامبر اشاره شده، اما متن پیش از تکمیل این بخش ناتمام مانده است."
+        ],
+        "impact": "بر پایه گزارش‌های ارائه‌شده، تلاقی درگیری نظامی، قطعی طولانی اینترنت و تورم، فعالیت مشاغل دیجیتال و توان اجاره‌نشینی خانوارها را به‌شدت محدود کرده است.",
+        "tag": "اقتصاد و جامعه",
+        "urgency": 6,
+        "sentiment": -0.7,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202701018961",
+        "clean_url": "https://www.iranintl.com/en/202701018961",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/e10b89dfef5df4c71046a38ccb045e8415f718e9-6000x4000.jpg?w=576&amp;h=384&amp;q=90&amp;fit=max&amp;auto=format",
+        "timestamp": 1798795800.0
+    },
+    {
         "id": "81a233ce0c",
         "title_fa": "تایمز: ترامپ می‌گوید برنامه «فوری» برای حمله به ایران ندارد؛ هم‌زمان خلیج فارس آماده درگیری می‌شود",
         "title_en": "Trump says no ‘imminent’ plans for Iran strikes as Gulf readies for conflict",
@@ -5477,23 +5497,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdjRDbXhQQXFTcnhPeGRXMXI0Q09jNzRCOU1RMkplX25wMHd5dXZKanVHYjZrRE5fVWZZOC1EQTdjakNOdHJKT29FUWtNcWRUTUhYZXVoVkhEZ3l5UVcwM0RfZU5JaElKcHpCZm5TWFlwSHV0WUFJZGJjOUxvdzNZRHBPUW5HTHZP",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798513997.0
-    },
-    {
-        "id": "4f319adc97",
-        "title_fa": "انتخاب حمله محدود به کوبا توسط ترامپ",
-        "title_en": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-        "summary": [
-            "دونالد ترامپ دستور یک حمله نظامی محدود به خاک کوبا را صادر کرده است.",
-            "موج نااطمینانی‌ها درباره سناریوهای بعدی واشنگتن در قبال هاوانا به شدت بالا رفته است."
-        ],
-        "impact": "آغاز دور جدیدی از تنش‌های نظامی در حیاط خلوت ایالات متحده.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798512690.0
     }
 ]
