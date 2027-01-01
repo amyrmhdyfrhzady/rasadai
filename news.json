@@ -56,6 +56,24 @@
         "timestamp": 1798755960.0
     },
     {
+        "id": "d308199205",
+        "title_fa": "خطای دسترسی به منبع خبری هاآرتص",
+        "title_en": "Opinion | Anything but a war of attrition",
+        "summary": [
+            "سامانه امنیتی هاآرتص مانع از بارگذاری درخواست تحلیل شده است.",
+            "محتوای این خبر به دلیل خطای سرور قابل پردازش نیست."
+        ],
+        "impact": "عدم دسترسی به متن کامل مقاله برای تحلیل ژئوپلیتیک.",
+        "tag": "فنی",
+        "urgency": 1,
+        "sentiment": 0.0,
+        "source": "Haaretz",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXNmcURfRGtnX1dueGNlX2s2S0RzSU1oQ29jSkJvN2l2WEo2aDV4NVVXOElCcjVRRzlvYThHeFc5MzJyeDRmS1FGdVZyeFdvVUtzTEdhV1NEbkdzSlBjd0pLb2RlSjhvZ0R0QmQ0aXNHd0VnWThkXzA0dURvYU1XZlBsMWtzdDF4WFlMd3lXQW5FeGNGdEZ6S3RxOE9GZ3F4d2JKbXhLMWJvaUw5b01zN1Q0Tk5FZFltTDUza2ctR2NNUTNVQ0o2MXFrRFprb3RVSHFuU2pR?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXNmcURfRGtnX1dueGNlX2s2S0RzSU1oQ29jSkJvN2l2WEo2aDV4NVVXOElCcjVRRzlvYThHeFc5MzJyeDRmS1FGdVZyeFdvVUtzTEdhV1NEbkdzSlBjd0pLb2RlSjhvZ0R0QmQ0aXNHd0VnWThkXzA0dURvYU1XZlBsMWtzdDF4WFlMd3lXQW5FeGNGdEZ6S3RxOE9GZ3F4d2JKbXhLMWJvaUw5b01zN1Q0Tk5FZFltTDUza2ctR2NNUTNVQ0o2MXFrRFprb3RVSHFuU2pR",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798754940.0
+    },
+    {
         "id": "bcae65ac95",
         "title_fa": "تبدیل جبهه یمن به تهدید راهبردی دریای سرخ",
         "title_en": "Iran’s Houthi Front Is Becoming a Strategic Threat to Israel’s Red Sea Future",
@@ -5486,23 +5504,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/iran-us-letter-calling-for-direct-talks-is-propaganda-unprofessional/ar-AA2ktVFt",
         "image": "http://www.bing.com/th?id=ONUT.AeRVqboz3yGf3F4hpsAzeg&pid=News",
         "timestamp": 1798475350.0
-    },
-    {
-        "id": "694c3ed89d",
-        "title_fa": "خط و نشان دوباره ترامپ برای سایت کلیدی جـمـهـوری اسـلامی",
-        "title_en": "'They can't do a damn thing about it': Trump renews threat to strike Iran's Pickaxe Mountain",
-        "summary": [
-            "دونالد ترامپ با ادبیاتی تند اعلام کرد که تـهـران هیچ پاسخی در برابر حمله احتمالی به تاسیسات کلیدی نخواهد داشت.",
-            "این تهدیدات مکرر نشان‌دهنده افزایش فشار روانی و نظامی واشنگتن بر زیرساخت‌های هسته‌ای و نظامی است."
-        ],
-        "impact": "افزایش احتمال اقدامات نظامی هدفمند علیه تاسیسات زیرزمینی.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QVUJRTWxKN1JfVVU3aFRLMGp1OV9lYW9zNV81aEszS2Rqbm8tQU9HVEFicVktNnlodFdZNk9wd3dodGNvUl9zZ0U4c2gzd082aS1nOW1aYV9ZRWJWdWxPajkxZjc0emhPTlE?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QVUJRTWxKN1JfVVU3aFRLMGp1OV9lYW9zNV81aEszS2Rqbm8tQU9HVEFicVktNnlodFdZNk9wd3dodGNvUl9zZ0U4c2gzd082aS1nOW1aYV9ZRWJWdWxPajkxZjc0emhPTlE",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798475290.0
     }
 ]
