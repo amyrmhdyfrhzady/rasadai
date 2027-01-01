@@ -1,5 +1,23 @@
 [
     {
+        "id": "f5fb5c1872",
+        "title_fa": "خطای دسترسی به خبرهای استراتژیک اسرائیل",
+        "title_en": "Israel’s shifting strategy across Gaza, Lebanon, Syria, and Iran",
+        "summary": [
+            "سیستم امنیتی سایت مقصد مانع از دریافت اطلاعات درباره تغییر تاکتیک‌های نظامی اسرائیل شد.",
+            "اطلاعات تکمیلی پیرامون تحولات جبهه‌های غزه، لبنان، سوریه و ایران فعلاً قابل دسترس نیست."
+        ],
+        "impact": "موقتاً امکان رصد مستقیم گزارش‌های میدانی این منبع وجود ندارد.",
+        "tag": "نظامی",
+        "urgency": 3,
+        "sentiment": 0.0,
+        "source": "TV7 Israel News",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SbFpEWkdxSUc3RkNYd3VsSWpGRmVyb0RpLUJYa0N1Ty02aEdubi1LSi1pNmw0WDd3QXROUGpFUTlHSHg0S2lGZzNKWWxHajhrNFA3VTlRTl81dnh5X1MwUlYyX3pkbWs5QjRuOXFoX3dHX1pXRmVn?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SbFpEWkdxSUc3RkNYd3VsSWpGRmVyb0RpLUJYa0N1Ty02aEdubi1LSi1pNmw0WDd3QXROUGpFUTlHSHg0S2lGZzNKWWxHajhrNFA3VTlRTl81dnh5X1MwUlYyX3pkbWs5QjRuOXFoX3dHX1pXRmVn",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798819559.0
+    },
+    {
         "id": "f72531781f",
         "title_fa": "شکایت مرعشی از تسنیم؛ جنگ پنهان جناح‌ها بر سر نفت",
         "title_en": "Iran arrests 33 over January protests a week before massacre anniversary",
@@ -5479,23 +5497,5 @@
         "clean_url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying",
         "image": "http://www.bing.com/th?id=ONUT.6uHB_VR_8LGm-M7qA-_MVw&pid=News",
         "timestamp": 1798532280.0
-    },
-    {
-        "id": "cb415344e9",
-        "title_fa": "انتقاد نمایندگان کنگره از عدم شفافیت در حمله به کوبا",
-        "title_en": "Moran urged against unprovoked Cuba attack. He says lawmakers weren’t briefed",
-        "summary": [
-            "برخی قانون‌گذاران آمریکایی از عدم توجیه و استدلال کافی برای حمله پیش‌دستانه به کوبا انتقاد کردند.",
-            "مقام‌های ارشد سیاسی نسبت به شروع درگیری‌های بدون پشتوانه اطلاعاتی واضح ابراز نگرانی کرده‌اند."
-        ],
-        "impact": "شکاف سیاسی میان کاخ سفید و بخش‌هایی از بدنه قانون‌گذاری بر سر تصمیمات نظامی",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "The Kansas City Star",
-        "url": "https://www.kansascity.com/news/politics-government/article318781173.html",
-        "clean_url": "https://www.kansascity.com/news/politics-government/article318781173.html",
-        "image": "http://www.bing.com/th?id=ONUT.PMjQS6UCx3tqm5cFwLiaZw&pid=News",
-        "timestamp": 1798531860.0
     }
 ]
