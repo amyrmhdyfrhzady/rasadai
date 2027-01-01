@@ -330,6 +330,26 @@
         "timestamp": 1798814321.0
     },
     {
+        "id": "eab6b11ed5",
+        "title_fa": "ترامپ در تدارک گزینه نظامی علیه ج.ا",
+        "title_en": "Trump to hold fresh talks on military options in Iran, reports say",
+        "summary": [
+            "ترامپ با تیم امنیت ملی خود برای بررسی گام‌های بعدی در تقابل با ج.ا جلسه اضطراری برگزار می‌کند.",
+            "گزارش‌ها از احتمال صدور دستور حملات هوایی جدید به اهداف نظامی و تاسیسات زیرزمینی ج.ا حکایت دارد.",
+            "ج.ا با تهدید به پاسخ نظامی سنگین، سعی در بازدارندگی در برابر حملات احتمالی آمریکا دارد.",
+            "سابقه ترامپ نشان می‌دهد او پیش از این نیز در لحظات آخر از تصمیمات نظامی عقب‌نشینی کرده است."
+        ],
+        "impact": "افزایش شدید تنش‌های نظامی و احتمال درگیری مستقیم در منطقه.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.8,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-hold-fresh-talks-military-223323254.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trump-hold-fresh-talks-military-223323254.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/7f0709b7297c5b72b42b1b0a74aaba4f6df2879978c07b1e0ac6624d0c4d2518/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F7e46cdf11c99a37f55e9966e08e17f1e.jpg",
+        "timestamp": 1798813980.0
+    },
+    {
         "id": "f72531781f",
         "title_fa": "شکایت مرعشی از تسنیم؛ جنگ پنهان جناح‌ها بر سر نفت",
         "title_en": "Iran arrests 33 over January protests a week before massacre anniversary",
@@ -5482,23 +5502,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWU8tMm1BZVNuRk9LRFNZR0RYYUE0OXZyRkxQeVpCYU05ZW5sZzZEZ1RfMXJ1Skl3cEZERDVWdUcyd2MzR24tRGxpMTZrQnltVndUUERkbEU0M2tiRHpVUEUxbXpfX1ZMNmNoTzMwQWhScG1HMmxKX0p4ckFmYnhnVVRsRVJxLV9vM0YxWkZDVjNEbnJMSkE",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798575050.0
-    },
-    {
-        "id": "001aec2d92",
-        "title_fa": "واکنش واتیکان به حملات آمریکا به کوبا",
-        "title_en": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
-        "summary": [
-            "پاپ خواستار گفتگوی فوری میان مقامات واشنگتن و هاوانا پس از حملات اخیر شد.",
-            "واتیکان بر لزوم حفظ حاکمیت ملی کوبا و توجه به وضعیت معیشتی مردم این کشور تأکید کرد."
-        ],
-        "impact": "افزایش فشارهای بین‌المللی بر دولت آمریکا پس از اقدام نظامی علیه تاسیسات دریایی کوبا.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.5,
-        "source": "KSAT",
-        "url": "https://www.ksat.com/news/world/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/",
-        "clean_url": "https://www.ksat.com/news/world/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty",
-        "image": "http://www.bing.com/th?id=ONUT.NLcN-KJwro_ItRUUUx3lUQ&pid=News",
-        "timestamp": 1798575000.0
     }
 ]
