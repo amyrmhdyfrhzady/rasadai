@@ -1,5 +1,24 @@
 [
     {
+        "id": "c440514156",
+        "title_fa": "نشست اضطراری ترامپ درباره ایران در تعطیلات سال نو",
+        "title_en": "Trump expected to hold New Year's Day meeting on Iran",
+        "summary": [
+            "دونالد ترامپ با وجود تعطیلات سال نو میلادی، مشاوران ارشد امنیت ملی خود را برای بررسی پرونده ایـران فراخوانده است.",
+            "بیش از ۴۰ میلیون بشکه نفت ایـران در دریا سرگردان مانده و حاکمیت درباره اعزام کاروان نفتکش برای شکستن محاصره دریایی بحث کرده است.",
+            "واشنگتن قاطعانه اعلام کرده به هرگونه تلاش برای عبور از محاصره نظامی پاسخ آتش خواهد داد."
+        ],
+        "impact": "تشدید فشار حداکثری و افزایش ریسک درگیری نظامی در آب‌های منطقه",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202701017814",
+        "clean_url": "https://www.iranintl.com/en/202701017814",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/03aab3b972e70f3ae6eead59f7fbd3bb607d2421-1280x853.jpg?rect=0,1,1280,852&amp;w=320&amp;h=213&amp;q=90&amp;fit=max&amp;auto=format",
+        "timestamp": 1798825560.0
+    },
+    {
         "id": "1dbbfa5445",
         "title_fa": "خروج اضطراری دیپلمات‌های انگلیس از تهران",
         "title_en": "U.K. Says It Evacuated Diplomatic Staff From Iran Over 'Security Situation'",
@@ -5476,23 +5495,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15UzVXV2dtd0NLdkY0S3JGSWMyb3REOTJ2dTZkVVBaeEF4R3BSV1JrTl9aR3hBalNLTGg5T08xQUprUDdLRC1sRm1PeTdNaUFhOUpnXzNuSVZ0R3M0eXc",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798548372.0
-    },
-    {
-        "id": "2502654cc6",
-        "title_fa": "رویکرد تهاجمی ترامپ؛ از کوبا تا خاورمیانه",
-        "title_en": "A Gangster's Psychosis: Trump Attacks Cuba",
-        "summary": [
-            "ترامپ با استفاده از ادبیات تهدید و بزرگ‌نمایی خطرات، به دنبال تغییر موازنه قدرت است.",
-            "این مدل رفتاری که در کوبا اجرا شد، الگوی اصلی فشار بر مخالفان منطقه‌ای آمریکا است."
-        ],
-        "impact": "افزایش تنش‌های نظامی و احتمال اقدامات پیش‌دستانه آمریکا علیه متحدان ج.ا.ا.",
-        "tag": "نظامی",
-        "urgency": 7,
-        "sentiment": -0.6,
-        "source": "International Policy Digest",
-        "url": "https://intpolicydigest.org/a-gangster-s-psychosis-trump-attacks-cuba/",
-        "clean_url": "https://intpolicydigest.org/a-gangster-s-psychosis-trump-attacks-cuba",
-        "image": "https://intpolicydigest.org/wp-content/uploads/2026/12/0535290329984.jpg",
-        "timestamp": 1798548120.0
     }
 ]
