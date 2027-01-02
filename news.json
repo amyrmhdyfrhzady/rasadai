@@ -347,6 +347,25 @@
         "timestamp": 1798840956.0
     },
     {
+        "id": "1dbaaa8882",
+        "title_fa": "تغییر نقشه انرژی جهان با ناامنی در تنگه هرمز",
+        "title_en": "Iran has upended oil markets for months with attacks on ships.",
+        "summary": [
+            "حملات ج.ا به کشتی‌های تجاری، زنجیره تأمین انرژی در منطقه را به کلی دگرگون کرده است.",
+            "با وجود ازسرگیری جریان نفت، هزینه‌های بیمه و ریسک حمل‌ونقل، بازارهای جهانی را به شدت تحت فشار گذاشته است.",
+            "تنگه هرمز دیگر آن مسیر امن و قابل پیش‌بینی سابق برای نفت‌کش‌ها نیست."
+        ],
+        "impact": "افزایش دائمی قیمت تمام‌شده انرژی به دلیل ریسک‌های ژئوپلیتیک در خلیج فارس.",
+        "tag": "انرژی",
+        "urgency": 7,
+        "sentiment": -0.8,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+        "clean_url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+        "image": "http://www.bing.com/th?id=ONUT.ubBYCHEGtvixXGibQghPTA&pid=News",
+        "timestamp": 1798840260.0
+    },
+    {
         "id": "6baed865f8",
         "title_fa": "فشار ترامپ بر قطر برای مهار تـهـران و بلوکه نفتی",
         "title_en": "Trump tells Qatar's emir Iran must be punished for its behavior",
@@ -5482,24 +5501,6 @@
         "url": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law/",
         "clean_url": "https://time.com/article/2026/12/30/us-strike-cuba-legal-constitution-international-law",
         "image": "http://www.bing.com/th?id=ONUT.6jHfCGrMY0_qEkcQBDOBxg&pid=News",
-        "timestamp": 1798619160.0
-    },
-    {
-        "id": "9ea39810fa",
-        "title_fa": "بحران انرژی و توقف پروژه‌های گازرسانی روستایی",
-        "title_en": "Saudi-led coalition says it intercepts two Houthi cruise missiles, vows response",
-        "summary": [
-            "شرکت ملی گاز ایران به دلیل کمبود شدید انرژی، توسعه شبکه گازرسانی به روستاها را متوقف کرد.",
-            "تمرکز بر تکمیل پروژه‌های بالای پنجاه درصد نشان‌دهنده عمق ناترازی انرژی در کشور است."
-        ],
-        "impact": "فلج شدن طرح‌های عمرانی و گسترش نارضایتی‌های عمومی از بحران انرژی.",
-        "tag": "اقتصادی",
-        "urgency": 6,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612302932",
-        "clean_url": "https://www.iranintl.com/en/202612302932",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/2dc14ccd9b2be576e3f65a21b36cead46776df1b-5500x3667.jpg?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1798619160.0
     }
 ]
