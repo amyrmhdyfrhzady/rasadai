@@ -403,6 +403,24 @@
         "timestamp": 1798840956.0
     },
     {
+        "id": "bf0e779178",
+        "title_fa": "گزارش امنیتی آمریکا از طرح ترور مقامات توسط جمهوری اسـلامی",
+        "title_en": "US releases report on Iran's efforts to target US officials",
+        "summary": [
+            "دولت ترامپ با انتشار یک ارزیابی اطلاعاتی جدید اعلام کرد که تهران دامنه عملیات خود برای هدف قرار دادن مقام‌های آمریکایی و مراکز نظامی را در سراسر جهان گسترش داده است.",
+            "این گزارش هشدار می‌دهد که منافع ایالات متحده و متحدانش به‌طور مستقیم در تیررس شبکه‌های وابسته به حکومت قرار دارد."
+        ],
+        "impact": "افزایش سطح هشدار امنیتی برای مقام‌های آمریکایی و تشدید احتمال واکنش نظامی واشنگتن.",
+        "tag": "نظامی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "CBS News on MSN",
+        "url": "https://www.msn.com/en-us/news/other/us-declassifies-report-on-irans-efforts-to-target-us-officials/ar-AA2kMbA3",
+        "clean_url": "https://www.msn.com/en-us/news/other/us-declassifies-report-on-irans-efforts-to-target-us-officials/ar-AA2kMbA3",
+        "image": "http://www.bing.com/th?id=ONUT.zalBQdZ7dksl8B8VJfTwoA&pid=News",
+        "timestamp": 1798840344.0
+    },
+    {
         "id": "1dbaaa8882",
         "title_fa": "تغییر نقشه انرژی جهان با ناامنی در تنگه هرمز",
         "title_en": "Iran has upended oil markets for months with attacks on ships.",
@@ -5484,23 +5502,5 @@
         "clean_url": "https://www.msn.com/en-au/news/other/trump-misled-americans-over-nearly-every-element-of-iran-war-report/ar-AA2kCAC1",
         "image": "http://www.bing.com/th?id=ONUT.Lrcx0fXGty0APa0tGQC4QQ&pid=News",
         "timestamp": 1798622544.0
-    },
-    {
-        "id": "f2324c8a20",
-        "title_fa": "ادغام کتائب حزب‌الله در ساختار نظامی عراق",
-        "title_en": "Iraq announces integration of Iran-backed Kataib Hezbollah into state-run force",
-        "summary": [
-            "دولت عراق تلاش می‌کند گروه‌های مسلح وابسته به ح_ک_و_م_ت ایران را درون ساختار رسمی نظامی خود حل کند.",
-            "این اقدام معادلات امنیتی منطقه و میزان نفوذ منطقه‌ای سپاه را وارد فاز تازه‌ای می‌کند."
-        ],
-        "impact": "تغییر شکل نیابتی‌های مسلح به نیروهای رسمی دولتی در عراق.",
-        "tag": "نیابتی",
-        "urgency": 7,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612300811",
-        "clean_url": "https://www.iranintl.com/en/202612300811",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/29ca4429a44dcb01c766a71e6e1fe85746f564d7-2160x1260.png?rect=0,23,2160,1215&amp;w=320&amp;h=180&amp;q=90&amp;fit=max&amp;auto=format",
-        "timestamp": 1798622340.0
     }
 ]
