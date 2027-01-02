@@ -881,6 +881,25 @@
         "timestamp": 1798815240.0
     },
     {
+        "id": "ecb3215260",
+        "title_fa": "حملات ائتلاف آمریکا و اسرائیل به مراکز فرماندهی ج.ه.",
+        "title_en": "Countries across Middle East report missile threats as Iran retaliates after US-Israeli attacks",
+        "summary": [
+            "حملات گسترده موشکی و هوایی ایالات متحده و اسرائیل به قلب سیستم نظامی و رهبری ج.ه. کلید خورد.",
+            "پاسخ موشکی نیروهای نیابتی و سپاه به این حملات، سراسر منطقه را در آستانه یک جنگ فراگیر قرار داده است.",
+            "زمان‌بندی این حملات پیش از تغییر ترکیب کنگره آمریکا نشان‌دهنده اراده دولت ترامپ برای اقدامات عمل‌گرایانه پیش از شروع چالش‌های سیاسی داخلی است."
+        ],
+        "impact": "آغاز درگیری نظامی مستقیم و گسترده که چشم‌انداز تنش‌ها در خاورمیانه را به شدت تغییر داده است.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "BBC",
+        "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+        "clean_url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+        "image": "http://www.bing.com/th?id=ONUT.uYUSFcZr3EbpL8miDSOKJQ&pid=News",
+        "timestamp": 1798815000.0
+    },
+    {
         "id": "45a1313be1",
         "title_fa": "تهدید ترامپ به اعمال سخت‌ترین تحریم‌ها علیه تـهران",
         "title_en": "Bessent Says US Will Impose Toughest Ever Sanctions on Iran, Urges China to Cooperate",
@@ -5486,23 +5505,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVFDa2EtU2NiVElveFpfTjdVS2EyUG9HUldlTVZNY1h1NGQ2QTUxQXR6bWpsaFg1WTI4ZWRPclNncmYyZGxXeGd4cXFCMEtRQ3hUaF9NV0JRNkNSQWdpb0MzNG9PdTZ4R0ZqNnlXa3BZVEZ5NUlBMW13bjJ1NExobUhtVWFRZDJpSHliclU5cFJNT25PSWtUTUJ0clpZUHlZRnRIZklMMjlXcEE",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798607441.0
-    },
-    {
-        "id": "122ee05db1",
-        "title_fa": "پیشنهاد راهبردی تایمز اسرائیل: حمایت از بیافرا برای مهار نفوذ جـ.ـهـ.ـوری اسـ.ـلامی در آفریقا",
-        "title_en": "Why Israel Must Back Biafra to Stop Iran in Africa",
-        "summary": [
-            "تایمز اسرائیل در یادداشتی بر ضرورت ورود تل‌آویو به معادله جدایی‌طلبی بیافرا در نیجریه تاکید کرد.",
-            "هدف اصلی این طرح، ضربه زدن به حضور و نفوذ امنیتی و اقتصادی تهران در قاره آفریقا عنوان شده است."
-        ],
-        "impact": "تغییر احتمالی دکترین امنیتی اسرائیل برای مقابله منطقه‌ای با نیابت‌های برون‌مرزی تهران",
-        "tag": "ژئوپلیتیک",
-        "urgency": 5,
-        "sentiment": 0.2,
-        "source": "The Times of Israel",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmxUa1VrS0lxdXFRMzRfRlFnb2xrdmtvWlMzckJiWmZJZER5VFBlb3B1OTFpSm91UEJJMDA0SkQ3ZGlIUGhzMVNFNFc0enUwdER1QnNOMHFGbGVfMm5zS21JbXFGTl9sUFdTX01uSzZrSlQwbWk4d0Y2WFRyTUhXaFF3cTExcmd4Mm00?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmxUa1VrS0lxdXFRMzRfRlFnb2xrdmtvWlMzckJiWmZJZER5VFBlb3B1OTFpSm91UEJJMDA0SkQ3ZGlIUGhzMVNFNFc0enUwdER1QnNOMHFGbGVfMm5zS21JbXFGTl9sUFdTX01uSzZrSlQwbWk4d0Y2WFRyTUhXaFF3cTExcmd4Mm00",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798607040.0
     }
 ]
