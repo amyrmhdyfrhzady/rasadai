@@ -1,5 +1,24 @@
 [
     {
+        "id": "76a7e1f4b8",
+        "title_fa": "حمله سنگین مشترک آمریکا و اسـراییل به مواضع جـمـهوری اسـلامی",
+        "title_en": "Live updates: U.S. and Israel launch major new attack on Iran",
+        "summary": [
+            "جنگنده‌های اسـراییلی و آمریکایی در یک عملیات گسترده، فرماندهان نظامی و سایت‌های پرتاب موشک در تهران و مشهد را هدف قرار دادند.",
+            "پدافند و ارتش جـمـهوری اسـلامی در پاسخ به این حملات، دست به شلیک موشک به سمت اراضی اشغالی زدند و آژیرهای خطر در تل‌آویو به صدا درآمد.",
+            "دونالد ترامپ پیش‌تر از ناکارآمدی رهبران جـمـهوری اسـلامی انتقاد کرده و از احتمال یک حمله جدید خبر داده بود."
+        ],
+        "impact": "آغاز فاز جدیدی از درگیری نظامی مستقیم که امنیت منطقه‌ای و شریان‌های حیاتی انرژی را به شدت تهدید می‌کند.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "NBC New York",
+        "url": "https://www.nbcnewyork.com/news/national-international/live-updates-us-israel-strikes-iran/6590574/",
+        "clean_url": "https://www.nbcnewyork.com/news/national-international/live-updates-us-israel-strikes-iran/6590574",
+        "image": "https://media.nbcnewyork.com/2027/01/240808-iran-flag-vl-410p-b29cf9.jpg?quality=85&#038;strip=all&#038;resize=1200,675",
+        "timestamp": 1798848780.0
+    },
+    {
         "id": "eead1f4581",
         "title_fa": "فشار حداکثری ترامپ روی صادرات نفت جـ.ـهـ.ـوری ا‌سـ.ـلا‌مـ.ـی",
         "title_en": "Trump confirms US strikes on Iran, threatens to destroy its energy infrastructure",
@@ -5487,23 +5506,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUnFvdnAwUHNIeFI3TG5JYkQ0Qnk0Z0pQQXR5Ym9pd3VSZUpXZFVWVnA5eDY5T3pselJ5bmVIeWk3ZHREUWNNYkl0R3ppdl94MjFYQlBsUVBXVERVX2F4VVJmWXdDdjcxcGN2b2tDaE04WWxoOTZrSTVQOHZSY1dzRWFjUFhERWZqalIxQ1pyTlloc3M",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798591002.0
-    },
-    {
-        "id": "cedda89898",
-        "title_fa": "خطای دسترسی به منبع خبری چین",
-        "title_en": "US and Iran remain at odds over war's end",
-        "summary": [
-            "سیستم امنیتی سایت چین دیلی مانع از دسترسی به متن کامل خبر شده است.",
-            "اطلاعات مشخصی درباره اختلاف مواضع واشنگتن و تهران در این گزارش قابل دریافت نیست."
-        ],
-        "impact": "این خبر به دلیل نقص فنی قابل تحلیل و ارزیابی نیست.",
-        "tag": "سیاسی",
-        "urgency": 1,
-        "sentiment": 0.0,
-        "source": "China Daily Global Edition",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdnViV1AtTUhqMnlWTndCVG9uV1hEcnlaN0dtbTVaZGF1eVpUWnYxbm51aGhrRUc0Y01tRE5RNlFid1RPa1JEcVc4TWJNYzVLMzVESEozTTI5NGM3b0RWN2FxYmxRRks4Mmp1a0M5akNFdXBabTR4RzZoV2ZVcFpJX1h3?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdnViV1AtTUhqMnlWTndCVG9uV1hEcnlaN0dtbTVaZGF1eVpUWnYxbm51aGhrRUc0Y01tRE5RNlFid1RPa1JEcVc4TWJNYzVLMzVESEozTTI5NGM3b0RWN2FxYmxRRks4Mmp1a0M5akNFdXBabTR4RzZoV2ZVcFpJX1h3",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798589448.0
     }
 ]
