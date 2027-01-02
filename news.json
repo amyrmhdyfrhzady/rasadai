@@ -1,5 +1,23 @@
 [
     {
+        "id": "dcfe78c9c1",
+        "title_fa": "انفجار در تهران؛ حملات جدید منتسب به ایالات متحده و اسرائیل",
+        "title_en": "Explosions rock Iranian cities as reports emerge of fresh US-Israeli strikes on Iran",
+        "summary": [
+            "گزارش‌ها حاکی از وقوع انفجارهای مهیب در تهران و چند شهر دیگر است.",
+            "منابع خبری از احتمال حملات جدید هوایی علیه مواضع جـمـهـورۍ اسـلا‌مـۍ خبر می‌دهند."
+        ],
+        "impact": "بالارفتن شدید ریسک امنیتی و سقوط اعتماد به پدافند داخلی",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "India Today",
+        "url": "https://www.msn.com/en-in/news/other/explosions-rock-iranian-cities-as-reports-emerge-of-fresh-us-israeli-strikes-on-iran/ar-AA2kMS89",
+        "clean_url": "https://www.msn.com/en-in/news/other/explosions-rock-iranian-cities-as-reports-emerge-of-fresh-us-israeli-strikes-on-iran/ar-AA2kMS89",
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/us-president-donald-trump-and-iran-supreme-leader-mojtaba-khamenei-283832172-16x9_0.png?VersionId=WtLmblDtvUXc2ZMO9qe0Zpiz9qIOlGIG&size=690:388",
+        "timestamp": 1798856040.0
+    },
+    {
         "id": "76a7e1f4b8",
         "title_fa": "حمله سنگین مشترک آمریکا و اسـراییل به مواضع جـمـهوری اسـلامی",
         "title_en": "Live updates: U.S. and Israel launch major new attack on Iran",
@@ -5485,24 +5503,5 @@
         "clean_url": "https://www.iranintl.com/en/202612294549",
         "image": "http://www.bing.com/th?id=ONUT.zE93415WbM-TIGa379tupg&pid=News",
         "timestamp": 1798600920.0
-    },
-    {
-        "id": "82ba29f149",
-        "title_fa": "افزایش حملات به نفتکش‌ها در تنگه هرمز و خلیج فارس",
-        "title_en": "A U.S.-Iran Deal Remains Elusive. Maritime Incidents In the Middle East Keep Mounting in December.",
-        "summary": [
-            "ثبت ۱۶ مورد حمله و مزاحمت دریایی در ماه دسامبر نشان‌دهنده تشدید تنش‌هاست.",
-            "نیروهای سـپاه با استفاده از پرتابه‌های ناشناس، امنیت کشتیرانی را در آب‌های استراتژیک هدف گرفته‌اند.",
-            "هشدار نهادهای دریایی بریتانیا به کشتی‌های عبوری برای احتیاط حداکثری در منطقه."
-        ],
-        "impact": "افزایش ناامنی دریایی منجر به بالا رفتن هزینه‌های بیمه و اختلال در زنجیره تأمین انرژی می‌شود.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "International Business Times",
-        "url": "https://www.ibtimes.com/ukmto-reports-middle-east-shipping-incidents-december-3811392",
-        "clean_url": "https://www.ibtimes.com/ukmto-reports-middle-east-shipping-incidents-december-3811392",
-        "image": "http://www.bing.com/th?id=ONUT.bOcYi398r6qwHMFSFm8BcQ&pid=News",
-        "timestamp": 1798600320.0
     }
 ]
