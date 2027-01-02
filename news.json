@@ -37,6 +37,24 @@
         "timestamp": 1798846650.0
     },
     {
+        "id": "ccb7d2aea3",
+        "title_fa": "آغاز عملیات مشترک آمریکا و اسرائیل علیه جـمـهـوری اسـلامـی",
+        "title_en": "President Trump says US, Israel have launched joint campaign against Iran",
+        "summary": [
+            "دونالد ترامپ رسماً از کلید خوردن کارزار نظامی مشترک واشنگتن و تل‌آویو خبر داد.",
+            "سایه جنگ تمام‌عیار بار دیگر بر سر منطقه سایه افکنده است."
+        ],
+        "impact": "شروع درگیری‌های نظامی مستقیماً ثبات منطقه و بازارهای مالی را به شدت تحت تأثیر قرار می‌دهد.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "ABC7 Los Angeles",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLUNwUDRVN0RoTWFUeHVfcHF2YjFkS21faV9RY3F3Y3JGZ1FhTDBMNVZnV255RURSa0tqU1UzSEZOLVZDQnZpVEMxUWpxaVpBb0V2RWt4dmlBRlQ2b1l3VzRwV2xuMlRVRUhsU25jOTAxTi04TGh3N1M4VEh4MTRVSHhiWjB0RnBVdjZQZHFfUjdQbzZGaWp6bTV6M0R5X21FM2VpdHI0Rk9tWVdNQzBqcjBsRTB6SVVyRTV6djRfS2U4YlU?oc=5&hl=en-US&gl=US&ceid=US:en",
+        "clean_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLUNwUDRVN0RoTWFUeHVfcHF2YjFkS21faV9RY3F3Y3JGZ1FhTDBMNVZnV255RURSa0tqU1UzSEZOLVZDQnZpVEMxUWpxaVpBb0V2RWt4dmlBRlQ2b1l3VzRwV2xuMlRVRUhsU25jOTAxTi04TGh3N1M4VEh4MTRVSHhiWjB0RnBVdjZQZHFfUjdQbzZGaWp6bTV6M0R5X21FM2VpdHI0Rk9tWVdNQzBqcjBsRTB6SVVyRTV6djRfS2U4YlU",
+        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798846090.0
+    },
+    {
         "id": "eead1f4581",
         "title_fa": "فشار حداکثری ترامپ روی صادرات نفت جـ.ـهـ.ـوری ا‌سـ.ـلا‌مـ.ـی",
         "title_en": "Trump confirms US strikes on Iran, threatens to destroy its energy infrastructure",
@@ -237,6 +255,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT09wLVpzQ19oMjkxaGRmVG5MdHZHTGViLWM0LUpnby0ycWttd1BCRnlZSzZfbWxWM2x1XzlVZHhuVzBncWtEa0s4VEduMjVOWTNBOVdjN1RhQ3NpZXVfbXltOF9sTHpsVVlHWnh6UjMzRndWYU96Z2dfQlZ6cUJzTEZfeVVXZ2VKWWJSdlV6YTlNal9ZSHNEWXp3dW5RNGdSR3Z2YTlLNVR4WXNmN3JpeV9OSTZ4V18wQ2ZpT0U2Y3FJMDd5MFhrd1BhZF8",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798827999.0
+    },
+    {
+        "id": "e6ee561787",
+        "title_fa": "خیز دموکرات‌ها در کنگره برای مهار اقدامات نظامی ترامپ",
+        "title_en": "Democrats plan swift action to force Trump to end conflicts in Iran, Cuba",
+        "summary": [
+            "نمایندگان دموکرات قصد دارند با ارائه طرحی فوری، دست دونالد ترامپ را برای ماجراجویی‌های نظامی ببندند.",
+            "این اقدام چالش تازه‌ای را در سیاست داخلی آمریکا بر سر درگیری‌های خارجی ایجاد خواهد کرد."
+        ],
+        "impact": "فشار سیاسی مخالفان در واشنگتن می‌تواند روی سرعت تصمیم‌گیری‌های نظامی دولت سایه بیندازد.",
+        "tag": "سیاسی",
+        "urgency": 6,
+        "sentiment": 0.0,
+        "source": "Politico",
+        "url": "https://www.politico.com/news/2027/01/01/democrats-war-powers-cuba-iran-01232388",
+        "clean_url": "https://www.politico.com/news/2027/01/01/democrats-war-powers-cuba-iran-01232388",
+        "image": "http://www.bing.com/th?id=ONUT.IQJQz_HtSvjWd2JVPv3BUg&pid=News",
+        "timestamp": 1798826880.0
     },
     {
         "id": "a6293c84d0",
@@ -5468,42 +5504,5 @@
         "clean_url": "https://www.chicagotribune.com/2026/12/30/opinion-iran-war-2026-in-review-op-eds",
         "image": "http://www.bing.com/th?id=ONUT.28DfLp9fTwng0fuWryluwA&pid=News",
         "timestamp": 1798599600.0
-    },
-    {
-        "id": "435d2a7439",
-        "title_fa": "پیش‌بینی بازار نفت پس از تنش‌های نظامی با ای-ران",
-        "title_en": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
-        "summary": [
-            "بررسی دقیق نوسانات قیمت نفت توسط تحلیل‌گران ارشد بازار انرژی.",
-            "ارزیابی سناریوهای پیش‌روی بازار در پی درگیری‌های نظامی اخیر."
-        ],
-        "impact": "جهش یا سقوط ناگهانی قیمت نفت بستگی به واکنش بازار به تنش‌های خاورمیانه دارد.",
-        "tag": "نفت",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798599600.0
-    },
-    {
-        "id": "977bca0566",
-        "title_fa": "زمین‌گیر شدن نیروهای سـپاه در تایلند با فشار آمریکا",
-        "title_en": "Iran Guards Stranded In Thailand As US Blocks Flights, Trump Aide Shares Video",
-        "summary": [
-            "دولت آمریکا با مسدود کردن مسیرهای پروازی، عملاً دسترسی و جابه‌جایی نیروهای سـپاه در تایلند را مختل کرده است.",
-            "انتشار ویدیو توسط نزدیکان ترامپ نشان می‌دهد که واشنگتن در حال تنگ‌تر کردن حلقه محاصره لجستیکی برای عوامل جمهوری اسلامی است.",
-            "این اقدام نشان‌دهنده تغییر فاز از تحریم‌های کاغذی به اقدامات عملیاتی برای محدود کردن تحرکات برون‌مرزی است."
-        ],
-        "impact": "فلج شدن لجستیک و جابه‌جایی نیروهای وابسته به سـپاه در جنوب شرق آسیا.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "NDTV",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVHBHU2xwSGNIcGtIcldfLXN5c2dUal9FRExQLUstS1A5ZzhoOTZIX08zcEQ2RUd0cmpoN0wxOUViQ0lXSmtoMGZhYzVWeHpySEdldDlUX001UFFtX2l1dkNrc3cta2liUFRqWGVPT19OUWgtMkEwMVNwTGhNcHBuWlhRSGhid0pzdkhMOWItRjMzNGw2NlFYVlk2d0E5S0RlbjFYTmxPdE50dEJ1bEJSRXYwS0h3blk1X0RzNWZHQ0pma05tckp3UFNjODhJLTBDTHBMc3FnQjNqZS04SUVJdVYwbzZzbEFSRDlLQ203cDdyMVluOXhRNm1mZTUyZUlhaFFSMlJjamFPeG1lRFF3bUFmMTAxdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVHBHU2xwSGNIcGtIcldfLXN5c2dUal9FRExQLUstS1A5ZzhoOTZIX08zcEQ2RUd0cmpoN0wxOUViQ0lXSmtoMGZhYzVWeHpySEdldDlUX001UFFtX2l1dkNrc3cta2liUFRqWGVPT19OUWgtMkEwMVNwTGhNcHBuWlhRSGhid0pzdkhMOWItRjMzNGw2NlFYVlk2d0E5S0RlbjFYTmxPdE50dEJ1bEJSRXYwS0h3blk1X0RzNWZHQ0pma05tckp3UFNjODhJLTBDTHBMc3FnQjNqZS04SUVJdVYwbzZzbEFSRDlLQ203cDdyMVluOXhRNm1mZTUyZUlhaFFSMlJjamFPeG1lRFF3bUFmMTAxdw",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798598181.0
     }
 ]
