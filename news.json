@@ -478,6 +478,25 @@
         "timestamp": 1798819559.0
     },
     {
+        "id": "aca2505d3c",
+        "title_fa": "حمله ترامپ به ج.م و تقابل با کنگره دموکرات",
+        "title_en": "Trump's renewed Iran attack sets up clash with Democratic Congress",
+        "summary": [
+            "حملات موشکی و پهپادی آمریکا و اسرائیل به اهدافی در داخل خاک ایران، تنها چند روز مانده به کنترل دموکرات‌ها بر کنگره انجام شده است.",
+            "ترامپ تهدید کرده است که اگر تهران به تأسیسات انرژی منطقه حمله کند، زیرساخت‌ها و اقتصاد این کشور نابود خواهد شد.",
+            "این اقدام نظامی در حالی صورت گرفته که فشار اقتصادی نتوانسته حکومت را از ادامه سیاست‌های منطقه‌ای بازدارد."
+        ],
+        "impact": "آغاز دور جدیدی از تنش‌های نظامی در منطقه و درگیری سیاسی شدید در واشنگتن بر سر مهار اختیارات جنگی رئیس‌جمهور.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.8,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/trumps-renewed-iran-attack-sets-014346035.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/trumps-renewed-iran-attack-sets-014346035.html",
+        "image": "https://s.yimg.com/lo/mysterio/api/f2de9939f29d943702b504bfdc4ad4895b709d1b3a10b56c5094aba1747dfad3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F00d78c91f535df379f011f7deb40e99b.jpg_up.jpg",
+        "timestamp": 1798819200.0
+    },
+    {
         "id": "27da3f7a91",
         "title_fa": "هشدار صریح ترامپ به جـ.ـمـ.ـهـ.ـوری اسـ.ـلامـ.ـی درباره حملات جدید",
         "title_en": "Iran live updates: US hits Iran with missile, aerial and drone strikes, Trump says",
@@ -5486,23 +5505,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVHBHU2xwSGNIcGtIcldfLXN5c2dUal9FRExQLUstS1A5ZzhoOTZIX08zcEQ2RUd0cmpoN0wxOUViQ0lXSmtoMGZhYzVWeHpySEdldDlUX001UFFtX2l1dkNrc3cta2liUFRqWGVPT19OUWgtMkEwMVNwTGhNcHBuWlhRSGhid0pzdkhMOWItRjMzNGw2NlFYVlk2d0E5S0RlbjFYTmxPdE50dEJ1bEJSRXYwS0h3blk1X0RzNWZHQ0pma05tckp3UFNjODhJLTBDTHBMc3FnQjNqZS04SUVJdVYwbzZzbEFSRDlLQ203cDdyMVluOXhRNm1mZTUyZUlhaFFSMlJjamFPeG1lRFF3bUFmMTAxdw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798598181.0
-    },
-    {
-        "id": "610da48856",
-        "title_fa": "حمله مرگبار به یک فروند کشتی در آب‌های امارات",
-        "title_en": "Un buque arde tras un ataque frente a Emiratos Árabes Unidos y más noticias de Oriente Medio",
-        "summary": [
-            "یک فروند کشتی در سواحل امارات متحده عربی هدف حمله قرار گرفته و در آتش می‌سوزد.",
-            "این حادثه ناوبری تجاری در خلیج فارس را با چالش‌های امنیتی جدی روبه‌رو کرده است."
-        ],
-        "impact": "افزایش ریسک امنیتی برای تردد نفتکش‌ها و کشتی‌های تجاری در منطقه.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Associated Press",
-        "url": "https://apnews.com/article/ormuz-barco-iran-eeuu-turquia-siria-israel-79d8974f9fcf718cbf6e02e705d49e11",
-        "clean_url": "https://apnews.com/article/ormuz-barco-iran-eeuu-turquia-siria-israel-79d8974f9fcf718cbf6e02e705d49e11",
-        "image": "http://www.bing.com/th?id=ONUT.HOZhEE24eY33dGOF8Y7gAQ&pid=News",
-        "timestamp": 1798597740.0
     }
 ]
