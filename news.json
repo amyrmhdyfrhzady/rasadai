@@ -1,5 +1,23 @@
 [
     {
+        "id": "390ae92f8f",
+        "title_fa": "حمله سنگین ائتلاف آمریکا و اسرائیل به ایران",
+        "title_en": "Mais intensa e ainda sem fim. Trump retoma guerra do Irão",
+        "summary": [
+            "عملیات نظامی مشترک آمریکا و اسرائیل با بمباران شهرهای مختلف از جمله مشهد کلید خورد.",
+            "گزارش‌ها از احتمال هدف قرار گرفتن پناهگاه مجتبی خامنه‌ای و احمد وحیدی در این حملات حکایت دارد."
+        ],
+        "impact": "آغاز دور جدیدی از درگیری‌های نظامی مستقیم با ابعاد گسترده در منطقه",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "Observador",
+        "url": "https://observador.pt/especiais/mais-intensa-e-sem-fim-a-vista-trump-e-eisenkot-retomam-guerra-do-irao-e-tentaram-matar-lider-supremo/",
+        "clean_url": "https://observador.pt/especiais/mais-intensa-e-sem-fim-a-vista-trump-e-eisenkot-retomam-guerra-do-irao-e-tentaram-matar-lider-supremo",
+        "image": "https://bordalo.observador.pt/v2/q:60/rs:fill:1440/c:4096:2042:nowe:0:333/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02034952/gettyimages-2311928636-scaled.jpg",
+        "timestamp": 1798864380.0
+    },
+    {
         "id": "c663bdba5d",
         "title_fa": "هشدار ترامپ: عملیات نظامی علیه ایران هنوز تمام نشده است",
         "title_en": "Trump says military operation against Iran 'not finished by a long shot'",
@@ -5483,23 +5501,5 @@
         "clean_url": "https://www.msn.com/en-us/news/other/secret-report-reveals-iran-is-even-stronger-despite-trump-s-war/ar-AA2kCpqg",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798615170.0
-    },
-    {
-        "id": "84e9b675b5",
-        "title_fa": "افشاگری واشینگتن پست درباره جنگ فریبکارانه ت*** با ایران",
-        "title_en": "The 5 most explosive bits from WaPo’s deep dive into Trump’s ‘deceptive war on Iran’",
-        "summary": [
-            "گزارش تازه واشینگتن پست ابعاد پنهانی از سیاست های ج** جنگ طلبانه و تناقضات رفتاری ت*** در قبال تهران را رو می کند.",
-            "این پرونده نشان می دهد که چطور روایت های رسمی درباره تنش ها با جمهوری اسلامی با واقعیت های پشت صحنه فاصله زیادی داشته است."
-        ],
-        "impact": "این افشاگری ها فشار سیاسی بر تیم سیاست خارجی ت*** را برای شفافیت بیشتر افزایش می دهد.",
-        "tag": "سیاسی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "Mediaite on MSN",
-        "url": "https://www.msn.com/en-us/news/other/the-5-most-explosive-bits-from-wapo-s-deep-dive-into-trump-s-deceptive-war-on-iran/ar-AA2kCprl",
-        "clean_url": "https://www.msn.com/en-us/news/other/the-5-most-explosive-bits-from-wapo-s-deep-dive-into-trump-s-deceptive-war-on-iran/ar-AA2kCprl",
-        "image": "http://www.bing.com/th?id=ONUT.KCo4cS4HSukQ77DwHW80wQ&pid=News",
-        "timestamp": 1798615102.0
     }
 ]
