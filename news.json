@@ -385,6 +385,24 @@
         "timestamp": 1798854960.0
     },
     {
+        "id": "2b70ea7c8d",
+        "title_fa": "گزارش نیویورک‌تایمز از تبادل آتش گسترده میان ایران، آمریکا و اسرائیل",
+        "title_en": "What sites have been targeted by the U.S., Israel and Iran?",
+        "summary": [
+            "روزنامه نیویورک‌تایمز گزارش داد که به دنبال حملات سنگین آمریکا و اسرائیل به مراکزی در ایران، تهران اعلام کرد مواضع نظامی ایالات متحده را هدف حملات تلافی‌جویانه موشکی قرار داده است.",
+            "بر اساس این گزارش، تبادل آتش منطقه‌ای به قدری گسترده بوده که دست‌کم شش کشور گزارش‌هایی از رهگیری یا اصابت پرتابه‌های موشکی ثبت کرده‌اند."
+        ],
+        "impact": "گسترش درگیری مستقیم نظامی به چندین کشور و افزایش خطر بسته‌شدن خطوط ترانزیت انرژی در خلیج فارس.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.85,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
+        "clean_url": "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
+        "image": "http://www.bing.com/th?id=ONUT.FuGtZvYRb_OFYo609p7_-g&pid=News",
+        "timestamp": 1798854300.0
+    },
+    {
         "id": "1188abc73f",
         "title_fa": "حملات سنگین ائتلاف به تأسیسات راهبردی ایران و ابهام درباره سرنوشت مجتبی",
         "title_en": "US-Iran war LIVE: Explosions in West Asia; Iran leader’s media outlet shares Quran verses amid Mojtaba's fate mystery",
@@ -402,6 +420,24 @@
         "clean_url": "https://www.hindustantimes.com/world-news/us-iran-israel-war-live-updates-uae-jordan-dubai-news-jordan-saudi-trump-eisenkot-mojtaba-khamenei-strikes-attack-alert-101798850952853.html",
         "image": "http://www.bing.com/th?id=ONUT.8JMflGTmzAm5B2Sv6ykFCQ&pid=News",
         "timestamp": 1798852320.0
+    },
+    {
+        "id": "90a626f9e8",
+        "title_fa": "تحلیل گاردین از تشدید لحن و اهداف ترامپ علیه مواضع ایران",
+        "title_en": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+        "summary": [
+            "نشریه گاردین اعلام کرد دونالد ترامپ در بیانیه‌ای تند و با طرح ادعاهایی از جمله توسعه سلاح‌های شیمیایی توسط تهران، اقدام به توجیه حملات نظامی تازه کرده است.",
+            "به نوشته این منبع، تحلیل‌گران نسبت به مستندات ارائه‌شده درباره این ادعاها ابراز تردید کرده و رفتار وی را منطبق بر الگوی فشار حداکثری و غیرقابل‌پیش‌بینی بودن ارزیابی می‌کنند."
+        ],
+        "impact": "تشدید التهاب در بازارهای جهانی نفت و تشدید احتمال موج بعدی درگیری‌های نظامی.",
+        "tag": "سیاست_خارجی",
+        "urgency": 8,
+        "sentiment": -0.65,
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+        "clean_url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+        "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a18d18e258be1b34da5e6155613d9a74",
+        "timestamp": 1798852020.0
     },
     {
         "id": "1c76d62faa",
@@ -5466,42 +5502,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjJlSzV6THRZVF92c0RQUk56aUxrY05xUkV3MHFfUS1yTXRielBkb2NZSVFZT1ExMTYtRnFWOUdZWkxfRE1uWGJLdjl1ekJWdWxLaTdXTFBnRUdKOGJ4ejBlY3BJZzRYZ0VoazhLS2dfWFZBWWtLejZlTHdpVDNrNkRYZTBVUTZPQklhd2RjNnVmM2E1NlVDUmh6RzQ3Z3M2NFBHcjdzRXYtUFBfTXoxOUR6R1pKYUc5Z0c2T9IBwgFBVV95cUxQZzJ0NU1mV1lPQzA3ZlI5aHRqTGpIRVhvR29tdU9OUXhpNC1UU3M4TFBmWF96ZE5fRVl6eXhJcXpYeEFqZkxJbm0tdmF6OEc0VkFBT2dOMUZlblVVNmlIY2lrYmw3RkMxSDcyQlNBaVBjazh4TkxZUFJSVko3WXhPNU9SdlZiZFRXUlFTT1A3ek5wTG1MRGtQdUlRVlhqTmVFT1RwT3NoNW5fTng2czljdWJNbm5oazZlUm5hX1ZxQlZZdw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798632480.0
-    },
-    {
-        "id": "6bad7d5a49",
-        "title_fa": "تایید هویت دومین کشته انفجار خودرو در نزدیکی تهران",
-        "title_en": "Iran names second scientist killed in December 20 car bombing near Tehran",
-        "summary": [
-            "تسنیم وابسته به س-پ-ا-ه، علی‌اصغر ابهری را به عنوان دومین قربانی انفجار ۲۰ دسامبر معرفی کرد.",
-            "تغییر روایت رسمی از متخصص فناوری به عضو ب-س-ی-ج، نشان‌دهنده ابعاد امنیتی و اطلاعاتی این ترور است.",
-            "تداوم حملات به سوخت‌بران بلوچ توسط نیروهای امنیتی، نشان‌دهنده سرکوب سیستماتیک در مناطق مرزی است."
-        ],
-        "impact": "افزایش شکاف امنیتی و تشدید فضای سرکوب در مناطق مرزی و پایتخت.",
-        "tag": "امنیتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612304041",
-        "clean_url": "https://www.iranintl.com/en/202612304041",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/5512cd25fd380bd1ff1b7eae9affebc5db035f72-1200x799.jpg?rect=1,0,1199,799&w=576&h=384&q=90&fit=max&auto=format",
-        "timestamp": 1798632000.0
-    },
-    {
-        "id": "3d02459c2e",
-        "title_fa": "گزارش اسرائیل هیوم: تسنیم اسرائیل را عامل مرگ دانشمند ایرانی دانست",
-        "title_en": "Tasnim blames Israel for Iranian scientist car-blast death",
-        "summary": [
-            "روزنامه اسرائیل هیوم گزارش داده است که خبرگزاری تسنیم، اسرائیل را به دست داشتن در مرگ یک دانشمند ایرانی بر اثر انفجار خودرو متهم کرده است.",
-            "در متن کوتاه ارائه‌شده، هیچ جزئیاتی درباره هویت فرد کشته‌شده، زمان و محل انفجار، مدارک مطرح‌شده از سوی تسنیم یا واکنش رسمی مقام‌های اسرائیلی وجود ندارد."
-        ],
-        "impact": "بر پایه این خبر، طرح اتهام از سوی تسنیم در روزنامه اسرائیل هیوم بازتاب یافته است، اما برای ارزیابی پیامدهای عملیاتی یا سیاسی آن اطلاعات کافی در متن منبع درج نشده است.",
-        "tag": "امنیتی",
-        "urgency": 3,
-        "sentiment": null,
-        "source": "Israel Hayom",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT01GYnBQNm9OV0oyTDEzSDhlSV9odnFiOENhWmY1Yy1ZeE5CQ0ViQkVNMnBNeG0zVjMzRnVMSmFOSlg3Z01EbThNdWZLS2VXS0tVNnlrMmJheHlNZWdGVk1hN2c5bGl0eDNtWFkwdEo2VXVNWnBFZDJndTkwNXhsdF9lSzBfd1B2MTFtNHNPdmEzY00?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT01GYnBQNm9OV0oyTDEzSDhlSV9odnFiOENhWmY1Yy1ZeE5CQ0ViQkVNMnBNeG0zVjMzRnVMSmFOSlg3Z01EbThNdWZLS2VXS0tVNnlrMmJheHlNZWdGVk1hN2c5bGl0eDNtWFkwdEo2VXVNWnBFZDJndTkwNXhsdF9lSzBfd1B2MTFtNHNPdmEzY00",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798631911.0
     }
 ]
