@@ -331,6 +331,24 @@
         "timestamp": 1798819559.0
     },
     {
+        "id": "f9cc9c7e54",
+        "title_fa": "بازگشت حملات آمریک ا علیه ج.م.ا با فرمان ترامپ",
+        "title_en": "Trump cites Iran’s conduct and diplomatic failures in announcing the new strikes.",
+        "summary": [
+            "دونالد ترامپ با اشاره به رفتار‌های گستاخانه ماه اخیر، دستور از سرگیری حملات را صادر کرد.",
+            "شکست‌های دیپلماتیک و اقدامات منطقه‌ای تهران عامل اصلی این تصمیم سخت اعلام شد."
+        ],
+        "impact": "افزایش شدید تنش‌های نظامی و آغاز دور تازه‌ای از درگیری‌های مستقیم.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html",
+        "clean_url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html",
+        "image": "http://www.bing.com/th?id=ONUT.gCDLSj81hEEHDTSib9BkOw&pid=News",
+        "timestamp": 1798818300.0
+    },
+    {
         "id": "dcc747410d",
         "title_fa": "ازسرگیری حملات موشکی آمریکا و اسرائیل به شهرهای ایـران",
         "title_en": "US-Israel-Iran War Live Updates: Trump Restarts Iran War, Tehran Struck; Israel Attempts To Assassinate Mojtaba",
@@ -5486,23 +5504,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9faVBXaFFKUXhyRnR6T2NtZEJIaXFXcEpFZFZTWE4wOEpvWjJFQkctZ0FxX21RaUFaNTU0ak5tUkhsWFpQUWFIZWdVRW5lYzc5amp5c290ZFFucHV5cV96dDlsY2VBV3ZLM0ZoUFc5cw",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798588675.0
-    },
-    {
-        "id": "be51a81804",
-        "title_fa": "حملات آمریکا و اسرائیل به ایـرآن؛ مهم‌ترین خبر جهانی ۲۰۲۶",
-        "title_en": "Top 10 International News Events of 2026 Selected by Yomiuri Readers",
-        "summary": [
-            "خوانندگان روزنامه یومیوری ژاپن، درگیری‌های نظامی علیه جمهوری اسلامی را در صدر اخبار سال قرار دادند.",
-            "نشست سه جانبه رهبران آمریکا، چین و روسیه در رتبه بعدی مهم‌ترین رویدادهای بین‌المللی جای گرفت."
-        ],
-        "impact": "بازتاب گسترده تقابل نظامی و امنیتی پیرامون ایـرآن در افکار عمومی جهان.",
-        "tag": "نیابتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "The Japan News",
-        "url": "https://japannews.yomiuri.co.jp/society/general-news/20261230-366438/",
-        "clean_url": "https://japannews.yomiuri.co.jp/society/general-news/20261230-366438",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798588080.0
     }
 ]
