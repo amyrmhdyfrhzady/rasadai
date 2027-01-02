@@ -367,6 +367,25 @@
         "timestamp": 1798854960.0
     },
     {
+        "id": "1c76d62faa",
+        "title_fa": "حملات آمریکا و اسرائیل به ایران؛ جهش دوباره قیمت جهانی نفت",
+        "title_en": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+        "summary": [
+            "حملات هوایی مشترک آمریکا و اسرائیل به مواضعی در ایران، درگیری ۱۰ ماهه را وارد فاز شدیدی از حملات مستقیم کرده است.",
+            "بازارهای جهانی انرژی با نگرانی شدید احتمال تلافی نظامی و اختلال در مسیر‌های ترانزیت نفت را رصد می‌کنند.",
+            "فشار صعودی جدید بر قیمت نفت می‌تواند خنثی‌کننده سیاست‌های مهار تورم در کشورهای غربی باشد."
+        ],
+        "impact": "تشدید مستقیم درگیری نظامی و جهش آنی قیمت نفت در بازارهای جهانی.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Reuters",
+        "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
+        "clean_url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02",
+        "image": "http://www.bing.com/th?id=ONUT.nACHfMI0ogHoBWZ-l5nZkg&pid=News",
+        "timestamp": 1798850460.0
+    },
+    {
         "id": "76a7e1f4b8",
         "title_fa": "حمله سنگین مشترک آمریکا و اسـراییل به مواضع جـمـهوری اسـلامی",
         "title_en": "Live updates: U.S. and Israel launch major new attack on Iran",
@@ -5483,23 +5502,5 @@
         "clean_url": "https://www.iranintl.com/en/202612303754",
         "image": "http://www.bing.com/th?id=ONUT._ENoXbZexmdq9rSUecz6_Q&pid=News",
         "timestamp": 1798629600.0
-    },
-    {
-        "id": "9ad21d9223",
-        "title_fa": "فلج‌شدن اقتصاد ایران و تعطیلی مراکز آموزشی به دلیل بحران انرژی",
-        "title_en": "Iran's deepening energy crisis paralyses economy as universities close",
-        "summary": [
-            "کمبود شدید انرژی و ناتوانی در تأمین سوخت، چرخ‌های اقتصاد کشور را از کار انداخته است.",
-            "تداوم این شرایط باعث تعطیلی دانشگاه‌ها و مراکز عمومی شده که بحران را وارد مرحله تازه‌ای کرده است."
-        ],
-        "impact": "فروپاشی تدریجی ساختارهای اقتصادی و اختلال کامل در زندگی روزمره شهروندان.",
-        "tag": "اقتصادی",
-        "urgency": 8,
-        "sentiment": -0.9,
-        "source": "ABC (Australian Broadcasting Corporation) on MSN",
-        "url": "https://www.msn.com/en-au/money/markets/irans-deepening-energy-crisis-paralyses-economy-as-universities-close/ar-AA2kCSid",
-        "clean_url": "https://www.msn.com/en-au/money/markets/irans-deepening-energy-crisis-paralyses-economy-as-universities-close/ar-AA2kCSid",
-        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798629466.0
     }
 ]
