@@ -312,6 +312,24 @@
         "timestamp": 1798858680.0
     },
     {
+        "id": "2bb6154976",
+        "title_fa": "خط و نشان شورای امنیت ملی برای آمریکا",
+        "title_en": "Secretary of Supreme National Security Council say Iran has identified ‘all the enemy’s weaknesses’",
+        "summary": [
+            "دبیر شورای امنیت ملی مدعی شناسایی نقاط ضعف دشمن شده است.",
+            "تهدید به پاسخ بی‌سابقه در صورت آزمایش قدرت نظامی ایران مطرح شد."
+        ],
+        "impact": "بالارفتن سطح تنش‌های لفظی میان مقامات ارشد نظامی و ایالات متحده.",
+        "tag": "نظامی",
+        "urgency": 7,
+        "sentiment": -0.5,
+        "source": "Associated Press News",
+        "url": "https://apnews.com/video/secretary-of-supreme-national-security-council-say-iran-has-identified-all-the-enemys-weaknesses-9a4ca2aabf544d2385ec07768e7cda95",
+        "clean_url": "https://apnews.com/video/secretary-of-supreme-national-security-council-say-iran-has-identified-all-the-enemys-weaknesses-9a4ca2aabf544d2385ec07768e7cda95",
+        "image": "http://www.bing.com/th?id=ONUT.QyxbFR3MMKwaY_o5RgBxHA&pid=News",
+        "timestamp": 1798858440.0
+    },
+    {
         "id": "f7d6fc1222",
         "title_fa": "احتمال حذف رأس حاکمیت در حملات اخیر آمریکا",
         "title_en": "Trump says Khamenei and IRGC chief may have been killed in US strike",
@@ -683,6 +701,24 @@
         "timestamp": 1798843721.0
     },
     {
+        "id": "5054b3b394",
+        "title_fa": "خیز کنگره برای استیضاح ترامپ پس از حملات جدید",
+        "title_en": "‘Impeach This F**king Psychopath’: Calls To Remove Trump Grow After Iran Strikes",
+        "summary": [
+            "ترامپ از ادامه حملات نظامی مشترک با اسرائیل علیه اهداف مرتبط با حکومت ایران خبر داد.",
+            "دموکرات‌های کنگره به دلیل اقدام نظامی بدون مجوز، طرح استیضاح رئیس‌جمهور را کلید می‌زنند."
+        ],
+        "impact": "تشدید بحران سیاسی داخلی در آمریکا و نوسان شدید در بازار جهانی نفت.",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "HuffPost",
+        "url": "https://www.huffpost.com/entry/trump-impeachment-calls_n_6b387b61e4b0919c2d91cf78",
+        "clean_url": "https://www.huffpost.com/entry/trump-impeachment-calls_n_6b387b61e4b0919c2d91cf78",
+        "image": "http://www.bing.com/th?id=ONUT.FrkeGFzO1WplzE6aAgIHPg&pid=News",
+        "timestamp": 1798842540.0
+    },
+    {
         "id": "3d392bd809",
         "title_fa": "انفجار مرموز در مشهد همزمان با تنش‌های منطقه‌ای",
         "title_en": "Mideast escalation • Explosions reported in Iran's Mashhad",
@@ -957,6 +993,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHRUQnJ5NWhzZVdYb2VwTk9ITUNBdmtIcTlfUlV4WGkwZmZSVjVXVnFfWTJXQU4zS2toWnAwa2VUdUttLWNyeVMybjl4WktkRHVsdC1ueG5PODlraE1wWk9NQzJDclZGcVdobFhIcnVBMURWQmFXYzI2TDJwYmFjNkk4Ti1zZkdhaGJqNG1pQkhiemdjTTFrMFl0RmJzejZMME9JRFo1c3lHb0RFbU9mQg",
         "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798829986.0
+    },
+    {
+        "id": "26a1cdaf0f",
+        "title_fa": "اقدام فوری دموکرات‌ها برای مهار ماشین جنگی ترامپ",
+        "title_en": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+        "summary": [
+            "حزب دموکرات قطعنامه قدرت‌های جنگی را برای توقف درگیری‌ها در ایران و کوبا آماده کرده است.",
+            "تصمیم ناگهانی دولت آمریکا به حملات نظامی، اولین چالش جدی کنگره جدید خواهد بود."
+        ],
+        "impact": "رویارویی مستقیم قوه مقننه و مجریه آمریکا بر سر اختیارات جنگی.",
+        "tag": "سیاسی",
+        "urgency": 8,
+        "sentiment": -0.6,
+        "source": "Boston Herald",
+        "url": "https://www.bostonherald.com/2027/01/01/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/",
+        "clean_url": "https://www.bostonherald.com/2027/01/01/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba",
+        "image": "http://www.bing.com/th?id=ONUT.EDz2vYSFxuu32nLpkICtTw&pid=News",
+        "timestamp": 1798829160.0
     },
     {
         "id": "82b8c79058",
@@ -5450,59 +5504,5 @@
         "clean_url": "https://www.iranintl.com/en/202612309292",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/2ffc8a76a09d616968344f1bed1f80c1944a00fb-6000x4000.jpg?rect=3,0,5995,4000&w=640&h=427&q=90&fit=max&auto=format",
         "timestamp": 1798638180.0
-    },
-    {
-        "id": "113e3e2612",
-        "title_fa": "ترور مهندس شیمی ایران توسط اسرائیل",
-        "title_en": "Shafaq News..Iranian official accuses Israel of killing chemical engineer",
-        "summary": [
-            "یک مقام رسمی ایرانی، اسرائیل را عامل ترور یک مهندس شیمی معرفی کرد.",
-            "این واقعه نشان‌دهنده تداوم چرخه عملیات‌های پنهان امنیتی در داخل جبهه ج.ه.ا است."
-        ],
-        "impact": "افزایش سطح آماده‌باش امنیتی و ترس از نفوذ در لایه‌های حساس علمی و نظامی.",
-        "tag": "امنیتی",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "شفق نيوز",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnJyYUVOclZyVE5lYTlYbFNkczAzZl9zLVlfU3hGUUlCNEF3YUVsMWdoZDBtdDVKVk51NG9JbUNVZ3NYZlo0WWdUaTJwSUtNMHpzOTFYdk0wSjgxM3pmcnJHNU5kOUZZa3RxYjFZempQdGJVM0lhTXVsNjlVTElTYTlIWEFWVEtrbzdlZ3RkVzdQdEF1d2NyUndZZUg?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnJyYUVOclZyVE5lYTlYbFNkczAzZl9zLVlfU3hGUUlCNEF3YUVsMWdoZDBtdDVKVk51NG9JbUNVZ3NYZlo0WWdUaTJwSUtNMHpzOTFYdk0wSjgxM3pmcnJHNU5kOUZZa3RxYjFZempQdGJVM0lhTXVsNjlVTElTYTlIWEFWVEtrbzdlZ3RkVzdQdEF1d2NyUndZZUg",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798636929.0
-    },
-    {
-        "id": "8d23558fd9",
-        "title_fa": "تکذیب ادعای حضور پهپادهای ایران در کوبا از سوی نتانیاهو",
-        "title_en": "Netanyahu denies discussing Cuba threat with Trump after Iran drone report",
-        "summary": [
-            "دفتر نخست‌وزیری اسرائیل گزارش‌های مربوط به گفتگو با ترامپ درباره تهدید پهپادی ایران در کوبا را به شدت رد کرد.",
-            "رویترز پیش‌تر مدعی شده بود اطلاعات محرمانه‌ای درباره تجهیز کوبا به پهپادهای ایرانی به واشنگتن رسیده است."
-        ],
-        "impact": "این تکذیب‌نامه تلاش می‌کند تا از التهاب‌آفرینی پیرامون حضور نظامی ایران در حیاط خلوت آمریکا جلوگیری کند.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612306231",
-        "clean_url": "https://www.iranintl.com/en/202612306231",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/4831921f7b0ea91a77ef50f5b4be40a46e27c89e-5203x3469.jpg?w=300&h=200&q=90&fit=crop&auto=format",
-        "timestamp": 1798635540.0
-    },
-    {
-        "id": "ccd4628fb3",
-        "title_fa": "ع عقب‌نشینی سئول پس از هشدار طهران در خلیج فارس",
-        "title_en": "South Korea rules out involvement in Iran war after Tehran's warning",
-        "summary": [
-            "کره جنوبی اعلام کرد با وجود گسترش عملیات دریایی در نزدیکی آب‌های ایران، هیچ دخالتی در درگیری‌ها نخواهد داشت.",
-            "اسماعیل بقایی، سخنگوی وزارت خارجه ج.ا، پیش‌تر به سئول درباره عواقب این تصمیم هشدار داده بود."
-        ],
-        "impact": "سئول هدف از حضور نظامی خود را صرفاً حفاظت از منافع اقتصادی و اتباع خود عنوان کرد.",
-        "tag": "نظامی",
-        "urgency": 5,
-        "sentiment": -0.2,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612306503",
-        "clean_url": "https://www.iranintl.com/en/202612306503",
-        "image": "https://i.iranintl.com/images/rdk9umy0/production/2ffc8a76a09d616968344f1bed1f80c1944a00fb-6000x4000.jpg?rect=3,0,5995,4000&w=640&h=427&q=90&fit=max&auto=format",
-        "timestamp": 1798634520.0
     }
 ]
