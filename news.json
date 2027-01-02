@@ -330,6 +330,25 @@
         "timestamp": 1798838820.0
     },
     {
+        "id": "a310cea8cc",
+        "title_fa": "حملات مشترک آمریکا و اسرائیل به تاسیسات اتمی و نظامی ا-ی-ر-ا-ن",
+        "title_en": "US, Israel renew strikes on Iran as Tehran threatens retaliation across Middle East",
+        "summary": [
+            "عملیات نظامی سنگین آمریکا و اسرائیل با نام «پیمان راستین» مراکز اتمی و نظامی را هدف قرار داد.",
+            "مقام‌های ارشد و بیت رهبری در جریان این حملات هدف بمباران قرار گرفتند.",
+            "تهران تهدید کرده است منافع غرب و اسرائیل را در سراسر منطقه هدف انتقام سختی قرار می‌دهد."
+        ],
+        "impact": "آغاز دور جدیدی از جنگ نظامی تمام‌عیار در منطقه و به خطر افتادن امنیت انرژی در خلیج فارس.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The Kathmandu Post",
+        "url": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
+        "clean_url": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
+        "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2027/third-party/Capture-1798866770.jpg",
+        "timestamp": 1798837080.0
+    },
+    {
         "id": "584d2a7038",
         "title_fa": "استفاده آمریکا از بمب سنگین در حمله به اهداف پـ.ـاسـ.ـداراـ.ن",
         "title_en": "Video Shows US ‘Mother of All Bombs’ Strike on Iran: What Is the GBU-43?",
@@ -5483,23 +5502,5 @@
         "clean_url": "https://parsi.euronews.com/2026/12/30/kim-jong-un-north-korea-nuclear-expansion-us-strikes-iran-cuba-venezuela",
         "image": "https://www.bing.com/th?id=ONUT.nU11VsEFYEVFnCeQ10hBMg",
         "timestamp": 1798617069.9454386
-    },
-    {
-        "id": "1f31979fb9",
-        "title_fa": "پیش‌بینی‌های تنش‌زا برای آینده صنعت هوش مصنوعی",
-        "title_en": "Five Predictions for a Pivotal Year in AI",
-        "summary": [
-            "تحلیلگران پیش‌بینی می‌کنند دموکرات‌ها در سال پیش رو تحقیقات گسترده‌ای را علیه غول‌های فناوری حامی دولت آغاز خواهند کرد.",
-            "رسوایی‌های امنیتی و سیاسی شرکت‌های بزرگ تراشه‌سازی، صنعت فناوری را وارد بحران کرده است."
-        ],
-        "impact": "تشدید تقابل سیاسی میان دولت و شرکت‌های بزرگ فناوری در سیلیکون ولی",
-        "tag": "سیاسی",
-        "urgency": 5,
-        "sentiment": -0.3,
-        "source": "TIME",
-        "url": "https://time.com/article/2026/12/30/ai-predictions-2027/",
-        "clean_url": "https://time.com/article/2026/12/30/ai-predictions-2027",
-        "image": "http://www.bing.com/th?id=ONUT.Hm3p8z06Kw3z3c9LaHIZPw&pid=News",
-        "timestamp": 1798616340.0
     }
 ]
