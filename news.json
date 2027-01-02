@@ -110,6 +110,24 @@
         "timestamp": 1798857960.0
     },
     {
+        "id": "b7d92c1d59",
+        "title_fa": "پایان دیپلماسی؛ ترامپ به دنبال توافق نیست",
+        "title_en": "Trump says he is 'not really looking for negotiations' with Iran",
+        "summary": [
+            "دونالد ترامپ در گفتگو با نیویورک تایمز صراحتاً اعلام کرد دیگر به دنبال مذاکره با ج.ه. نیست و عملیات نظامی علیه این حکومت از سر گرفته شده است.",
+            "همزمان با این تنش‌ها، سرکوب داخلی و بازداشت فعالان و هنرمندان معترض مانند آریا برزین کیکاوسی در زندان‌های تهران ادامه دارد."
+        ],
+        "impact": "بسته شدن کامل پنجره دیپلماسی و بازگشت به سیاست فشار حداکثری و تقابل.",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202701021621",
+        "clean_url": "https://www.iranintl.com/en/202701021621",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/f8a86a52bd236eb2e6ab65b1088239748782a457-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798857180.0
+    },
+    {
         "id": "dcfe78c9c1",
         "title_fa": "انفجار در تهران؛ حملات جدید منتسب به ایالات متحده و اسرائیل",
         "title_en": "Explosions rock Iranian cities as reports emerge of fresh US-Israeli strikes on Iran",
@@ -5483,24 +5501,5 @@
         "clean_url": "https://www.iranintl.com/en/202612307931",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/2dc14ccd9b2be576e3f65a21b36cead46776df1b-5500x3667.jpg?w=576&h=384&q=90&fit=max&auto=format",
         "timestamp": 1798618740.0
-    },
-    {
-        "id": "42cd43694d",
-        "title_fa": "کیم جونگ اون: حملات آمریکا دلیل نیاز ما به هسته‌ای است",
-        "title_en": "رهبر کره شمالی: حملات آمریکا به کوبا نشان میدهد چرا به یک نیروی بازدارنده قدرتمند نیاز داریم",
-        "summary": [
-            "رهبر کره شمالی با اشاره به تحرکات نظامی آمریکا علیه ایران و کوبا، واشنگتن را دولتی یاغی نامید.",
-            "او بر توسعه توان هسته‌ای کشورش تاکید کرد و گفت از اصرار بر خلع سلاح دست برنمی‌دارد.",
-            "کیم جونگ اون در عین حال مدعی شد همچنان حس مثبتی نسبت به دونالد ترامپ دارد."
-        ],
-        "impact": "تثبیت دکترین هسته‌ای پیونگ‌یانگ و افزایش بی‌اعتمادی به مذاکرات خلع سلاح.",
-        "tag": "نظامی",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "یورونیوز",
-        "url": "https://parsi.euronews.com/2026/12/30/kim-jong-un-north-korea-nuclear-expansion-us-strikes-iran-cuba-venezuela",
-        "clean_url": "https://parsi.euronews.com/2026/12/30/kim-jong-un-north-korea-nuclear-expansion-us-strikes-iran-cuba-venezuela",
-        "image": "https://www.bing.com/th?id=ONUT.nU11VsEFYEVFnCeQ10hBMg",
-        "timestamp": 1798617069.9454386
     }
 ]
