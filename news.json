@@ -349,6 +349,25 @@
         "timestamp": 1798822573.0
     },
     {
+        "id": "13fdf4362b",
+        "title_fa": "حمله هوایی به مهدکودک قدرت جـ.ـهـ.ـوری اسـ.ـلامـ.ـی",
+        "title_en": "Airstrikes on Tehran Target Iran’s Senior Leadership",
+        "summary": [
+            "موج جدید حملات هوایی، مناطق کلیدی در مشهد را هدف قرار داد.",
+            "گزارش‌ها حاکی از حضور مجتبی خامنه‌ای در منطقه هدف است.",
+            "هدف‌گیری مستقیم راس هرم قدرت، وارد فاز تازه‌ای شده است."
+        ],
+        "impact": "آسیب جدی به بدنه رهبری و ایجاد بالاترین سطح بحران امنیتی در حاکمیت.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html",
+        "clean_url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html",
+        "image": "http://www.bing.com/th?id=ONUT.KNBvJc18-8yOlj54kQ2GNA&pid=News",
+        "timestamp": 1798822080.0
+    },
+    {
         "id": "542861473c",
         "title_fa": "هشدار درباره انفجار اجتماعی و سقوط آزاد ریال",
         "title_en": "Mohammad Mohaddessin, NCRI Foreign Affairs Chair, Warns of 'Social Explosion' in Iran, Citing 350 Resistance Operations",
@@ -5488,23 +5507,5 @@
         "clean_url": "https://www.thevibes.com/articles/opinion/131327/how-phantom-fleets-threaten-malaysias-security",
         "image": "https://www.bing.com/th?id=ONUT.wdrSpXoRZ9rvC4Q5bCPELQ",
         "timestamp": 1798593364.9583576
-    },
-    {
-        "id": "ba343d3903",
-        "title_fa": "هشدار تل‌آویو به ترامپ درباره تهدید مارالاگو پیش از حملات کوبا",
-        "title_en": "Israel warned Trump of possible threat to Mar-a-Lago before Cuba strikes, report says",
-        "summary": [
-            "منابع امنیتی از هشدار مستقیم به دونالد ترامپ درباره خطرات احتمالی علیه اقامتگاه او خبر دادند.",
-            "این هشدارها پیش از وقوع تحولات نظامی مرتبط با کوبا مطرح شده است."
-        ],
-        "impact": "افزایش سطح حفاظت امنیتی از چهره‌های کلیدی سیاسی در ایالات متحده.",
-        "tag": "امنیت",
-        "urgency": 6,
-        "sentiment": -0.2,
-        "source": "Ynetnews",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBETldrdEd0WEtsOTIzWktTTk1maWplM0Vta0JmQU9Ya0VMQkxxUVZZNXJ3c1BTNFl3SjBqZGVrYjBvWE9vbVVVQ0ZuLUFsVFZxMV9oblN3?oc=5",
-        "clean_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBETldrdEd0WEtsOTIzWktTTk1maWplM0Vta0JmQU9Ya0VMQkxxUVZZNXJ3c1BTNFl3SjBqZGVrYjBvWE9vbVVVQ0ZuLUFsVFZxMV9oblN3",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798592111.0
     }
 ]
