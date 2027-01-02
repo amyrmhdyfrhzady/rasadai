@@ -1,5 +1,23 @@
 [
     {
+        "id": "c663bdba5d",
+        "title_fa": "هشدار ترامپ: عملیات نظامی علیه ایران هنوز تمام نشده است",
+        "title_en": "Trump says military operation against Iran 'not finished by a long shot'",
+        "summary": [
+            "میلیون‌ها بشکه نفت ایران در دریا سرگردان مانده و محاصره دریایی آمریکا مانع از فروش آن شده است.",
+            "تهدید سپاه برای اعزام کاروان نفتی با واکنش سخت ارتش آمریکا و هدف قرار گرفتن کشتی‌های متخلف روبه‌رو شده است."
+        ],
+        "impact": "فلج شدن صادرات نفت و تشدید بحران اقتصادی شدید در داخل کشور.",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202701028952",
+        "clean_url": "https://www.iranintl.com/en/202701028952",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/f8a86a52bd236eb2e6ab65b1088239748782a457-800x533.jpg?w=320&h=213&q=90&fit=max&auto=format",
+        "timestamp": 1798861620.0
+    },
+    {
         "id": "f4f9162c5e",
         "title_fa": "حمله مشترک ترامپ و اسرائیل به مواضع جـمـهـورۍ اسـلامـۍ",
         "title_en": "Timeline of how hostilities led to Trump and Israel's decision to strike Iran",
@@ -310,6 +328,42 @@
         "clean_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlI4U1NKYU9DaVJpU1hQLU1RWjJJb2pDQ1ZwY3p5dGRUczI4UUFONXlFREFVUHdtVF9uMUZtWWVncGt0TlpuZlpiVDVCSmlnNUFGcFptVnJLSE1lWmpVSFpZUHFXVk9sQzhtcThoTlFrQmVoeXl5Z2NoN3VDUDltTGtLeEpmMHFnTXJRamt3",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798834539.0
+    },
+    {
+        "id": "134e12b24d",
+        "title_fa": "استفاده آمریکا از بمب غول‌پیکر 'مادر همه بمب‌ها' علیه مواضع سـپـاه",
+        "title_en": "SHOCK FOOTAGE: U.S. Drops 'Mother Of All Bombs' On Iran; Trump BOMBERS Unleash 21,600-pound MOAB",
+        "summary": [
+            "ارتش آمریکا برای نخستین بار در سال‌های اخیر بمب ۲۱۶۰۰ پوندی MOAB را روی پایگاه‌های سـپـاه فرود آورد.",
+            "کاخ سفید اعلام کرد این حملات پاسخی به توطئه‌های ترور مقام‌های آمریکایی توسط جـمـهـوری اسـلامـی بوده است."
+        ],
+        "impact": "وارد آمدن ضربات سنگین راهبردی و تخریب گسترده زیرساخت‌های نظامی سـپـاه.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/home/videos/shock-footage-u-s-drops-mother-of-all-bombs-on-iran-trump-bombers-unleash-21600-pound-moab/videoshow/137239022.cms",
+        "clean_url": "https://timesofindia.indiatimes.com/home/videos/shock-footage-u-s-drops-mother-of-all-bombs-on-iran-trump-bombers-unleash-21600-pound-moab/videoshow/137239022.cms",
+        "image": "https://static.toiimg.com/thumb/msid-137239022,width-800,resizemode-4/137239022.jpg",
+        "timestamp": 1798832880.0
+    },
+    {
+        "id": "6b9dccf56f",
+        "title_fa": "تأیید حمله به تاسیسات اتمی فردو و پایان دیپلماسی با واشنگتن",
+        "title_en": "Iran confirms Fordow nuclear site attacked, no radiation threat",
+        "summary": [
+            "آمریکا و اسرائیل با تایید پایان دیپلماسی، تاسیسات هسته‌ای فردو و فرماندهان نظامی را هدف حملات ترکیبی قرار دادند.",
+            "مقامات اتمی مدعی شدند نشتی تشعشعات رادیواکتیو رخ نداده اما آسیب جدی به سایت وارد شده است."
+        ],
+        "impact": "شکست پروژه هسته‌ای و ورود درگیری‌ها به فاز خطرناک نظامی و اتمی.",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -1.0,
+        "source": "scanx",
+        "url": "https://scanx.trade/stock-market-news/global/us-israel-strike-iran-strait-hormuz-faces-heightened-energy-risk/60401943",
+        "clean_url": "https://scanx.trade/stock-market-news/global/us-israel-strike-iran-strait-hormuz-faces-heightened-energy-risk/60401943",
+        "image": "https://news-images.dhan.co/us-israel-strike-iran-strait-hormuz-faces-heightened-energy-risk.jpg",
+        "timestamp": 1798831500.0
     },
     {
         "id": "6cac410ad2",
@@ -694,6 +748,24 @@
         "clean_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SbFpEWkdxSUc3RkNYd3VsSWpGRmVyb0RpLUJYa0N1Ty02aEdubi1LSi1pNmw0WDd3QXROUGpFUTlHSHg0S2lGZzNKWWxHajhrNFA3VTlRTl81dnh5X1MwUlYyX3pkbWs5QjRuOXFoX3dHX1pXRmVn",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798819559.0
+    },
+    {
+        "id": "22c6449cfc",
+        "title_fa": "حمایت قاطع کنگره از اقدام نظامی ترامپ علیه جـمـهـوری اسـلامـی",
+        "title_en": "Republican lawmakers line up behind Trump’s action against Iran",
+        "summary": [
+            "رهبر اکثریت سنا و سناتورهای ارشد آمریکایی به صراحت از فرمان ترامپ برای پایان دادن به تهدیدات جـمـهـوری اسـلامـی حمایت کردند.",
+            "واشنگتن با اتحاد کم‌نظیری میان دموکرات‌ها و جمهوری‌خواهان، عزم خود را برای مقابله با بازیگران مخرب منطقه‌ای جزم کرده است."
+        ],
+        "impact": "افزایش فشار سیاسی داخلی در آمریکا علیه ساختار حاکم در تهران.",
+        "tag": "سیاسی",
+        "urgency": 8,
+        "sentiment": 0.6,
+        "source": "Yahoo",
+        "url": "https://www.yahoo.com/news/politics/articles/republican-lawmakers-line-behind-trump-015301438.html",
+        "clean_url": "https://www.yahoo.com/news/politics/articles/republican-lawmakers-line-behind-trump-015301438.html",
+        "image": "http://www.bing.com/th?id=ONUT.yh7JiJWYEg_VkBBjAFVT_A&pid=News",
+        "timestamp": 1798819200.0
     },
     {
         "id": "b0ac910d00",
@@ -5428,79 +5500,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXa1NaQ2NRU0ZwMTdlUlR2em9nQnVuUlh0MDhFTnFRWmZiSHlWNm10LS01dExCaDZobTRFdmMtN0pLS3RVN2NLQXV3d1ZkOXpnOVBKZVBtci1zeGRXS3Nr",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798615069.0
-    },
-    {
-        "id": "24c4660553",
-        "title_fa": "بازسازی زیرزمینی کارخانه‌های پهپادی و موشکی ج.ا",
-        "title_en": "US intelligence believes Iran about to restore its drone, missile-producing capabilities",
-        "summary": [
-            "اطلاعات نظامی ایالات متحده تایید کرد که ساختار تولید تسلیحات در تاسیسات زیرزمینی دوباره فعال شده است.",
-            "توان ماهانه ساخت پهپادهای انتحاری شاهد به صدها فروند رسیده که فراتر از ارزیابی‌های قبلی اطلاعاتی است.",
-            "شکست در قطع کامل شریان‌های تولید تسلیحاتی، توان بازدارندگی و تهدید پایگاه‌های منطقه‌ای را حفظ کرده است."
-        ],
-        "impact": "تداوم تهدیدات موشکی و پهپادی در منطقه باوجود حملات و فشارهای نظامی پیشین.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.7,
-        "source": "TASS Russian News Agency",
-        "url": "https://tass.com/world/2243583",
-        "clean_url": "https://tass.com/world/2243583",
-        "image": "https://tass.com/img/blocks/common/tass_logo_share_eng.png",
-        "timestamp": 1798614780.0
-    },
-    {
-        "id": "81a20a0ba1",
-        "title_fa": "رد مذاکره مستقیم با ایالات متحده از سوی جـ.ـهـ.ـوری اسـ.ـلـ.ـامـ.ـی",
-        "title_en": "Iran rejects direct talks with the US for now",
-        "summary": [
-            "مقام‌های ارشد تـ.ـهـ.ـران هرگونه گفت‌وگوی رودررو با واشنگتن را در مقطع فعلی کنار گذاشته‌اند.",
-            "این موضع‌گیری نشان می‌دهد مسیر دیپلماسی پنهان و آشکار فعلاً بن‌بست است."
-        ],
-        "impact": "بسته ماندن پنجره دیپلماسی و افزایش احتمال تنش‌های بیشتر در منطقه",
-        "tag": "دیپلماسی",
-        "urgency": 5,
-        "sentiment": -0.4,
-        "source": "Israel Today",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakVDNThTZnVXVDJxdGlia3p1bGpzTVMya2p1LUlUNlpyTU14OFdhVGNqQ0gzdTNtTkhsc1RyRl9URVhwajlwMzJYM3B4N09qYldINEdfSzNKQ0R0QlJzSTZlanpPLXptWHBXOXNUTS1ON0FadWN0czhjbEJLazFHZXlPWmVfZVlS?oc=5&hl=en-US&gl=US&ceid=US:en",
-        "clean_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakVDNThTZnVXVDJxdGlia3p1bGpzTVMya2p1LUlUNlpyTU14OFdhVGNqQ0gzdTNtTkhsc1RyRl9URVhwajlwMzJYM3B4N09qYldINEdfSzNKQ0R0QlJzSTZlanpPLXptWHBXOXNUTS1ON0FadWN0czhjbEJLazFHZXlPWmVfZVlS",
-        "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
-        "timestamp": 1798611942.0
-    },
-    {
-        "id": "8f0461b1ca",
-        "title_fa": "شکست محاصره دریایی ایران؛ ادعای دیپلماتیک در سایه ضربات سنگین نظامی",
-        "title_en": "Iran cannot be blockaded, deputy foreign minister says",
-        "summary": [
-            "معاون وزیر خارجه مدعی شد جغرافیا و همسایگان مانع موفقیت تحریم‌ها و محاصره دریایی می‌شوند.",
-            "این ادعا در حالی مطرح شده که دونالد ترامپ از قطع کامل تردد کشتی‌ها به ایران خبر داده است.",
-            "منابع خبری از کشته شدن حدود صد نفر از نیروهای نظامی و سپاه در حملات به شرق تهران خبر می‌دهند."
-        ],
-        "impact": "تنش‌های نظامی و اقتصادی به بالاترین حد رسیده و ادعاهای مقامات جکومتی با واقعیت میدانی فاصله دارد.",
-        "tag": "نظامی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612308967",
-        "clean_url": "https://www.iranintl.com/en/202612308967",
-        "image": "http://www.bing.com/th?id=ONUT.ebiyHn244YZ1wBIpPsnHgA&pid=News",
-        "timestamp": 1798610760.0
-    },
-    {
-        "id": "41c3742457",
-        "title_fa": "آمادگی مأموران سرکوب برای مهار اعتراضی دوباره",
-        "title_en": "Why is Iran’s regime preparing for another uprising after crushing the last one?",
-        "summary": [
-            "حکومت ج.م با فعال کردن بسیج و نیروهای سرکوبگر خود، از ترس شکل‌گیری دوباره اعتراضات سراسری به وحشت افتاده است.",
-            "نزدیک شدن به سالگرد قیام‌های مردمی، دستگاه امنیتی را مجبور کرده تا با روش‌های سخت‌تر به میدان بیاید."
-        ],
-        "impact": "افزایش جو امنیتی در شهرهای بزرگ همزمان با ترس حاکمان از خیزش دوباره مردم.",
-        "tag": "امنیت",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Washington Examiner on MSN",
-        "url": "https://www.msn.com/en-us/news/other/why-is-iran-s-regime-preparing-for-another-uprising-after-crushing-the-last-one/ar-AA2kCry3",
-        "clean_url": "https://www.msn.com/en-us/news/other/why-is-iran-s-regime-preparing-for-another-uprising-after-crushing-the-last-one/ar-AA2kCry3",
-        "image": "http://www.bing.com/th?id=ONUT.kpJCpoP6yBGuNvgywhEp7w&pid=News",
-        "timestamp": 1798610400.0
     }
 ]
