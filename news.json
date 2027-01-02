@@ -1,5 +1,24 @@
 [
     {
+        "id": "eead1f4581",
+        "title_fa": "فشار حداکثری ترامپ روی صادرات نفت جـ.ـهـ.ـوری ا‌سـ.ـلا‌مـ.ـی",
+        "title_en": "Trump confirms US strikes on Iran, threatens to destroy its energy infrastructure",
+        "summary": [
+            "ارتش آمریکا نفتکش‌های حامل نفت جـ.ـهـ.ـوری ا‌سـ.ـلا‌مـ.ـی را زیر آتش گرفته و محاصره دریایی را کامل کرده است.",
+            "ده‌ها میلیون بشکه نفت ایران روی آب سرگردان مانده و تهران توان فروش یا انتقال آن را ندارد.",
+            "سپاه و رسانه‌های وابسته به دنبال ایجاد کاروان دریایی برای شکستن محاصره هستند که ریسک درگیری نظامی را به اوج رسانده است."
+        ],
+        "impact": "فلج کامل صادرات نفت و فروپاشی بیشتر شریان‌های درآمدی حاکمیت در پی تحریم‌های آهنین واشنگتن.",
+        "tag": "تحریم",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "Iran International",
+        "url": "https://www.iranintl.com/en/202701014126",
+        "clean_url": "https://www.iranintl.com/en/202701014126",
+        "image": "https://i.iranintl.com/images/rdk9umy0/production/f8a86a52bd236eb2e6ab65b1088239748782a457-800x533.jpg?w=576&h=384&q=90&fit=max&auto=format",
+        "timestamp": 1798846020.0
+    },
+    {
         "id": "6b6718577a",
         "title_fa": "هدف قرار گرفتن مجتبی خامنه‌ای توسط اسرائیل",
         "title_en": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
@@ -5486,24 +5505,6 @@
         "url": "https://en.majalla.com/node/335080/politics/iran-faces-year-big-questions-and-big-choices",
         "clean_url": "https://en.majalla.com/node/335080/politics/iran-faces-year-big-questions-and-big-choices",
         "image": "https://static.majalla.com/styles/800x418/public/2026-12/226137.jpeg?VersionId=YHx5ouTKMgr0RhQZ40HxF9iNmg_0v8rl",
-        "timestamp": 1798588800.0
-    },
-    {
-        "id": "ad6e800872",
-        "title_fa": "دور زدن تحریم‌های رمزارز توسط روسیه با روش‌های جدید",
-        "title_en": "What Happens to Russia's Crypto Infrastructure if Sanctions Tighten Further?",
-        "summary": [
-            "تحریم‌های غرب نتوانسته جریان‌های مالی روی زنجیره را متوقف کند، بلکه فعالان روس را به سمت صرافی‌های پرریسک و کیف‌پول‌های غیرمتمرکز کشانده است.",
-            "آمارها نشان می‌دهد تنبیهات مالی علیه شبکه رمزارز روسیه به شدت افزایش یافته و دسترسی به پول‌های پایدار دلاری سخت‌تر شده است."
-        ],
-        "impact": "افزایش هزینه‌های دور زدن تحریم و کوچ سرمایه‌ها به کانال‌های زیرزمینی مالی",
-        "tag": "ارز",
-        "urgency": 6,
-        "sentiment": -0.4,
-        "source": "The Crypto Times",
-        "url": "https://www.cryptotimes.io/learn/what-happens-to-russias-crypto-infrastructure-if-sanctions-tighten-further/",
-        "clean_url": "https://www.cryptotimes.io/learn/what-happens-to-russias-crypto-infrastructure-if-sanctions-tighten-further",
-        "image": "https://www.cryptotimes.io/wp-content/uploads/2026/12/What-Happens-to-Russian-Crypto-Infrastructure-if-Sanctions-Tighten-Further.jpg",
         "timestamp": 1798588800.0
     }
 ]
