@@ -1,5 +1,23 @@
 [
     {
+        "id": "01ab8126f6",
+        "title_fa": "حمله مشترک آمریکا و اسرائیل به اهدافی در داخل ای…ران",
+        "title_en": "US, Israel strike Iran in major escalation of 10-month-old war",
+        "summary": [
+            "آمریکا و اسرائیل در یک اقدام نظامی مشترک، اهدافی را در داخل خاک ا…ران هدف قرار دادند.",
+            "این حمله نقطه عطفی در تشدید درگیری‌های ۱۰ ماه گذشته در منطقه به شمار می‌رود."
+        ],
+        "impact": "آغاز فاز تازه ای از تنش‌های نظامی مستقیم در منطقه خاورمیانه",
+        "tag": "نظامی",
+        "urgency": 10,
+        "sentiment": -0.9,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+        "clean_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE",
+        "image": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=1200&q=80",
+        "timestamp": 1798875654.0
+    },
+    {
         "id": "e496bb8b98",
         "title_fa": "احتمال بالای حذف مهره‌های ارشد جـمـهـورۍ اسـلاوۍ در حملات اخیر",
         "title_en": "IRGC-linked media publishes list of targets Iran claims to have struck across region",
@@ -273,6 +291,24 @@
         "clean_url": "https://www.nbcnewyork.com/news/national-international/live-updates-us-israel-strikes-iran/6590574",
         "image": "https://media.nbcnewyork.com/2027/01/240808-iran-flag-vl-410p-b29cf9.jpg?quality=85&#038;strip=all&#038;resize=1200,675",
         "timestamp": 1798848780.0
+    },
+    {
+        "id": "95d8e6405e",
+        "title_fa": "ادامه حملات مرگبار به غزه و یمن",
+        "title_en": "Israeli strikes kill 14 Palestinians, other Mideast news",
+        "summary": [
+            "حملات هوایی اسرائیل به غزه جان دست کم ۱۴ نفر از جمله چند کودک را گرفت.",
+            "همزمان در یمن نیز حملات هوایی تازه‌ای تلفات جانی برجای گذاشته است."
+        ],
+        "impact": "افزایش بحران انسانی و تداوم خشونت‌ها در چند جبهه منطقه‌ای",
+        "tag": "نیابتی",
+        "urgency": 8,
+        "sentiment": -0.8,
+        "source": "News18",
+        "url": "https://www.msn.com/en-in/news/other/israeli-strikes-kill-14-palestinians-other-mideast-news/ar-AA2kIXvo",
+        "clean_url": "https://www.msn.com/en-in/news/other/israeli-strikes-kill-14-palestinians-other-mideast-news/ar-AA2kIXvo",
+        "image": "https://bloximages.newyork1.vip.townnews.com/2news.com/content/tncms/assets/v3/editorial/0/d5/0d58d8fd-60d6-5f77-abd5-3829925c32e3/6b36803846411.image.jpg?resize=750,500",
+        "timestamp": 1798847760.0
     },
     {
         "id": "e6643f90c7",
@@ -5466,43 +5502,5 @@
         "clean_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtamRNSlhsN293TkN4aGl0WjVxQUhGNUdISUp5WjZmTTJ3bmtNTzVoTXpQWEcySmVrblZ4R3RoZkdLcnZ3b0dqX1hxYw",
         "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80",
         "timestamp": 1798625210.0
-    },
-    {
-        "id": "dd048f0d86",
-        "title_fa": "شعله‌ور شدن درگیری‌ها در یمن و حملات موشکی به زیرساخت‌های انرژی",
-        "title_en": "Airstrikes reported across Yemen and Saudi Arabia, and other Mideast news",
-        "summary": [
-            "حملات هوایی شدید در یمن تلفات انسانی برجای گذاشته و تنش میان حوثی‌ها و عربستان را به اوج رسانده است.",
-            "یک نفتکش در بندر عربستان و یک شناور در آب‌های امارات هدف اصابت پرتابه قرار گرفتند.",
-            "اسرائیل از انهدام محموله تسلیحاتی حزب‌الله خبر داد اما ارتش لبنان مدعي شد موردی نیافته است."
-        ],
-        "impact": "گسترش بحران منطقه‌ای و تهدید امنیت انرژی خاورمیانه",
-        "tag": "نیابتی",
-        "urgency": 9,
-        "sentiment": -0.8,
-        "source": "Associated Press",
-        "url": "https://www.yahoo.com/news/world/articles/vessel-ablaze-projectile-strike-off-101216971.html",
-        "clean_url": "https://www.yahoo.com/news/world/articles/vessel-ablaze-projectile-strike-off-101216971.html",
-        "image": "https://media.zenfs.com/en/ap.org/f6af30669d17df501a4585cf87e4f2fd.jpg",
-        "timestamp": 1798625157.0
-    },
-    {
-        "id": "5a7438a0da",
-        "title_fa": "گزارش JNS از چرخش آمریکا به دکترین پیشگیری در کوبا",
-        "title_en": "The US attack on Cuba: America's adoption of Israel's prevention doctrine",
-        "summary": [
-            "پایگاه خبری جویش نیوز سندیکیت (JNS) در تحلیلی با استناد به تاریخ ۲۸ دسامبر ۲۰۲۶، مدعی حمله چهار جنگنده اف-۳۵ آمریکا به تأسیسات پهپادی و موشکی کوبا در کارخانه کشتی‌سازی دریایی هاوانا شده است.",
-            "این رسانه می‌نویسد این عملیات محدود، چرخش واشنگتن از بیش از شش دهه سیاست «مهار» به دکترین «پیشگیری» است و این رویکرد را با اصل امنیتی اسرائیل پس از حمله هفتم اکتبر ۲۰۲۳ حماس مقایسه می‌کند.",
-            "به ادعای این منبع، آمریکا پس از شکست خلیج خوک‌ها در ۱۹۶۱ و بحران موشکی ۱۹۶۲ روی این فرض تکیه داشت که کوبا می‌تواند دشمن باقی بماند اما خطرناک نشود؛ همان فرضی که به گفته نویسنده، اسرائیل نیز پیش از هفتم اکتبر درباره حماس داشت."
-        ],
-        "impact": "در تحلیل جویش نیوز سندیکیت، فاصله گرفتن واشنگتن از سیاست مهار سنتی و روی آوردن به اقدام پیشگیرانه علیه توان پهپادی و موشکی در ۹۰ مایلی کی‌وست فلوریدا، معادله امنیتی این منطقه را وارد مرحله تازه‌ای می‌کند.",
-        "tag": "نظامی",
-        "urgency": 8,
-        "sentiment": -0.3,
-        "source": "Jewish News Syndicate",
-        "url": "https://www.jns.org/analysis/the-us-attack-on-cuba-americas-adoption-of-israels-prevention-doctrine",
-        "clean_url": "https://www.jns.org/analysis/the-us-attack-on-cuba-americas-adoption-of-israels-prevention-doctrine",
-        "image": "https://static.jns.org/dims4/default/36e23ad/2147483647/strip/true/crop/7386x4155+0+385/resize/1440x810!/format/webp/quality/90/?url=https://k2-prod-jns-prod.s3.us-east-1.amazonaws.com/brightspot/2f/fc/12e428aa4afc98cc1b1b7c753f08/gettyimages-2311013097.jpg",
-        "timestamp": 1798623120.0
     }
 ]
