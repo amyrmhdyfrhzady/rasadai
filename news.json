@@ -1,5 +1,23 @@
 [
     {
+        "id": "cf49f6caf4",
+        "title_fa": "گزارش ایندین اکسپرس از کشته شدن سعید جلیلی در حملات",
+        "title_en": "Who was Saeed Jalili, the Iranian hardliner killed in US-Israeli strikes?",
+        "summary": [
+            "روزنامه ایندین اکسپرس گزارش داده که سعید جلیلی در جریان حملات آمریکا و اسرائیل کشته شده است؛ این رسانه او را یکی از چهره‌های تندرو و بانفوذ ایران توصیف می‌کند.",
+            "ایندین اکسپرس در ادامه گزارش خود به بررسی نقش و چرایی نفوذ جلیلی در ایران، ازسرگیری درگیری نظامی آمریکا و اسرائیل، واکنش تلافی‌جویانه ایران و بازتاب‌های جهانی آن اشاره می‌کند."
+        ],
+        "impact": "بر اساس گزارش ایندین اکسپرس، این رویداد هم‌زمان با ازسرگیری جنگ، پاسخ تلافی‌جویانه ایران و واکنش‌های بین‌المللی همراه شده است.",
+        "tag": "نظامی",
+        "urgency": 9,
+        "sentiment": -0.8,
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/explained/explained-global/saeed-jalili-death-us-israel-iran-war-five-things-explained-11030685/",
+        "clean_url": "https://indianexpress.com/article/explained/explained-global/saeed-jalili-death-us-israel-iran-war-five-things-explained-11030685",
+        "image": "https://images.indianexpress.com/2027/01/saeed-jalili.jpg?w=1024",
+        "timestamp": 1798883580.0
+    },
+    {
         "id": "333d8a2581",
         "title_fa": "واکنش تند پکن به حملات به م_م_ل_ک_ت",
         "title_en": "Developing | China condemns US-Israel strikes on Iran as Middle East air and oil traffic stall",
@@ -5486,24 +5504,5 @@
         "clean_url": "https://www.iranintl.com/en/202612306503",
         "image": "https://i.iranintl.com/images/rdk9umy0/production/2ffc8a76a09d616968344f1bed1f80c1944a00fb-6000x4000.jpg?rect=3,0,5995,4000&w=640&h=427&q=90&fit=max&auto=format",
         "timestamp": 1798634520.0
-    },
-    {
-        "id": "5c2c3b5238",
-        "title_fa": "فشار واشنگتن به آنکارا برای قطع کامل پروازهای ایران",
-        "title_en": "US presses Turkey to halt all flights to and from Iran",
-        "summary": [
-            "آمریکا با هدف انزوای کامل ج.ا، ترکیه را برای توقف تمام پروازهای مسافری و تجاری تحت فشار گذاشته است.",
-            "این اقدام فراتر از تحریم‌های نفتی، گلوگاه‌های ارتباطی و مسافرتی ایران را هدف قرار داده است.",
-            "در صورت اجرایی شدن، یکی از معدود راه‌های تنفس هوایی ایران به جهان بسته می‌شود."
-        ],
-        "impact": "فلج شدن مسیرهای هوایی بین‌المللی و افزایش شدید هزینه‌های سفر و تجارت برای ایران.",
-        "tag": "تحریم",
-        "urgency": 8,
-        "sentiment": -0.8,
-        "source": "Iran International",
-        "url": "https://www.iranintl.com/en/202612304170",
-        "clean_url": "https://www.iranintl.com/en/202612304170",
-        "image": "http://www.bing.com/th?id=ONUT.siPt3J9K3a-sv7ifaI-Odw&pid=News",
-        "timestamp": 1798633260.0
     }
 ]
